@@ -1,6 +1,6 @@
 # T1.5 recheck of the six full-text exclusions (GAP-06, GAP-26)
 
-Status: **waiting on R**. Claude Code built this packet on 2026-11-04; it makes no decisions. Each of the six was originally excluded on a **full-text excerpt**, except R0075, which was excluded on the complete paper. Rami re-decides each one on the complete paper and records a page-anchored reason. Codex then rates the same six blind (brief `review/briefs/T1.5_blind_rating.md`), and Rami adjudicates.
+Status: **waiting on R**. Claude Code built this packet on 2026-11-04; it makes no decisions. Each of the six was originally excluded on a **full-text excerpt**, except R0075, which was excluded on the complete paper. Rami re-decides each one on the complete paper and records a page-anchored reason. An AI then rates the same six blind, and Rami adjudicates. That run is deferred: Codex is at its usage limit until 2026-11-10, so the brief will be written then, or for agy Opus when its quota returns around 2026-11-07.
 
 ## Versions available (no library access)
 
