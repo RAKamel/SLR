@@ -7,6 +7,10 @@ IEEE Xplore & Title/Abstract/Index Terms; Conf., Journals, Early Access, Magazin
 ACM DL & Title/Abstract/Keyword; no type filter & 37 \\
 Citation searching & OpenAlex, 5 seeds, backward + forward; peer-reviewed, 2020--2026 & 96 (221 retrieved) \\
 \bottomrule\end{tabular}\end{table}
+\subsection*{Citation searching (reproduction recipe)}
+Run on 2026-10-29 with \texttt{scripts/snowball.py} against the OpenAlex API: one level of backward (references) and forward (citing works) traversal from five seeds, with no topic filter. The retrieval filters were publication year 2020--2026 and a peer-reviewed venue (OpenAlex work type \texttt{article} or \texttt{review} with a journal or conference source, and not arXiv). The seeds were 10.48550/arxiv.2308.06782 (PentestGPT), 10.1145/3708821.3733882 (PentestAgent), 10.1109/csr61664.2024.10679480 (PENTEST-AI), 10.1145/3766895 (Can LLMs Hack Enterprise Networks?) and 10.1109/access.2025.3602681 (a multi-agent threat-detection system). The 221 retrieved records (82 backward, 139 forward) were cut to 96 by the filters, and de-duplication against the database records then left 71 for screening. A rerun on 2026-11-04 with the same seeds and filters returned all 221 original records, plus four forward citations published after the search date.
+\subsection*{Scopus update and de-duplication}
+The v14 Scopus result (515) was exported in two parts, because the single 515-record export failed to download. The parts were the v13 string (473 records) and \texttt{v14 AND NOT v13} (42 records). The IEEE query was run as three component queries (A, B1, B2 below) and their union taken. All exports and the citation-search records were merged with \texttt{scripts/merge\_dedup.py}. It matches records on DOI first, then on normalised title plus year, unless the two records carry different DOIs. The command is given in \texttt{data/raw/search\_strings\_final\_2026-10-29.md}, and the de-duplication log is in \texttt{data/screening/corpus.xlsx}, sheet \texttt{dedup\_log}.
 \subsection*{Scopus}
 \begin{lstlisting}
 TITLE-ABS-KEY ( ( ( "large language model*" OR llm OR llms OR "foundation model*" OR "generative AI"
