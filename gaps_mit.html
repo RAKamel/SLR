@@ -1,0 +1,1283 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SLR Gap Action Plan</title>
+<style>
+:root{--bg:#f6f6f4;--fg:#1d1d21;--muted:#5d6068;--card:#ffffff;--border:#d4d7de;--zebra:#f3f5f9;--head:#e4e9f2;--link:#1b5fa8;--accent:#23456b;--blk-bg:#f7d4d0;--blk-fg:#7a140e;--maj-bg:#fde3a6;--maj-fg:#5e3d00;--min-bg:#e2e3e7;--min-fg:#2f3138;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#15171b;--fg:#e6e6e8;--muted:#a3a7ae;--card:#1d2027;--border:#3a3f49;--zebra:#222631;--head:#2b3140;--link:#9cc4f0;--accent:#a9cdf2;--blk-bg:#5c1d19;--blk-fg:#ffd9d4;--maj-bg:#5b4515;--maj-fg:#ffe9b8;--min-bg:#3b3e47;--min-fg:#e4e4e8;}}
+:root[data-theme="dark"]{--bg:#15171b;--fg:#e6e6e8;--muted:#a3a7ae;--card:#1d2027;--border:#3a3f49;--zebra:#222631;--head:#2b3140;--link:#9cc4f0;--accent:#a9cdf2;--blk-bg:#5c1d19;--blk-fg:#ffd9d4;--maj-bg:#5b4515;--maj-fg:#ffe9b8;--min-bg:#3b3e47;--min-fg:#e4e4e8;}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 16px 48px}
+a{color:var(--link);overflow-wrap:anywhere}
+h1{font-size:1.5rem;line-height:1.25;margin:.4em 0}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;border-bottom:1px solid var(--border);padding-bottom:.25em}
+h3{font-size:1.08rem;margin:1.3em 0 .4em}
+p,li{overflow-wrap:anywhere}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin:0 0 20px}
+.kicker{margin:0;color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.meta{margin:.3em 0 0;color:var(--muted)}
+.verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:14px}
+.stat{border:1px solid var(--border);border-radius:8px;padding:10px 12px;background:var(--zebra)}
+.stat .label{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.stat .value{font-weight:650;font-size:1.02rem;margin-top:2px}
+.stat .note{font-size:.88rem;color:var(--muted);margin-top:2px}
+.toc-title{margin:0 0 6px}
+.toc ol{margin:0;padding-left:1.3em}
+.toc li{margin:.15em 0}
+.toc li.l3{margin-left:1.1em;font-size:.94rem}
+.table-wrap{overflow:auto;max-height:80vh;margin:12px 0;border:1px solid var(--border);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{border:1px solid var(--border);padding:6px 8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+thead th{position:sticky;top:0;z-index:1;background:var(--head);font-weight:650}
+tbody tr:nth-child(even){background:var(--zebra)}
+td.sev{font-weight:650;white-space:nowrap;text-align:center}
+td.sev-blocker{background:var(--blk-bg);color:var(--blk-fg)}
+td.sev-major{background:var(--maj-bg);color:var(--maj-fg)}
+td.sev-minor{background:var(--min-bg);color:var(--min-fg)}
+code{font-family:ui-monospace,Consolas,"Cascadia Mono",monospace;font-size:.88em;background:var(--zebra);padding:0 .2em;border-radius:3px;overflow-wrap:anywhere}
+pre{overflow-x:auto;background:var(--zebra);padding:10px;border-radius:6px;border:1px solid var(--border);white-space:pre-wrap}
+pre code{background:none;padding:0}
+blockquote{margin:.8em 0;padding:.1em 1em;border-left:4px solid var(--border);color:var(--muted)}
+hr{border:0;border-top:1px solid var(--border);margin:24px 0}
+details{border:1px solid var(--border);border-radius:8px;background:var(--card);margin:12px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:650;padding:12px 0}
+details[open]>summary{border-bottom:1px solid var(--border);margin-bottom:10px}
+.src h1,.src h2,.src h3,.src h4{font-size:1.05rem;border:0;margin:.9em 0 .3em}
+img,svg{max-width:100%;height:auto}
+@media print{
+  body{background:#fff;color:#000}
+  .toc,.no-print{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .card,.stat{box-shadow:none}
+  details{display:block;border:1px solid #999}
+  details>summary{display:block}
+  details:not([open])>*:not(summary){display:block}
+  .table-wrap{max-height:none;overflow:visible;border:0}
+  thead{display:table-header-group}
+  tr{break-inside:avoid}
+  h2{break-after:avoid}
+  a{color:#000;text-decoration:none}
+}
+</style>
+<style>.tw{overflow-x:auto} blockquote{border-left:4px solid var(--accent,#888);margin:1em 0;padding:.4em 1em;opacity:.95} pre{overflow-x:auto;padding:.8em;border-radius:6px;background:rgba(127,127,127,.12)} code{font-size:.92em}</style>
+</head><body><main style="max-width:1100px;margin:0 auto;padding:16px">
+<h1 id="action-plan-closing-the-30-gaps-in-the-dai-701-slr">Action plan: closing the 30 gaps in the DAI 701 SLR</h1>
+<p>Built 2026-11-04 from <code>gaps.html</code> (Opus 5.5 adjudication, 2026-11-03) and <code>Tasks.md</code>.</p>
+<p><strong>Settings you chose:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Your choice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Deadline</td>
+<td>None fixed. Work is ordered by dependency and priority, with effort estimates.</td>
+</tr>
+<tr>
+<td>GAP-01</td>
+<td>You write the critique, synthesis, tables and agenda yourself.</td>
+</tr>
+<tr>
+<td>Library access</td>
+<td>None. GAP-04 is handled through open copies plus a sample-based bias test.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Target:</strong></p>
+<ul>
+<li>Move the verdict from <em>not submittable</em> (9.0/20; 6.25/20 if credit for the AI-drafted parts is withheld) to <em>ready with minor fixes</em>, with no blocker and no major gap open.</li>
+<li>Confirm the result with a second Codex + agy + Claude review run against the same brief (Phase 7).</li>
+</ul>
+<hr />
+<h2 id="1-ground-rules-apply-to-every-task">1. Ground rules (apply to every task)</h2>
+<p><strong>Integrity boundary</strong></p>
+<p>This plan follows the workbook rule: Verify, Attribute, Disclose.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Who</th>
+<th>What they may do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AI tools</strong></td>
+<td>Search and retrieve literature. Run scripts and do arithmetic. Build LaTeX and BibTeX. Extract facts <strong>with page-anchored quotes</strong>. Act as a second rater beside you. Stress-test your text. Edit <strong>your</strong> prose for clarity when you ask.</td>
+</tr>
+<tr>
+<td><strong>AI tools must never</strong></td>
+<td>Write critique, synthesis, comparison-table judgments, taxonomy decisions, research gaps or agenda items.</td>
+</tr>
+<tr>
+<td><strong>Only you (Rami)</strong></td>
+<td>Every row marked <strong>R</strong> in the owner column.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Rules for running the work</strong></p>
+<ol type="1">
+<li><strong>Data before prose.</strong> Fix the corpus (Phases 1–3) before rewriting anything (Phase 5). Otherwise the counts change under your text.</li>
+<li><strong>One writer per file.</strong> Codex edits scripts and data. Claude Code edits LaTeX mechanics. You edit prose. Two tools never edit the same file at the same time.</li>
+<li><strong>Every AI run is logged</strong> in Appendix E and in the workbook "Use of AI Tools" table: date, tool, model, task, and whether you verified the output. A row turns to <strong>Y</strong> only after you have checked it.</li>
+<li><strong>Every AI output gets a check before it lands.</strong> Where possible, a deterministic re-check (Haiku or a script). Otherwise, your read-through.</li>
+<li><strong>Windows only.</strong> PowerShell for every command. Quote paths: the folder name contains spaces and an en dash. Python runs as <code>py -3 -I</code>.</li>
+</ol>
+<h3 id="owner-and-tool-legend">Owner and tool legend</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Who / what</th>
+<th>Model and effort</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R</strong></td>
+<td>Rami (author)</td>
+<td>n/a</td>
+<td>All intellectual work and all final decisions</td>
+</tr>
+<tr>
+<td><strong>CC</strong></td>
+<td>Claude Code, orchestrator</td>
+<td>Opus 5.5, high effort (max for judging)</td>
+<td>Plan tracking, LaTeX/BibTeX mechanics, task briefs, reviewing Codex diffs, commits</td>
+</tr>
+<tr>
+<td><strong>CC-S</strong></td>
+<td>Claude Code subagent</td>
+<td>Sonnet 5.5, medium</td>
+<td>Evidence packs: facts and quotes per study, with no interpretation</td>
+</tr>
+<tr>
+<td><strong>CC-H</strong></td>
+<td>Claude Code subagent</td>
+<td>Haiku 5.5</td>
+<td>Deterministic checks, counts, rebuilding HTML and PDF reports</td>
+</tr>
+<tr>
+<td><strong>CX</strong></td>
+<td>Codex CLI via the <code>codex-delegate</code> relay</td>
+<td>gpt-6.1-sol: <code>xhigh</code> for code, <code>ultra</code> for review</td>
+<td>Script and data changes (it never commits), independent second rater, adversarial review, reference verification</td>
+</tr>
+<tr>
+<td><strong>AG</strong></td>
+<td>agy CLI</td>
+<td><code>claude-opus-4-6-thinking</code> once its quota resets (about 2026-11-07); <code>gemini-3.8-flash-high</code> until then</td>
+<td>Independent second rater and cross-review. Read-only: in print mode it can only read files. Shell, subagents and approvals abort the run.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="command-templates-powershell">Command templates (PowerShell)</h3>
+<p><strong>Codex task, write-capable.</strong> Claude Code reviews the diff and commits.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>node <span class="st">&quot;</span><span class="va">$HOME</span><span class="st">\.claude\skills\codex-delegate\scripts\relay.mjs&quot;</span> <span class="op">--</span>brief <span class="st">&quot;review\briefs\&lt;task&gt;.md&quot;</span> <span class="op">--</span>cd <span class="st">&quot;&lt;repo&gt;&quot;</span> <span class="op">--</span>model <span class="st">&quot;gpt-6.1-sol -c model_reasoning_effort=xhigh&quot;</span></span></code></pre></div>
+<p><strong>Codex review or second rater, read-only.</strong></p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>node <span class="st">&quot;</span><span class="va">$HOME</span><span class="st">\.claude\skills\codex-delegate\scripts\relay.mjs&quot;</span> <span class="op">--</span>brief <span class="st">&quot;review\briefs\&lt;task&gt;.md&quot;</span> <span class="op">--</span>cd <span class="st">&quot;&lt;staging&gt;&quot;</span> <span class="op">--</span>read-only <span class="op">--</span>skip-git-repo-check <span class="op">--</span>model <span class="st">&quot;gpt-6.1-sol -c model_reasoning_effort=ultra&quot;</span></span></code></pre></div>
+<p><strong>agy second rater or review.</strong></p>
+<ul>
+<li>Run it on a staging copy of the inputs.</li>
+<li>Add these lines to the brief: "Use ONLY your file-reading tool, no shell, no subagents, final answer = full report".</li>
+</ul>
+<div class="sourceCode" id="cb3"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>agy <span class="op">-</span>p <span class="op">(</span><span class="fu">Get-Content</span> <span class="st">&quot;review\briefs\&lt;task&gt;.md&quot;</span> <span class="op">-</span>Raw<span class="op">)</span> <span class="op">--</span>model claude-opus-4-6-thinking <span class="op">--</span>print-timeout <span class="dv">3600</span><span class="dt">s</span> <span class="op">|</span> <span class="fu">Out-File</span> <span class="op">-</span>Encoding utf8 <span class="st">&quot;review\out\&lt;task&gt;_agy.md&quot;</span></span></code></pre></div>
+<p>If agy returns <code>RESOURCE_EXHAUSTED</code>, rerun with <code>--model gemini-3.8-flash-high</code> and record the fallback.</p>
+<h3 id="effort-scale">Effort scale</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Size</th>
+<th>Author time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S</td>
+<td>under 2 h</td>
+</tr>
+<tr>
+<td>M</td>
+<td>2–6 h</td>
+</tr>
+<tr>
+<td>L</td>
+<td>6–15 h</td>
+</tr>
+<tr>
+<td>XL</td>
+<td>over 15 h</td>
+</tr>
+</tbody>
+</table></div>
+<p>All estimates are your own time, since the AI time runs in parallel.</p>
+<hr />
+<h2 id="2-phase-map-and-critical-path">2. Phase map and critical path</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Goal</th>
+<th>Gaps closed</th>
+<th>Depends on</th>
+<th>Author effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0</strong> Set-up</td>
+<td>Freeze the baseline, branch, AI log and briefs folder</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>S</td>
+</tr>
+<tr>
+<td><strong>1</strong> Corpus correctness</td>
+<td>Get the right set of included studies</td>
+<td>04, 05, 06, 07, 08, 13 (screening part), 26, 27</td>
+<td>0</td>
+<td>XL</td>
+</tr>
+<tr>
+<td><strong>2</strong> Protocol and provenance</td>
+<td>Make the method reproducible and honest</td>
+<td>17, 18, 24, 28 (prep)</td>
+<td>1</td>
+<td>M</td>
+</tr>
+<tr>
+<td><strong>3</strong> Extraction and coding</td>
+<td>Author-confirmed codes on one unit of analysis</td>
+<td>01 (labels), 13 (extraction part), 14, 15, 16, 19</td>
+<td>1</td>
+<td>L</td>
+</tr>
+<tr>
+<td><strong>4</strong> Taxonomy</td>
+<td>Mapped, counted, author-defined taxonomy</td>
+<td>03, 22, 29</td>
+<td>3</td>
+<td>M</td>
+</tr>
+<tr>
+<td><strong>5</strong> Synthesis and writing (author)</td>
+<td>Author-written contribution across all studies</td>
+<td>01, 02, 09, 10, 11, 12, 21</td>
+<td>4</td>
+<td>XL</td>
+</tr>
+<tr>
+<td><strong>6</strong> Polish and build</td>
+<td>Template, BibTeX, declarations, snapshot</td>
+<td>20, 23, 25, 28, 30</td>
+<td>5</td>
+<td>S</td>
+</tr>
+<tr>
+<td><strong>7</strong> Re-review and sign-off</td>
+<td>Independent confirmation that the blockers are closed</td>
+<td>all</td>
+<td>6</td>
+<td>S</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Critical path:</strong> 0 → 1.4 (re-screen) → 1.8 (PRISMA regen) → 3.3 (code confirmation) → 4.2 (taxonomy) → 5.x (writing) → 6 → 7.</p>
+<p><strong>What can run in parallel during Phase 1</strong></p>
+<ul>
+<li>The Phase 1 retrieval work (1.1, 1.2), which is AI-heavy.</li>
+<li>Your human re-screen (1.4).</li>
+</ul>
+<hr />
+<h2 id="3-task-list">3. Task list</h2>
+<p>Each task gives: gap(s) · owner · tool/model · steps · output · acceptance check · effort · depends on.</p>
+<h3 id="phase-0-set-up">Phase 0. Set-up</h3>
+<p><strong>T0.1 Freeze the baseline and branch</strong></p>
+<ul>
+<li><strong>Gaps:</strong> n/a</li>
+<li><strong>Owner:</strong> CC</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Tag the current commit <code>submitted-2026-10-31</code>.</li>
+<li>Create branch <code>revision-1</code>.</li>
+<li>Unzip <code>paper_overleaf.zip</code> into <code>paper\</code> as the working source, if it is not already the same.</li>
+<li>Copy <code>extraction.xlsx</code> to <code>data\extraction\extraction_v2.xlsx</code>. All edits happen in v2.</li>
+</ol></li>
+<li><strong>Output:</strong> the tag, the branch, and the v2 workbook.</li>
+<li><strong>Accept when:</strong> <code>git tag</code> shows the tag, and a diff of v1 and v2 shows no changes.</li>
+<li><strong>Effort:</strong> S</li>
+</ul>
+<p><strong>T0.2 Briefs folder and AI log</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 01 (Attribute)</li>
+<li><strong>Owner:</strong> CC</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Create <code>review\briefs\</code> and <code>review\out\</code>.</li>
+<li>Add an <code>ai_log.csv</code> with columns <code>date, tool, model, effort, task_id, output_path, author_verified(Y/N), note</code>.</li>
+<li>Every later AI run appends a row.</li>
+</ol></li>
+<li><strong>Accept when:</strong> the file exists, and T0.1 is logged in it.</li>
+<li><strong>Effort:</strong> S</li>
+</ul>
+<p><strong>T0.3 Re-tag Tasks.md</strong></p>
+<ul>
+<li><strong>Gaps:</strong> n/a</li>
+<li><strong>Owner:</strong> CC, with R approving</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Add a "Revision 1" section that links to this plan.</li>
+<li>Un-tick the three items the review showed were wrong: Tasks.md:448, :553 and :14.</li>
+</ol></li>
+<li><strong>Accept when:</strong> you have read the change and approved it.</li>
+<li><strong>Effort:</strong> S</li>
+</ul>
+<h3 id="phase-1-corpus-correctness">Phase 1. Corpus correctness</h3>
+<p><strong>T1.1 Recover open copies of the 301 non-retrieved reports</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 04</li>
+<li><strong>Owner:</strong> CX writes the script; CC-H re-checks</li>
+<li><strong>Tool/model:</strong> Codex gpt-6.1-sol, xhigh</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Codex adds <code>scripts\recover_oa.py</code>. For each EC6 record in <code>fulltext_qa</code> it queries, in order:
+<ul>
+<li>the OpenAlex <code>best_oa_location</code> and all <code>locations</code>;</li>
+<li>Unpaywall;</li>
+<li>arXiv, matched by title and DOI;</li>
+<li>the Semantic Scholar <code>openAccessPdf</code>;</li>
+<li>the CORE API;</li>
+<li>the publisher's open-access proceedings (USENIX, NDSS, ICLR/OpenReview, ACL Anthology, MDPI).</li>
+</ul></li>
+<li>It retries bot-blocked downloads with a browser user agent and backoff, and validates each file as a PDF (<code>%PDF</code> header, more than 2 pages).</li>
+<li>It writes <code>data\fulltext\recovered\</code> and <code>data\fulltext\oa_recovery_&lt;date&gt;.csv</code> with columns <code>record_id, doi, source, url, status</code>.</li>
+<li>It includes an assert-based self-test.</li>
+</ol></li>
+<li><strong>Output:</strong> the recovery CSV and the PDFs.</li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>CC-H recounts the files and every recovered file opens.</li>
+<li><strong>R0035 (Cybench) and R0170 (PentestGPT) are among them.</strong> The judge already found open PDFs of both.</li>
+</ul></li>
+<li><strong>Effort:</strong> S (author)</li>
+<li><strong>Depends on:</strong> 0</li>
+</ul>
+<p><strong>T1.2 Ask the authors for copies of the remaining reports</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 04</li>
+<li><strong>Owner:</strong> R, with CC drafting</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>CC drafts one short, polite template email and a list: the reports still missing after T1.1 that have a corresponding-author email.</li>
+<li><strong>You send the emails</strong> yourself, from your university address.</li>
+<li>You log replies in a <code>request_status</code> column.</li>
+</ol></li>
+<li><strong>Output:</strong> <code>data\fulltext\author_requests.csv</code></li>
+<li><strong>Accept when:</strong> every request is logged with a date. Replies that arrive before T1.8 are assessed in T1.3.</li>
+<li><strong>Effort:</strong> S</li>
+<li><strong>Depends on:</strong> 1.1</li>
+</ul>
+<p><strong>T1.3 Full-text eligibility of the newly recovered reports</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 04, 05</li>
+<li><strong>Owner:</strong> <strong>R</strong> decides; CX and AG are independent second raters</li>
+<li><strong>Tool/model:</strong> Codex ultra (read-only) and agy Opus</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>You read each <strong>complete</strong> paper and record IC/EC with a page-anchored reason. Use the EC codes in <code>protocol_criteria.md</code>.</li>
+<li>Codex and agy each rate the same papers blind, from the same brief, and write their decisions to <code>review\out\</code>.</li>
+<li>CC computes Cohen's κ for you against each AI, using <code>scripts\kappa.py</code>. CC lists the disagreements.</li>
+<li><strong>You adjudicate every disagreement.</strong> Your decision is final.</li>
+</ol></li>
+<li><strong>Output:</strong> new <code>fulltext_qa</code> rows, a κ report, and an adjudication log.</li>
+<li><strong>Accept when:</strong> every recovered report has your decision, and the κ values are recorded.</li>
+<li><strong>Effort:</strong> L (about 15–25 min per paper)</li>
+<li><strong>Depends on:</strong> 1.1</li>
+</ul>
+<p><strong>T1.4 Human re-screen of the AI title/abstract exclusions</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 05, 13</li>
+<li><strong>Owner:</strong> <strong>R</strong> screens; CC prepares the sheet</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>CC exports every record the AIs excluded at title/abstract (screened 784 minus the 367 sought, about 417) into <code>data\screening\rescreen_v2.xlsx</code>.
+<ul>
+<li>Columns: id, title, abstract, venue, year, plus a hidden AI decision.</li>
+<li>Rows in random order.</li>
+</ul></li>
+<li><strong>You screen them blind</strong>, recording <code>include / exclude / maybe</code> plus an EC code. At about 45–60 s per record this is roughly 6–7 h, so split it into 4 sittings.</li>
+<li>CC un-hides the AI decisions. It computes κ and the AI false-exclusion rate with a 95% CI, using <code>kappa.py</code> plus a Wilson interval.</li>
+<li>Your includes and maybes move to "sought" (they enter T1.1 retrieval, then T1.3).</li>
+</ol></li>
+<li><strong>Output:</strong> the re-screen sheet, <code>rescreen_kappa.md</code>, and the list of newly sought records.</li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>all of about 417 records carry a human decision;</li>
+<li>the false-exclusion rate and its CI are reported;</li>
+<li>this replaces the stopped 8-record spot-check.</li>
+</ul></li>
+<li><strong>Effort:</strong> L</li>
+<li><strong>Depends on:</strong> 0</li>
+<li><strong>Runs in parallel with</strong> T1.1.</li>
+</ul>
+<p><strong>T1.5 Recheck the six full-text exclusions on complete papers (R0057 first)</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 06, 26</li>
+<li><strong>Owner:</strong> <strong>R</strong> decides; CX is the second rater</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Fetch the complete publisher or accepted versions of R0007, R0057, R0075, R0237, R0717 and R0756. For R0057 that is the IEEE TrustCom 2025 version, DOI 10.1109/trustcom66490.2025.00026.</li>
+<li>You re-decide each one on the complete paper and record the page-anchored reason.</li>
+<li>Codex rates the same six blind; you adjudicate.</li>
+<li>Add an identity check that compares DOI and venue, not only titles: Codex patches the script.</li>
+</ol></li>
+<li><strong>Output:</strong> updated <code>fulltext_qa</code> rows and an <code>exclusions_recheck.md</code>.</li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>R0057's status is decided on the TrustCom version;</li>
+<li>each exclusion has a reason with a page reference;</li>
+<li>the script self-test covers the case of a preprint vs. its published version.</li>
+</ul></li>
+<li><strong>Effort:</strong> M</li>
+<li><strong>Depends on:</strong> 0</li>
+</ul>
+<p><strong>T1.6 Merge report families (R0276 + R0712)</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 07</li>
+<li><strong>Owner:</strong> CX scripts; <strong>R</strong> confirms the families</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Codex adds a <code>study_id</code> column to <code>extraction_v2</code>: a report family shares one study_id.</li>
+<li>CC-H lists candidate families across all included and new records, with Codex flagging same-author / same-title-stem pairs. You confirm each one.</li>
+<li>R0712 (the RCR report) becomes a companion report of R0276.</li>
+<li>Its unique evidence is merged into the R0276 row. You decide which fields.</li>
+<li>The QA score is taken once per study.</li>
+</ol></li>
+<li><strong>Output:</strong> the study_id mapping and <code>report_families.md</code>.</li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>the PRISMA flow reports both "N reports" and "M studies";</li>
+<li>no distribution counts a study twice (CC-H check: group by study_id).</li>
+</ul></li>
+<li><strong>Effort:</strong> S</li>
+<li><strong>Depends on:</strong> 1.5</li>
+</ul>
+<p><strong>T1.7 One rule for human-mediated workflows (R0384 SatGuard vs R0075)</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 08</li>
+<li><strong>Owner:</strong> <strong>R</strong> writes the rule; CC checks it is applied consistently</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>You write one operational rule into <code>protocol_criteria.md</code>. It must say whether a human-mediated or advisory workflow with an evaluation counts as an "agent system" under IC/EC2.</li>
+<li>CC lists every included or excluded record whose <code>agent_boundary</code> field says human-mediated, advisory, or no autonomous controller.</li>
+<li>You apply the rule to each one, starting with R0384 and R0075.</li>
+<li>If SatGuard leaves the corpus, it also leaves the Section 5 showcase. That feeds Phase 5.</li>
+</ol></li>
+<li><strong>Output:</strong> a protocol amendment and the decisions.</li>
+<li><strong>Accept when:</strong> CC-H confirms that no record's decision contradicts the rule.</li>
+<li><strong>Effort:</strong> S</li>
+<li><strong>Depends on:</strong> 1.5</li>
+</ul>
+<p><strong>T1.8 Regenerate PRISMA and the counts</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 04, 05, 06, 07, 26</li>
+<li><strong>Owner:</strong> CX scripts; CC-H re-checks</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Re-run <code>scripts\prisma.py</code> with the new numbers: re-screen includes, recovered reports, the recheck results, report families and the boundary decisions.</li>
+<li>Regenerate <code>prisma_counts.json</code>, <code>prisma_flow.tex</code> and the abstract and methodology numbers.</li>
+<li>Add Table "Reports excluded at full text", which cites each excluded report with its EC reason (GAP-26).</li>
+</ol></li>
+<li><strong>Output:</strong> the regenerated files.</li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>every PRISMA equation passes (CC-H re-runs the 18 checks plus a new reports-vs-studies check);</li>
+<li>the abstract, Section 3, the figure and the JSON agree.</li>
+</ul></li>
+<li><strong>Effort:</strong> S</li>
+<li><strong>Depends on:</strong> 1.3–1.7</li>
+</ul>
+<p><strong>T1.9 Retrieval-bias test on reports that stay unretrieved</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 04</li>
+<li><strong>Owner:</strong> CX scripts; <strong>R</strong> interprets</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Codex compares retrieved vs. still-unretrieved records on: year, publisher, venue type, citation count (OpenAlex), and the task keywords in the abstract. It reports a chi-square or Mann-Whitney test per variable.</li>
+<li>You screen the <strong>abstracts</strong> of a random sample of 50 still-unretrieved records (seed 701) to estimate how many would probably be eligible.</li>
+<li>You write the threats paragraph yourself.</li>
+</ol></li>
+<li><strong>Output:</strong> <code>retrieval_bias.md</code></li>
+<li><strong>Accept when:</strong> the threats section reports the residual non-retrieval rate, the test results and the estimated number of eligible reports missed.</li>
+<li><strong>Effort:</strong> M</li>
+<li><strong>Depends on:</strong> 1.8</li>
+</ul>
+<p><strong>T1.10 Hand-check the 27 records for retraction</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 27</li>
+<li><strong>Owner:</strong> CC-H prepares; R confirms</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>CC-H looks up the 27 no-DOI or not-found records on Retraction Watch, Crossref and the publisher pages, and records the evidence URL for each.</li>
+<li>You spot-check 5 of them.</li>
+<li>Correct <code>protocol_criteria.md:131</code> so it matches what was actually done.</li>
+</ol></li>
+<li><strong>Accept when:</strong> all 27 are resolved, and the protocol wording is accurate.</li>
+<li><strong>Effort:</strong> S</li>
+</ul>
+<h3 id="phase-2-protocol-and-provenance">Phase 2. Protocol and provenance</h3>
+<p><strong>T2.1 Rewrite the protocol and close the amendments</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 24</li>
+<li><strong>Owner:</strong> <strong>R</strong> rewords; CC lists the changes</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>CC lists every <code>[YOU]</code> marker and every stale number (for example "61") in <code>protocol_criteria.md</code>.</li>
+<li>You reword those passages.</li>
+<li>Append dated amendments for: R0075, the re-screen (T1.4), the R0057 recheck, report families, the boundary rule, and the QA anchors (T3.5).</li>
+</ol></li>
+<li><strong>Accept when:</strong> a grep finds no <code>[YOU]</code> and no stale counts.</li>
+<li><strong>Effort:</strong> S</li>
+</ul>
+<p><strong>T2.2 Make the citation search reproducible</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 18</li>
+<li><strong>Owner:</strong> CC</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Add the five seed DOIs, the traversal direction and depth, the filters, and the date to Section 3 and Appendix A.</li>
+<li>Write down the Scopus 473 + 42 update and de-duplication recipe.</li>
+<li>Take all of this from <code>data\raw\snowball_*.csv</code> and <code>M1_Working.md</code>.</li>
+</ol></li>
+<li><strong>Accept when:</strong> you can rerun <code>snowball.py</code> from the documented values and get 221 again. CC-H checks this.</li>
+<li><strong>Effort:</strong> S</li>
+</ul>
+<p><strong>T2.3 Specify the narrative-synthesis methods (PRISMA items 13a–f and 20a–d)</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 17</li>
+<li><strong>Owner:</strong> <strong>R</strong> decides the method; CC fills the checklist mechanics</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>You decide how studies are grouped for synthesis, how they are tabulated, how heterogeneity is described, and which sensitivity check you run. For example: "conclusions re-stated excluding QA &lt; 2.5".</li>
+<li>CC updates <code>appendix-prisma-checklist.tex</code> item by item, with section pointers.</li>
+</ol></li>
+<li><strong>Accept when:</strong> no checklist item reads only "Narrative" or "Provisional".</li>
+<li><strong>Effort:</strong> S</li>
+<li><strong>Depends on:</strong> 3.5</li>
+</ul>
+<h3 id="phase-3-extraction-and-coding">Phase 3. Extraction and coding</h3>
+<p><strong>T3.1 Separate primary studies from surveys and frameworks</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 14</li>
+<li><strong>Owner:</strong> CX scripts; <strong>R</strong> confirms the strata</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Add a <code>stratum</code> column: primary-empirical / survey-SLR / conceptual-framework.</li>
+<li>In survey rows, any field about the survey's own tooling must describe what the <em>surveyed</em> systems do. Examples: R0740's "Claude 3.5 Sonnet for screening" and its own Zenodo artifact. You recode those cells.</li>
+<li>Add the missing <code>problem</code> field (handout §5).</li>
+<li>Every distribution reports primary and secondary studies separately.</li>
+</ol></li>
+<li><strong>Accept when:</strong> CC-H confirms that no survey row's <code>llm_used</code> or <code>code_availability</code> cell describes the review's own tooling.</li>
+<li><strong>Effort:</strong> M</li>
+<li><strong>Depends on:</strong> 1.8</li>
+</ul>
+<p><strong>T3.2 Split the architecture variable</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 15</li>
+<li><strong>Owner:</strong> <strong>R</strong> decides; CX does the mechanics</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Replace <code>architecture</code> with <code>focal_architecture</code> and <code>comparator_architecture</code>.</li>
+<li>Recode the "mixed" rows, starting with CurriculumPT (R0320), R0484 and R0322.</li>
+</ol></li>
+<li><strong>Accept when:</strong> CC-H confirms that no row is coded "mixed" only because of its baseline.</li>
+<li><strong>Effort:</strong> S</li>
+<li><strong>Depends on:</strong> 3.1</li>
+</ul>
+<p><strong>T3.3 Confirm all 420+ final codes yourself, with evidence packs</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 01, 13, 19</li>
+<li><strong>Owner:</strong> <strong>R</strong> confirms; CC-S prepares the packs</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>CC-S (Sonnet) builds one evidence pack per study, <code>data\extraction\packs\&lt;study_id&gt;.md</code>. For each of the 7 codes it gives the current value and 1–3 <strong>verbatim quotes with page numbers</strong> from the full text. <strong>It gives facts only, no interpretation.</strong></li>
+<li>CC-H spot-checks that 10% of the quotes really appear at the cited page.</li>
+<li>You confirm, change or reject each code, and set <code>coded_by = author</code> or <code>author (changed from AI)</code>. The old "(you" label is removed from every cell you did not confirm (GAP-01, Attribute).</li>
+<li>Hold-out validation (GAP-19):
+<ul>
+<li>Before opening any pack, you <strong>blind-code 6 random studies</strong> (seed 701) from the full text alone.</li>
+<li>CC computes κ for you against the AI codes per variable.</li>
+<li>If κ &lt; 0.6 on any variable, you refine that definition in the codebook and re-check the affected studies.</li>
+</ul></li>
+</ol></li>
+<li><strong>Output:</strong> the packs, the confirmed codes in <code>extraction_v2</code>, and <code>codebook_validation.md</code>.</li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>100% of the code cells say <code>coded_by = author*</code>;</li>
+<li>the κ per variable is reported;</li>
+<li>the codebook is frozen with a date.</li>
+</ul></li>
+<li><strong>Effort:</strong> L (about 10–15 min per study)</li>
+<li><strong>Depends on:</strong> 3.1, 3.2</li>
+</ul>
+<p><strong>T3.4 Gap notes and annotated bibliography (author only)</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 01, 11</li>
+<li><strong>Owner:</strong> <strong>R</strong></li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Fill <code>my_gap_note</code> for the 59 empty rows and <code>annotated_bib</code> for all 60 rows (2–3 lines each).</li>
+<li>You will use these later as the raw material for Section 7.</li>
+<li>AI may only check spelling, on request.</li>
+</ol></li>
+<li><strong>Accept when:</strong> no blank cells remain. CC-H counts them.</li>
+<li><strong>Effort:</strong> L</li>
+</ul>
+<p><strong>T3.5 QA anchors per study type, and how QA is used</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 16</li>
+<li><strong>Owner:</strong> <strong>R</strong> defines the anchors; CX re-scores the arithmetic</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Write Y/P/N anchors for each of the 4 QA items, separately for each stratum.</li>
+<li>Re-score where the anchors change a judgment.</li>
+<li>Decide how QA enters the synthesis. For example, every claim in Section 5 states the QA range of its evidence, plus the sensitivity check from T2.3.</li>
+</ol></li>
+<li><strong>Accept when:</strong> the protocol holds the anchors, and <code>make_tables.py</code> regenerates the QA table.</li>
+<li><strong>Effort:</strong> M</li>
+<li><strong>Depends on:</strong> 3.1</li>
+</ul>
+<h3 id="phase-4-taxonomy">Phase 4. Taxonomy</h3>
+<p><strong>T4.1 Define the overlay levels and the axis rules</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 03, 29</li>
+<li><strong>Owner:</strong> <strong>R</strong></li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>You define the autonomy/oversight overlay levels: names, an operational definition for each, and a decision rule per level.</li>
+<li>You state how a stage that is inherently offensive, such as offensive/pentest, relates to the orientation axis, and give multi-label rules.</li>
+<li>Then you code the overlay level for every study, using the T3.3 packs as evidence.</li>
+<li>AI can only stress-test the definitions (T4.3).</li>
+</ol></li>
+<li><strong>Accept when:</strong> the codebook contains the levels, and every study has an overlay code with <code>coded_by = author</code>.</li>
+<li><strong>Effort:</strong> M</li>
+<li><strong>Depends on:</strong> 3.3</li>
+</ul>
+<p><strong>T4.2 Generate the mapped taxonomy figure and count tables</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 03, 22</li>
+<li><strong>Owner:</strong> CX scripts; CC wires the LaTeX</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Extend <code>make_tables.py</code> to emit a TikZ taxonomy that puts study counts and citation keys in each cell (stage × orientation, overlay shown as a marker), plus <code>coded_counts.tex</code> regenerated from the confirmed codes.</li>
+<li>CC adds <code>\input{tables/coded_counts}</code> and the figure. <strong>The empty cells are listed explicitly</strong> as input to T5.4.</li>
+<li>Generating this is mechanical, because all the content comes from your confirmed codes.</li>
+</ol></li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>the cell counts sum to the number of studies, counting multi-labels as stated;</li>
+<li>CC-H re-checks the counts against the xlsx;</li>
+<li>the abstract and contributions now match what is delivered (GAP-22).</li>
+</ul></li>
+<li><strong>Effort:</strong> S (author)</li>
+<li><strong>Depends on:</strong> 4.1</li>
+</ul>
+<p><strong>T4.3 Adversarial test of the taxonomy</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 03, 29</li>
+<li><strong>Owner:</strong> CX and AG, read-only; <strong>R</strong> responds</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Both models get the codebook, the figure and 10 random packs. They try to break the taxonomy: studies that fit no cell, studies that fit two, overlapping definitions.</li>
+<li>They report problems only. They do not propose a replacement taxonomy.</li>
+<li>You decide what to change.</li>
+</ol></li>
+<li><strong>Accept when:</strong> every reported issue has your written disposition.</li>
+<li><strong>Effort:</strong> S</li>
+<li><strong>Depends on:</strong> 4.2</li>
+</ul>
+<h3 id="phase-5-synthesis-and-writing-author-written">Phase 5. Synthesis and writing (author-written)</h3>
+<blockquote>
+<p>The rule for this phase: <strong>you write the text.</strong></p>
+<ul>
+<li>The AI prepares evidence (5.1).</li>
+<li>It critiques your drafts (5.6).</li>
+<li>It edits for clarity only on request, in tracked changes you accept line by line (5.7).</li>
+</ul>
+<p>Every AI-drafted passage in the current manuscript is <strong>deleted, not edited</strong>:</p>
+<ul>
+<li>Section 2 (except the parts you wrote), Sections 3, 5 and 6, the Tables 1–2 judgments, Section 7, Section 8, the threats section, data availability and the abstract;</li>
+<li><code>ai-use-statement.tex:36,:39</code> lists them.</li>
+</ul>
+<p>You rewrite each one from your own notes. This is what clears GAP-01.</p>
+</blockquote>
+<p><strong>T5.1 Category evidence dossiers</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 02, 09</li>
+<li><strong>Owner:</strong> CC-S builds; CC-H checks</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>For each taxonomy category, CC-S assembles a dossier from the <strong>confirmed</strong> codes and packs:
+<ul>
+<li>the studies in that category, with their stratum and QA;</li>
+<li>the reported metrics with verbatim numbers and page references;</li>
+<li>the datasets, environments and baselines;</li>
+<li>the contradictions <strong>between reported numbers</strong>, quoted side by side;</li>
+<li>the evidence type (advice / corrected artifact / simulated outcome / executed action).</li>
+</ul></li>
+<li><strong>No conclusions, no "this suggests".</strong></li>
+<li>CC-H verifies every number against the source.</li>
+</ol></li>
+<li><strong>Accept when:</strong> every included study appears in at least one dossier, and every number has a page reference.</li>
+<li><strong>Effort:</strong> S (author)</li>
+<li><strong>Depends on:</strong> 4.2</li>
+</ul>
+<p><strong>T5.2 Rewrite Section 5, category by category</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 01, 02, 12</li>
+<li><strong>Owner:</strong> <strong>R</strong></li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>For each category:
+<ul>
+<li>write a subsection that covers <em>all</em> its studies (grouped, not listed one by one);</li>
+<li>state the trends, compare the approaches, and explain the contradictions;</li>
+<li>end with your critique;</li>
+<li>state the rule you used to pick the illustrative cases you discuss in depth.</li>
+</ul></li>
+<li>Target 6–12 pp in total.</li>
+</ol></li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>CC-H confirms that every included study is cited in Section 5 or 6;</li>
+<li>the section is between 6 and 12 pp;</li>
+<li>each subsection ends in critique.</li>
+</ul></li>
+<li><strong>Effort:</strong> XL</li>
+<li><strong>Depends on:</strong> 5.1</li>
+</ul>
+<p><strong>T5.3 Rebuild the comparison tables (Tables 1–2+)</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 01, 02, 20</li>
+<li><strong>Owner:</strong> <strong>R</strong> designs the tables and makes the judgments; CC does the LaTeX</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>You choose the comparison dimensions and fill in the judgment cells, for example strengths and limitations.</li>
+<li>CC can pre-fill only factual columns from the confirmed codes, such as model, environment and metric.</li>
+<li>Every table is cited in the text with <code>\ref</code> (GAP-20).</li>
+</ol></li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>the tables cover the corpus (all studies, or every category with an explicit rule);</li>
+<li>CC-H finds a <code>\ref</code> for each table and figure.</li>
+</ul></li>
+<li><strong>Effort:</strong> L</li>
+<li><strong>Depends on:</strong> 5.1</li>
+</ul>
+<p><strong>T5.4 Rewrite Sections 6 and 7 from the corpus</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 01, 09, 11</li>
+<li><strong>Owner:</strong> <strong>R</strong>; CC-S builds the inventory</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Section 6. CC-S builds a factual inventory table of datasets, environments, metrics and baselines across all studies. It must include MHBench, CyberDefBench, the scambaiting dataset and the IHEP SOC deployment. You write the analysis around it.</li>
+<li>Section 7. You derive each gap from:
+<ul>
+<li>the empty and thin taxonomy cells (T4.2);</li>
+<li>your critiques in Section 5;</li>
+<li>your gap notes (T3.4).</li>
+</ul></li>
+<li>Give each gap its supporting and its <strong>contrary</strong> evidence (for example the IHEP deployment), and a priority. Ground or drop the fairness direction.</li>
+<li>Answer RQ1–RQ5 explicitly from the confirmed fields (GAP-09).</li>
+</ol></li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>each agenda item cites at least 2 studies, or a named empty cell;</li>
+<li>each RQ has an explicit answer paragraph;</li>
+<li>Section 7 is 2–3 pp.</li>
+</ul></li>
+<li><strong>Effort:</strong> L</li>
+<li><strong>Depends on:</strong> 5.2</li>
+</ul>
+<p><strong>T5.5 Positioning, the introduction, and the remaining sections</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 01, 10, 21, 12</li>
+<li><strong>Owner:</strong> <strong>R</strong></li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Background. Compare explicitly against R0740 (the 2026 SLR of LLM agents for cybersecurity) and R0735 (the agentic-AI IoT survey). State what this review adds, against both.</li>
+<li>Cite the "benchmarks saturating / regulators act on numbers" claim, or narrow it. CC searches Scite/Consensus for candidate evidence <strong>with DOIs</strong>, and you choose.</li>
+<li>Rewrite Sections 2, 3 (trimmed to 1–1.5 pp), 8, threats and data availability, and the abstract last.</li>
+</ol></li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>the body is between 8,000 and 12,000 words and between 18 and 30 pp, excluding references and appendices (CC-H measures this);</li>
+<li>the per-section allocations are met.</li>
+</ul></li>
+<li><strong>Effort:</strong> L</li>
+<li><strong>Depends on:</strong> 5.2–5.4</li>
+</ul>
+<p><strong>T5.6 Adversarial review of your draft</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 02, 09, 11</li>
+<li><strong>Owner:</strong> CX (ultra) and AG, read-only; <strong>R</strong> responds</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Both models get your Sections 4–7 and the dossiers. They hunt for:
+<ul>
+<li>claims the evidence does not support;</li>
+<li>misquoted numbers;</li>
+<li>missing studies;</li>
+<li>overclaiming.</li>
+</ul></li>
+<li>They report problems only, with no rewritten text.</li>
+<li>You fix the text yourself.</li>
+</ol></li>
+<li><strong>Accept when:</strong> every issue has your disposition (fixed / rejected, with reason).</li>
+<li><strong>Effort:</strong> M</li>
+<li><strong>Depends on:</strong> 5.5</li>
+</ul>
+<p><strong>T5.7 Clarity edit (optional)</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 12</li>
+<li><strong>Owner:</strong> CC, only on your request</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Copy-edit for grammar and clarity, as tracked changes, a diff per section.</li>
+<li>No new claims, citations or arguments.</li>
+<li>You accept or reject each change.</li>
+</ol></li>
+<li><strong>Accept when:</strong> a diff review shows no added claim (CC-H flags any new <code>\cite</code> or any new number).</li>
+<li><strong>Effort:</strong> S</li>
+</ul>
+<h3 id="phase-6-polish-and-build">Phase 6. Polish and build</h3>
+<p><strong>T6.1 BibTeX and references</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 23</li>
+<li><strong>Owner:</strong> CX; CC-H</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Split the Sharma/Verma author field.</li>
+<li>Run the reference verifier (<code>verify_bibtex</code>, or Codex web checks) on <strong>all</strong> cited entries: title, authors, year, venue and DOI.</li>
+<li>Correct any mismatch from the retrieved record only.</li>
+<li>Expect more than 80 references once all studies are cited in the body. Target 100+.</li>
+</ol></li>
+<li><strong>Accept when:</strong> 100% of entries are verified or flagged with a reason, and the recency share is reported.</li>
+<li><strong>Effort:</strong> S</li>
+</ul>
+<p><strong>T6.2 Declarations, template and cleanup</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 25, 30, 20</li>
+<li><strong>Owner:</strong> <strong>R</strong> writes the declarations; CC does the mechanics</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Add the Funding/Support and Competing-interests statements (state "none" where true).</li>
+<li>Remove the template guidance comments and the stale status comments from all <code>.tex</code> files.</li>
+<li>Make sure every figure and table is cited in the body.</li>
+</ol></li>
+<li><strong>Accept when:</strong> a grep for <code>% Must contain</code> and <code>pending author</code> finds nothing, and PRISMA checklist items 25 and 26 are filled.</li>
+<li><strong>Effort:</strong> S</li>
+</ul>
+<p><strong>T6.3 Update the AI-use disclosure</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 01</li>
+<li><strong>Owner:</strong> <strong>R</strong> writes; CC compiles <code>ai_log.csv</code> into a table</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Rewrite Appendix E so it truthfully says the critique, synthesis, tables and agenda are author-written.</li>
+<li>List each AI task in this revision from the log.</li>
+<li>Fill the workbook "Use of AI Tools" table, including the review-run rows from <code>gaps.html</code> §9.</li>
+</ol></li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>every <code>ai_log</code> row appears;</li>
+<li>no row says "Y" without your check;</li>
+<li>you can sign the workbook declaration truthfully.</li>
+</ul></li>
+<li><strong>Effort:</strong> S</li>
+</ul>
+<p><strong>T6.4 Build, snapshot, package</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 28</li>
+<li><strong>Owner:</strong> CC; CC-H</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Compile the PDF and run the full set of deterministic checks (word and page counts, refs, PRISMA, <code>\ref</code>s, placeholders).</li>
+<li>Tag <code>revision-1-final</code>, and optionally deposit on Zenodo for a DOI.</li>
+<li>Cite the tag or DOI in the data-availability statement.</li>
+<li>Rebuild the Overleaf zip and the Moodle bundle with SHA-256 hashes.</li>
+</ol></li>
+<li><strong>Accept when:</strong> every check passes, and the snapshot reference in the PDF resolves.</li>
+<li><strong>Effort:</strong> S</li>
+</ul>
+<h3 id="phase-7-re-review-and-sign-off">Phase 7. Re-review and sign-off</h3>
+<p><strong>T7.1 Independent re-review</strong></p>
+<ul>
+<li><strong>Gaps:</strong> all</li>
+<li><strong>Owner:</strong> CX (ultra) and AG (Opus), then a CC (Opus max) judge</li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Rerun <code>review\brief.md</code> unchanged on the new PDF and source. It stays blind to this plan and to Tasks.md.</li>
+<li>The judge adjudicates and writes <code>gaps_v2.html</code>, with a diff against the 30 gaps here.</li>
+</ol></li>
+<li><strong>Accept when:</strong>
+<ul>
+<li>no blocker and no major gap remains open;</li>
+<li>the rubric estimate is 15/20 or higher;</li>
+<li>the flagship score is −1 or better.</li>
+</ul></li>
+<li><strong>Effort:</strong> S</li>
+<li><strong>Depends on:</strong> 6</li>
+</ul>
+<p><strong>T7.2 Author sign-off</strong></p>
+<ul>
+<li><strong>Gaps:</strong> 01</li>
+<li><strong>Owner:</strong> <strong>R</strong></li>
+<li><strong>Steps:</strong>
+<ol type="1">
+<li>Read the final PDF in full.</li>
+<li>Mark the <code>ai_log</code> rows as verified.</li>
+<li>Sign the workbook declaration.</li>
+<li>Submit, or share with Prof. Al-Naymat.</li>
+</ol></li>
+<li><strong>Effort:</strong> M</li>
+</ul>
+<hr />
+<h2 id="4-traceability-every-gap--task">4. Traceability: every gap → task</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Gap</th>
+<th>Severity</th>
+<th>Title</th>
+<th>Tasks</th>
+<th>Owner of the decisive step</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GAP-01</td>
+<td>blocker</td>
+<td>AI-drafted intellectual contribution</td>
+<td>T3.3, T3.4, T5.2–T5.5, T6.3, T7.2</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-02</td>
+<td>blocker</td>
+<td>Synthesis covers 6 of 60</td>
+<td>T5.1, T5.2, T5.3</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-03</td>
+<td>blocker</td>
+<td>Taxonomy unmapped, overlay undefined</td>
+<td>T4.1, T4.2, T4.3</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-04</td>
+<td>blocker</td>
+<td>82% not retrieved</td>
+<td>T1.1, T1.2, T1.3, T1.8, T1.9</td>
+<td>CX + R</td>
+</tr>
+<tr>
+<td>GAP-05</td>
+<td>blocker</td>
+<td>AI screening kept after the audit threshold</td>
+<td>T1.4, T1.3</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-06</td>
+<td>major</td>
+<td>R0057 and the excerpt-based exclusions</td>
+<td>T1.5, T1.8</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-07</td>
+<td>major</td>
+<td>R0276/R0712 double count</td>
+<td>T1.6, T1.8</td>
+<td>R + CX</td>
+</tr>
+<tr>
+<td>GAP-08</td>
+<td>major</td>
+<td>SatGuard vs R0075 boundary</td>
+<td>T1.7</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-09</td>
+<td>major</td>
+<td>RQs unanswered; no Section 6 inventory</td>
+<td>T5.1, T5.4</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-10</td>
+<td>major</td>
+<td>Closest surveys unused</td>
+<td>T5.5</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-11</td>
+<td>major</td>
+<td>Agenda not taxonomy-derived</td>
+<td>T3.4, T4.2, T5.4</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-12</td>
+<td>major</td>
+<td>Body length</td>
+<td>T5.2–T5.5, T5.7</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-13</td>
+<td>major</td>
+<td>Reliability and adjudication</td>
+<td>T1.3, T1.4, T3.3</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-14</td>
+<td>major</td>
+<td>Mixed units of analysis</td>
+<td>T3.1</td>
+<td>R + CX</td>
+</tr>
+<tr>
+<td>GAP-15</td>
+<td>minor</td>
+<td>Architecture variable</td>
+<td>T3.2</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-16</td>
+<td>minor</td>
+<td>QA generic and unused</td>
+<td>T3.5, T2.3</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-17</td>
+<td>minor</td>
+<td>Narrative-synthesis methods</td>
+<td>T2.3</td>
+<td>R + CC</td>
+</tr>
+<tr>
+<td>GAP-18</td>
+<td>minor</td>
+<td>Citation search not reproducible</td>
+<td>T2.2</td>
+<td>CC</td>
+</tr>
+<tr>
+<td>GAP-19</td>
+<td>minor</td>
+<td>No pilot / codebook unvalidated</td>
+<td>T3.3 (hold-out)</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-20</td>
+<td>minor</td>
+<td>Tables and figure not cited</td>
+<td>T5.3, T6.2</td>
+<td>CC</td>
+</tr>
+<tr>
+<td>GAP-21</td>
+<td>minor</td>
+<td>Uncited framing claims</td>
+<td>T5.5</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-22</td>
+<td>minor</td>
+<td>Contributions overclaimed</td>
+<td>T4.2, T5.5</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-23</td>
+<td>minor</td>
+<td>Malformed author field</td>
+<td>T6.1</td>
+<td>CX</td>
+</tr>
+<tr>
+<td>GAP-24</td>
+<td>minor</td>
+<td>Stale protocol</td>
+<td>T2.1</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-25</td>
+<td>minor</td>
+<td>Declarations missing</td>
+<td>T6.2</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-26</td>
+<td>minor</td>
+<td>Full-text exclusions not cited</td>
+<td>T1.5, T1.8</td>
+<td>CC</td>
+</tr>
+<tr>
+<td>GAP-27</td>
+<td>minor</td>
+<td>27 retraction records</td>
+<td>T1.10</td>
+<td>CC-H + R</td>
+</tr>
+<tr>
+<td>GAP-28</td>
+<td>minor</td>
+<td>Snapshot not immutable</td>
+<td>T6.4</td>
+<td>CC</td>
+</tr>
+<tr>
+<td>GAP-29</td>
+<td>minor</td>
+<td>Axis overlap</td>
+<td>T4.1, T4.3</td>
+<td>R</td>
+</tr>
+<tr>
+<td>GAP-30</td>
+<td>minor</td>
+<td>Template comments</td>
+<td>T6.2</td>
+<td>CC</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="5-effort-summary-author-time">5. Effort summary (author time)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Author hours (estimate)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 Set-up</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>1 Corpus correctness</td>
+<td>25–40 (re-screen about 7, full-text eligibility of recovered papers about 10–20, rechecks and rules about 5)</td>
+</tr>
+<tr>
+<td>2 Protocol and provenance</td>
+<td>3–5</td>
+</tr>
+<tr>
+<td>3 Extraction and coding</td>
+<td>20–30 (code confirmation about 12–15, gap notes and annotations about 6–8, QA anchors about 3)</td>
+</tr>
+<tr>
+<td>4 Taxonomy</td>
+<td>4–6</td>
+</tr>
+<tr>
+<td>5 Synthesis and writing</td>
+<td>35–55</td>
+</tr>
+<tr>
+<td>6 Polish and build</td>
+<td>3–4</td>
+</tr>
+<tr>
+<td>7 Re-review and sign-off</td>
+<td>3–4</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>about 95–145 author hours</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The AI runs add wall-clock time but not your time. Phase 1 retrieval and your re-screen run in parallel.</p>
+<hr />
+<h2 id="6-risks-and-their-mitigation">6. Risks and their mitigation</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The re-screen or recovery adds many new includes, which inflates the Phase 3 and 5 workload</td>
+<td>Set a cut-off date for new records after T1.8. Anything later goes to a "studies awaiting classification" list, which PRISMA allows.</td>
+</tr>
+<tr>
+<td>agy's Opus quota is exhausted again</td>
+<td>Fall back to Gemini 3.8 Flash High and record it. For decisive second-rater work, prefer Codex ultra.</td>
+</tr>
+<tr>
+<td>agy print mode aborts on a tool approval</td>
+<td>Read-only briefs only. Stage the inputs as plain text, and never ask it to run shell commands or spawn subagents.</td>
+</tr>
+<tr>
+<td>Tools write to the same file</td>
+<td>One writer per file (rule 2). Codex only via the relay, which never commits. Claude Code reviews and commits.</td>
+</tr>
+<tr>
+<td>AI text creeps back into the manuscript</td>
+<td>T5.7 diff check for new claims. T6.3 disclosure audit. T7.1 blind re-review.</td>
+</tr>
+<tr>
+<td>Many studies remain unretrieved, even with no library access</td>
+<td>Quantify the bias (T1.9) and state the residual limitation plainly. Do not claim coverage that has not been achieved.</td>
+</tr>
+<tr>
+<td>Instructor rules change</td>
+<td>Before Phase 5, confirm with Prof. Al-Naymat that the revision path is accepted (optional email; you send it).</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="7-use-of-ai-tools-rows-for-this-plan">7. Use of AI Tools rows for this plan</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Tool</th>
+<th>Task</th>
+<th>Verified?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-11-04</td>
+<td>Claude Code (Opus 5.5)</td>
+<td>Built this action plan from the adjudicated gaps; makes no intellectual decisions on the paper</td>
+<td>N (pending author review)</td>
+</tr>
+</tbody>
+</table></div>
+
+</main></body></html>
