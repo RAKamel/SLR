@@ -1,0 +1,91 @@
+id,pdf_path,record_doi,title_match,doi_in_text,doi_match,arxiv_id,preprint_markers,version_guess,flag
+R0001,data/fulltext/recovered/R0001.pdf,,Y,,absent,,,unknown,OK
+R0007,data/fulltext/R0007.pdf,10.1007/978-3-032-22934-2_17,Y,,absent,2507.17518v1,arXiv:2507.17518v1,preprint,CHECK
+R0009,data/fulltext/recovered/R0009.pdf,10.1145/3764944.3764957,Y,,absent,2507.22711v1,arXiv:2507.22711v1,preprint,CHECK
+R0014,data/fulltext/R0014.pdf,10.1109/access.2026.3707573,Y,10.1109/access.2026.3707573,Y,,,published,OK
+R0025,data/fulltext/R0025.pdf,10.55463/issn.1674-2974.52.12.1,N,10.55463/issn.1674-2974.52.12.1,Y,,,published,CHECK
+R0028,data/fulltext/R0028.pdf,10.1109/icdmw69685.2025.00141,Y,,absent,2508.13118v2,arXiv:2508.13118v2,preprint,CHECK
+R0035,data/fulltext/recovered/R0035.pdf,,Y,,absent,2408.08926v4,arXiv:2408.08926v4,preprint,OK
+R0039,data/fulltext/R0039.pdf,10.1109/cars67163.2025.11337515,Y,,absent,2508.01054v1,arXiv:2508.01054v1,preprint,CHECK
+R0040,data/fulltext/R0040.pdf,10.1109/sp63933.2026.00132,Y,,absent,2501.16466v4,arXiv:2501.16466v4,preprint,CHECK
+R0044,data/fulltext/R0044.pdf,10.3390/computers15070456,Y,10.3390/computers15070456,Y,,,published,OK
+R0057,data/fulltext/R0057.pdf,10.1109/trustcom66490.2025.00026,Y,,absent,2510.05605v1,arXiv:2510.05605v1; submitted to; may be revised,preprint,CHECK
+R0070,data/fulltext/R0070.pdf,10.1109/pst65910.2025.11268838,Y,,absent,2505.07089v3,arXiv:2505.07089v3,preprint,CHECK
+R0075,data/fulltext/R0075.pdf,10.3390/electronics15091936,Y,10.3390/electronics15091936,Y,,,published,OK
+R0092,data/fulltext/recovered/R0092.pdf,10.1145/3786582.3786814,Y,10.1145/3786582.3786814,Y,2601.06910v1,arXiv:2601.06910v1,preprint,CHECK
+R0095,data/fulltext/R0095.pdf,10.1007/978-3-032-21184-2_26,Y,,absent,2505.06913v1,arXiv:2505.06913v1,preprint,CHECK
+R0097,data/fulltext/R0097.pdf,10.1007/s10664-025-10758-3,Y,10.1007/s10664-025-10758-3,Y,2310.11409v7,arXiv:2310.11409v7,preprint,CHECK
+R0115,data/fulltext/recovered/R0115.pdf,10.1109/netsoft70012.2026.11603445,Y,,absent,2603.24221v1,arXiv:2603.24221v1,preprint,CHECK
+R0139,data/fulltext/R0139.pdf,10.1145/3708821.3733882,Y,10.1145/3708821.3733882,Y,2411.05185v3,arXiv:2411.05185v3,preprint,CHECK
+R0156,data/fulltext/R0156.pdf,10.3390/info17040370,Y,10.3390/info17040370,Y,,,published,OK
+R0162,data/fulltext/recovered/R0162.pdf,10.1609/aaai.v40i35.40210,Y,,absent,2508.05674v2,arXiv:2508.05674v2,preprint,CHECK
+R0170,data/fulltext/recovered/R0170.pdf,,Y,,absent,,,unknown,OK
+R0171,data/fulltext/recovered/R0171.pdf,10.1109/milcom64451.2025.11310651,Y,,absent,2509.21634v2,arXiv:2509.21634v2,preprint,CHECK
+R0174,data/fulltext/R0174.pdf,10.3390/info16050365,Y,10.3390/info16050365,Y,,,published,OK
+R0197,data/fulltext/R0197.pdf,10.3390/app16167887,Y,10.3390/app16167887,Y,,,published,OK
+R0200,data/fulltext/R0200.pdf,10.1109/cascon66301.2025.00044,Y,,absent,2509.09970v1,arXiv:2509.09970v1,preprint,CHECK
+R0208,data/fulltext/R0208.pdf,10.1109/ecrime66972.2025.11327722,Y,,absent,2509.08493v1,arXiv:2509.08493v1,preprint,CHECK
+R0210,data/fulltext/R0210.pdf,10.1109/ojcoms.2026.3725365,Y,10.1109/ojcoms.2026.3725365,Y,,,published,OK
+R0219,data/fulltext/recovered/R0219.pdf,10.1109/cai68641.2026.11536389,Y,,absent,,,unknown,OK
+R0221,data/fulltext/recovered/R0221.pdf,,Y,,absent,,,unknown,OK
+R0223,data/fulltext/R0223.pdf,10.1145/3744916.3773249,Y,10.1145/3744916.3773249,Y,2511.12224v1,arXiv:2511.12224v1,preprint,CHECK
+R0237,data/fulltext/R0237.pdf,10.15587/1729-4061.2025.325251,Y,10.15587/1729-4061.2025.325251,Y,,,published,OK
+R0249,data/fulltext/R0249.pdf,10.1109/acsacw69556.2025.00052,Y,,absent,,,unknown,OK
+R0255,data/fulltext/recovered/R0255.pdf,10.1145/3774904.3792458,Y,10.1145/3774904.3792458,Y,2604.06762v1,arXiv:2604.06762v1,preprint,CHECK
+R0276,data/fulltext/R0276.pdf,10.1145/3766895,Y,10.1145/3766895,Y,2502.04227v3,arXiv:2502.04227v3; submitted to,preprint,CHECK
+R0284,data/fulltext/R0284.pdf,10.28945/5852,Y,10.28945/5852,Y,,,published,OK
+R0295,data/fulltext/R0295.pdf,10.15587/1729-4061.2026.368661,Y,10.15587/1729-4061.2026.368661,Y,,,published,OK
+R0309,data/fulltext/R0309.pdf,10.1371/journal.pone.0349607,Y,10.1371/journal; 10.1371/journal.pone.0349607,Y,,,published,OK
+R0311,data/fulltext/R0311.pdf,10.48084/etasr.16879,Y,10.48084/etasr.16879,Y,,,published,OK
+R0315,data/fulltext/R0315.pdf,10.1145/3689933.3690831,Y,10.1145/nnnnnnn.nnnnnnn,N,2407.17788v1,arXiv:2407.17788v1,preprint,CHECK
+R0316,data/fulltext/R0316.pdf,10.1109/aibthings66987.2025.11296159,Y,,absent,2508.10052v1,arXiv:2508.10052v1,preprint,CHECK
+R0320,data/fulltext/R0320.pdf,10.18653/v1/2025.emnlp-main.802,Y,,absent,,,unknown,OK
+R0322,data/fulltext/R0322.pdf,10.3390/app15169096,Y,10.3390/app15169096,Y,,,published,OK
+R0340,data/fulltext/R0340.pdf,10.1109/mcomstd.2026.3681685,Y,,absent,2512.12400v2,arXiv:2512.12400v2,preprint,CHECK
+R0345,data/fulltext/recovered/R0345.pdf,10.1007/978-981-92-3018-1_11,Y,,absent,2605.06486v1,arXiv:2605.06486v1,preprint,CHECK
+R0346,data/fulltext/recovered/R0346.pdf,,Y,,absent,,,unknown,OK
+R0347,data/fulltext/R0347.pdf,10.1109/icdmw69685.2025.00151,Y,,absent,2510.01654v1,arXiv:2510.01654v1,preprint,CHECK
+R0348,data/fulltext/recovered/R0348.pdf,,Y,,absent,,,unknown,OK
+R0350,data/fulltext/R0350.pdf,10.1109/bigdata66926.2025.11402393,Y,,absent,2511.19644v1,arXiv:2511.19644v1,preprint,CHECK
+R0363,data/fulltext/R0363.pdf,10.3390/electronics15132949,Y,10.3390/electronics15132949,Y,,,published,OK
+R0365,data/fulltext/R0365.pdf,10.1002/aisy.202501381,Y,,absent,2510.01409v2,arXiv:2510.01409v2,preprint,CHECK
+R0371,data/fulltext/R0371.pdf,10.3390/engproc2026150106,Y,10.3390/engproc2026150106,Y,,,published,OK
+R0380,data/fulltext/recovered/R0380.pdf,,Y,,absent,,,unknown,OK
+R0384,data/fulltext/R0384.pdf,10.3390/aerospace12050431,Y,10.3390/aerospace12050431,Y,,,published,OK
+R0396,data/fulltext/recovered/R0396.pdf,,Y,,absent,,,unknown,OK
+R0409,data/fulltext/R0409.pdf,10.1145/3611643.3613083,Y,10.1145/3611643.3613083,Y,2308.00121v3,arXiv:2308.00121v3,preprint,CHECK
+R0427,data/fulltext/R0427.pdf,10.3390/app15137237,Y,10.3390/app15137237,Y,,,published,OK
+R0440,data/fulltext/R0440.pdf,10.3390/a19010043,Y,10.3390/a19010043,Y,,,published,OK
+R0447,data/fulltext/R0447.pdf,10.1016/j.future.2025.108186,Y,,absent,2507.02424v2,arXiv:2507.02424v2,preprint,CHECK
+R0448,data/fulltext/R0448.pdf,10.1145/3708319.3733804,Y,,absent,2410.17141v4,arXiv:2410.17141v4,preprint,CHECK
+R0451,data/fulltext/R0451.pdf,10.1109/cai64502.2025.00195,Y,,absent,2505.04843v2,arXiv:2505.04843v2,preprint,CHECK
+R0452,data/fulltext/recovered/R0452.pdf,10.1109/dcoss-iot69657.2026.00161,Y,,absent,2605.01892v1,arXiv:2605.01892v1,preprint,CHECK
+R0463,data/fulltext/recovered/R0463.pdf,10.1109/sieds69358.2026.11540254,Y,,absent,2604.17159v1,arXiv:2604.17159v1,preprint,CHECK
+R0469,data/fulltext/recovered/R0469.pdf,10.1109/dcoss-iot69657.2026.00163,Y,,absent,2605.30604v1,arXiv:2605.30604v1,preprint,CHECK
+R0477,data/fulltext/R0477.pdf,10.22323/1.488.0009,Y,,absent,,,unknown,OK
+R0480,data/fulltext/R0480.pdf,10.1145/3786335.3813155,Y,10.1145/3786335.3813155,Y,2605.16233v1,arXiv:2605.16233v1,preprint,CHECK
+R0484,data/fulltext/R0484.pdf,10.1145/3786335.3813149,Y,10.1145/3786335.3813149,Y,2605.16205v1,arXiv:2605.16205v1,preprint,CHECK
+R0485,data/fulltext/R0485.pdf,10.3390/jsan15020032,Y,10.3390/jsan15020032,Y,,,published,OK
+R0496,data/fulltext/R0496.pdf,10.1109/spw67851.2025.00048,Y,,absent,2506.16699v1,arXiv:2506.16699v1,preprint,CHECK
+R0499,data/fulltext/recovered/R0499.pdf,,Y,,absent,2504.00727v1,arXiv:2504.00727v1,preprint,OK
+R0503,data/fulltext/recovered/R0503.pdf,10.1109/icaic67076.2026.11395809,Y,,absent,,,unknown,OK
+R0528,data/fulltext/R0528.pdf,10.1109/compsac69091.2026.00376,Y,,absent,2607.09076v1,arXiv:2607.09076v1,preprint,CHECK
+R0538,data/fulltext/R0538.pdf,10.1109/eurosp68448.2026.00063,Y,,absent,2510.25939v4,arXiv:2510.25939v4,preprint,CHECK
+R0541,data/fulltext/R0541.pdf,10.1109/lcn65610.2025.11146357,Y,,absent,2509.12233v1,arXiv:2509.12233v1,preprint,CHECK
+R0556,data/fulltext/R0556.pdf,10.1109/isdfs65363.2025.11012014,Y,,absent,2503.22038v1,arXiv:2503.22038v1,preprint,CHECK
+R0567,data/fulltext/R0567.pdf,10.1109/ijcnn69854.2026.11728977,Y,,absent,2604.17948v2,arXiv:2604.17948v2,preprint,CHECK
+R0582,data/fulltext/R0582.pdf,10.1109/bigdata66926.2025.11402161,Y,,absent,2604.25846v1,arXiv:2604.25846v1,preprint,CHECK
+R0621,data/fulltext/R0621.pdf,10.1109/noms69089.2026.11668410,Y,,absent,2602.05279v1,arXiv:2602.05279v1,preprint,CHECK
+R0691,data/fulltext/recovered/R0691.pdf,10.1109/tdsc.2026.3694417,Y,,absent,2601.07122v2,arXiv:2601.07122v2; submitted to,preprint,CHECK
+R0698,data/fulltext/R0698.pdf,10.1145/3819819,Y,10.1145/nnnnnnn.nnnnnnn,N,2505.06394v1,arXiv:2505.06394v1,preprint,CHECK
+R0699,data/fulltext/recovered/R0699.pdf,10.1145/3769676,Y,,absent,2405.04760v5,arXiv:2405.04760v5,preprint,CHECK
+R0701,data/fulltext/R0701.pdf,10.1145/3832783.3834651,Y,10.1145/3832783.3834651,Y,2605.11671v2,arXiv:2605.11671v2,preprint,CHECK
+R0703,data/fulltext/R0703.pdf,10.1145/3837073,Y,,absent,,submitted to,preprint,CHECK
+R0712,data/fulltext/R0712.pdf,10.1145/3800584,Y,10.1145/nnnnnnn,N,2603.01789v1,arXiv:2603.01789v1; submitted to,preprint,CHECK
+R0717,data/fulltext/R0717.pdf,10.1016/j.inffus.2025.103347,Y,,absent,2408.07583v2,arXiv:2408.07583v2; submitted to; Preprint,preprint,CHECK
+R0730,data/fulltext/R0730.pdf,10.21275/sr24427043741,Y,10.21275/sr24427043741,Y,,,published,OK
+R0735,data/fulltext/R0735.pdf,10.3390/electronics15122740,Y,10.5281/zenodo.20726552; 10.3390/electronics15122740,Y,,,published,OK
+R0740,data/fulltext/R0740.pdf,10.3390/jcp6050159,Y,10.3390/jcp6050159,Y,,,published,OK
+R0749,data/fulltext/recovered/R0749.pdf,10.1186/s42400-025-00361-w,Y,,absent,2405.03644v2,arXiv:2405.03644v2,preprint,CHECK
+R0756,data/fulltext/R0756.pdf,10.1007/s10922-024-09831-x,Y,,absent,2311.14519v1,arXiv:2311.14519v1,preprint,CHECK
+R0759,data/fulltext/R0759.pdf,10.3390/s25061666,Y,10.3390/s25061666,Y,,,published,OK
