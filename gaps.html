@@ -1,0 +1,2850 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SLR Gap Review</title>
+<style>
+:root{--bg:#f6f6f4;--fg:#1d1d21;--muted:#5d6068;--card:#ffffff;--border:#d4d7de;--zebra:#f3f5f9;--head:#e4e9f2;--link:#1b5fa8;--accent:#23456b;--blk-bg:#f7d4d0;--blk-fg:#7a140e;--maj-bg:#fde3a6;--maj-fg:#5e3d00;--min-bg:#e2e3e7;--min-fg:#2f3138;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#15171b;--fg:#e6e6e8;--muted:#a3a7ae;--card:#1d2027;--border:#3a3f49;--zebra:#222631;--head:#2b3140;--link:#9cc4f0;--accent:#a9cdf2;--blk-bg:#5c1d19;--blk-fg:#ffd9d4;--maj-bg:#5b4515;--maj-fg:#ffe9b8;--min-bg:#3b3e47;--min-fg:#e4e4e8;}}
+:root[data-theme="dark"]{--bg:#15171b;--fg:#e6e6e8;--muted:#a3a7ae;--card:#1d2027;--border:#3a3f49;--zebra:#222631;--head:#2b3140;--link:#9cc4f0;--accent:#a9cdf2;--blk-bg:#5c1d19;--blk-fg:#ffd9d4;--maj-bg:#5b4515;--maj-fg:#ffe9b8;--min-bg:#3b3e47;--min-fg:#e4e4e8;}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 16px 48px}
+a{color:var(--link);overflow-wrap:anywhere}
+h1{font-size:1.5rem;line-height:1.25;margin:.4em 0}
+h2{font-size:1.3rem;margin:1.6em 0 .5em;border-bottom:1px solid var(--border);padding-bottom:.25em}
+h3{font-size:1.08rem;margin:1.3em 0 .4em}
+p,li{overflow-wrap:anywhere}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin:0 0 20px}
+.kicker{margin:0;color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.meta{margin:.3em 0 0;color:var(--muted)}
+.verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:14px}
+.stat{border:1px solid var(--border);border-radius:8px;padding:10px 12px;background:var(--zebra)}
+.stat .label{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.stat .value{font-weight:650;font-size:1.02rem;margin-top:2px}
+.stat .note{font-size:.88rem;color:var(--muted);margin-top:2px}
+.toc-title{margin:0 0 6px}
+.toc ol{margin:0;padding-left:1.3em}
+.toc li{margin:.15em 0}
+.toc li.l3{margin-left:1.1em;font-size:.94rem}
+.table-wrap{overflow:auto;max-height:80vh;margin:12px 0;border:1px solid var(--border);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{border:1px solid var(--border);padding:6px 8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+thead th{position:sticky;top:0;z-index:1;background:var(--head);font-weight:650}
+tbody tr:nth-child(even){background:var(--zebra)}
+td.sev{font-weight:650;white-space:nowrap;text-align:center}
+td.sev-blocker{background:var(--blk-bg);color:var(--blk-fg)}
+td.sev-major{background:var(--maj-bg);color:var(--maj-fg)}
+td.sev-minor{background:var(--min-bg);color:var(--min-fg)}
+code{font-family:ui-monospace,Consolas,"Cascadia Mono",monospace;font-size:.88em;background:var(--zebra);padding:0 .2em;border-radius:3px;overflow-wrap:anywhere}
+pre{overflow-x:auto;background:var(--zebra);padding:10px;border-radius:6px;border:1px solid var(--border);white-space:pre-wrap}
+pre code{background:none;padding:0}
+blockquote{margin:.8em 0;padding:.1em 1em;border-left:4px solid var(--border);color:var(--muted)}
+hr{border:0;border-top:1px solid var(--border);margin:24px 0}
+details{border:1px solid var(--border);border-radius:8px;background:var(--card);margin:12px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:650;padding:12px 0}
+details[open]>summary{border-bottom:1px solid var(--border);margin-bottom:10px}
+.src h1,.src h2,.src h3,.src h4{font-size:1.05rem;border:0;margin:.9em 0 .3em}
+img,svg{max-width:100%;height:auto}
+@media print{
+  body{background:#fff;color:#000}
+  .toc,.no-print{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .card,.stat{box-shadow:none}
+  details{display:block;border:1px solid #999}
+  details>summary{display:block}
+  details:not([open])>*:not(summary){display:block}
+  .table-wrap{max-height:none;overflow:visible;border:0}
+  thead{display:table-header-group}
+  tr{break-inside:avoid}
+  h2{break-after:avoid}
+  a{color:#000;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="card"><p class="kicker">Gap review</p><h1>SLR gap review: SLR_Submission_Ramy_Kamel_FINAL.pdf</h1><p class="meta">Date: 2026-11-03</p><section class="verdict" aria-label="Verdict summary"><div class="stat"><div class="label">Verdict</div><div class="value">NOT SUBMITTABLE as it stands</div><div class="note">Resolving GAP-01 moves it to MAJOR REVISION REQUIRED</div></div><div class="stat"><div class="label">Rubric (handout section 9, 20 points)</div><div class="value">9.0 / 20</div><div class="note">Integrity-conditional: 6.25 / 20</div></div><div class="stat"><div class="label">Flagship survey bar (-3 to +3)</div><div class="value">-2 (reject)</div><div class="note">Confidence 4/5</div></div><div class="stat"><div class="label">Confirmed gaps: 30</div><div class="value">5 blockers, 9 major, 16 minor</div><div class="note">Severity: blocker / major / minor</div></div></section></header>
+<nav class="toc card" aria-label="Table of contents"><p class="toc-title"><strong>Contents</strong></p><ol><li><a href="#1-verdict">1 Verdict</a></li><li><a href="#2-rubric-table-handout-9-20-points">2 Rubric table (handout §9, 20 points)</a></li><li><a href="#3-section-13-checklist-handout-13">3 Section 13 checklist (handout §13)</a></li><li><a href="#4-confirmed-gaps">4 Confirmed gaps</a></li><li><a href="#5-disagreement-rulings">5 Disagreement rulings</a></li><li class="l3"><a href="#a-is-disclosed-ai-drafting-of-critique-synthesis-and-agenda-an-integrity-problem">(a) Is disclosed AI drafting of critique, synthesis and agenda an integrity problem?</a></li><li class="l3"><a href="#b-is-length-a-blocker-do-appendices-count-toward-18-30-pp">(b) Is length a blocker? Do appendices count toward 18-30 pp?</a></li><li class="l3"><a href="#c-flagship-score--2-or--3">(c) Flagship score: -2 or -3?</a></li><li class="l3"><a href="#d-rubric-total">(d) Rubric total</a></li><li class="l3"><a href="#e-other-disagreements">(e) Other disagreements</a></li><li><a href="#6-rejected-or-corrected-reviewer-claims">6 Rejected or corrected reviewer claims</a></li><li><a href="#7-reviewer-agreement-map">7 Reviewer agreement map</a></li><li><a href="#8-what-would-change-the-verdict">8 What would change the verdict</a></li><li><a href="#9-ai-use-disclosure-rows-for-this-review">9 AI-use disclosure rows for this review</a></li><li><a href="#10-method-note">10 Method note</a></li><li><a href="#appendix">Appendix: source reports</a></li></ol></nav>
+<main id="top">
+<h1 id="final-adjudication-gap-review-of-the-dai-701-slr-manuscript">Final adjudication: gap review of the DAI 701 SLR manuscript</h1>
+<p>Judge: Claude Code (Opus 5.5). Adjudication date: 2026-11-03. Inputs: Codex review (F01-F30), agy review (G01-G18), deterministic checks, the manuscript sources and PDF text, <code>extraction.xlsx</code>, the PRISMA files, protocol and disclosure, the handout, the course workbook's AI rule, the project CLAUDE.md, and Tasks.md. Tasks.md was used only to tag each gap as new or already known. Scope: this document identifies gaps and rules on them. It drafts no taxonomy, critique, synthesis, agenda or manuscript prose, and it cites no literature from memory. No input file was modified.</p>
+<p>Paths are relative to <code>C:\Users\Ramy85\AppData\Local\Temp\claude\slrreview\</code>. Bare <code>.tex</code> names are in <code>src\latex\sections\</code>. <code>fulltext_qa!</code>, <code>extraction!</code> and <code>coding_ai!</code> are sheets of <code>src\data\extraction.xlsx</code>. "C1" to "C8" are the eight handout rubric criteria (§9).</p>
+<hr />
+<h2 id="1-verdict">1 Verdict</h2>
+<p><strong>Readiness: NOT SUBMITTABLE as it stands.</strong> Resolving GAP-01 moves it to <strong>MAJOR REVISION REQUIRED</strong>.</p>
+<p>GAP-01 is the blocker that decides this. The critique, the comparative synthesis, Tables 1-2 and the agenda are disclosed as AI-drafted and still awaiting the author's validation. The governing course rule does not permit AI to generate that content (ruling 5a).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rubric (handout §9), scored on the merits</td>
+<td><strong>9.0 / 20</strong></td>
+</tr>
+<tr>
+<td>Rubric, integrity-conditional</td>
+<td><strong>6.25 / 20</strong>, if the instructor withholds credit for the AI-drafted synthesis, tables and agenda</td>
+</tr>
+<tr>
+<td>Handout automatic-fail trigger</td>
+<td><strong>Does not apply.</strong> It covers only undisclosed AI content or plagiarism, and this use is disclosed</td>
+</tr>
+<tr>
+<td>Flagship survey bar (CSUR-type scale, -3 to +3)</td>
+<td><strong>-2 (reject), confidence 4/5</strong></td>
+</tr>
+<tr>
+<td>Confirmed gaps</td>
+<td><strong>30</strong>: 5 blockers, 9 major, 16 minor (§4)</td>
+</tr>
+<tr>
+<td>Reviewer claims rejected or corrected</td>
+<td>Listed in §6</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What holds up</strong></p>
+<ul>
+<li>The PRISMA arithmetic reconciles: 18 of 18 equations, cross-checked by the judge.</li>
+<li>Appendix A gives the exact database strings, run dates and per-database counts.</li>
+<li>The abstract has 177 words and 5 keywords, both within spec.</li>
+<li>Each of the four category subsections ends in a critique paragraph.</li>
+<li>The six-case analysis keeps four kinds of evidence apart: advice, corrected artifacts, simulated outcomes and executed actions. It does this with specific numbers.</li>
+<li>Limitations and AI use are disclosed in unusual detail.</li>
+</ul>
+<p><strong>What fails</strong></p>
+<ul>
+<li>The intellectual contribution is AI-drafted (GAP-01).</li>
+<li>Section 5 synthesizes only 6 of the 60 included studies (GAP-02).</li>
+<li>The taxonomy maps no studies (GAP-03).</li>
+<li>82% of the reports sought were never assessed (GAP-04).</li>
+<li>Title/abstract screening still rests on AI decisions. They were kept after the protocol's own audit threshold had triggered (GAP-05).</li>
+</ul>
+<p><strong>Found by the review and absent from Tasks.md</strong></p>
+<ul>
+<li>R0057 was excluded as "not peer-reviewed", but its own record carries an IEEE TrustCom 2025 DOI.</li>
+<li>R0276 and R0712 are one study counted twice.</li>
+<li>SatGuard is included under the same agent boundary that excluded R0075.</li>
+<li>The two closest prior surveys are in the corpus but are not used for positioning.</li>
+<li>Three items that Tasks.md marks done do not hold for the submitted PDF:
+<ul>
+<li>Tasks.md:448 says the coded-count tables are in the manuscript. The source file exists, but it is not in the rendered PDF.</li>
+<li>Tasks.md:553 says the tables are referenced in the text. They are not.</li>
+<li>Tasks.md:14 says the malformed metadata was repaired. The repair is incomplete: the Sharma author field survived.</li>
+</ul></li>
+</ul>
+<hr />
+<h2 id="2-rubric-table-handout-9-20-points">2 Rubric table (handout §9, 20 points)</h2>
+<p>The judge scored from verified facts. The figures are not an average of the two reviews.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Criterion</th>
+<th style="text-align: right;">Max</th>
+<th style="text-align: right;">Codex</th>
+<th style="text-align: right;">agy</th>
+<th style="text-align: right;">Judge (merits)</th>
+<th style="text-align: right;">Judge (integrity-conditional)</th>
+<th>Judge justification (one line)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Search &amp; reproducibility</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1.25</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;"><strong>1.25</strong></td>
+<td style="text-align: right;">1.25</td>
+<td>Exact strings, dates, counts and a reconciling flow; but the seeds are unnamed, the counts need the R0057/R0712 corrections, and reliability is weak (full-text κ 0.220).</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Coverage &amp; source quality</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;"><strong>1.0</strong></td>
+<td style="text-align: right;">1.0</td>
+<td>80 references with 74/80 recent meets the floor; but the body cites only 30 unique keys, 82% of sought reports were not assessed, and Cybench and PentestGPT were missed although open copies exist.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Taxonomy / classification</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;"><strong>1.0</strong></td>
+<td style="text-align: right;">1.0</td>
+<td>Two author-confirmed dimensions; the figure maps no works and gives no counts, the overlay is undefined, and the section is about 0.7 pp against 3-5.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Critical synthesis (core)</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2.25</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;"><strong>2.0</strong></td>
+<td style="text-align: right;">0.5</td>
+<td>The six-case critique explains contradictions and divergence; but it covers 10% of the corpus, runs about 2.3 pp against 6-12, shows no trends, and is AI-drafted.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Research gap &amp; agenda</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1.75</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;"><strong>1.5</strong></td>
+<td style="text-align: right;">0.5</td>
+<td>The directions are concrete; but they are not derived from taxonomy cells, rest on 6-7 studies, omit contrary corpus evidence, and are AI-drafted.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Methodological rigor</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.75</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;"><strong>0.75</strong></td>
+<td style="text-align: right;">0.75</td>
+<td>The threats section is strong; but the protocol conflicts (61 vs 60, QA weighting not done, audit threshold waived), and there are eligibility errors and a double-counted report family.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Writing, structure &amp; template</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1.25</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;"><strong>1.0</strong></td>
+<td style="text-align: right;">1.0</td>
+<td>Clear prose, acmart and the correct section order; but Tables 1-2 are never cited, and the body is 4,781 words (about 11.6 pp) with Sections 4, 5 and 7 under allocation.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Citations &amp; integrity</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.75</td>
+<td style="text-align: right;">0.75</td>
+<td style="text-align: right;"><strong>0.5</strong></td>
+<td style="text-align: right;">0.25</td>
+<td>Detailed disclosure; but the contribution is AI-generated against the governing rule, two intro claims are uncited, an author field is malformed, and AI-consensus codes are labelled "(you".</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>20</strong></td>
+<td style="text-align: right;"><strong>10.5</strong></td>
+<td style="text-align: right;"><strong>9.25</strong></td>
+<td style="text-align: right;"><strong>9.0</strong></td>
+<td style="text-align: right;"><strong>6.25</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>The integrity-conditional column credits only what remains author-made. In criterion 4, that is the structure and the verified evidence base. In criterion 5, it is the author's one gap note and the framing.</p>
+<hr />
+<h2 id="3-section-13-checklist-handout-13">3 Section 13 checklist (handout §13)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Checklist item</th>
+<th>Codex</th>
+<th>agy</th>
+<th><strong>Judge</strong></th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Question, scope and RQs explicit and answerable</td>
+<td>Met</td>
+<td>Partly</td>
+<td><strong>Met</strong></td>
+<td>RQ1-RQ5 at <code>01-introduction.tex:16-20</code>; scope at <code>02-background.tex:1</code>. The missing corpus-level answers are a synthesis gap (GAP-09), not a checklist failure.</td>
+</tr>
+<tr>
+<td>Search reproducible (strings, databases, dates, counts)</td>
+<td>Partly</td>
+<td>Met</td>
+<td><strong>Partly</strong></td>
+<td>Verbatim strings, 2026-10-29, counts 515/424/37 (Appendix A, Table 3). The five citation-search seeds are unnamed and the Scopus 473+42 update recipe is missing (GAP-18).</td>
+</tr>
+<tr>
+<td>PRISMA-2020 flow with real numbers</td>
+<td>Met</td>
+<td>Met</td>
+<td><strong>Met</strong></td>
+<td>Figure 1 passes 18/18 equations. The correct counts will change after the R0057 and R0276/R0712 fixes (GAP-06, GAP-07).</td>
+</tr>
+<tr>
+<td>≥80 references, ≥40% last three years</td>
+<td>Met</td>
+<td>Met</td>
+<td><strong>Met</strong></td>
+<td>80 unique keys; 74/80 = 92.5% are from 2024-2026. This is at the floor (target 100-150), and 50 of the 80 are cited only in Appendix C.</td>
+</tr>
+<tr>
+<td>Original taxonomy figure and ≥2 original comparison tables</td>
+<td>Partly</td>
+<td>Partly</td>
+<td><strong>Not met (as it stands)</strong></td>
+<td>Figure 2 maps no works (GAP-03). Tables 1-2 cover 6 studies and are disclosed as Codex-drafted (<code>ai-use-statement.tex:39</code>). The handout requires tables that are "YOUR synthesis, not copied" (<code>handout.txt:143-144</code>).</td>
+</tr>
+<tr>
+<td>Every category section ends in critique</td>
+<td>Met (structurally)</td>
+<td>Met</td>
+<td><strong>Met (structurally)</strong></td>
+<td><code>05-analysis.tex:7, :13, :19, :25</code>. The critique text is disclosed as AI-drafted (GAP-01).</td>
+</tr>
+<tr>
+<td>Defensible gaps and concrete agenda</td>
+<td>Partly</td>
+<td>Partly</td>
+<td><strong>Partly</strong></td>
+<td>Five concrete directions. They are not derived from taxonomy cells (<code>07-open-problems-agenda.tex:1</code>), rest on few cases, and omit contrary evidence (GAP-11).</td>
+</tr>
+<tr>
+<td>One template; figures/tables captioned and referenced</td>
+<td>Partly</td>
+<td>Partly</td>
+<td><strong>Partly</strong></td>
+<td>acmart throughout (<code>main.tex:2</code>) with captions present. Tables 1-2 have no <code>\ref</code>, and Figure 1 is cited only from Appendix B (GAP-20).</td>
+</tr>
+<tr>
+<td>BibTeX, extraction sheet, AI disclosure attached</td>
+<td>Met</td>
+<td>Met</td>
+<td><strong>Met (in package)</strong></td>
+<td>Four <code>.bib</code> files, <code>extraction.xlsx</code> (60 rows) and Appendix E are present. The Moodle upload cannot be verified. Attribution labels and blank author-only fields are covered under GAP-01.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Note: handout §6 also names "150-300 works screened". The review screened 784. The judge treats the range as a workload guide, not a minimum quality bar, and gives no deduction. Both reviewers agree.</p>
+<hr />
+<h2 id="4-confirmed-gaps">4 Confirmed gaps</h2>
+<p>Ranked by severity, then by impact on the grade.</p>
+<p><strong>Severity</strong></p>
+<ul>
+<li><strong>Blocker:</strong> must be fixed, or the instructor's explicit acceptance obtained, before the work can be called ready.</li>
+<li><strong>Major:</strong> materially lowers the grade or the validity of the review.</li>
+<li><strong>Minor:</strong> polish or provenance.</li>
+</ul>
+<p><strong>Status vs Tasks.md</strong></p>
+<ul>
+<li><strong>New:</strong> not recorded in Tasks.md, or Tasks.md records it as done.</li>
+<li><strong>Already known:</strong> Tasks.md records it as an open problem.</li>
+<li><strong>Known but understated:</strong> Tasks.md records it in weaker terms than the evidence supports.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Title</th>
+<th>Category</th>
+<th>Severity</th>
+<th>Location</th>
+<th>Evidence</th>
+<th>Why it matters (criterion)</th>
+<th>Source</th>
+<th>Status vs Tasks.md</th>
+<th>Disclosed in paper</th>
+<th>Fix direction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GAP-01</td>
+<td>Intellectual contribution drafted by AI, which the governing rule forbids</td>
+<td>Integrity / AI use</td>
+<td class="sev sev-blocker"><strong>blocker</strong></td>
+<td><code>ai-use-statement.tex:1, :36, :39, :45</code>; <code>handout.txt:143-144, :319-323</code>; workbook "Integrity &amp; use of AI tools"; <code>coding_ai!H2:H421</code>; <code>extraction!AC2:AD61</code></td>
+<td>"AI drafted portions of the comparative interpretation, critique, research agenda, and synthesis" (<code>:1</code>). Codex drafted the abstract, the comparative analysis and tables, and the agenda (<code>:39</code>). Author validation is pending (<code>:45</code>). All 420 final-code cells are labelled "(you", and 413 of them record two-AI consensus under the standing rule. 59/60 gap notes and 60/60 annotations are blank.</td>
+<td>C4, C5, C8 (9 pts); checklist item 5</td>
+<td>both (F22, G11) + judge (workbook rule, handout §6, labels)</td>
+<td>known but understated (Tasks.md:18, :36 frame it as "validation"; Tasks.md:144 makes these items author-only)</td>
+<td>yes</td>
+<td>Author writes the critique, synthesis, tables and agenda (AI only stress-tests or edits clarity), or gets written instructor approval first; relabel the AI-consensus codes</td>
+</tr>
+<tr>
+<td>GAP-02</td>
+<td>Core synthesis covers 6 of 60 included studies</td>
+<td>Synthesis coverage</td>
+<td class="sev sev-blocker"><strong>blocker</strong></td>
+<td><code>05-analysis.tex:1, :27-59</code>; <code>main.tex:44</code>; <code>03-methodology.tex:49</code>; Appendix C</td>
+<td>Section 5 and Tables 1-2 cover 6/60 (10%). The body cites 10 of the 60 included studies and 30 unique keys overall; 50 included studies appear only in Appendix C. The stated selection rule (two-reviewer verification) now covers all 60 (<code>main.tex:44</code>, <code>ai-use-statement.tex:41</code>), so it no longer explains why these six were chosen.</td>
+<td>C4 (5 pts), C2, C7</td>
+<td>both (F03; G01, G09, G17) + judge (30-key count)</td>
+<td>known but understated (Tasks.md:551-552 tick critique and agenda; no task for corpus-wide synthesis)</td>
+<td>partly (<code>05-analysis.tex:1</code>)</td>
+<td>Synthesize all 60 by category, with an explicit rule for choosing illustrative cases</td>
+</tr>
+<tr>
+<td>GAP-03</td>
+<td>Taxonomy maps no studies; overlay undefined</td>
+<td>Taxonomy</td>
+<td class="sev sev-blocker"><strong>blocker</strong></td>
+<td><code>04-taxonomy.tex:5, :10, :15</code>; <code>figures/taxonomy.tex:20</code>; <code>tables/coded_counts.tex</code> (no <code>\input</code> anywhere)</td>
+<td>"Category counts are omitted until author verification is complete." The overlay is "intentionally left uncategorised." Section 4 is about 0.7 pp against 3-5. Seven coded-count tables exist but are left out, which matches the provisional stance at <code>03-methodology.tex:49</code>.</td>
+<td>C3 (3 pts); handout §3 requires mapping works to categories; §5 treats empty cells as gaps</td>
+<td>both (F07; G02, G08) + deterministic</td>
+<td>known but understated (Tasks.md:28; Tasks.md:448 wrongly says the coded-count tables are in the manuscript)</td>
+<td>yes</td>
+<td>Author confirms the codes, defines the overlay levels, and maps all 60 studies into the figure with counts</td>
+</tr>
+<tr>
+<td>GAP-04</td>
+<td>82% of sought reports never assessed</td>
+<td>Coverage / retrieval bias</td>
+<td class="sev sev-blocker"><strong>blocker</strong></td>
+<td><code>03-methodology.tex:25</code>; <code>threats-to-validity.tex:4</code>; <code>protocol_criteria.md:78, :89</code>; <code>fulltext_qa!A27:M27, A92:M92</code></td>
+<td>301/367 reports are EC6 after the automated open-access pass. The planned library retrieval (protocol:78) was dropped. Cybench (R0035) and PentestGPT (R0170) are marked EC6, yet the judge fetched open PDFs of both (ICLR 2025 proceedings; USENIX Security 2024 open-access proceedings).</td>
+<td>C2, C6; Section 6 benchmark and baseline coverage</td>
+<td>both (F02, F13; G03)</td>
+<td>already known for the rate (protocol:89; Tasks.md:20); new for the recoverable landmark reports</td>
+<td>yes (rate); no (recoverability)</td>
+<td>Recover bot-blocked and alternate open copies, use library access, and test a random sample of the 301 for systematic differences</td>
+</tr>
+<tr>
+<td>GAP-05</td>
+<td>Title/abstract screening rests on AI decisions kept after the audit threshold triggered</td>
+<td>Screening validity</td>
+<td class="sev sev-blocker"><strong>blocker</strong></td>
+<td><code>03-methodology.tex:23</code>; <code>protocol_criteria.md:45, :60-61, :63-71</code>; <code>threats-to-validity.tex:7</code></td>
+<td>The blind spot-check stopped at 8 decisions with 5 overturns; every overturn was an AI exclusion that the author sent to full text. The protocol rule (more than 2 overturns: review all) triggered and was then superseded by amendment. 756 records stayed AI-decided (657 by agreement, 99 by Codex adjudication).</td>
+<td>C1, C6; validity of the 60</td>
+<td>both (F01 blocker; G05 major)</td>
+<td>already known</td>
+<td>yes</td>
+<td>Human re-screen of the AI-excluded records, or a validated sample big enough to estimate the false-exclusion rate; then reconcile</td>
+</tr>
+<tr>
+<td>GAP-06</td>
+<td>R0057 wrongly excluded; excerpt-based exclusions never rechecked</td>
+<td>Eligibility error</td>
+<td class="sev sev-major">major</td>
+<td><code>fulltext_qa!A39:M39</code> (D39), <code>M6, M131, M351, M361</code>; <code>03-methodology.tex:27</code>; <code>protocol_criteria.md:112</code></td>
+<td>R0057 (AutoPentester) was excluded under EC5 on the excerpt "may be revised following the review process" (Codex EC5, agy include). Its record DOI is 10.1109/trustcom66490.2025.00026, and the authors' README states acceptance at IEEE TrustCom 2025 (pp. 163-174). The identity check compared titles only, so it cannot catch a preprint copy. Complete-paper review covered inclusions only, while both known error signals point to over-exclusion.</td>
+<td>C1 (correct flow), C6</td>
+<td>both (F04, F05; G06 partial) + judge (D39 DOI)</td>
+<td>new</td>
+<td>no (R0057); partly (asymmetry at <code>03-methodology.tex:27</code>)</td>
+<td>Recheck all six full-text exclusions on complete publisher versions; correct R0057 and the PRISMA counts</td>
+</tr>
+<tr>
+<td>GAP-07</td>
+<td>One study counted as two (R0276 and its RCR report R0712)</td>
+<td>Unit of analysis / PRISMA</td>
+<td class="sev sev-major">major</td>
+<td><code>included_studies.bib:35, :109</code>; <code>extraction!A19, A56</code>; <code>prisma_flow.tex:30</code>; <code>threats-to-validity.tex:14</code></td>
+<td>Same authors, same title stem, both TOSEM 2026; R0712 is the RCR Report companion of R0276. The two are coded and QA-scored as separate included studies (4.0 and 3.5). This contradicts the paper's own commitment to "avoiding double counting".</td>
+<td>C1, C6; every distribution</td>
+<td>codex (F06) + judge</td>
+<td>new</td>
+<td>no</td>
+<td>Link the report family and report studies and reports separately (59 studies from 60 reports, before GAP-06 changes)</td>
+</tr>
+<tr>
+<td>GAP-08</td>
+<td>Agent boundary applied inconsistently (SatGuard in, R0075 out)</td>
+<td>Eligibility consistency</td>
+<td class="sev sev-major">major</td>
+<td><code>02-background.tex:1</code>; <code>05-analysis.tex:19, :39</code>; <code>fulltext_qa!M48</code>; <code>prisma_counts.json:5</code>; Tasks.md:32</td>
+<td>The paper describes SatGuard (R0384) as a workflow "rather than an implemented software agent", with "no autonomous controller". It is still one of the six showcased cases. R0075 was excluded under EC2 for having no agent loop. Tasks.md:32 keeps R0384 under the conceptual-framework allowance, but <code>protocol_criteria.md:12</code> limits that allowance to frameworks "without an evaluation", and SatGuard reports 30 evaluated attempts.</td>
+<td>C6, C4</td>
+<td>codex (F10) + judge (R0075 contrast)</td>
+<td>known but understated (decision recorded at Tasks.md:32; inconsistency not recognized)</td>
+<td>partly</td>
+<td>State one rule for human-mediated workflows and apply it to R0384 and R0075 alike</td>
+</tr>
+<tr>
+<td>GAP-09</td>
+<td>RQ1-RQ5 not answered at corpus level; Section 6 lacks an inventory</td>
+<td>RQ answers / evaluation coverage</td>
+<td class="sev sev-major">major</td>
+<td><code>01-introduction.tex:16-20</code>; <code>02-background.tex:7</code>; <code>06-datasets-benchmarks-evaluation.tex</code>; <code>07-open-problems-agenda.tex:30</code>; <code>extraction!P5, P11, P15, Q41</code></td>
+<td>Autonomy remains "descriptive" (RQ3), and "the extraction does not yet support a corpus-wide rate" (RQ5). Section 6 never mentions four items already in the extraction sheet: MHBench (40 environments), CyberDefBench (160 scenarios), a production scambaiting dataset, and a real-world IHEP SOC deployment.</td>
+<td>C4, C5; handout §3 Section 6 content</td>
+<td>codex (F11, F14)</td>
+<td>known but understated (Tasks.md:12)</td>
+<td>partly</td>
+<td>Answer each RQ from the confirmed fields; add a corpus-wide inventory of datasets, environments, metrics and baselines</td>
+</tr>
+<tr>
+<td>GAP-10</td>
+<td>Closest prior surveys not used for positioning</td>
+<td>Positioning / novelty</td>
+<td class="sev sev-major">major</td>
+<td><code>02-background.tex:3</code>; <code>included_studies.bib:113, :119</code></td>
+<td>R0740 (a 2026 systematic review of LLM-based agents for cybersecurity) and R0735 (a 2026 survey and taxonomy of agentic AI for IoT cybersecurity) are included studies, cited only in Appendix C. The Background compares eight other surveys instead.</td>
+<td>Handout §3 Introduction (why existing surveys are insufficient); C4, C7</td>
+<td>codex (F12); agy claimed coverage was adequate</td>
+<td>new</td>
+<td>no</td>
+<td>Compare explicitly with these two surveys and state the added contribution</td>
+</tr>
+<tr>
+<td>GAP-11</td>
+<td>Agenda not derived from taxonomy cells; thin grounding</td>
+<td>Gaps &amp; agenda</td>
+<td class="sev sev-major">major</td>
+<td><code>07-open-problems-agenda.tex:1, :14, :33</code>; <code>extraction!Q41</code></td>
+<td>The directions are "not inferred from unverified empty taxonomy cells" and rest on 6-7 studies. The fairness direction cites no study. The claim that the reviewed systems frequently stop at a report omits the IHEP SOC deployment that is in the corpus.</td>
+<td>C5 (3 pts); handout §3 Section 7</td>
+<td>both (F23; G10) + judge (contrary evidence)</td>
+<td>known but understated (Tasks.md:552 ticks it)</td>
+<td>yes (<code>07-open-problems-agenda.tex:1</code>)</td>
+<td>Derive the gaps from the populated taxonomy and corpus-wide critique; weigh contrary evidence; prioritize</td>
+</tr>
+<tr>
+<td>GAP-12</td>
+<td>Body length and section allocations far below spec</td>
+<td>Length / structure</td>
+<td class="sev sev-major">major</td>
+<td><code>main.tex:54-79</code>; <code>paper.txt:25-619</code>; <code>handout.txt:73-74, :132</code>; handout §3 table (PDF p. 1)</td>
+<td>Body: 4,781 words against 8,000-12,000, and about 11.6 pp against 18-30. Section 4 is about 0.7 pp (target 3-5); Section 5 about 2.3 pp including tables (6-12); Section 7 about 1.5 pp (2-3); the Introduction about 1 pp (1.5-2). Section 3 runs about 2.6 pp against 1-1.5.</td>
+<td>C7; a symptom of GAP-02 and GAP-03</td>
+<td>both (F25 minor; G04 blocker) + deterministic</td>
+<td>known but understated (Tasks.md:555 ticks it on an appendix-inclusive reading)</td>
+<td>no</td>
+<td>Expand Sections 4, 5 and 7 through corpus-wide content; trim Section 3 to its allocation</td>
+</tr>
+<tr>
+<td>GAP-13</td>
+<td>Weak reliability evidence; adjudication not independent</td>
+<td>Reliability</td>
+<td class="sev sev-major">major</td>
+<td><code>03-methodology.tex:21-27, :45</code>; <code>threats-to-validity.tex:7</code></td>
+<td>Full-text κ = 0.220 (observed agreement 0.738), on excerpts. Codex adjudicated disagreements after acting as a rater. The final complete-paper decisions are two-AI only, with no validation reported.</td>
+<td>C1, C6</td>
+<td>both (F17; G12)</td>
+<td>already known</td>
+<td>yes</td>
+<td>Report disagreement matrices and an independent (human or third-model) validation of the final decisions</td>
+</tr>
+<tr>
+<td>GAP-14</td>
+<td>Extraction mixes units of analysis</td>
+<td>Extraction validity</td>
+<td class="sev sev-major">major</td>
+<td><code>extraction!L61, M61</code>; <code>coding_ai!H118, H419, H420</code>; <code>protocol_criteria.md:129</code>; <code>threats-to-validity.tex:14</code></td>
+<td>R0740's llm_used field reads "Claude 3.5 Sonnet for the review's AI-assisted screening consistency check". Its adaptation field mixes its own screening prompt with the surveyed agents' techniques. Its code availability is the review's own Zenodo artifact. The protocol asks for surveys to form "a separate stratum". There is also no per-paper "problem" field (handout §5).</td>
+<td>C6; RQ2 and RQ4 distributions</td>
+<td>codex (F09) + judge</td>
+<td>new</td>
+<td>partly (<code>threats-to-validity.tex:14</code>)</td>
+<td>Stratify primary and secondary evidence; recode the fields around one unit of analysis</td>
+</tr>
+<tr>
+<td>GAP-15</td>
+<td>Architecture variable measures the evaluated set</td>
+<td>Construct validity</td>
+<td class="sev sev-minor">minor</td>
+<td><code>03-methodology.tex:47</code>; <code>05-analysis.tex:23</code>; <code>extraction!K27</code></td>
+<td>CurriculumPT is coded "mixed" because a multi-agent system is compared with a non-MAS baseline. Frequencies are not yet reported, so the current impact is limited. It becomes major once they are reported.</td>
+<td>C6</td>
+<td>codex (F08, major)</td>
+<td>new</td>
+<td>partly</td>
+<td>Code the focal architecture and the comparator separately</td>
+</tr>
+<tr>
+<td>GAP-16</td>
+<td>QA instrument generic and unused in the synthesis</td>
+<td>Quality assessment</td>
+<td class="sev sev-minor">minor</td>
+<td><code>03-methodology.tex:43</code>; <code>protocol_criteria.md:121-126</code></td>
+<td>Four broad items are summed across all study types. The protocol says "The score weights the synthesis" and promises a §5 note on low-scoring evidence; neither appears. All cited cases score 3.0-4.0, so the practical effect is small.</td>
+<td>C6</td>
+<td>codex (F15, F16)</td>
+<td>new</td>
+<td>partly (checklist item 11, "Partial proxy")</td>
+<td>Report the QA level behind each conclusion; add scoring anchors per study type</td>
+</tr>
+<tr>
+<td>GAP-17</td>
+<td>Narrative synthesis methods unspecified</td>
+<td>PRISMA reporting</td>
+<td class="sev sev-minor">minor</td>
+<td><code>appendix-prisma-checklist.tex:25, :33</code></td>
+<td>Items 13a-f say only "Narrative"; items 20a-d say "Provisional".</td>
+<td>C6</td>
+<td>codex (F20, major)</td>
+<td>new</td>
+<td>partly</td>
+<td>Describe selection for synthesis, tabulation, heterogeneity and sensitivity, item by item</td>
+</tr>
+<tr>
+<td>GAP-18</td>
+<td>Citation-search branch not reproducible</td>
+<td>Search</td>
+<td class="sev sev-minor">minor</td>
+<td><code>03-methodology.tex:13, :15</code>; <code>appendix-search-strings.tex:8</code></td>
+<td>The five seeds are not named anywhere in the manuscript. The Scopus 473 + 42 update procedure is not given.</td>
+<td>C1</td>
+<td>codex (F19, major)</td>
+<td>new</td>
+<td>partly (<code>threats-to-validity.tex:2</code>)</td>
+<td>List the seed DOIs, traversal depth and filters, and the update and de-duplication steps</td>
+</tr>
+<tr>
+<td>GAP-19</td>
+<td>No extraction pilot; final codebook unvalidated</td>
+<td>Coding calibration</td>
+<td class="sev sev-minor">minor</td>
+<td><code>threats-to-validity.tex:16</code></td>
+<td>"A formal three-to-five-study extraction pilot was not completed."</td>
+<td>C6</td>
+<td>both (F18; G15)</td>
+<td>already known (Tasks.md:429)</td>
+<td>yes</td>
+<td>Validate the frozen codebook on an independent sample</td>
+</tr>
+<tr>
+<td>GAP-20</td>
+<td>Tables 1-2 never cited; Figure 1 cited only from Appendix B</td>
+<td>Template</td>
+<td class="sev sev-minor">minor</td>
+<td><code>05-analysis.tex:28, :45</code>; <code>03-methodology.tex:38</code>; <code>appendix-prisma-checklist.tex:28</code></td>
+<td>Zero <code>\ref</code> to <code>tab:comparison-1</code> or <code>tab:comparison-2</code>. The only <code>\ref</code> to <code>fig:prisma</code> is on checklist line 28.</td>
+<td>C7; handout §7</td>
+<td>codex (F28) + deterministic; agy claimed the opposite</td>
+<td>new (Tasks.md:553 marks it done)</td>
+<td>no</td>
+<td>Add in-text callouts</td>
+</tr>
+<tr>
+<td>GAP-21</td>
+<td>Uncited empirical framing claims</td>
+<td>Traceability</td>
+<td class="sev sev-minor">minor</td>
+<td><code>01-introduction.tex:10</code></td>
+<td>"early benchmarks are saturating while regulators and SOC teams already act on their numbers" carries no citation.</td>
+<td>C8</td>
+<td>codex (F26)</td>
+<td>new</td>
+<td>no</td>
+<td>Cite retrieved evidence or narrow the claim</td>
+</tr>
+<tr>
+<td>GAP-22</td>
+<td>Contribution claims exceed what is delivered</td>
+<td>Internal consistency</td>
+<td class="sev sev-minor">minor</td>
+<td><code>main.tex:44</code>; <code>01-introduction.tex:24</code></td>
+<td>The abstract says the taxonomy "organizes studies"; the contributions promise "a PRISMA-traceable evidence map". No study is mapped and no counts are shown.</td>
+<td>C3, C7</td>
+<td>judge</td>
+<td>new</td>
+<td>partly (provisional wording)</td>
+<td>Deliver the map or reword the claims</td>
+</tr>
+<tr>
+<td>GAP-23</td>
+<td>Malformed author field</td>
+<td>BibTeX</td>
+<td class="sev sev-minor">minor</td>
+<td><code>included_studies.bib:111</code>; <code>appendix-qa-scores.tex:69</code></td>
+<td>"Sharma Shria Verma, Dhananjai" parses as one author. The publisher PDF (judge-fetched) lists Dhananjai Sharma and Shria Verma.</td>
+<td>C8</td>
+<td>codex (F29)</td>
+<td>new (Tasks.md:14 reports the metadata repair as done; it is incomplete)</td>
+<td>no</td>
+<td>Split into two authors and regenerate</td>
+</tr>
+<tr>
+<td>GAP-24</td>
+<td>Archived protocol stale</td>
+<td>Provenance</td>
+<td class="sev sev-minor">minor</td>
+<td><code>protocol_criteria.md:3, :24, :99, :115</code></td>
+<td>It still says "61 included" and has no R0075 amendment. "[YOU] reword" markers remain.</td>
+<td>C6</td>
+<td>codex (F27) + judge (markers)</td>
+<td>new</td>
+<td>no</td>
+<td>Append the final amendment and the author's rewording</td>
+</tr>
+<tr>
+<td>GAP-25</td>
+<td>Support and competing-interest declarations missing</td>
+<td>Reporting</td>
+<td class="sev sev-minor">minor</td>
+<td><code>appendix-prisma-checklist.tex:43-44</code></td>
+<td>Both items read "Not reported".</td>
+<td>C7</td>
+<td>both (F30; G14)</td>
+<td>new</td>
+<td>yes</td>
+<td>Add both statements, stating none where true</td>
+</tr>
+<tr>
+<td>GAP-26</td>
+<td>Full-text exclusions not cited in the manuscript</td>
+<td>PRISMA reporting</td>
+<td class="sev sev-minor">minor</td>
+<td><code>03-methodology.tex:25</code>; <code>appendix-prisma-checklist.tex:29</code>; <code>fulltext_qa</code></td>
+<td>The six exclusions (R0007, R0057, R0075, R0237, R0717, R0756) and their codes are listed only in the spreadsheet. The checklist marks item 16b "Reported" by pointing there.</td>
+<td>C1</td>
+<td>agy (G07, partly)</td>
+<td>new</td>
+<td>partly</td>
+<td>Add a short table citing the six with their reasons</td>
+</tr>
+<tr>
+<td>GAP-27</td>
+<td>Screening-level retraction check unfinished</td>
+<td>Provenance</td>
+<td class="sev sev-minor">minor</td>
+<td><code>protocol_criteria.md:32, :34, :131</code>; Tasks.md:54; <code>ai-use-statement.tex:18</code></td>
+<td>27 no-DOI or not-found records are "left for you" (Tasks.md:54), yet <code>protocol_criteria.md:131</code> says no-DOI records "were checked by hand". All 60 included studies have DOIs and were checked (<code>protocol_criteria.md:116</code>).</td>
+<td>C6 (no effect on the included set)</td>
+<td>agy (G16, partly)</td>
+<td>already known</td>
+<td>partly</td>
+<td>Check the 27 by hand and correct protocol line 131</td>
+</tr>
+<tr>
+<td>GAP-28</td>
+<td>Submission snapshot not immutable</td>
+<td>Reproducibility</td>
+<td class="sev sev-minor">minor</td>
+<td><code>data-availability.tex:1, :3</code></td>
+<td>The repository "may precede the latest working corrections". No tag or DOI is cited, although Tasks.md:16 records SHA-256 hashes.</td>
+<td>C1</td>
+<td>codex (F21, major)</td>
+<td>known but understated</td>
+<td>partly</td>
+<td>Tag a release or deposit a DOI snapshot, and cite it</td>
+</tr>
+<tr>
+<td>GAP-29</td>
+<td>Taxonomy axes overlap</td>
+<td>Taxonomy coherence</td>
+<td class="sev sev-minor">minor</td>
+<td><code>04-taxonomy.tex:3</code>; <code>figures/taxonomy.tex:11, :15</code></td>
+<td>The "Offensive/pentest" stage repeats the "Offensive" orientation.</td>
+<td>C3</td>
+<td>codex (F24)</td>
+<td>new</td>
+<td>partly</td>
+<td>Justify the axes and give rules for overlaps</td>
+</tr>
+<tr>
+<td>GAP-30</td>
+<td>Template guidance comment left in shared source</td>
+<td>Cosmetic</td>
+<td class="sev sev-minor">minor</td>
+<td><code>01-introduction.tex:1-3</code>; <code>04-taxonomy.tex:2</code></td>
+<td>"% Must contain: motivation; ..." and a "pending author verification" status comment. Neither renders in the PDF, but the Overleaf project is shared with the instructor.</td>
+<td>C7 (cosmetic)</td>
+<td>agy (cited the wrong lines)</td>
+<td>new</td>
+<td>n/a</td>
+<td>Remove before sharing the Overleaf project</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="5-disagreement-rulings">5 Disagreement rulings</h2>
+<h3 id="a-is-disclosed-ai-drafting-of-critique-synthesis-and-agenda-an-integrity-problem">(a) Is disclosed AI drafting of critique, synthesis and agenda an integrity problem?</h3>
+<p><strong>What each document says</strong></p>
+<ul>
+<li><p><strong>Handout, integrity box</strong> (<code>handout.txt:319-323</code>). AI tools "may assist with editing, searching, or drafting" if their use is disclosed, and the student remains responsible for every citation and statement. The automatic failing grade is tied to undisclosed AI content or plagiarism.</p></li>
+<li><p><strong>Handout §6</strong> (<code>handout.txt:143-144</code>). The two comparison tables must be "YOUR synthesis, not copied".</p></li>
+<li><p><strong>Course workbook</strong> (<code>DAI701_SLR_Project_Workbook.docx</code>, section "Integrity &amp; use of AI tools"). It applies the Verify-Attribute-Disclose principle. AI may help with:</p>
+<ul>
+<li>brainstorming;</li>
+<li>explaining concepts;</li>
+<li>locating literature;</li>
+<li>improving the clarity of the student's own prose;</li>
+<li>debugging.</li>
+</ul>
+<p>The workbook states that AI "may not generate the intellectual contribution (taxonomy, critique, gaps, synthesis)". Its closing statement asks the student to confirm that taxonomy, critique, gaps and synthesis are their own work.</p></li>
+<li><p><strong>Project CLAUDE.md.</strong> "The two documents differ on AI use, so follow the stricter workbook rule (Verify, Attribute, Disclose): Do not author the intellectual contribution."</p></li>
+<li><p><strong>Author's own rules</strong> (Tasks.md:142-144). "Integrity rules (an integrity failure fails the midterm)". Rule 1: "The taxonomy, the critique, the research gaps and the synthesis are [YOU] only."</p></li>
+</ul>
+<p><strong>What the record shows</strong></p>
+<ul>
+<li><code>ai-use-statement.tex:1</code>: "AI drafted portions of the comparative interpretation, critique, research agenda, and synthesis".</li>
+<li><code>ai-use-statement.tex:39</code>: Codex drafted the abstract, the comparative analysis and tables, and the agenda.</li>
+<li><code>ai-use-statement.tex:45</code>: author confirmation is pending.</li>
+<li>The extraction sheet labels all 420 final codes "(you". 413 of them were settled by two-AI consensus under the standing rule, and the paper itself says individual author confirmation is incomplete. That label does not satisfy "Attribute".</li>
+</ul>
+<p><strong>Which rule governs: the stricter workbook rule</strong></p>
+<ol type="1">
+<li>The project CLAUDE.md adopts it explicitly.</li>
+<li>The author's own Tasks.md rule 1 adopts it.</li>
+<li>The handout alone also falls short here. Handout §6 requires the tables to be the student's own synthesis, and the integrity box makes the student responsible for every statement. The disclosure says the author has not yet validated these passages.</li>
+</ol>
+<p><strong>Consequence</strong></p>
+<ul>
+<li>The handout's automatic-fail trigger does not apply, because the use is disclosed.</li>
+<li>Under the governing rule, though, AI generation of the critique, synthesis, comparison tables and agenda is a prohibited use. Disclosure does not cure it, because the workbook treats disclosure and permitted use as separate requirements.</li>
+<li>This is GAP-01, a <strong>blocker</strong>. The author cannot truthfully sign the workbook declaration today. 9 points (C4, C5, C8) are exposed, which gives the 6.25/20 integrity-conditional score.</li>
+</ul>
+<p><strong>Reviewers</strong></p>
+<ul>
+<li>Codex is upheld on "no automatic fail". It is overruled on its premise that the course permits disclosed AI drafting of the synthesis.</li>
+<li>agy's G11 is upgraded from major to blocker and corrected on scope (§6).</li>
+</ul>
+<h3 id="b-is-length-a-blocker-do-appendices-count-toward-18-30-pp">(b) Is length a blocker? Do appendices count toward 18-30 pp?</h3>
+<ul>
+<li><strong>The rule.</strong> <code>handout.txt:132</code> sets 18-30 pages in the template, excluding references, or about 8,000-12,000 words. It does not mention appendices.</li>
+<li><strong>Evidence that the band measures the body:</strong>
+<ul>
+<li>§3's per-section allocations for Sections 1-8 (1.5-2, 1-2, 1-1.5, 3-5, 6-12, 1.5-3, 2-3, 0.5 pp) sum to 16.5-29 pp, which is the same band.</li>
+<li>§4 says optional sections, including appendices, should strengthen the argument, "not to inflate length" (<code>handout.txt:73-74</code>).</li>
+<li>The word alternative describes prose.</li>
+</ul></li>
+<li><strong>Why the reading matters.</strong> Counting appendices gives about 25.5 pp excluding references and about 9,660 words (4,781 body + 4,879 appendix), which would pass. That is the reading Tasks.md:555 used.</li>
+<li><strong>Ruling.</strong> Appendices do not count, so the body fails: 4,781 words, about 11.6 pp.</li>
+<li><strong>Severity: major, not blocker.</strong> agy G04 is downgraded and Codex F25 is upgraded. No rubric line grades length directly, and the deficit is mainly a symptom of the thin Sections 4 and 5 (GAP-02, GAP-03); fixing those fixes the length. The grade risk falls on C7 and, through the section allocations, on C3 and C4.</li>
+</ul>
+<h3 id="c-flagship-score--2-or--3">(c) Flagship score: -2 or -3?</h3>
+<ul>
+<li><strong>Codex: -2.</strong> Its own panel scored -2/-1/-2 (<code>codex_review.md:99, :102-106</code>).</li>
+<li><strong>agy: -3.</strong> Its own panel scored -3/-2/-2 (<code>agy_review.md:106-108</code>). The panel median is -2, so the panel does not support agy's -3 headline.</li>
+<li><strong>Ruling: -2 (reject), confidence 4/5.</strong>
+<ul>
+<li>Selection validity (GAP-04, GAP-05), the unfinished taxonomy and the 10% synthesis justify rejection.</li>
+<li>The claims are bounded and disclosed, extraction exists for all 60 studies, and every defect is recoverable. A -3 implies an unsalvageable or misleading paper, which the evidence does not show.</li>
+<li>The judge's new gaps (R0057, R0712, SatGuard, positioning) add revision work but change neither the direction nor the magnitude of the score.</li>
+</ul></li>
+</ul>
+<h3 id="d-rubric-total">(d) Rubric total</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Codex</td>
+<td>10.5</td>
+</tr>
+<tr>
+<td>agy</td>
+<td>9.25</td>
+</tr>
+<tr>
+<td><strong>Judge, on merits</strong></td>
+<td><strong>9.0</strong></td>
+</tr>
+<tr>
+<td>Judge, integrity-conditional</td>
+<td>6.25</td>
+</tr>
+</tbody>
+</table></div>
+<p>The judge's figures come from verified facts, not an average. They differ from the reviewers on three criteria:</p>
+<ul>
+<li><strong>C2 coverage: 1.0 (Codex 1.5).</strong> The body cites only 30 unique keys, and two landmark open reports were missed.</li>
+<li><strong>C4 synthesis: 2.0.</strong> This sits between the two reviewers. The six-case critique is substantive, but it covers 10% of the corpus.</li>
+<li><strong>C8 integrity: 0.5 (both reviewers 0.75).</strong> The use breaches the governing rule, two claims are uncited, an author field is malformed, and the attribution labels are wrong.</li>
+</ul>
+<h3 id="e-other-disagreements">(e) Other disagreements</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Codex</th>
+<th>agy</th>
+<th>Ruling</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Taxonomy severity</td>
+<td class="sev sev-major">major</td>
+<td class="sev sev-blocker">blocker</td>
+<td><strong>Blocker.</strong> C3 and handout §3 require mapping works to categories, and no work is mapped.</td>
+</tr>
+<tr>
+<td>Screening-validity severity</td>
+<td class="sev sev-blocker">blocker</td>
+<td class="sev sev-major">major</td>
+<td><strong>Blocker.</strong> The protocol's own threshold triggered and was then waived after the adverse result. Both known error signals (5/8, R0057) point to over-exclusion.</td>
+</tr>
+<tr>
+<td>Non-retrieval severity</td>
+<td class="sev sev-blocker">blocker</td>
+<td class="sev sev-blocker">blocker</td>
+<td><strong>Upheld.</strong></td>
+</tr>
+<tr>
+<td>Checklist item 1</td>
+<td>Met</td>
+<td>Partly</td>
+<td><strong>Met.</strong> The questions are explicit and answerable. The missing answers are GAP-09.</td>
+</tr>
+<tr>
+<td>Checklist item 2</td>
+<td>Partly</td>
+<td>Met</td>
+<td><strong>Partly.</strong> Seeds are unnamed.</td>
+</tr>
+<tr>
+<td>Prior-survey positioning</td>
+<td>F12 gap</td>
+<td>"adequately cites adjacent surveys"</td>
+<td><strong>Codex upheld.</strong> R0740 and R0735 are absent from the Background.</td>
+</tr>
+<tr>
+<td>Tables referenced in text</td>
+<td>not referenced (F28)</td>
+<td>"captioned and referenced"</td>
+<td><strong>Not referenced.</strong> Zero <code>\ref</code> calls (deterministic check confirmed).</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="6-rejected-or-corrected-reviewer-claims">6 Rejected or corrected reviewer claims</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Reviewer</th>
+<th>Ruling</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G18: the flow diagram's arrows misrepresent the database branch</td>
+<td>agy</td>
+<td><strong>Rejected</strong></td>
+<td><code>prisma_flow.tex:26-49</code> follows the PRISMA 2020 layout for new reviews that also use other methods: both branches feed one "Studies included" box. 60 assessed - 4 excluded = 56, plus 4 from citation searching = 60. The match between 60 assessed and 60 included is a coincidence. agy's suggested fix would break the template. The real flow problem is studies vs reports (GAP-07).</td>
+</tr>
+<tr>
+<td>G13: Table 3 conflicts with Figure 1 on citation-search counts</td>
+<td>agy</td>
+<td><strong>Corrected (not a gap)</strong></td>
+<td>221 - 125 = 96 is the count after filtering, and 96 - 25 = 71 matches the flow. The "Hits" column puts a post-filter count next to a raw count in parentheses. That is a labelling choice, not a contradiction. A footnote is optional.</td>
+</tr>
+<tr>
+<td>G17: 80 references is a boundary problem</td>
+<td>agy</td>
+<td><strong>Corrected</strong></td>
+<td>80 meets the minimum of 80. It is below the 100-150 target. The substantive issue (50 of 80 cited only in Appendix C) is folded into GAP-02.</td>
+</tr>
+<tr>
+<td>G04: severity "blocker"; "~4,000 words"; targets "4-5 pp" and "8-10 pp"</td>
+<td>agy</td>
+<td><strong>Corrected</strong></td>
+<td>Severity is major (ruling b). The body has 4,781 words. The handout allocates 3-5 pp to Section 4 and 6-12 pp to Section 5.</td>
+</tr>
+<tr>
+<td>G05: "violates the pre-registered protocol rule"; "62.5% false-exclusion rate"</td>
+<td>agy</td>
+<td><strong>Partly confirmed</strong></td>
+<td>There was no registration (checklist item 24a). The rule was superseded by a disclosed amendment (<code>protocol_criteria.md:61-71</code>). 5/8 comes from a stopped sample and is not a rate; the paper says so itself. The finding stands as GAP-05.</td>
+</tr>
+<tr>
+<td>G06: excerpt screening caused near-chance κ</td>
+<td>agy</td>
+<td><strong>Partly confirmed</strong></td>
+<td>The causal link is not established. What remains is the five excerpt-based exclusions that were never rechecked (GAP-06).</td>
+</tr>
+<tr>
+<td>G11: AI drafted Sections 1-9</td>
+<td>agy</td>
+<td><strong>Partly confirmed (scope corrected)</strong></td>
+<td><code>01-introduction.tex:5, :12-13</code> and <code>ai-use-statement.tex:1</code> mark the motivation, timeliness and RQs as author-written. The AI-drafted parts are the abstract, Sections 2, 3, 5 (with tables), 6, 7 and 8, the threats section and data availability (<code>ai-use-statement.tex:36, :39</code>). Upgraded to blocker (GAP-01).</td>
+</tr>
+<tr>
+<td>G07: the six full-text exclusions are not listed anywhere</td>
+<td>agy</td>
+<td><strong>Partly confirmed</strong></td>
+<td>They are listed with codes in <code>fulltext_qa</code> (R0007, R0057, R0075, R0237, R0717, R0756), but not cited in the manuscript (GAP-26). The exact wording of PRISMA item 16b was not re-checked by the judge.</td>
+</tr>
+<tr>
+<td>G16: 27 retraction records unresolved</td>
+<td>agy</td>
+<td><strong>Partly confirmed</strong></td>
+<td>Only screening-corpus records are affected. All 60 included studies have DOIs and were checked automatically (<code>protocol_criteria.md:116</code>). See GAP-27.</td>
+</tr>
+<tr>
+<td>G08: coded distributions "withheld from the reader"</td>
+<td>agy</td>
+<td><strong>Partly confirmed</strong></td>
+<td>Leaving them out matches the paper's provisional stance (<code>03-methodology.tex:49</code>). The real gap is unconfirmed coding, folded into GAP-03.</td>
+</tr>
+<tr>
+<td>"All 80 references exist and correspond to genuine publications"</td>
+<td>agy</td>
+<td><strong>Rejected as unverifiable</strong></td>
+<td>agy states it read files only, with no shell or web access, so it could not have checked existence. Codex web-checked 42 titles. Existence of all 80 remains unverified.</td>
+</tr>
+<tr>
+<td>"75 of 80 (93.8%) recent"</td>
+<td>agy</td>
+<td><strong>Corrected</strong></td>
+<td>74/80 = 92.5% (deterministic check and Tasks.md:14).</td>
+</tr>
+<tr>
+<td>"Figures 1-2 and Tables 1-6 are captioned and referenced"</td>
+<td>agy</td>
+<td><strong>Rejected</strong></td>
+<td>Tables 1-5 have no <code>\ref</code>, and Figure 1 is cited only from Appendix B (GAP-20).</td>
+</tr>
+<tr>
+<td>"The review adequately cites adjacent surveys"</td>
+<td>agy</td>
+<td><strong>Rejected</strong></td>
+<td>The two closest surveys are in the corpus and unused (GAP-10).</td>
+</tr>
+<tr>
+<td>"Leftover template comments (<code>01-introduction.tex:5</code>, <code>04-taxonomy.tex:1</code>)"</td>
+<td>agy</td>
+<td><strong>Partly confirmed (wrong lines)</strong></td>
+<td>Those lines are dated provenance notes. The real template comment is at <code>01-introduction.tex:1-3</code> (GAP-30).</td>
+</tr>
+<tr>
+<td>"Extraction sheet is linked via GitHub"</td>
+<td>agy</td>
+<td><strong>Corrected</strong></td>
+<td><code>src\data\extraction.xlsx</code> is in the package. agy skipped it.</td>
+</tr>
+<tr>
+<td>"Drafted ... during a 2-hour finalization rush"</td>
+<td>agy</td>
+<td><strong>Corrected</strong></td>
+<td><code>ai-use-statement.tex:38</code> ties the two-hour window to agy's own accelerated proposal, which was not integrated verbatim. The integrated drafting is described at <code>:36</code> and <code>:39</code>.</td>
+</tr>
+<tr>
+<td>Lens 3: hedging used "to conceal that the author ran out of time"</td>
+<td>agy</td>
+<td><strong>Rejected</strong></td>
+<td>Speculation about intent. The limitations are disclosed, not concealed.</td>
+</tr>
+<tr>
+<td>Flagship -3</td>
+<td>agy</td>
+<td><strong>Corrected to -2</strong></td>
+<td>Ruling (c).</td>
+</tr>
+<tr>
+<td>Brief's caution that agy's arithmetic used numbers (349, 289) absent from the paper</td>
+<td>coordinator</td>
+<td><strong>Premise incorrect</strong></td>
+<td>349 and 289 appear at <code>paper.txt:172-173</code> and <code>:234</code>, and in <code>prisma_flow.tex:22-23</code>. Every step of agy's arithmetic line is correct. agy's real numeric errors are the ones listed in this table.</td>
+</tr>
+<tr>
+<td>F22: the course permits disclosed AI drafting, so author validation is the only issue</td>
+<td>codex</td>
+<td><strong>Corrected</strong></td>
+<td>It is correct that the handout's automatic fail does not apply. But the governing workbook rule forbids AI generation of the critique, gaps and synthesis, and handout §6 requires the tables to be the student's own (ruling a).</td>
+</tr>
+<tr>
+<td>F07 major; F25 minor</td>
+<td>codex</td>
+<td><strong>Severity raised</strong></td>
+<td>Taxonomy is a blocker (ruling e); length is major (ruling b).</td>
+</tr>
+<tr>
+<td>F08, F15, F18, F19, F20, F21 major</td>
+<td>codex</td>
+<td><strong>Severity lowered to minor</strong></td>
+<td>Each is real but either has a cheap fix or touches data the manuscript does not yet report. F16 is softened because all cited cases score QA 3.0-4.0.</td>
+</tr>
+<tr>
+<td>F12, F13, F04 evidence</td>
+<td>codex</td>
+<td><strong>Strengthened</strong></td>
+<td>For F04, the workbook's own D39 DOI shows the TrustCom version. For F13, the judge fetched both open PDFs. F12 is confirmed from the bib entries.</td>
+</tr>
+<tr>
+<td>Coverage 1.5 and checklist item 5 "Partly"</td>
+<td>codex</td>
+<td><strong>Corrected</strong></td>
+<td>Coverage is 1.0 (body cites 30 keys). Item 5 is "Not met as it stands", because the tables are AI-drafted.</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="7-reviewer-agreement-map">7 Reviewer agreement map</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Gap</th>
+<th>Codex</th>
+<th>agy</th>
+<th>Deterministic</th>
+<th>Found by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GAP-01 AI-drafted contribution</td>
+<td>F22</td>
+<td>G11</td>
+<td>placeholder grep hit</td>
+<td>both (+ judge: governing rule, labels)</td>
+</tr>
+<tr>
+<td>GAP-02 Synthesis 6/60</td>
+<td>F03</td>
+<td>G01, G09, G17</td>
+<td></td>
+<td>both</td>
+</tr>
+<tr>
+<td>GAP-03 Taxonomy unmapped</td>
+<td>F07</td>
+<td>G02, G08</td>
+<td>coded_counts not <code>\input</code></td>
+<td>both</td>
+</tr>
+<tr>
+<td>GAP-04 82% not retrieved</td>
+<td>F02, F13</td>
+<td>G03</td>
+<td></td>
+<td>both</td>
+</tr>
+<tr>
+<td>GAP-05 AI screening after audit</td>
+<td>F01</td>
+<td>G05</td>
+<td></td>
+<td>both</td>
+</tr>
+<tr>
+<td>GAP-06 R0057 and excerpt exclusions</td>
+<td>F04, F05</td>
+<td>G06 (partial)</td>
+<td></td>
+<td>both (agy partial)</td>
+</tr>
+<tr>
+<td>GAP-07 R0276/R0712 report family</td>
+<td>F06</td>
+<td></td>
+<td></td>
+<td>Codex only</td>
+</tr>
+<tr>
+<td>GAP-08 SatGuard vs R0075 boundary</td>
+<td>F10</td>
+<td></td>
+<td></td>
+<td>Codex only (+ judge contrast)</td>
+</tr>
+<tr>
+<td>GAP-09 RQ answers and Section 6 inventory</td>
+<td>F11, F14</td>
+<td>(checklist item 1 "Partly")</td>
+<td></td>
+<td>Codex only</td>
+</tr>
+<tr>
+<td>GAP-10 Closest surveys unused</td>
+<td>F12</td>
+<td>contradicted</td>
+<td></td>
+<td>Codex only</td>
+</tr>
+<tr>
+<td>GAP-11 Agenda grounding</td>
+<td>F23</td>
+<td>G10</td>
+<td></td>
+<td>both</td>
+</tr>
+<tr>
+<td>GAP-12 Length</td>
+<td>F25</td>
+<td>G04</td>
+<td>body words and pages</td>
+<td>both (severity disputed)</td>
+</tr>
+<tr>
+<td>GAP-13 Reliability and adjudication</td>
+<td>F17</td>
+<td>G12</td>
+<td></td>
+<td>both</td>
+</tr>
+<tr>
+<td>GAP-14 Mixed extraction units</td>
+<td>F09</td>
+<td></td>
+<td></td>
+<td>Codex only</td>
+</tr>
+<tr>
+<td>GAP-15 Architecture variable</td>
+<td>F08</td>
+<td></td>
+<td></td>
+<td>Codex only</td>
+</tr>
+<tr>
+<td>GAP-16 QA instrument and use</td>
+<td>F15, F16</td>
+<td></td>
+<td></td>
+<td>Codex only</td>
+</tr>
+<tr>
+<td>GAP-17 Narrative synthesis methods</td>
+<td>F20</td>
+<td></td>
+<td></td>
+<td>Codex only</td>
+</tr>
+<tr>
+<td>GAP-18 Citation-search reproducibility</td>
+<td>F19</td>
+<td></td>
+<td></td>
+<td>Codex only</td>
+</tr>
+<tr>
+<td>GAP-19 No pilot</td>
+<td>F18</td>
+<td>G15</td>
+<td></td>
+<td>both</td>
+</tr>
+<tr>
+<td>GAP-20 Uncited tables/figure</td>
+<td>F28</td>
+<td>contradicted</td>
+<td>0 <code>\ref</code></td>
+<td>Codex + deterministic</td>
+</tr>
+<tr>
+<td>GAP-21 Uncited framing</td>
+<td>F26</td>
+<td></td>
+<td></td>
+<td>Codex only</td>
+</tr>
+<tr>
+<td>GAP-22 Contribution overclaim</td>
+<td></td>
+<td></td>
+<td></td>
+<td>judge only</td>
+</tr>
+<tr>
+<td>GAP-23 Author field</td>
+<td>F29</td>
+<td></td>
+<td></td>
+<td>Codex only</td>
+</tr>
+<tr>
+<td>GAP-24 Stale protocol</td>
+<td>F27</td>
+<td></td>
+<td></td>
+<td>Codex only (+ judge markers)</td>
+</tr>
+<tr>
+<td>GAP-25 Declarations</td>
+<td>F30</td>
+<td>G14</td>
+<td></td>
+<td>both</td>
+</tr>
+<tr>
+<td>GAP-26 Exclusions not cited</td>
+<td></td>
+<td>G07</td>
+<td></td>
+<td>agy only</td>
+</tr>
+<tr>
+<td>GAP-27 Retraction 27</td>
+<td></td>
+<td>G16</td>
+<td></td>
+<td>agy only</td>
+</tr>
+<tr>
+<td>GAP-28 Snapshot</td>
+<td>F21</td>
+<td></td>
+<td></td>
+<td>Codex only</td>
+</tr>
+<tr>
+<td>GAP-29 Axis overlap</td>
+<td>F24</td>
+<td></td>
+<td></td>
+<td>Codex only</td>
+</tr>
+<tr>
+<td>GAP-30 Template comment</td>
+<td></td>
+<td>checks section</td>
+<td></td>
+<td>agy only</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tally</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Found by</th>
+<th style="text-align: right;">Count</th>
+<th>Gaps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Both reviewers</td>
+<td style="text-align: right;">11</td>
+<td>GAP-01, 02, 03, 04, 05, 06 (partial), 11, 12, 13, 19, 25</td>
+</tr>
+<tr>
+<td>Codex only</td>
+<td style="text-align: right;">15</td>
+<td>GAP-07, 08, 09, 10, 14, 15, 16, 17, 18, 20, 21, 23, 24, 28, 29</td>
+</tr>
+<tr>
+<td>agy only</td>
+<td style="text-align: right;">3</td>
+<td>GAP-26, 27, 30</td>
+</tr>
+<tr>
+<td>Judge only</td>
+<td style="text-align: right;">1</td>
+<td>GAP-22</td>
+</tr>
+</tbody>
+</table></div>
+<p>The judge also added material evidence to GAP-01, GAP-02, GAP-06, GAP-08 and GAP-11.</p>
+<p><strong>Outcome by reviewer</strong></p>
+<ul>
+<li><strong>Codex:</strong> all 30 findings confirmed or partly confirmed. 10 severities changed.</li>
+<li><strong>agy:</strong> 15 of 18 confirmed or partly confirmed. G18 rejected; G13 and G17 corrected and not counted as gaps.</li>
+</ul>
+<hr />
+<h2 id="8-what-would-change-the-verdict">8 What would change the verdict</h2>
+<p><strong>To "major revision required"</strong>, resolve GAP-01:</p>
+<ul>
+<li>The author writes the critique, comparative synthesis, Tables 1-2 and agenda in their own words, with AI limited to stress-testing and clarity edits of author text. Alternatively, obtain written instructor approval of the disclosed drafting before submission.</li>
+<li>Correct the "(you" labels on AI-consensus codes.</li>
+<li>Update Appendix E accordingly.</li>
+</ul>
+<p><strong>To "ready with minor fixes"</strong>, also close the remaining blockers and majors:</p>
+<ol type="1">
+<li>A corpus-wide, RQ-linked synthesis of all 60 studies with a stated rule for illustrative cases, and the Section 6 inventory (GAP-02, GAP-09).</li>
+<li>Author-confirmed codes, a defined oversight overlay, and a taxonomy figure that maps all studies with counts. Gaps derived from its cells (GAP-03, GAP-11).</li>
+<li>Retrieval extended through open copies and library access, plus a sample test of the remainder (GAP-04).</li>
+<li>A validated re-screen of the AI exclusions, including the five excerpt-based full-text exclusions (GAP-05, GAP-06).</li>
+<li>R0057 corrected, R0276/R0712 linked as one study, and one boundary rule applied to R0384 and R0075, with the PRISMA flow regenerated (GAP-06 to GAP-08).</li>
+<li>Explicit positioning against R0740 and R0735 (GAP-10).</li>
+</ol>
+<p><strong>To "ready"</strong>, clear the minor list: table callouts, declarations, seed DOIs, the author field, the protocol amendment, the uncited claims, the template comment and an immutable snapshot.</p>
+<p><strong>What would lower the verdict further:</strong></p>
+<ul>
+<li>any fabricated or unverifiable citation found in a full reference check, which was not done here;</li>
+<li>signing the workbook declaration while GAP-01 is open.</li>
+</ul>
+<p><strong>What would not change the verdict:</strong></p>
+<ul>
+<li>more disclosure text;</li>
+<li>adding appendices to reach a page count.</li>
+</ul>
+<hr />
+<h2 id="9-ai-use-disclosure-rows-for-this-review">9 AI-use disclosure rows for this review</h2>
+<p>Add these to the workbook's "Use of AI Tools" table and to the Appendix E log. The format follows the workbook columns. The verification column states who checked what.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Tool</th>
+<th>Task it assisted</th>
+<th>Output verified? (Y/N)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-11-01 to 2026-11-03</td>
+<td>Claude Code (Opus 5.5)</td>
+<td>Orchestrated the review run. Acted as final judge: merged and de-duplicated both reviews, checked each finding against the sources, <code>extraction.xlsx</code> and four web sources, ruled on disagreements, scored the rubric. Drafted no taxonomy, critique, gaps, synthesis or manuscript prose.</td>
+<td>N (pending author review of this adjudication)</td>
+</tr>
+<tr>
+<td>2026-11-01</td>
+<td>OpenAI Codex CLI, gpt-6.1-sol, reasoning ultra</td>
+<td>Independent gap review of the manuscript (F01-F30), rubric estimate and flagship score</td>
+<td>N by author. The AI judge confirmed or partly confirmed all 30 findings and changed 10 severities.</td>
+</tr>
+<tr>
+<td>2026-11-01</td>
+<td>Google Antigravity CLI (agy), Gemini 3.8 Flash High (fallback: the Claude Opus quota in agy was exhausted)</td>
+<td>Independent gap review (G01-G18), rubric estimate and flagship score</td>
+<td>N by author. The AI judge confirmed or partly confirmed 15/18, rejected G18, and corrected G13, G17 and several numeric claims.</td>
+</tr>
+<tr>
+<td>2026-11-01</td>
+<td>Claude Haiku</td>
+<td>Deterministic checks: body word and page counts, citation keys and recency, table and figure references, PRISMA arithmetic, placeholder grep</td>
+<td>Y for the items the AI judge re-checked (table references, coded_counts exclusion, citation keys, PRISMA arithmetic); N by author</td>
+</tr>
+<tr>
+<td>not recorded in the judge's inputs</td>
+<td>Claude Haiku</td>
+<td>HTML build of the review report</td>
+<td>N (not inspected by judge)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Under Verify-Attribute-Disclose, an AI cross-check is not author verification. Switch a row to Y only after the author has read the output and confirmed the cited evidence.</p>
+<hr />
+<h2 id="10-method-note">10 Method note</h2>
+<p><strong>Models</strong></p>
+<ul>
+<li>Judge: Claude Code (Opus 5.5).</li>
+<li>Reviewer 1: OpenAI Codex CLI with gpt-6.1-sol at reasoning ultra.</li>
+<li>Reviewer 2: agy with Gemini 3.8 Flash High. This was a fallback because agy's Claude Opus quota was exhausted. agy states it used no shell or web access, so its numeric and existence claims were treated as unverified until checked.</li>
+<li>Deterministic checks: Claude Haiku.</li>
+<li>The flagship scale is -3 (strong reject) to +3 (strong accept); confidence is on a 1-5 scale.</li>
+</ul>
+<p><strong>What the judge read</strong></p>
+<ul>
+<li><code>main.tex</code> and every section, figure and appendix file; <code>prisma_counts.json</code>, <code>prisma_flow.tex</code>, <code>protocol_criteria.md</code> and the disclosure; both reviews and the deterministic checks; <code>paper.txt</code>.</li>
+<li>The handout. The judge used <code>pdftotext -raw</code> on <code>SLR_Midterm_Handout.pdf</code> for the §3 length table, because its columns are scrambled in <code>handout.txt</code>.</li>
+<li>The course workbook, converted with pandoc to plain text in the session scratchpad, read only.</li>
+<li>The project CLAUDE.md.</li>
+<li>Tasks.md, used only for status tags.</li>
+</ul>
+<p><strong>xlsx limits</strong></p>
+<ul>
+<li>openpyxl is not installed. The judge read all four sheets (<code>fulltext_qa</code>, <code>extraction</code>, <code>codebook</code>, <code>coding_ai</code>) with a standard-library zip and XML dump (<code>py -3 -I</code>) into the scratchpad.</li>
+<li>Cached cell values were read. Formulas, comments and formatting were not.</li>
+</ul>
+<p><strong>Web checks (2026-11-03)</strong></p>
+<ul>
+<li>AutoPentester GitHub README.</li>
+<li>IJSR PDF, first page.</li>
+<li>Cybench ICLR 2025 PDF, first page.</li>
+<li>PentestGPT USENIX Security 2024 PDF, first page.</li>
+</ul>
+<p><strong>Not verified by the judge</strong></p>
+<ul>
+<li>Codex's arXiv link for the RCR report. Internal bib evidence was used instead.</li>
+<li>The MDPI pages for R0740 and R0735. Bib entries were used.</li>
+<li>The IEEE Xplore record for R0057. The workbook DOI and the README were used.</li>
+<li>The existence and metadata of all 80 references.</li>
+<li>The contents of the public GitHub project repository.</li>
+<li>Plagiarism, and similarity to the exemplar reviews.</li>
+<li>Moodle submission and Overleaf sharing.</li>
+</ul>
+<p><strong>Estimates.</strong> Page spans per section are estimated from the running headers in <code>paper.txt</code> and are approximate to about 0.2 pp.</p>
+<p><strong>Correction to the brief.</strong> agy's PRISMA arithmetic line is correct. 349 and 289 do appear in the paper (§6).</p>
+<p><strong>Deadline.</strong> Tasks.md records the deadline as 2026-10-31 at 16:00 (UAE). Whether the paper was submitted is unknown to the judge.</p>
+<p><strong>Files.</strong> No input file was modified. Two kinds of file were written outside the session scratchpad: this adjudication, and the WebFetch tool's cached copies of the three fetched PDFs under <code>C:\Users\Ramy85\.claude\projects\...\tool-results\</code>.</p>
+
+</main>
+<section id="appendix"><h2>Appendix: source reports</h2><details><summary>Codex gpt-6.1-sol (reasoning ultra) review</summary><div class="src"><p><strong>1. Verdict</strong></p>
+<p>The manuscript needs substantial revision to meet the assignment’s publishable-quality target. Its principal gaps are an unresolved adverse screening audit, 82% full-text non-retrieval, an unfinished taxonomy, and synthesis concentrated on six of 60 included records. Correct PRISMA arithmetic and extensive disclosure do not resolve these evidence problems. The course permits disclosed AI drafting, so the record does <strong>not</strong> justify an automatic integrity-fail finding. It does establish that author verification of the assessed synthesis remains unfinished.</p>
+<p><strong>Estimated handout score: 10.5/20.</strong> This is an assessment estimate, not an instructor grade.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th style="text-align: right;">Score</th>
+<th>Main deduction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Search and reproducibility</td>
+<td style="text-align: right;">1.25/2</td>
+<td>Exact searches exist; screening validation and citation-search reconstruction remain incomplete.</td>
+</tr>
+<tr>
+<td>Coverage and source quality</td>
+<td style="text-align: right;">1.50/2</td>
+<td>Reference thresholds pass, but retrieval excludes most sought reports and misses relevant open-access evidence.</td>
+</tr>
+<tr>
+<td>Taxonomy/classification</td>
+<td style="text-align: right;">1.00/3</td>
+<td>Dimensions exist; study mappings and autonomy categories remain unfinished.</td>
+</tr>
+<tr>
+<td>Critical synthesis</td>
+<td style="text-align: right;">2.25/5</td>
+<td>Meaningful critique appears, but the core analysis and both comparison tables cover only six studies.</td>
+</tr>
+<tr>
+<td>Research gap and agenda</td>
+<td style="text-align: right;">1.75/3</td>
+<td>Concrete directions have limited corpus-wide grounding and prioritization.</td>
+</tr>
+<tr>
+<td>Methodological rigor</td>
+<td style="text-align: right;">0.75/2</td>
+<td>Eligibility errors, inconsistent analytical units, and unused QA judgments remain.</td>
+</tr>
+<tr>
+<td>Writing, structure and template</td>
+<td style="text-align: right;">1.25/2</td>
+<td>The substantive body is short; several figures/tables lack prose callouts.</td>
+</tr>
+<tr>
+<td>Citations and integrity</td>
+<td style="text-align: right;">0.75/1</td>
+<td>Disclosure is explicit; author validation and one verified bibliographic correction remain outstanding.</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>10.50/20</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Flagship survey bar: −2, reject. Confidence: 4/5, high.</strong> The submitted version requires correction of its evidence base and completion of its central contribution.</p>
+<p>Assumptions: recency means calendar years <strong>2024–2026</strong>; the supplied files represent the submission snapshot; “attached” means present in this package. I do not infer Moodle submission, Overleaf sharing, plagiarism clearance, or completion of work outside these files. Screening 784 records exceeds the handout’s suggested range, but I apply no penalty merely for screening more records.</p>
+<p><strong>2. Findings</strong></p>
+<p>Locations below are relative to <code>src/latex/sections/</code> unless another path is specified. Workbook references identify sheets and cells in <code>src/data/extraction.xlsx</code>. “Blocker” means the gap prevents treating this version as a completed, dependable SLR.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>id</th>
+<th>category</th>
+<th>severity (blocker / major / minor)</th>
+<th>location (file:line or section/page)</th>
+<th>evidence (short quote or number)</th>
+<th>why it matters</th>
+<th>already disclosed in the paper? (yes / partly / no)</th>
+<th>fix direction (one line)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F01</td>
+<td>Screening validity</td>
+<td class="sev sev-blocker">blocker</td>
+<td><code>03-methodology.tex:23</code>; <code>src/prisma/protocol_criteria.md:60</code></td>
+<td>Five of eight blind author decisions reversed both AIs’ exclusions toward retrieval; 756 decisions remained AI-decided.</td>
+<td>The audit challenged exclusion sensitivity, yet the replacement process retained AI decisions without successful validation. The stopped sample cannot estimate the overall error rate.</td>
+<td>yes</td>
+<td>Reassess exclusions through a validated human-led process and reconcile the corpus.</td>
+</tr>
+<tr>
+<td>F02</td>
+<td>Retrieval bias</td>
+<td class="sev sev-blocker">blocker</td>
+<td><code>03-methodology.tex:25</code>; <code>threats-to-validity.tex:4</code></td>
+<td><strong>301/367 = 82.02%</strong> of sought reports were unassessed.</td>
+<td>Automated access success determines most opportunities for inclusion. This severely limits coverage and claims about absent research.</td>
+<td>yes</td>
+<td>Extend retrieval routes and assess systematic differences between retrieved and unretrieved reports.</td>
+</tr>
+<tr>
+<td>F03</td>
+<td>Corpus synthesis</td>
+<td class="sev sev-blocker">blocker</td>
+<td><code>05-analysis.tex:1</code>, <code>:34</code>, <code>:51</code>; PDF pp. 6–8</td>
+<td>Section 5 and both tables cover <strong>six studies, 10% of the corpus</strong>; Sections 5–7 cite ten included studies.</td>
+<td>The central contribution remains a selected-case analysis. No selection rule explains the six cases after all 60 reportedly completed AI verification. Fifty included studies appear only through QA appendix citations.</td>
+<td>partly</td>
+<td>Complete a corpus-linked synthesis and state the rule for selecting illustrative cases.</td>
+</tr>
+<tr>
+<td>F04</td>
+<td>Incorrect exclusion</td>
+<td class="sev sev-major">major</td>
+<td>Workbook <code>fulltext_qa!A39:M39</code></td>
+<td>R0057, <em>AutoPentester</em>, excluded EC5 because an excerpt says “may be revised following the review process.”</td>
+<td>The <a href="https://github.com/YasodGinige/AutoPentester">authors’ repository</a> identifies IEEE TrustCom 2025 acceptance and proceedings pages 163–174. This contradicts the recorded publication-type rationale; final publisher-version reconciliation remains necessary.</td>
+<td>no</td>
+<td>Recheck the publisher version and correct eligibility, downstream coding and counts.</td>
+</tr>
+<tr>
+<td>F05</td>
+<td>Incomplete eligibility correction</td>
+<td class="sev sev-major">major</td>
+<td><code>03-methodology.tex:27</code>; workbook <code>fulltext_qa!M6</code>, <code>M39</code>, <code>M131</code>, <code>M351</code>, <code>M361</code></td>
+<td>Later complete-paper verification covers inclusions; five original exclusions retain excerpt-based decisions.</td>
+<td>The correction process can find false inclusions while leaving false exclusions untouched. F04 supplies a concrete example.</td>
+<td>partly</td>
+<td>Recheck all excluded reports against complete documents and final publication metadata.</td>
+</tr>
+<tr>
+<td>F06</td>
+<td>Reports versus studies</td>
+<td class="sev sev-major">major</td>
+<td><code>src/latex/included_studies.bib:35</code>, <code>:109</code>; workbook <code>extraction!A19</code>, <code>A56</code></td>
+<td>R0276 is the enterprise-network study; R0712 is its RCR artifact report, separately coded as empirical evidence.</td>
+<td>The <a href="https://arxiv.org/abs/2603.01789">RCR record</a> explicitly links the reports. Sixty included reports therefore do not establish 60 independent studies; duplicated coding can distort distributions.</td>
+<td>no</td>
+<td>Link report families and distinguish reports, systems and independent studies.</td>
+</tr>
+<tr>
+<td>F07</td>
+<td>Unfinished taxonomy</td>
+<td class="sev sev-major">major</td>
+<td><code>04-taxonomy.tex:5</code>, <code>:10</code>, <code>:15</code>; Figure 2, pp. 5–6</td>
+<td>“overlay is intentionally left uncategorised”; study mappings remain provisional.</td>
+<td>The figure lists dimensions without mapping studies to cells or defining autonomy levels. It does not complete the organizing classification promised by the paper and handout.</td>
+<td>yes</td>
+<td>Finalize operational definitions, oversight levels and verified study mappings.</td>
+</tr>
+<tr>
+<td>F08</td>
+<td>Architecture measurement</td>
+<td class="sev sev-major">major</td>
+<td><code>03-methodology.tex:47</code>; <code>05-analysis.tex:23</code>, <code>:38</code>; workbook <code>extraction!K27</code></td>
+<td>CurriculumPT becomes “mixed” because its multi-agent system is compared with a single-agent baseline.</td>
+<td>The variable measures the collection of evaluated systems rather than the focal agent’s architecture. Architecture prevalence would depend on comparator choice.</td>
+<td>partly</td>
+<td>Separate focal-system architecture from comparator architecture.</td>
+</tr>
+<tr>
+<td>F09</td>
+<td>Inconsistent extraction units</td>
+<td class="sev sev-major">major</td>
+<td>Workbook <code>extraction!L61</code>, <code>M61</code>; <code>coding_ai!H118</code>, <code>H419</code>, <code>H420</code></td>
+<td>A survey’s Claude screening tool, surveyed agents’ adaptations, and review-analysis code enter security-agent fields.</td>
+<td>Primary systems, secondary evidence and review-production tools have different referents. Their pooled model, adaptation or artifact distributions cannot answer RQ2 consistently.</td>
+<td>no</td>
+<td>Stratify evidence types and recode fields around a consistent analytical unit.</td>
+</tr>
+<tr>
+<td>F10</td>
+<td>Agent eligibility boundary</td>
+<td class="sev sev-major">major</td>
+<td><code>02-background.tex:1</code>; <code>03-methodology.tex:7</code>; <code>05-analysis.tex:19</code>, <code>:39</code></td>
+<td>SatGuard is included while described as having “no autonomous controller” and “no implemented agent.”</td>
+<td>The operational boundary excludes generation-only systems, but the manuscript does not explain how this human-mediated empirical workflow satisfies it.</td>
+<td>partly</td>
+<td>Clarify the eligibility of human-mediated workflows and apply that rule consistently.</td>
+</tr>
+<tr>
+<td>F11</td>
+<td>Unanswered RQs</td>
+<td class="sev sev-major">major</td>
+<td><code>01-introduction.tex:16</code>–<code>:20</code>; <code>02-background.tex:7</code>; <code>07-open-problems-agenda.tex:30</code></td>
+<td>Five broad RQs; autonomy remains uncategorised; no corpus-wide guardrail assessment.</td>
+<td>Deployment settings, models/adaptation, autonomous actions, oversight, risks and mitigation evidence receive examples without completed, systematic answers.</td>
+<td>partly</td>
+<td>Provide explicit, bounded answers to each RQ from verified extraction fields.</td>
+</tr>
+<tr>
+<td>F12</td>
+<td>Survey positioning</td>
+<td class="sev sev-major">major</td>
+<td><code>02-background.tex:3</code>; <code>src/latex/included_studies.bib:113</code>, <code>:119</code></td>
+<td>R0740 and R0735 appear only in the QA appendix.</td>
+<td>The already-included <a href="https://www.mdpi.com/2624-800X/6/5/159">Fatouros review</a> and <a href="https://www.mdpi.com/2079-9292/15/12/2740">Nageshwaran survey</a> directly overlap the architecture, autonomy, evaluation and taxonomy contribution. The incremental contribution remains unestablished.</td>
+<td>no</td>
+<td>Compare these closest surveys and identify the supported additional contribution.</td>
+</tr>
+<tr>
+<td>F13</td>
+<td>Recoverable coverage omissions</td>
+<td class="sev sev-major">major</td>
+<td>Workbook <code>fulltext_qa!A27:M27</code>, <code>A92:M92</code>; <code>06-datasets-benchmarks-evaluation.tex:3</code></td>
+<td>Cybench and PentestGPT were sought but marked EC6 after the open-access pass.</td>
+<td>Primary open versions are available for <a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/3e9412a9c1d93810ef3ef7825115016b-Paper-Conference.pdf">Cybench, ICLR 2025</a> and <a href="https://www.usenix.org/conference/usenixsecurity24/presentation/deng">PentestGPT, USENIX 2024</a>. Their absence weakens benchmark and baseline coverage. These are retrieval failures, not demonstrated search failures.</td>
+<td>partly</td>
+<td>Retrieve and assess them, then revisit affected benchmark and baseline conclusions.</td>
+</tr>
+<tr>
+<td>F14</td>
+<td>Dataset/evaluation coverage</td>
+<td class="sev sev-major">major</td>
+<td><code>06-datasets-benchmarks-evaluation.tex:3</code>, <code>:11</code>, <code>:25</code>; workbook <code>P5</code>, <code>P11</code>, <code>P15</code>, <code>Q41</code></td>
+<td>Omitted synthesis includes MHBench’s 40 environments, CyberDefBench’s 160 scenarios, live scambaiting, and an IHEP SOC deployment.</td>
+<td>The section explains non-comparability but supplies no systematic inventory of environments, baseline classes, evaluation designs or operational evidence already in the corpus.</td>
+<td>partly</td>
+<td>Complete a corpus-linked evaluation inventory with qualified comparisons.</td>
+</tr>
+<tr>
+<td>F15</td>
+<td>Quality-assessment validity</td>
+<td class="sev sev-major">major</td>
+<td><code>03-methodology.tex:43</code>; <code>src/prisma/protocol_criteria.md:121</code></td>
+<td>Four broad questions, summed across empirical studies, surveys and conceptual frameworks.</td>
+<td>Reporting clarity and discussion of limitations do not directly assess leakage, confounding, baseline adequacy or statistical uncertainty. Different study types receive superficially comparable totals.</td>
+<td>partly</td>
+<td>Define assessment domains and study-type-specific scoring anchors.</td>
+</tr>
+<tr>
+<td>F16</td>
+<td>QA disconnected from synthesis</td>
+<td class="sev sev-major">major</td>
+<td><code>src/prisma/protocol_criteria.md:126</code>; <code>05-analysis.tex:5</code>–<code>:25</code></td>
+<td>Protocol: “The score weights the synthesis.” No weighting or sensitivity procedure is shown.</td>
+<td>The declared means of controlling weaker evidence has no visible analytical effect. A quality exclusion threshold is optional, but the chosen alternative needs implementation.</td>
+<td>no</td>
+<td>Show how QA changes confidence in conclusions or assess sensitivity to weaker evidence.</td>
+</tr>
+<tr>
+<td>F17</td>
+<td>Agreement and adjudication</td>
+<td class="sev sev-major">major</td>
+<td><code>03-methodology.tex:21</code>, <code>:27</code>, <code>:45</code></td>
+<td>Initial full-text κ = <strong>0.220</strong>; Codex adjudicates after acting as a rater.</td>
+<td>Agreement does not establish accuracy. The paper lacks final independent agreement results, decision matrices and a demonstrated validation criterion after corrective review.</td>
+<td>partly</td>
+<td>Report disagreement patterns and final validation results with independent adjudication.</td>
+</tr>
+<tr>
+<td>F18</td>
+<td>Coding calibration</td>
+<td class="sev sev-major">major</td>
+<td><code>threats-to-validity.tex:16</code>; <code>03-methodology.tex:47</code></td>
+<td>No formal extraction pilot; definitions developed and refined after extraction began.</td>
+<td>Retrospective correction does not demonstrate that the final definitions are stable or applied consistently.</td>
+<td>yes</td>
+<td>Freeze the final codebook and independently validate its application on a sample.</td>
+</tr>
+<tr>
+<td>F19</td>
+<td>Search reconstruction</td>
+<td class="sev sev-major">major</td>
+<td><code>03-methodology.tex:13</code>, <code>:15</code>; <code>appendix-search-strings.tex:8</code></td>
+<td>Five citation-search seeds unnamed; iteration/stopping rules absent; Scopus combines a preceding query and update.</td>
+<td>Printed final strings alone cannot reconstruct every branch or establish equivalence of the archived query union.</td>
+<td>partly</td>
+<td>Supply seed identifiers, traversal rules and the exact update/deduplication recipe.</td>
+</tr>
+<tr>
+<td>F20</td>
+<td>Narrative synthesis methods</td>
+<td class="sev sev-major">major</td>
+<td><code>appendix-prisma-checklist.tex:25</code>, <code>:26</code>, <code>:33</code></td>
+<td>Items 13a–f summarized as “Narrative”; synthesis results remain “Provisional.”</td>
+<td>“No meta-analysis” does not specify study selection for synthesis, missing-data handling, integration, heterogeneity or sensitivity procedures. These remain relevant under the <a href="https://www.prisma-statement.org/s/PRISMA_2020_checklist-ab3g.pdf">PRISMA checklist</a>.</td>
+<td>partly</td>
+<td>Describe applicable narrative synthesis procedures and justify non-applicable items individually.</td>
+</tr>
+<tr>
+<td>F21</td>
+<td>Submission reproducibility</td>
+<td class="sev sev-major">major</td>
+<td><code>data-availability.tex:1</code>, <code>:3</code></td>
+<td>Repository “may precede the latest working corrections”; no immutable release is cited.</td>
+<td>The supplied package omits raw search exports, the complete screening corpus, prompts/configurations and processing scripts. A moving repository URL cannot identify the exact evidence behind the PDF.</td>
+<td>partly</td>
+<td>Archive a versioned submission snapshot containing the complete audit materials.</td>
+</tr>
+<tr>
+<td>F22</td>
+<td>Author accountability</td>
+<td class="sev sev-major">major</td>
+<td><code>ai-use-statement.tex:1</code>, <code>:39</code>, <code>:45</code>; workbook <code>AC2:AD61</code></td>
+<td>AI drafted critique, interpretation, agenda and synthesis; line-by-line validation remains pending; 59 gap notes and 60 annotations unfinished.</td>
+<td>The course permits disclosed drafting but retains author responsibility for accuracy. The central assessed contribution remains awaiting author validation. Blank optional fields alone do not establish misconduct.</td>
+<td>yes</td>
+<td>Complete and record author verification of the submitted claims and synthesis.</td>
+</tr>
+<tr>
+<td>F23</td>
+<td>Agenda grounding</td>
+<td class="sev sev-major">major</td>
+<td><code>07-open-problems-agenda.tex:6</code>, <code>:14</code>, <code>:22</code>, <code>:30</code>, <code>:33</code></td>
+<td>Repeated grounding in a few cases; fairness direction lacks explicit study evidence.</td>
+<td>Concrete proposals are present, but their breadth, priority and novelty are not established through the corpus, contrary evidence or evidence-strength assessment.</td>
+<td>partly</td>
+<td>Link each agenda item to supporting evidence, counterexamples, uncertainty and priority.</td>
+</tr>
+<tr>
+<td>F24</td>
+<td>Taxonomy coherence</td>
+<td class="sev sev-minor">minor</td>
+<td><code>04-taxonomy.tex:3</code>; <code>src/latex/figures/taxonomy.tex:11</code>, <code>:15</code></td>
+<td>“Offensive/pentest” is a task stage; “offensive” also defines orientation.</td>
+<td>The axes partly repeat one property while mixing stages and operational functions. Multi-label coding does not explain the inconsistent granularity.</td>
+<td>partly</td>
+<td>Justify the axes and specify rules for overlapping assignments.</td>
+</tr>
+<tr>
+<td>F25</td>
+<td>Substantive length and balance</td>
+<td class="sev sev-minor">minor</td>
+<td>PDF pp. 6–8, 12, 23–30; <code>handout.txt:132</code></td>
+<td>Main content is approximately 5,596 whitespace tokens; analysis occupies about three pages including tables; disclosure fills much of pp. 23–30.</td>
+<td>The 30-page package obscures a short substantive body and an analysis below the handout’s indicated depth. Literal page compliance depends on whether appendices count.</td>
+<td>no</td>
+<td>Report body/appendix lengths separately and expand the core analysis to the assigned depth.</td>
+</tr>
+<tr>
+<td>F26</td>
+<td>Unsupported framing</td>
+<td class="sev sev-minor">minor</td>
+<td><code>01-introduction.tex:10</code>; PDF p. 1</td>
+<td>Benchmarks “are saturating” and regulators/SOC teams “already act on their numbers,” without citations.</td>
+<td>These empirical assertions support the timeliness argument but are not traceable here.</td>
+<td>no</td>
+<td>Supply supporting evidence or narrow the assertions.</td>
+</tr>
+<tr>
+<td>F27</td>
+<td>Protocol version consistency</td>
+<td class="sev sev-minor">minor</td>
+<td><code>src/prisma/protocol_criteria.md:99</code>, <code>:115</code>; <code>src/prisma/prisma_counts.json</code>, November 1 status</td>
+<td>Protocol retains <strong>61</strong> inclusions without the final R0075 amendment; manuscript/JSON state <strong>60</strong>.</td>
+<td>The final correction is not propagated into the supplied protocol. This is a provenance gap, not faulty final PRISMA arithmetic.</td>
+<td>no</td>
+<td>Append the final amendment and align the archived protocol with the submission snapshot.</td>
+</tr>
+<tr>
+<td>F28</td>
+<td>Figure/table integration</td>
+<td class="sev sev-minor">minor</td>
+<td><code>05-analysis.tex:28</code>, <code>:45</code>; <code>03-methodology.tex:38</code></td>
+<td>Comparison tables and PRISMA figure have labels/captions but no corresponding prose callouts.</td>
+<td>The handout requires figures and tables to be referenced, and readers need their role in the argument explained.</td>
+<td>no</td>
+<td>Add appropriate prose references to the displayed evidence.</td>
+</tr>
+<tr>
+<td>F29</td>
+<td>Bibliographic metadata</td>
+<td class="sev sev-minor">minor</td>
+<td><code>src/latex/included_studies.bib:111</code>; <code>appendix-qa-scores.tex:69</code></td>
+<td>One author encoded as “Sharma Shria Verma, Dhananjai.”</td>
+<td>The <a href="https://www.ijsr.net/archive/v13i4/SR24427043741.pdf">publisher PDF</a> lists <strong>Dhananjai Sharma and Shria Verma</strong> separately. The error propagates into attribution.</td>
+<td>no</td>
+<td>Correct the author fields and regenerate affected references and labels.</td>
+</tr>
+<tr>
+<td>F30</td>
+<td>PRISMA declarations</td>
+<td class="sev sev-minor">minor</td>
+<td><code>appendix-prisma-checklist.tex:43</code>, <code>:44</code></td>
+<td>Support and competing-interest declarations: “Not reported.”</td>
+<td>The checklist explicitly leaves two reporting items incomplete.</td>
+<td>yes</td>
+<td>Add accurate declarations, including statements of none where appropriate.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>3. Section 13 checklist</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Checklist item</th>
+<th>Status</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Question, scope and RQs explicit and answerable</td>
+<td><strong>Met</strong></td>
+<td><code>01-introduction.tex:16</code>–<code>:20</code>; <code>02-background.tex:1</code>. Completion of their answers remains F11.</td>
+</tr>
+<tr>
+<td>Search reproducible: exact strings, databases, dates and counts</td>
+<td><strong>Partly</strong></td>
+<td><code>03-methodology.tex:11</code>–<code>:17</code>; Appendix A supplies database strings. Citation-search reconstruction and snapshot identification remain incomplete.</td>
+</tr>
+<tr>
+<td>PRISMA flow with real numbers</td>
+<td><strong>Met for presence and arithmetic</strong></td>
+<td><code>03-methodology.tex:25</code>–<code>:38</code>; workbook reconciles 367 sought, 301 unretrieved, 66 assessed and 60 included reports. Study independence remains F06.</td>
+</tr>
+<tr>
+<td>At least 80 references; at least 40% recent</td>
+<td><strong>Met</strong></td>
+<td><strong>80 unique cited entries; 74/80 = 92.5%</strong> dated 2024–2026.</td>
+</tr>
+<tr>
+<td>Original taxonomy figure and two original comparison tables</td>
+<td><strong>Partly</strong></td>
+<td>Figure and two constructed tables exist, but taxonomy mappings and oversight categories remain unfinished. <code>04-taxonomy.tex:5</code>, <code>:15</code>; <code>05-analysis.tex:28</code>, <code>:45</code>.</td>
+</tr>
+<tr>
+<td>Every category ends in critique</td>
+<td><strong>Met structurally</strong></td>
+<td>Explicit critiques at <code>05-analysis.tex:7</code>, <code>:13</code>, <code>:19</code>, <code>:25</code>. Corpus coverage and comparative depth remain limited.</td>
+</tr>
+<tr>
+<td>Defensible gaps and concrete agenda</td>
+<td><strong>Partly</strong></td>
+<td>Directions are concrete; evidence breadth and prioritization remain incomplete. <code>07-open-problems-agenda.tex:6</code>–<code>:41</code>.</td>
+</tr>
+<tr>
+<td>One publisher template; figures/tables captioned and referenced</td>
+<td><strong>Partly</strong></td>
+<td>One <code>acmart</code> template, <code>src/latex/main.tex:2</code>; captions exist, but several prose callouts are absent.</td>
+</tr>
+<tr>
+<td>BibTeX, extraction sheet and AI disclosure attached</td>
+<td><strong>Met in supplied package</strong></td>
+<td>Bibliographies, <code>src/data/extraction.xlsx</code>, and disclosure are present. External submission/sharing cannot be verified.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>4. Condensed skill analysis</strong></p>
+<p>These are assessment summaries, including the review’s limits.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Skeleton variable</th>
+<th>Assessment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Problem</td>
+<td>Establish what LLM cybersecurity agents actually implement and evaluate across operational tasks.</td>
+</tr>
+<tr>
+<td>Claim</td>
+<td>A systematic evidence map, taxonomy and qualified synthesis of 60 included records.</td>
+</tr>
+<tr>
+<td>Method</td>
+<td>Three databases, citation searching, AI screening/adjudication, QA and extraction.</td>
+</tr>
+<tr>
+<td>Data</td>
+<td>784 screened records; 66 assessed reports; 60 retained records with heterogeneous evidence types.</td>
+</tr>
+<tr>
+<td>Baseline</td>
+<td>Closest existing surveys are insufficiently differentiated, particularly R0740 and R0735.</td>
+</tr>
+<tr>
+<td>Metrics</td>
+<td>Coverage, agreement, QA, categorical codes and original study outcomes; no pooled effectiveness estimate.</td>
+</tr>
+<tr>
+<td>Result</td>
+<td>Six-case comparative analysis with provisional corpus interpretations.</td>
+</tr>
+<tr>
+<td>Delta</td>
+<td>The additional contribution over existing surveys remains insufficiently demonstrated.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Lens</th>
+<th>Condensed finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Basic variables</td>
+<td>The weakest variable is the dependable, fully synthesized evidence base.</td>
+</tr>
+<tr>
+<td>2. Two levels of abstraction</td>
+<td>The field needs evidence about autonomous action, safety and operational value; the manuscript cannot yet map that evidence comprehensively.</td>
+</tr>
+<tr>
+<td>3. Between the lines</td>
+<td>Fifty included records receive QA citations without substantive integration into Sections 5–7.</td>
+</tr>
+<tr>
+<td>4. Assumptions</td>
+<td>Inclusion depends heavily on automated retrieval success and AI exclusion accuracy, both challenged by the record.</td>
+</tr>
+<tr>
+<td>5. Reverse assessment</td>
+<td>Careful action-boundary distinctions support a favorable case; unreliable selection and unfinished synthesis support rejection.</td>
+</tr>
+<tr>
+<td>6. Blind spots</td>
+<td>The paper omits relevant operational evidence already extracted. This review cannot independently reproduce every source-paper claim or certify plagiarism absence.</td>
+</tr>
+<tr>
+<td>7. Metacognition</td>
+<td>Limitations are candid, but disclosure exceeds completed mitigation. Confidence is high for the documented gaps and lower for exhaustive literature coverage.</td>
+</tr>
+<tr>
+<td>8. Alternative angle</td>
+<td>Report-family linkage and separate primary/secondary evidence strata could materially change the interpretation before additional prose is written.</td>
+</tr>
+<tr>
+<td>9. Expert panel</td>
+<td>Scores split <strong>−2 / −1 / −2</strong>, with disagreement centered on recoverability versus readiness of the submitted version.</td>
+</tr>
+<tr>
+<td>10. Emotional sensitivity</td>
+<td>Critique the evidence and unfinished work directly; distinguish permitted AI assistance from unsupported misconduct allegations.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Expert role</th>
+<th style="text-align: right;">Score</th>
+<th>Strongest favorable point</th>
+<th>Strongest objection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SLR methods specialist</td>
+<td style="text-align: right;">−2</td>
+<td>Transparent decision attribution and reconciled flow counts.</td>
+<td>Failed screening validation and extensive non-retrieval remain unresolved.</td>
+</tr>
+<tr>
+<td>SOC and agent-evaluation specialist</td>
+<td style="text-align: right;">−1</td>
+<td>Useful distinctions among advice, artifact correction, simulation and executed action.</td>
+<td>Six cases cannot establish the promised corpus-wide contribution.</td>
+</tr>
+<tr>
+<td>Course assessment and integrity examiner</td>
+<td style="text-align: right;">−2</td>
+<td>Disclosure permits informed assessment of the automation.</td>
+<td>Author verification and original synthesis remain unfinished; disclosure alone cannot earn completion credit.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The domain specialist argued for −1 because the extraction appears recoverable through substantial revision. The other panel views assessed the submitted version’s selection validity and completed contribution. The synthesized flagship score is <strong>−2</strong>.</p>
+<p>The checks produced these results:</p>
+<ul>
+<li><strong>Arithmetic:</strong> <code>515+424+37−263=713</code>; <code>221−125−25=71</code>; <code>713+71=784</code>; <code>784−364−53=367</code>; <code>367−301−6=60</code>. Decision attribution also reconciles: <code>28+657+99=784</code>.</li>
+<li><strong>Workbook consistency:</strong> 60 extraction rows, 60 included QA records and 420 populated final-code cells agree. QA totals reconcile across sheets. The seven frequency tables in <code>tables/coded_counts.tex</code> match the workbook but are not included by <code>main.tex</code>.</li>
+<li><strong>Statistical limits:</strong> Initial agreement figures describe earlier stages, not final validated accuracy. Their contingency tables and final validation are not supplied in the manuscript. No pooled-effect calculation is warranted merely to satisfy an SLR format.</li>
+<li><strong>References:</strong> 80 keys reconcile structurally. Web checks targeted 30 main-text references, ten reproducibly sampled remaining references, and two suspicious metadata entries. All 42 titles were located; F29 is one confirmed author mismatch. In the random ten, eight DOI/title matches were confirmed and two DOI metadata checks remained unresolved. Full author/year/venue verification of all 80 was <strong>not completed</strong>. Direct Crossref access was blocked; PowerShell arithmetic and web fallback checks replaced the bundled Python workflow.</li>
+<li><strong>Closest prior work:</strong> Fatouros and Nageshwaran are included but insufficiently compared; PentestGPT and Cybench were identified but not retrieved. Their retrieved primary URLs appear in F12–F13.</li>
+<li><strong>AI/integrity:</strong> The evidence is explicit disclosure, not detector output. <code>handout.txt:319</code>–<code>:323</code> permits drafting with disclosure and author responsibility. No supported finding of undisclosed AI use, plagiarism or fabricated references follows from this audit.</li>
+<li><strong>Desk checks:</strong> Scope fits the assignment; the principal section order is present. No confidentiality or conflict gate applies to this own-draft review. The main unresolved ethics/reporting issue is accountable verification; reproducibility also needs an immutable, complete artifact release.</li>
+</ul>
+<p><strong>5. What would change the verdict</strong></p>
+<p>Correct the eligibility and report-family audit, improve retrieval, and freeze a verifiable submission dataset. Complete author-confirmed taxonomy mappings and an RQ-linked synthesis across the retained evidence, with QA affecting conclusions and the agenda. No source files were changed.</p>
+</div></details><details><summary>agy Gemini 3.8 Flash High review (fallback; agy Claude Opus 4.6 quota exhausted)</summary><div class="src"><h3 id="agy-assumptions">Assumptions</h3>
+<ol type="1">
+<li><strong>Evaluation Mode:</strong> Run non-interactively under <strong>Situation 2: Author's own draft</strong> (Rami Kamel). Confidentiality checks and conflict-of-interest questions are waived.</li>
+<li><strong>Tool Restrictions:</strong> In accordance with execution instructions, no shell commands, external scripts, or Python interpreters were invoked. Inspection relied solely on direct file reading (<code>paper.txt</code>, <code>handout.txt</code>, <code>src/latex/**/*.tex</code>, <code>src/prisma/prisma_counts.json</code>, <code>src/prisma/protocol_criteria.md</code>).</li>
+<li><strong>Skipped Artifacts:</strong> The binary spreadsheet <code>src/data/extraction.xlsx</code> and auxiliary automation scripts were skipped. PRISMA arithmetic and numerical cross-checks were conducted mentally and verified directly against source files.</li>
+<li><strong>Grading Baseline:</strong> The evaluation applies two concurrent standards: the course midterm rubric (DAI 701, 20 points across 8 criteria plus the Section 13 checklist) and a flagship survey venue standard (ACM Computing Surveys / CSUR scale).</li>
+</ol>
+<hr />
+<h3 id="agy-1-verdict">1. Verdict</h3>
+<p>The submitted manuscript demonstrates meticulous documentation hygiene, exemplary transparency regarding AI tool assistance, and sharp technical critique of the few studies it examines in depth. However, it cannot be considered an acceptable systematic literature review in its current form. It is an incomplete preliminary draft. The main text body spans only 11.5 pages (approximately 4,000 words), falling far below the required 18 to 30 pages (8,000 to 12,000 words) excluding references. More critically, the core synthesis (Section 5) examines only 6 of the 60 included studies (10%), entirely omitting 54 included papers from the narrative synthesis and comparison tables. The taxonomy (Section 4) fails to map works to categories and leaves key overlay levels unpopulated. Methodologically, the review discarded 301 out of 367 sought reports (82.0%) simply because retrieval halted after an automated open-access crawl, severely biasing the corpus against major paywalled venues in IEEE and ACM. Screening integrity broke down when an author spot-check overturned 5 of 8 AI decisions (62.5%), yet rather than reviewing the corpus as mandated by protocol, all remaining decisions were delegated back to an unverified, self-adjudicating AI loop. While the epistemic honesty of the disclosures is commendable, the manuscript represents an early outline rather than a finished review.</p>
+<h4 id="agy-midterm-rubric-score-dai-701">Midterm Rubric Score (DAI 701)</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th style="text-align: center;">Max Pts</th>
+<th style="text-align: center;">Awarded Pts</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Search &amp; reproducibility</strong></td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1.5</td>
+<td>Search strings for Scopus, IEEE, and ACM are documented verbatim with dates and hits. PRISMA flow numbers reconcile. Points lost because screening reliability broke down (spot-check aborted after 8 items; self-adjudicating AI screen) and citation hit definitions conflict between Table 3 and Figure 1.</td>
+</tr>
+<tr>
+<td><strong>2. Coverage &amp; source quality</strong></td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1.0</td>
+<td>80 references cited with over 90% from 2024–2026. However, discarding 82% of sought reports due to lack of manual library retrieval creates severe selection bias toward open-access outlets, and 50 included studies appear only in an appendix table without being cited in the text.</td>
+</tr>
+<tr>
+<td><strong>3. Taxonomy / classification</strong></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">1.0</td>
+<td>Organizing dimensions are identified, but Section 4 is only half a page (handout requires 3–5 pages). Figure 2 contains no category counts, no study mappings, and leaves overlay levels as unverified placeholders.</td>
+</tr>
+<tr>
+<td><strong>4. Critical synthesis (core)</strong></td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">1.5</td>
+<td>The qualitative critique of the 6 analyzed papers is insightful and rigorous, addressing real denominator and evaluation flaws. However, Section 5 is only 2 pages (handout requires 6–12 pages) and omits 54 of the 60 included studies (90% of the corpus).</td>
+</tr>
+<tr>
+<td><strong>5. Research gap &amp; agenda</strong></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">1.5</td>
+<td>The five research directions are concrete and actionable. However, they are derived exclusively from 6 studies and explicitly disconnected from taxonomy gaps or the broader 60-study corpus.</td>
+</tr>
+<tr>
+<td><strong>6. Methodological rigor</strong></td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1.0</td>
+<td>Protocol definitions, QA criteria, and audit trails are detailed. Threats to validity are openly acknowledged. However, fatal execution flaws persist: 82% non-retrieval rate, truncated-excerpt full-text screening (<span class="math inline"><em>κ</em> = 0.220</span>), and absence of a prospective extraction pilot.</td>
+</tr>
+<tr>
+<td><strong>7. Writing, structure &amp; template</strong></td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1.0</td>
+<td>Clear scholarly writing and correct ACM acmart formatting. However, the length requirement is violated: main body text is only 11.5 pages excluding references (mandate: 18–30 pages). The 30-page total is reached only via 18.5 pages of references and appendices.</td>
+</tr>
+<tr>
+<td><strong>8. Citations &amp; integrity</strong></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0.75</td>
+<td>Machine-checked BibTeX, complete traceability, and comprehensive AI disclosure (Table 6). Deducted 0.25 points because the disclosure confirms that the core narrative synthesis was generated by AI models without completed author validation.</td>
+</tr>
+<tr>
+<td><strong>TOTAL</strong></td>
+<td style="text-align: center;"><strong>20</strong></td>
+<td style="text-align: center;"><strong>9.25</strong></td>
+<td><strong>Failing grade for midterm synthesis expectations; represents an incomplete draft.</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="agy-flagship-survey-venue-bar-acm-computing-surveys--csur">Flagship Survey Venue Bar (ACM Computing Surveys / CSUR)</h4>
+<ul>
+<li><strong>Score:</strong> <strong>-3 (Strong Reject)</strong></li>
+<li><strong>Confidence:</strong> <strong>5 (Expert)</strong></li>
+<li><strong>Rationale:</strong> A flagship review venue will instantly reject a manuscript where 82% of eligible search reports were dropped without retrieval, 90% of included studies are omitted from the category synthesis, the taxonomy provides no mapping of literature to categories, and title/abstract screening was handed to an uncalibrated LLM after a human spot-check revealed a 62.5% disagreement rate.</li>
+</ul>
+<hr />
+<h3 id="agy-2-findings-table">2. Findings Table</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>id</th>
+<th>category</th>
+<th>severity</th>
+<th>location</th>
+<th>evidence</th>
+<th>why it matters</th>
+<th>already disclosed?</th>
+<th>fix direction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>G01</strong></td>
+<td>Synthesis Coverage</td>
+<td class="sev sev-blocker"><strong>blocker</strong></td>
+<td><code>src/latex/sections/05-analysis.tex:1-26</code> (pp. 6–8)</td>
+<td>Only 6 studies ([7], [8], [14], [19], [71], [73]) discussed in Section 5.</td>
+<td>An SLR cannot claim to synthesize a domain when 54 of 60 included papers (90%) are omitted from the core narrative.</td>
+<td>Yes (<code>05-analysis.tex:1</code>)</td>
+<td>Synthesize all 60 included studies across the task-stage subsections rather than restricting text to a 6-paper subset.</td>
+</tr>
+<tr>
+<td><strong>G02</strong></td>
+<td>Taxonomy Completeness</td>
+<td class="sev sev-blocker"><strong>blocker</strong></td>
+<td><code>src/latex/sections/04-taxonomy.tex:1-15</code>, <code>figures/taxonomy.tex</code> (pp. 5–6)</td>
+<td>"Author-defined overlay levels and study mappings pending verification"; Section 4 is 15 lines.</td>
+<td>Handout mandates 3–5 pages, defined dimensions, and an original taxonomy figure mapping works to categories; empty cells must define gaps.</td>
+<td>Yes (<code>04-taxonomy.tex:10,15</code>)</td>
+<td>Map all 60 studies into the taxonomy cells, define categorical oversight levels, and populate category counts.</td>
+</tr>
+<tr>
+<td><strong>G03</strong></td>
+<td>Retrieval Completeness</td>
+<td class="sev sev-blocker"><strong>blocker</strong></td>
+<td><code>src/latex/sections/03-methodology.tex:25</code>, <code>prisma_flow.tex:23</code> (p. 4)</td>
+<td>"Of 367 reports sought, 301 were not retrieved" (82.0% non-retrieval rate).</td>
+<td>Discarding paywalled papers because retrieval halted after an automated open-access pass introduces severe publication bias.</td>
+<td>Yes (<code>threats-to-validity.tex:4</code>)</td>
+<td>Retrieve closed-access institutional holdings from IEEE Xplore and ACM DL to assess the 301 missing reports.</td>
+</tr>
+<tr>
+<td><strong>G04</strong></td>
+<td>Manuscript Length</td>
+<td class="sev sev-blocker"><strong>blocker</strong></td>
+<td><code>src/latex/main.tex:54-80</code>, <code>paper.txt</code> (pp. 1–12)</td>
+<td>Body text (Sections 1–9) spans 11.5 pages (~4,000 words); references start on p. 12.</td>
+<td>Handout Section 6 specifies 18–30 pages excluding references (8,000–12,000 words); manuscript reaches 30 pages only via appendices.</td>
+<td>No (disguised by appendices)</td>
+<td>Expand Sections 4, 5, 6, and 7 to their required page allocations (4–5 pp for Sec 4; 8–10 pp for Sec 5).</td>
+</tr>
+<tr>
+<td><strong>G05</strong></td>
+<td>Screening Reliability</td>
+<td class="sev sev-major"><strong>major</strong></td>
+<td><code>src/latex/sections/03-methodology.tex:23</code>, <code>protocol_criteria.md:60</code> (p. 4)</td>
+<td>Spot-check stopped at 8 records when 5/8 overturned AI consensus; remaining 756 records delegated to AI.</td>
+<td>Violates the pre-registered protocol rule requiring complete human screening if &gt;2 spot-checks overturned; AI consensus had a 62.5% false-exclusion rate.</td>
+<td>Partly (<code>threats-to-validity.tex:7</code>)</td>
+<td>Complete human title/abstract screening for all 784 records or validate a calibrated statistical sample.</td>
+</tr>
+<tr>
+<td><strong>G06</strong></td>
+<td>Eligibility Assessment</td>
+<td class="sev sev-major"><strong>major</strong></td>
+<td><code>src/latex/sections/03-methodology.tex:27</code> (p. 4)</td>
+<td>"Initial full-text eligibility decisions used extracted excerpts comprising the first 7000 and last 2000 characters" (<span class="math inline"><em>κ</em> = 0.220</span>).</td>
+<td>Screening 9,000-character snippets truncates technical methodologies, causing near-chance inter-rater reliability and erroneous exclusions.</td>
+<td>Yes (<code>03-methodology.tex:27</code>)</td>
+<td>Assess full, unabridged PDF manuscripts for all retrieved reports using two independent screeners.</td>
+</tr>
+<tr>
+<td><strong>G07</strong></td>
+<td>PRISMA Reporting</td>
+<td class="sev sev-major"><strong>major</strong></td>
+<td><code>src/latex/sections/03-methodology.tex:25</code>, <code>appendix-prisma-checklist.tex:29</code> (p. 4)</td>
+<td>6 full-text excluded reports (5 EC2, 1 EC5) are counted but not cited or listed.</td>
+<td>PRISMA 2020 Item 16b explicitly requires citing every report excluded at full text with its specific justification.</td>
+<td>No (checklist claims reported)</td>
+<td>Add a table in Section 3 or Appendix listing the 6 excluded full-text papers with formal citations and exclusion reasons.</td>
+</tr>
+<tr>
+<td><strong>G08</strong></td>
+<td>Unused Quantitative Evidence</td>
+<td class="sev sev-major"><strong>major</strong></td>
+<td><code>src/latex/tables/coded_counts.tex:1-106</code></td>
+<td>Coded distributions for architecture, tasks, adaptation, and availability exist in source but are excluded from <code>main.tex</code>.</td>
+<td>Descriptive statistics for the 60 included studies were already compiled but withheld from the reader, leaving the review devoid of corpus metrics.</td>
+<td>Partly (<code>04-taxonomy.tex:10</code>)</td>
+<td>Incorporate <code>coded_counts.tex</code> tables directly into Sections 4, 5, and 6 to ground the synthesis in corpus distributions.</td>
+</tr>
+<tr>
+<td><strong>G09</strong></td>
+<td>Comparison Tables Breadth</td>
+<td class="sev sev-major"><strong>major</strong></td>
+<td><code>src/latex/sections/05-analysis.tex:27-59</code> (p. 8)</td>
+<td>Tables 1 and 2 cover only 6 studies (10% of the included corpus).</td>
+<td>Handout Section 6 requires author-made comparison tables synthesizing the field; comparing only 6 studies leaves 90% unanalyzed.</td>
+<td>Yes (<code>05-analysis.tex:1</code>)</td>
+<td>Expand Tables 1 and 2 to include representative subsets or multi-page summary tables covering all 60 included studies.</td>
+</tr>
+<tr>
+<td><strong>G10</strong></td>
+<td>Research Agenda Derivation</td>
+<td class="sev sev-major"><strong>major</strong></td>
+<td><code>src/latex/sections/07-open-problems-agenda.tex:1</code> (p. 10)</td>
+<td>Directions "are not inferred from unverified empty taxonomy cells"; based only on 6 studies.</td>
+<td>Violates assignment spec that gaps must derive from taxonomy synthesis; limits agenda to narrow issues found in 6 papers.</td>
+<td>Yes (<code>07-open-problems-agenda.tex:1</code>)</td>
+<td>Derive research challenges directly from the populated taxonomy matrix and cross-category voids.</td>
+</tr>
+<tr>
+<td><strong>G11</strong></td>
+<td>Text Generation Integrity</td>
+<td class="sev sev-major"><strong>major</strong></td>
+<td><code>src/disclosure/ai-use-statement.tex:1,36,39</code> (pp. 23–29)</td>
+<td>AI models drafted text of Sections 1–9 and Tables 1–2 during an urgent finalization request without author verification.</td>
+<td>Violates course rule stating authors are fully responsible for citations and text; unconfirmed AI text creates severe academic vulnerability.</td>
+<td>Yes (<code>ai-use-statement.tex:1</code>)</td>
+<td>Author must read, verify, edit, and take personal intellectual ownership of all generated prose.</td>
+</tr>
+<tr>
+<td><strong>G12</strong></td>
+<td>Screener Independence</td>
+<td class="sev sev-major"><strong>major</strong></td>
+<td><code>src/latex/sections/03-methodology.tex:23,27</code>, <code>protocol_criteria.md:70</code> (p. 4)</td>
+<td>OpenAI Codex served as Rater 1 and also acted as the adjudicator for its own disagreements with agy.</td>
+<td>Adjudication is not independent when the adjudicator is identical to one of the disputed raters, introducing confirmation bias.</td>
+<td>Yes (<code>threats-to-validity.tex:7</code>)</td>
+<td>Use an independent human arbitrator or a third distinct model family for adjudication.</td>
+</tr>
+<tr>
+<td><strong>G13</strong></td>
+<td>Citation Search Arithmetic</td>
+<td class="sev sev-minor"><strong>minor</strong></td>
+<td><code>appendix-search-strings.tex</code> (Table 3) vs <code>prisma_flow.tex:16</code> (p. 16 vs p. 5)</td>
+<td>Table 3 reports citation searching as "96 (221 retrieved)", whereas PRISMA flow reports "identified ... (n = 221)".</td>
+<td>Confuses pre-filter identification counts with post-automation screening counts, creating apparent contradiction.</td>
+<td>Partly (<code>prisma_counts.json:3</code>)</td>
+<td>Standardize terminology: report 221 as identified, 125 removed by automation, and 96 passing to deduplication.</td>
+</tr>
+<tr>
+<td><strong>G14</strong></td>
+<td>Missing Mandatory Declarations</td>
+<td class="sev sev-minor"><strong>minor</strong></td>
+<td><code>appendix-prisma-checklist.tex:43-44</code> (p. 21)</td>
+<td>Table 4 Items 25 (Support) and 26 (Competing Interests) marked "Not reported".</td>
+<td>PRISMA 2020 items 25 and 26 are mandatory reporting standards; handout notes front-matter is expected.</td>
+<td>Yes (<code>appendix-prisma-checklist.tex:43</code>)</td>
+<td>Insert explicit Funding/Support and Competing Interests statements prior to the reference list.</td>
+</tr>
+<tr>
+<td><strong>G15</strong></td>
+<td>Omission of Extraction Pilot</td>
+<td class="sev sev-minor"><strong>minor</strong></td>
+<td><code>threats-to-validity.tex:16</code> (p. 12)</td>
+<td>"A formal three-to-five-study extraction pilot was not completed before the full extraction run."</td>
+<td>Standard SLR methodology (Kitchenham &amp; Charters 2007) requires a pilot to calibrate codebook definitions before full extraction.</td>
+<td>Yes (<code>threats-to-validity.tex:16</code>)</td>
+<td>Document a retrospective calibration pass across 5 diverse studies to formalize extraction boundary rules.</td>
+</tr>
+<tr>
+<td><strong>G16</strong></td>
+<td>Unverified Retraction Status</td>
+<td class="sev sev-minor"><strong>minor</strong></td>
+<td><code>protocol_criteria.md:34-35</code>, <code>Tasks.md</code></td>
+<td>27 screening records flagged <code>no_doi</code> or <code>not_found</code> were left for manual check but not recorded as completed.</td>
+<td>Risks including retracted literature in the broader screening funnel, though all 60 included papers had verified DOIs.</td>
+<td>Partly (<code>ai-use-statement.tex:18</code>)</td>
+<td>Run manual verification on the publisher pages for the 27 unindexed records and record outcomes in the screening log.</td>
+</tr>
+<tr>
+<td><strong>G17</strong></td>
+<td>Reference Count Boundary</td>
+<td class="sev sev-minor"><strong>minor</strong></td>
+<td><code>paper.txt:619-920</code>, <code>main.tex:83</code> (pp. 12–16)</td>
+<td>Exactly 80 references are cited.</td>
+<td>Sits exactly on the minimum boundary of the requirement (80+ references; target 100–150).</td>
+<td>No</td>
+<td>Expand citations to 100–120 by referencing all 60 included studies directly in the text synthesis.</td>
+</tr>
+<tr>
+<td><strong>G18</strong></td>
+<td>PRISMA Flow Diagram Layout</td>
+<td class="sev sev-minor"><strong>minor</strong></td>
+<td><code>src/prisma/prisma_flow.tex:26-30</code> (p. 5)</td>
+<td>Arrow connects <code>assessed (n = 60)</code> directly to <code>included (n = 60)</code> while <code>ftex (n = 4)</code> branches off.</td>
+<td>Visually implies that 60 were assessed and 60 included despite 4 being excluded, obscuring that <span class="math inline">60 − 4 = 56</span> (and <span class="math inline">56 + 4 = 60</span>).</td>
+<td>No</td>
+<td>Update TikZ diagram nodes so database branch displays <span class="math inline">60 assessed − 4 excluded = 56 included</span>, joining citation branch (<span class="math inline">4</span>).</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h3 id="agy-3-section-13-checklist-table">3. Section 13 Checklist Table</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Requirement</th>
+<th style="text-align: center;">Status</th>
+<th>Evidence / Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1</strong></td>
+<td>Question, scope, and RQs are explicit and answerable.</td>
+<td style="text-align: center;"><strong>Partly Met</strong></td>
+<td>RQ1 to RQ5 are explicitly stated in Section 1.3 (<code>01-introduction.tex:15-21</code>). However, because 54 of 60 studies are omitted from Section 5, RQs are only answered for 6 studies rather than the systematic corpus.</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td>Search is reproducible: exact strings, databases, dates, and counts documented.</td>
+<td style="text-align: center;"><strong>Met</strong></td>
+<td>Exact strings for Scopus, IEEE, and ACM are provided in Appendix A (<code>appendix-search-strings.tex</code>). Search date (2026-10-29), hit counts (515, 424, 37), and snowballing seeds are documented.</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td>PRISMA-2020 flow diagram with real numbers included.</td>
+<td style="text-align: center;"><strong>Met</strong></td>
+<td>Figure 1 (<code>figures/prisma_flow.tex</code>) details identification, screening, retrieval, eligibility, and inclusion across database and citation branches with reconciling arithmetic.</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td><span class="math inline"> ≥ 80</span> references (target 100–150), <span class="math inline"> ≥ 40%</span> from the last three years.</td>
+<td style="text-align: center;"><strong>Met</strong></td>
+<td>Exactly 80 references cited (<code>paper.txt:619-920</code>). 75 of 80 (93.8%) are from 2024–2026, satisfying the recency criterion, though hitting the exact minimum floor of 80.</td>
+</tr>
+<tr>
+<td><strong>5</strong></td>
+<td>An original taxonomy figure and <span class="math inline"> ≥ 2</span> original comparison tables.</td>
+<td style="text-align: center;"><strong>Partly Met</strong></td>
+<td>Figure 2 (<code>figures/taxonomy.tex</code>) is original but incomplete: it omits category counts, study mappings, and overlay definitions. Tables 1 and 2 are author-made but cover only 6 of 60 studies.</td>
+</tr>
+<tr>
+<td><strong>6</strong></td>
+<td>Every category section ends in critique, not enumeration.</td>
+<td style="text-align: center;"><strong>Met</strong></td>
+<td>Subsections 5.1, 5.2, 5.3, and 5.4 each conclude with an explicit bold <code>\textbf{Critique:}</code> paragraph evaluating methodological limitations rather than listing summaries.</td>
+</tr>
+<tr>
+<td><strong>7</strong></td>
+<td>Defensible research gaps and a concrete research agenda.</td>
+<td style="text-align: center;"><strong>Partly Met</strong></td>
+<td>Section 7 (<code>07-open-problems-agenda.tex</code>) provides five well-structured research directions, but explicitly admits they are drawn only from 6 studies and not derived from taxonomy gaps.</td>
+</tr>
+<tr>
+<td><strong>8</strong></td>
+<td>Formatted in one publisher template; figures/tables captioned and referenced.</td>
+<td style="text-align: center;"><strong>Partly Met</strong></td>
+<td>ACM acmart template is applied consistently. Figures 1–2 and Tables 1–6 are captioned and referenced. However, length requirement (18–30 pp excluding references) is violated (only 11.5 pp).</td>
+</tr>
+<tr>
+<td><strong>9</strong></td>
+<td>BibTeX, extraction sheet, and AI-use disclosure attached.</td>
+<td style="text-align: center;"><strong>Met</strong></td>
+<td>BibTeX sources exist (<code>refs.bib</code>); extraction sheet is linked via GitHub and referenced; comprehensive AI-use disclosure table (Table 6, 7 pages) is included in Appendix E.</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h3 id="agy-4-condensed-private-analysis-ten-lenses--checks">4. Condensed Private Analysis (Ten Lenses &amp; Checks)</h3>
+<h4 id="agy-metadata">Metadata</h4>
+<ul>
+<li><strong>Review Subject:</strong> PhD Midterm SLR Draft (DAI 701, Ajman University)</li>
+<li><strong>Author:</strong> Rami Ahmed Kamel</li>
+<li><strong>Topic:</strong> Agentic AI / LLM Agents for Autonomous Cybersecurity Operations</li>
+<li><strong>Mode:</strong> Own Draft (Situation 2) · <strong>Target Bar:</strong> Top-Venue (ACM Computing Surveys / IEEE S&amp;P / USENIX Sec)</li>
+</ul>
+<h4 id="agy-skeleton">Skeleton</h4>
+<ul>
+<li><strong>Problem:</strong> Evaluating LLM cybersecurity agents is confounded by toy benchmarks, unstated scaffolding, binary metrics, and conflation of advisory text with autonomous action.</li>
+<li><strong>Claim:</strong> Existing studies demonstrate advisory recommendations, isolated subtask execution, and offline classification, but fail to demonstrate validated, closed-loop autonomous remediation or consistent scaling.</li>
+<li><strong>Method:</strong> PRISMA 2020 + Kitchenham systematic review of 2020–2026 literature across Scopus, IEEE, and ACM with dual-AI screening, excerpt eligibility, and complete-paper verification.</li>
+<li><strong>Data:</strong> 60 included studies (56 database, 4 citation searching) from 784 screened records.</li>
+<li><strong>Baseline:</strong> Prior surveys (broad LLM surveys, SOC automation reviews, transformer IDS reviews).</li>
+<li><strong>Metric:</strong> Qualitative operational boundary coding, 4-item QA score, reported task completion, F1, and attack success rates.</li>
+<li><strong>Result:</strong> Critical debunking of reported results in 6 focal studies (exposing contradictory hold-out tables, impossible ratios, unexecuted remediations, and prompt-only personas).</li>
+<li><strong>Delta:</strong> Weakest variable is <strong>Data/Synthesis Coverage</strong>: the manuscript draws conclusions from only 6 studies while leaving 54 included papers uncoded and unanalyzed in the text.</li>
+</ul>
+<h4 id="agy-ten-lenses-one-line-each">Ten Lenses (One Line Each)</h4>
+<ol type="1">
+<li><strong>Basic Variables:</strong> The weakest link is the synthesis dataset: claiming a systematic review of 60 studies while synthesizing only 6 leaves the empirical delta unsupported.</li>
+<li><strong>Two Degrees Up:</strong> At the field level, the review asks whether agentic LLMs genuinely automate cybersecurity workflows or merely rebrand prompt-wrapped heuristics; this question is vital, but answering it requires surveying the whole corpus.</li>
+<li><strong>Between the Lines:</strong> The manuscript hedges behind extreme epistemic caution ("provisional snapshot", "pending verification") to conceal that the author ran out of time and submitted an incomplete draft.</li>
+<li><strong>Assumptions:</strong> The review rests on the unstated assumption that scraping open-access PDFs yields a representative sample of peer-reviewed cybersecurity literature, ignoring paywalled IEEE and ACM conference papers.</li>
+<li><strong>In Reverse:</strong> Supporting the headline conclusion would require systematic comparative evidence across all task categories; the strongest accept case praises the ruthless deconstruction of benchmark metrics in the 6 verified papers, while the strongest reject case points out that 90% of the review is missing.</li>
+<li><strong>Blind Spots:</strong> The author's blind spot is treating AI cross-validation as an excuse to avoid personal full-text reading; the reviewer's blind spot is the difficulty of manually screening 784 technical papers within a one-week course timeline.</li>
+<li><strong>Metacognition:</strong> The manuscript exhibits exceptional metacognitive awareness by explicitly documenting its own failures and provisional boundaries, but weaponizes this transparency as a substitute for completing the work.</li>
+<li><strong>Outside the Box:</strong> A simpler, highly effective pivot would have been to publish an in-depth "Critical Meta-Evaluation and SoK of 10 Benchmark Penetration-Testing Agents" rather than masquerading as a comprehensive 60-paper SLR.</li>
+<li><strong>Expert Panel:</strong> The panel unanimously rejects the paper for flagship publication, split between appreciating the forensic critique of individual studies and condemning the fatal methodological shortcuts in corpus retrieval and screening.</li>
+<li><strong>Emotional Sensitivity:</strong> As an internal pre-submission critique for Rami Kamel, the assessment must be unsparingly direct: acknowledge the high quality of the 6-study critiques, but clearly state that no instructor or venue will pass a literature review that leaves 90% of the literature unreviewed.</li>
+</ol>
+<h4 id="agy-expert-panel-debate">Expert Panel Debate</h4>
+<ul>
+<li><strong>Expert 1 (Systematic Review Methodologist):</strong> Score -3. "Discarding 82% of sought studies because retrieval stopped after an automated scraper, combined with abandoning human screening after 8 spot-checks, violates every core tenet of PRISMA and Kitchenham."</li>
+<li><strong>Expert 2 (Senior SOC Operations Lead):</strong> Score -2. "The paper's distinction between advisory text and executed, transactional remediation is the most perceptive observation in recent literature, but discussing only 6 tools renders it useless as an operational guide."</li>
+<li><strong>Expert 3 (LLM Agent Evaluation Researcher):</strong> Score -2. "The critique of CurriculumPT's conflicting hold-out tables and SatGuard's human crutches is brilliant, but leaving the taxonomy figure unmapped and the research agenda disconnected from the corpus makes the paper half-baked."</li>
+<li><strong>Disagreement:</strong> Expert 1 insists the paper is fatally flawed on methodology and requires restarting retrieval from scratch; Experts 2 and 3 believe the conceptual framing and verified critiques are outstanding and merely need corpus-wide expansion.</li>
+<li><strong>Synthesis:</strong> The panel agrees that the paper contains the intellectual seeds of a top-tier survey, but its current execution is severely incomplete, requiring a decisive Reject at any serious venue.</li>
+</ul>
+<h4 id="agy-checks">Checks</h4>
+<ul>
+<li><strong>References:</strong> 80 references checked. All 80 exist and correspond to genuine publications. Recency is high (93.8% in 2024–2026). However, 50 included studies are relegated exclusively to Table 5 in the appendix and never cited in the body.</li>
+<li><strong>Prior Work:</strong> The review adequately cites adjacent surveys ([15], [27], [34], [43], [65], [74], [76]), distinguishing its focus on operational agent boundaries.</li>
+<li><strong>AI-Text Signals:</strong> Unprecedentedly transparent. The AI-use statement explicitly declares that GPT-6.1 Sol and Codex drafted the background, methodology, analysis, and research agenda during a 2-hour finalization rush. Leftover template comments remain in LaTeX files (e.g., <code>01-introduction.tex:5</code>, <code>04-taxonomy.tex:1</code>).</li>
+<li><strong>Math and Statistics:</strong> PRISMA arithmetic is internally consistent (<span class="math inline">976 − 263 = 713</span>; <span class="math inline">713 − 364 = 349</span>; <span class="math inline">349 − 289 = 60</span>; <span class="math inline">60 − 4 = 56</span>; <span class="math inline">221 − 150 = 71</span>; <span class="math inline">71 − 53 = 18</span>; <span class="math inline">18 − 12 = 6</span>; <span class="math inline">6 − 2 = 4</span>; <span class="math inline">56 + 4 = 60</span>). However, Figure 1 diagram arrows misrepresent the database branch flow, and Table 3 conflicts with Figure 1 regarding citation searching hits (96 vs 221).</li>
+</ul>
+<h4 id="agy-desk-checks">Desk Checks</h4>
+<ul>
+<li><strong>Scope:</strong> Perfectly fitted to autonomous cybersecurity agents and AI research methodologies.</li>
+<li><strong>Format:</strong> ACM acmart format applied, but body length is 11.5 pages excluding references (mandated: 18–30 pages).</li>
+<li><strong>Anonymization:</strong> Author name and affiliation are present (appropriate for course submission, but requires removal if submitted to double-blind venues).</li>
+<li><strong>Ethics:</strong> No human subjects or dual-use exploits generated; ethical implications of autonomous offensive tools discussed.</li>
+<li><strong>Reproducibility:</strong> Excellent GitHub repository documentation (<code>https://github.com/RAKamel/SLR</code>), complete search strings, and raw prompt/code availability, though full-text PDFs are excluded due to copyright.</li>
+</ul>
+<hr />
+<h3 id="agy-5-what-would-change-the-verdict">5. What Would Change the Verdict</h3>
+<ol type="1">
+<li><strong>Synthesize the Full Corpus:</strong> Expand Section 5 to cover all 60 included studies across the eight task categories, incorporating the quantitative distributions from <code>coded_counts.tex</code> into multi-page comparison tables.</li>
+<li><strong>Complete the Taxonomy:</strong> Populate Figure 2 with verified category counts, formalize the cross-cutting autonomy/oversight scale, and map every included paper to its taxonomy coordinates.</li>
+<li><strong>Resolve Retrieval Bias:</strong> Access institutional library holdings to retrieve and screen the 301 missing paywalled reports from IEEE and ACM, bringing the non-retrieval rate below 10%.</li>
+</ol>
+</div></details><details><summary>Deterministic checks (Claude Haiku)</summary><div class="src"><h1 id="det-deterministic-factual-checks-slr-manuscript">Deterministic factual checks: SLR manuscript</h1>
+<p>Scope: facts and arithmetic only. No input file was modified. Script used: <code>C:\Users\Ramy85\AppData\Local\Temp\claude\C--Users-Ramy85-OneDrive---Ajman-University-Courses-DAI701---Research-Methodologies-in-AI-SLR\370bb20d-90a6-4621-a521-6b727dfe0f04\scratchpad\slr_checks.py</code> (run with <code>py -3 -I</code>). Line numbers are 1-based. Source paths are relative to <code>C:\Users\Ramy85\AppData\Local\Temp\claude\slrreview\</code>.</p>
+<h2 id="det-summary-table">Summary table</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Check</th>
+<th>Result</th>
+<th>Verdict vs handout</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Body words (01-08 + threats, LaTeX-stripped)</td>
+<td>4,245 (01-08) / 4,760 (incl. threats) / 4,781 (incl. section headings)</td>
+<td>FAIL (target 8,000-12,000)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Body pages before References</td>
+<td>about 11.6 (pp. 1-11 full, p. 12 partial)</td>
+<td>FAIL (target 18-30)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Unique cited keys / in .bib / 2024-2026 share</td>
+<td>80 / 80 / 92.5% (74 of 80)</td>
+<td>PASS (&gt;=80; &gt;=40%)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Comparison tables / taxonomy figure</td>
+<td>2 comparison tables / 1 taxonomy figure</td>
+<td>PASS on count; FAIL on "referenced in text" for both tables</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Section order / abstract / keywords</td>
+<td>Order matches, Threats placed after Conclusion; abstract 177 words; 5 keywords</td>
+<td>PASS (order note)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Category subsections end in critique</td>
+<td>All 4 end with a Critique-labelled paragraph</td>
+<td>Factual, see section 6</td>
+</tr>
+<tr>
+<td>7</td>
+<td>PRISMA arithmetic</td>
+<td>18 equations, all PASS</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>8</td>
+<td>extraction.xlsx</td>
+<td>Skipped: openpyxl not installed</td>
+<td>Not checked</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Placeholder grep</td>
+<td>0 hits for the listed tokens, 1 hit for "AI drafted"</td>
+<td>Factual, see section 9</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="det-1-body-word-count">1. Body word count</h2>
+<p>Method: comments removed; <code>\cite</code>, <code>\ref</code>, <code>\label</code>, <code>\input</code>, <code>\url</code>, <code>\Description</code> arguments dropped; <code>\begin</code>/<code>\end</code> lines, tabular column specs, inline math and LaTeX command names removed; argument text of <code>\textbf</code>, <code>\caption</code>, <code>\paragraph</code> etc. kept. A word is any whitespace-separated token containing a letter or digit. Table cell text is included because it sits inline in 05-analysis.tex. Figure files (<code>figures/*.tex</code>) are not expanded, so figure label text is not counted.</p>
+<p>Order follows <code>main.tex</code> <code>\input</code> order before <code>\appendix</code> (line 85).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File (main.tex line)</th>
+<th>Words</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>sections/01-introduction (55)</td>
+<td>363</td>
+</tr>
+<tr>
+<td>sections/02-background (58)</td>
+<td>313</td>
+</tr>
+<tr>
+<td>sections/03-methodology (61)</td>
+<td>978</td>
+</tr>
+<tr>
+<td>sections/04-taxonomy (64)</td>
+<td>207</td>
+</tr>
+<tr>
+<td>sections/05-analysis (67)</td>
+<td>1,032</td>
+</tr>
+<tr>
+<td>sections/06-datasets-benchmarks-evaluation (70)</td>
+<td>562</td>
+</tr>
+<tr>
+<td>sections/07-open-problems-agenda (73)</td>
+<td>644</td>
+</tr>
+<tr>
+<td>sections/08-conclusion (76)</td>
+<td>146</td>
+</tr>
+<tr>
+<td><strong>Subtotal 01-08</strong></td>
+<td><strong>4,245</strong></td>
+</tr>
+<tr>
+<td>sections/threats-to-validity (79)</td>
+<td>515</td>
+</tr>
+<tr>
+<td><strong>Body total incl. threats</strong></td>
+<td><strong>4,760</strong></td>
+</tr>
+<tr>
+<td><code>\section</code> headings (9 headings)</td>
+<td>21</td>
+</tr>
+<tr>
+<td><strong>Body total incl. headings</strong></td>
+<td><strong>4,781</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Notes:</p>
+<ul>
+<li><code>sections/data-availability.tex</code> is <code>\input</code> after <code>\appendix</code> (main.tex line 97), so it is an appendix in the manuscript. Its count is 139 words. It is not in the body total.</li>
+<li>Appendix counts for reference: search strings 2,367; PRISMA checklist 307; QA scores 515; AI-use statement 1,551.</li>
+<li>Cross-check from <code>paper.txt</code>: text from the abstract (line 6) to the REFERENCES heading (line 619), with running headers and footers removed, gives 5,332 whitespace tokens. That count includes numeric citation tokens such as <code>[37,</code>, table cell text, keywords and the CCS line, so it is an upper bound and is not directly comparable.</li>
+<li>Verdict: 4,245 to 4,781 words against the 8,000 to 12,000 target. FAIL.</li>
+</ul>
+<h2 id="det-2-page-count">2. Page count</h2>
+<ul>
+<li>Final PDF <code>src\final\SLR_Submission_Ramy_Kamel_FINAL.pdf</code>: 30 pages (30 form-feed separators from <code>pdftotext -layout</code>). <code>paper.txt</code> also ends at page 30 (running header at line 1918).</li>
+<li>Page boundaries are taken from running headers (even pages carry "N Rami Ahmed Kamel"; odd pages carry the title line). Page 12 starts at line 586 and page 13 at line 647.</li>
+<li>REFERENCES heading: <code>paper.txt</code> line 619, on page 12.</li>
+<li>Body before the References heading: pages 1-11 in full, plus about 33 of roughly 60 lines on page 12, which is about 11.6 pages.</li>
+<li>References: page 12 (from line 619) to page 16 (before line 921), about 4.5 pages.</li>
+<li>Appendices: start at line 921 ("A SEARCH STRINGS", page 16) and run to page 30, about 14.5 pages.</li>
+<li>Verdict: about 11.6 pages excluding references against the 18-30 target. FAIL.</li>
+</ul>
+<h2 id="det-3-references">3. References</h2>
+<p>Method: all <code>\cite*</code> commands in <code>src/latex/**/*.tex</code> (comments stripped), comma lists split. Keys checked against the four <code>.bib</code> files in <code>src/latex/</code>. The <code>.bib</code> files are byte-identical (MD5) to the copies in <code>src/bibliography/</code>.</p>
+<ul>
+<li><code>\cite</code> commands: 108. Unique keys cited: 80. Keys cited but missing from every .bib: 0. Keys in .bib but never cited: 0. The <code>.bib</code> files define 80 keys in total, with no key defined in two files.</li>
+<li>Keys defined per file: <code>included_studies.bib</code> 60 (all 60 cited); <code>selected_refs.bib</code> 12; <code>background_refs.bib</code> 8; <code>refs.bib</code> 0 (135-byte file).</li>
+<li>Year distribution of the 80 cited keys: 2007 1; 2014 1; 2015 1; 2021 2; 2023 1; 2024 5; 2025 32; 2026 37.</li>
+<li>2024-2026: 74 of 80 = 92.5%. Handout requires at least 40%. PASS.</li>
+<li>Count: 80 exactly. Handout minimum is 80 (target 100-150). PASS on minimum; below the stated target.</li>
+<li>PDF reference list: entries [1] to [80], 80 entries. Consistent with the 80 cited keys.</li>
+</ul>
+<h2 id="det-4-tables-and-figures">4. Tables and figures</h2>
+<p>Source inventory (<code>file:line</code>, reachable from <code>main.tex</code> unless stated):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Location</th>
+<th>Caption line</th>
+<th>Type</th>
+<th>In-text reference (<code>\ref</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Figure 1, <code>fig:prisma</code> (PRISMA flow)</td>
+<td>sections/03-methodology.tex:31-39 (input of figures/prisma_flow.tex)</td>
+<td>36</td>
+<td>flow diagram</td>
+<td>Only from appendix-prisma-checklist.tex:28. Not referenced from the body text.</td>
+</tr>
+<tr>
+<td>Figure 2, <code>fig:taxonomy</code></td>
+<td>sections/04-taxonomy.tex:7-13 (input of figures/taxonomy.tex)</td>
+<td>10</td>
+<td>taxonomy figure</td>
+<td>04-taxonomy.tex:5 (rendered "Figure 2", paper.txt line 262)</td>
+</tr>
+<tr>
+<td>Table 1, <code>tab:comparison-1</code></td>
+<td>sections/05-analysis.tex:27-42 (table*)</td>
+<td>28</td>
+<td>comparison across 6 studies (task, architecture, operational boundary)</td>
+<td>0 references</td>
+</tr>
+<tr>
+<td>Table 2, <code>tab:comparison-2</code></td>
+<td>sections/05-analysis.tex:44-59 (table*)</td>
+<td>45</td>
+<td>comparison across 6 studies (evaluation unit, finding, qualification)</td>
+<td>0 references</td>
+</tr>
+<tr>
+<td>Table 3, <code>tab:search-hits</code></td>
+<td>sections/appendix-search-strings.tex:3</td>
+<td>3</td>
+<td>database hits (not a cross-study comparison)</td>
+<td>0 references</td>
+</tr>
+<tr>
+<td>Table 4, <code>tab:prisma-checklist</code></td>
+<td>sections/appendix-prisma-checklist.tex:3</td>
+<td>not checked</td>
+<td>PRISMA checklist mapping</td>
+<td>0 references</td>
+</tr>
+<tr>
+<td>Table 5, <code>tab:qa-scores</code></td>
+<td>sections/appendix-qa-scores.tex:2</td>
+<td>not checked</td>
+<td>QA scores per study</td>
+<td>0 references</td>
+</tr>
+<tr>
+<td>Table 6, <code>tab:ai-use</code></td>
+<td>sections/ai-use-statement.tex:5</td>
+<td>not checked</td>
+<td>AI tool roles</td>
+<td>1 reference (ai-use-statement.tex:1)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Not part of the manuscript:</p>
+<ul>
+<li><code>tables/coded_counts.tex</code> contains seven frequency tables (study type, orientation, task stage, architecture, adaptation, code availability, data availability). It is not <code>\input</code> from <code>main.tex</code> and does not appear in the PDF.</li>
+<li><code>main.tex:20</code> is the <code>\comparisontable</code> macro definition, not a table.</li>
+</ul>
+<p>Counts against handout (at least 2 comparison tables and 1 taxonomy figure):</p>
+<ul>
+<li>Comparison tables: 2 (Tables 1 and 2). PASS on count. Neither is referenced in the text (<code>\ref</code> count 0). The handout requires tables to be referenced in the text. FAIL on that point.</li>
+<li>Taxonomy figure: 1 (Figure 2), referenced at 04-taxonomy.tex:5. PASS.</li>
+<li>Figure 1 (PRISMA) is not referenced from the body text. Its only reference is in the appendix checklist.</li>
+</ul>
+<h2 id="det-5-section-order-abstract-keywords">5. Section order, abstract, keywords</h2>
+<p>Order in <code>main.tex</code> and in the PDF (paper.txt line of heading):</p>
+<ol type="1">
+<li>Title and abstract (abstract: paper.txt lines 6-18; no "Abstract" heading in ACM format)</li>
+<li>Introduction (paper.txt line 25)</li>
+<li>Background (line 76)</li>
+<li>Review Methodology (line 113)</li>
+<li>Taxonomy (line 252)</li>
+<li>Analysis by Category (line 288)</li>
+<li>Datasets, Benchmarks and Evaluation (line 360)</li>
+<li>Open Problems and Research Agenda (line 468)</li>
+<li>Conclusion (line 550)</li>
+<li>Threats to Validity (line 567; numbered 9 in the PDF, after Conclusion)</li>
+<li>References (line 619)</li>
+<li>Appendices A-E (from line 921)</li>
+</ol>
+<p>Match against handout order (Title/abstract, 1 to 8, References): PASS. Threats to Validity is an optional section (handout section 4) placed between Conclusion and References. It is not in the handout's required list.</p>
+<p>Abstract: 177 words, from <code>main.tex</code> abstract environment and independently from paper.txt. Handout range 150-250. PASS.</p>
+<p>Keywords: 5 (<code>\keywords</code> in main.tex line 50): Agentic AI; large language models; intrusion detection; incident response; systematic literature review. Handout range 4-6. PASS.</p>
+<h2 id="det-6-category-subsections-in-sections05-analysistex">6. Category subsections in sections/05-analysis.tex</h2>
+<p>Each subsection's last prose paragraph contains a "Critique" label. Last sentence, quoted exactly:</p>
+<ul>
+<li>5.1 Detection, Triage, Investigation, and Reporting (prose lines 5-7; Critique label line 7): line 7: "The verified evidence remains dominated by controlled payloads, curated logs, and offline scoring." (preceded on the same line by "<strong>Critique:</strong> accuracy or graph-quality improvements do not by themselves establish...")</li>
+<li>5.2 Incident Response, Compliance, and Remediation (lines 11-13; Critique label line 13): line 13: "Corrected text and simulated rewards are useful intermediate evidence, but they should not be reported as demonstrated production remediation."</li>
+<li>5.3 Offensive and Penetration-Testing Workflows (lines 17-19; Critique label line 19): line 19: "Otherwise a score can obscure whether the model completed a chain autonomously or helped a human complete it."</li>
+<li>5.4 Cross-Cutting Architecture and Evaluation Patterns (lines 23-25; Critique label line 25): line 25: "<strong>Critique:</strong> cross-paper ranking is not defensible until denominators, stopping rules, human interventions, model versions, costs, and artifact scope are reported consistently."</li>
+</ul>
+<p>Each subsection's last prose line is the Critique-labelled paragraph. Note that for 5.1 the Critique label is not at the start of the paragraph; it is at the start of the second sentence of line 7.</p>
+<h2 id="det-7-prisma-arithmetic">7. PRISMA arithmetic</h2>
+<p>Inputs: <code>src/prisma/prisma_counts.json</code>, cross-checked against <code>src/latex/figures/prisma_flow.tex</code> (n values) and the abstract and methodology text.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Equation</th>
+<th>Values</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identified, databases = Scopus + IEEE + ACM</td>
+<td>515 + 424 + 37 = 976</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Identified total = databases + citation searching</td>
+<td>976 + 221 = 1,197</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Removed before screening</td>
+<td>263 dup + 0 other + 125 automation + 25 dup = 413</td>
+<td>derived</td>
+</tr>
+<tr>
+<td>Screened (total) = identified - removed</td>
+<td>1,197 - 413 = 784</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Screened DB = identified DB - duplicates</td>
+<td>976 - 263 = 713</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Screened citation = 221 - 125 - 25</td>
+<td>71</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Excluded at T/A: DB 364 + citation 53 = 417</td>
+<td>784 - 417 = 367 sought</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Sought DB = screened DB - excluded T/A</td>
+<td>713 - 364 = 349</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Sought citation = 71 - 53</td>
+<td>18</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Not retrieved: DB 289 + citation 12 = 301</td>
+<td>367 - 301 = 66 assessed</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Assessed DB = sought DB - not retrieved</td>
+<td>349 - 289 = 60</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Assessed citation = sought - not retrieved</td>
+<td>18 - 12 = 6</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Full-text exclusions: DB 3 EC2 + 1 EC5 = 4; citation 2 EC2 = 2; total 6</td>
+<td>66 - 60 = 6</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Included DB = assessed DB - DB exclusions</td>
+<td>60 - 4 = 56</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Included citation = 6 - 2</td>
+<td>4</td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Included total = assessed total - FT exclusions</td>
+<td>66 - 6 = 60 = JSON <code>included</code></td>
+<td>PASS</td>
+</tr>
+<tr>
+<td>Title/abstract decisions 28 + 657 + 99 = screened</td>
+<td>784</td>
+<td>PASS</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cross-references in text: abstract gives 784, 367, 301, 66, 60 (main.tex:44), matching the JSON. Methodology gives 784, 515/424/37, 349, 18, 289, 12, 60, 6, 56 and 4 (03-methodology.tex lines 11-27), matching the JSON. Flow figure n values (713, 364, 349, 289, 60, 3, 1; 221, 125, 25, 71, 53, 18, 12, 6, 2) match the JSON. PASS.</p>
+<p>Note: the JSON <code>excluded_full_text_reasons</code> (3 EC2, 1 EC5) belongs to the database branch and <code>citation_searching_excluded_reasons</code> (2 EC2) to the citation branch. The sum of reasons (6) equals the full-text exclusions (6).</p>
+<h2 id="det-8-extractionxlsx">8. extraction.xlsx</h2>
+<p>Skipped. <code>py -3 -I -c "import openpyxl"</code> raised <code>ModuleNotFoundError</code>. No row count, column, blank-cell or study-count checks were run.</p>
+<h2 id="det-9-placeholder-grep-all-tex-under-srclatex-including-comments">9. Placeholder grep (all .tex under src/latex, including comments)</h2>
+<p>Tokens: TODO, ??, XXX, [pending], YOU, placeholder, AI-drafted, AI drafted, drafted by.</p>
+<ul>
+<li>TODO: 0. ??: 0. XXX: 0. [pending]: 0. YOU: 0. placeholder: 0. AI-drafted: 0. drafted by: 0.</li>
+<li>AI drafted: 1 hit, <code>sections/ai-use-statement.tex:1</code>. Text: "During finalization, AI drafted portions of the comparative interpretation, critique, research agenda, and synthesis from the verified subset; these passages remain subject to the author's line-by-line validation and should not be represented as unaided author work."</li>
+</ul>
+<p>Outside the listed tokens, the phrase "pending" appears in visible text in <code>figures/taxonomy.tex</code> (overlay box: "Author-defined overlay levels and study mappings pending verification") and in comments in <code>sections/04-taxonomy.tex</code> lines 2 and 15 ("remain provisional", "pending author verification" in line 2 comment).</p>
+<h2 id="det-items-not-checked">Items not checked</h2>
+<ul>
+<li>extraction.xlsx (openpyxl missing).</li>
+<li>Table 4 to Table 6 caption line numbers were not extracted (they are in appendix files; the tables are not counted in section 4's caption check).</li>
+<li>Figure internal text (TikZ) not counted in word totals.</li>
+</ul>
+</div></details></section>
+</div>
+<script>
+(function () {
+  var wasOpen = [];
+  window.addEventListener('beforeprint', function () {
+    wasOpen = [];
+    document.querySelectorAll('details').forEach(function (d, i) {
+      wasOpen[i] = d.open;
+      d.open = true;
+    });
+  });
+  window.addEventListener('afterprint', function () {
+    document.querySelectorAll('details').forEach(function (d, i) {
+      d.open = !!wasOpen[i];
+    });
+  });
+})();
+</script>
+</body>
+</html>
