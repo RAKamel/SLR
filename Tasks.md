@@ -1,5 +1,11 @@
 # Tasks.md: DAI 701 Midterm SLR
 
+## REVISION 1 (opened 2026-11-04)
+
+The 2026-11-01 status below is superseded. An independent review (`gaps.html`) found 30 gaps, 5 of them blockers; the closing plan is [`gaps_mit.html`](gaps_mit.html). Work happens on branch `revision-1`; the submitted state is tag `submitted-2026-10-31`. Progress is tracked in [`review/revision1_progress.md`](review/revision1_progress.md) and every AI run is logged in [`review/ai_log.csv`](review/ai_log.csv).
+
+Re-opened claims: T4.3 and the template/`\ref` checklist item (un-ticked below), and the References row of the status table, whose "0 unresolved" retraction claim is contradicted by GAP-27 (27 records not resolvable by DOI; see T1.10).
+
 ## LIVE FINALIZATION STATUS — 2026-11-01
 
 **Confirmed deadline:** **2026-10-31 at 16:00 (Asia/Dubai, UAE time).**
@@ -445,7 +451,7 @@ synthesise or formulate research gaps, and leave the my_gap_note column empty.
 
 - [x] **T4.1 [YOU]** The author confirmed the task-stage/orientation taxonomy and cross-cutting architecture/autonomy dimensions; all 60 retained records are mapped in the final codes.
 - [x] **T4.2 [YOU]** The confirmed taxonomy is rendered as an original TikZ figure without changing its labels or grouping.
-- [x] **T4.3 [YOU]** The manuscript contains two original comparison tables plus seven generated coded-count tables.
+- [ ] **T4.3 [YOU]** *(Re-opened in Revision 1: GAP-01/02, the table judgments were AI-drafted and cover few studies; see T5.3 in `gaps_mit.html`.)* The manuscript contains two original comparison tables plus seven generated coded-count tables.
 - [x] **T4.4 [YOU]** A bounded candidate-gap analysis and concrete research agenda are present; AI drafting and required author validation are disclosed.
 - [x] **T4.5 [AI-check]** Taxonomy ambiguity, category boundaries, and implementation-versus-proposal distinctions were stress-tested during the two-reviewer coding audit.
 
@@ -550,7 +556,7 @@ list them). Then run every DOI through Scite to check editorial notices/retracti
 - [x] An original taxonomy figure and ≥ 2 original comparison tables are present.
 - [x] Every category section ends in critique.
 - [x] A bounded, evidence-supported gap analysis and concrete research agenda are present; AI drafting is disclosed and requires author validation.
-- [x] One ACM template is used throughout; figures and tables are captioned, numbered and referenced.
+- [ ] One ACM template is used throughout; figures and tables are captioned, numbered and referenced. *(Re-opened in Revision 1: GAP-20, tables/figure not cited with `\ref`; see T5.3/T6.2.)*
 - [ ] BibTeX, extraction sheet and AI disclosure are attached in Moodle (external author action; all are staged and verified in `SLR_Moodle_Submission_Ramy_Kamel.zip`).
 - [x] 18–30 pp excluding references (≈ 8,000–12,000 words): the rendered PDF is 30 pages total and approximately 25.5 pages excluding the reference section when appendices are included. The narrative body is approximately 5,833 extracted words, so no claim is made that it independently meets the alternative word-count proxy.
 

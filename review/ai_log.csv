@@ -1,0 +1,4 @@
+date,tool,model,effort,task_id,output_path,author_verified(Y/N),note
+2026-11-04,Claude Code,claude-opus-5-5,high,T0.1,"tag submitted-2026-10-31; branch revision-1; data/extraction/extraction_v2.xlsx",N,"Tagged baseline 640d647, created branch, verified paper_overleaf.zip == paper/ (22 files, 0 diffs), copied extraction.xlsx to v2 (SHA-256 identical)"
+2026-11-04,Claude Code,claude-opus-5-5,high,T0.2,"review/briefs/; review/out/; review/ai_log.csv",N,"Created briefs/out folders and this log"
+2026-11-04,Claude Code,claude-opus-5-5,high,T0.3,Tasks.md,N,"Added Revision 1 section; un-ticked Tasks.md:448 and :553; flagged :14 retraction claim"
