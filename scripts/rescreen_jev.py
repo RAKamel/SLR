@@ -1,4 +1,6 @@
-"""T1.4 audit rater: TypeSafe Jev re-screens the same 476 rows, AFTER the author has finished.
+"""T1.4 audit rater: TypeSafe Jev re-screens the same 476 rows. Runs before the author's screen
+(amendment 2026-11-05b); its output is SEALED: the author does not open review/out/T1.4_jev.csv until
+all 476 of their own decisions are saved. The run prints progress only, never decisions.
 
   $env:TYPESAFE_API_KEY = "<key>"            (set in your own terminal; never stored in a file)
   py -3 -P scripts\rescreen_jev.py --selftest   no network
@@ -22,7 +24,6 @@ URL = "https://api.typesafe.ai/v1/systemone"
 MODEL = "jev-1.14.0"
 N_ROWS = 476
 T_HI, T_LO = 0.7, 0.3
-DECISIONS = {"include", "exclude", "maybe"}
 
 # Criteria text copied verbatim from protocol_criteria.md (IC3, IC4, EC1-EC5).
 CRITERIA = {
@@ -78,11 +79,9 @@ def load_sheet():
     return [r for r in it if r and r[1]]
 
 
-def gate(rows):
-    """Refuse to run until every row carries the author's decision in column G."""
-    done = sum(1 for r in rows if str(r[6] or "").strip().lower() in DECISIONS)
-    if len(rows) != N_ROWS or done != N_ROWS:
-        sys.exit(f"Gate closed: {done}/{len(rows)} rows decided (need {N_ROWS}/{N_ROWS}). Finish and save the sheet first.")
+def check_rows(rows):
+    if len(rows) != N_ROWS:
+        sys.exit(f"Expected {N_ROWS} rows in the sheet, found {len(rows)}.")
 
 
 def ask(state, key, tries=6):
@@ -117,7 +116,7 @@ def api_key():
 
 def main():
     rows = load_sheet()
-    gate(rows)
+    check_rows(rows)
     key = api_key()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     done = set()
@@ -162,14 +161,6 @@ def selftest():
     resp = {"model": MODEL, "usage": {"input_tokens": 10},
             "answers": {c: {"type": "noul", "noul": v} for c, v in p(IC3=.95, IC4=.8).items()}}
     assert row_out("R1", 2025, resp)["decision"] == "include"
-    full = [(i, f"R{i}", "t", "a", "v", 2025, "exclude") for i in range(N_ROWS)]
-    gate(full)
-    for bad in (full[:-1], full[:-1] + [(0, "R", "t", "a", "v", 2025, None)]):
-        try:
-            gate(bad)
-            raise AssertionError("gate must refuse an incomplete sheet")
-        except SystemExit:
-            pass
     print("selftest ok")
 
 

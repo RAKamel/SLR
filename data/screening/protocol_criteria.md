@@ -132,6 +132,11 @@ Fixed before any Jev call. **[YOU] reword.**
   - Secondary: three-category κ.
   - Jev's recall on the 60 seeded decoys.
 - **Gate:** the script refuses to run until all 476 rows have your decision in column G. It opens the sheet read-only and never opens `rescreen_v2_key.csv`.
+- **Amendment 2026-11-05b (your decision; before any Jev call and before any of your re-screen decisions, 0/476 decided):**
+  - Jev runs **before** your re-screen instead of after it. The gate above is removed.
+  - To keep your screen blind, Jev's output `review/out/T1.4_jev.csv` is **sealed**: you do not open it until all 476 of your decisions are saved. This is the same rule as for `rescreen_v2_key.csv`.
+  - The run prints progress only (row count and record ID), never a decision.
+  - Everything else above (model, input, questions, rule, metrics) is unchanged.
 
 ## Quality assessment (all full-text-assessed papers; no exclusion on quality)
 | Code | Question | Score |
