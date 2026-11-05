@@ -115,6 +115,24 @@ You chose not to review the remaining 756 records yourself, and asked for Codex 
   - Effect on PRISMA: database branch not retrieved 289, assessed 60, included 57; citation-searching branch excluded 2 (EC2), included 4; **61 included**. `prisma.py` reconciles.
 - **Retraction re-check at full text (EC7, 2026-10-30):** `scripts\retraction_check.py` was re-run (`data/screening/retraction_check_2026-10-30.csv`). All 59 included studies have a DOI and were checked automatically: **0 retracted**. *(R0014 and R0740, added later, have DOIs and were in the same 784-record check: not retracted.)* No EC7 exclusions at full text.
 
+## Amendment 2026-11-05 (your decision): Jev as an extra AI audit rater on the T1.4 re-screen
+Fixed before any Jev call. **[YOU] reword.**
+- **Role:** an extra, disclosed AI rater, run **after** you finish the blind re-screen. It does not replace or change your decisions. The primary result is still your agreement with the original AI screening; Jev is reported as a sensitivity check.
+- **Model:** TypeSafe Jev, pinned `jev-1.14.0` (endpoint `POST https://api.typesafe.ai/v1/systemone`). The model name in each reply is saved.
+- **Input:** for each of the 476 rows, only title, abstract, venue and year: sheet columns C–F, the same as you saw. It gets no keywords, document type, AI decisions or decoy flags. EC5 is therefore weak from these fields.
+- **Questions:** one Noul (yes/no probability) question per criterion, IC3, IC4 and EC1–EC5, with the criterion text copied verbatim from the tables above (`scripts/rescreen_jev.py`, `CRITERIA`).
+- **Decision rule (fixed):**
+  - a year outside 2020–2026 → exclude (IC1);
+  - otherwise the first EC in the order EC1–EC5 with p ≥ 0.70 → exclude with that code;
+  - otherwise p(IC3) ≥ 0.70, p(IC4) ≥ 0.70 and every EC < 0.30 → include;
+  - otherwise maybe.
+- **Raw output:** the per-question probabilities are saved (`review/out/T1.4_jev.csv`). Any other threshold is reported as sensitivity only and does not replace the fixed rule.
+- **Metrics:**
+  - Primary: agreement on the route to full text (include or maybe = to full text; exclude = not), the same overturn definition as above. Cohen's κ for you vs Jev, Jev vs the original AI, and you vs the original AI.
+  - Secondary: three-category κ.
+  - Jev's recall on the 60 seeded decoys.
+- **Gate:** the script refuses to run until all 476 rows have your decision in column G. It opens the sheet read-only and never opens `rescreen_v2_key.csv`.
+
 ## Quality assessment (all full-text-assessed papers; no exclusion on quality)
 | Code | Question | Score |
 |---|---|---|
