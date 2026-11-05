@@ -38,16 +38,30 @@ def shuffled(rows, seed=SEED):
     return rows
 
 
+def remaining(rows, screened):
+    """Author decision 2026-11-06: blind-screen every AI include/maybe not already on the v2 sheet."""
+    return [r for r in rows if r["ta_decision"] in ("include", "maybe")
+            and r["id"] not in screened and r["id"] not in NOT_DECOYS and r["id"] not in DUPLICATES]
+
+
 def main():
     ws = openpyxl.load_workbook(CORPUS, read_only=True)["corpus"]
     it = ws.iter_rows(values_only=True)
     head = next(it)
     rows = [dict(zip(head, r)) for r in it if r[0]]
+    if "--rest" in sys.argv:
+        with open(KEY, encoding="utf-8") as f:
+            screened = {r["id"] for r in csv.DictReader(f)}
+        rest = remaining(rows, screened)
+        assert len(rest) == 306, f"expected 306 remaining AI include/maybe, found {len(rest)}"
+        return write(shuffled(rest), SHEET.with_name("rescreen_v3.xlsx"), KEY.with_name("rescreen_v3_key.csv"), set())
     ex, dec = excluded(rows), decoys(rows)
     assert len(ex) == EXPECTED, f"expected {EXPECTED} AI exclusions, found {len(ex)}"
     decoy_ids = {r["id"] for r in dec}
-    ex = shuffled(ex + dec)
+    write(shuffled(ex + dec), SHEET, KEY, decoy_ids)
 
+
+def write(ex, sheet, key, decoy_ids):
     wb = openpyxl.Workbook()
     s = wb.active
     s.title = "rescreen"
@@ -62,14 +76,14 @@ def main():
     for col, w in zip("ABCDEFGHI", (7, 8, 50, 90, 30, 6, 14, 12, 30)):
         s.column_dimensions[col].width = w
     s.freeze_panes = "C2"
-    wb.save(SHEET)
+    wb.save(sheet)
 
-    with open(KEY, "w", newline="", encoding="utf-8") as f:
+    with open(key, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["id", "ai_ta_decision", "ai_ta_ec_code", "ai_ta_note", "is_decoy"])
         for r in sorted(ex, key=lambda r: r["id"]):
             w.writerow([r["id"], r["ta_decision"], r["ta_ec_code"], r["ta_note"], r["id"] in decoy_ids])
-    print(f"{len(ex)} records ({len(ex) - len(decoy_ids)} AI exclusions + {len(decoy_ids)} decoys) -> {SHEET.name}, key -> {KEY.name}")
+    print(f"{len(ex)} records ({len(decoy_ids)} decoys) -> {sheet.name}, key -> {key.name}")
 
 
 def selftest():
@@ -84,6 +98,8 @@ def selftest():
     d = decoys(rows, n=5)
     assert len(d) == 5 and all(r["ta_decision"] in ("include", "maybe") for r in d)
     assert [r["id"] for r in d] == [r["id"] for r in decoys(list(reversed(rows)), n=5)], "decoys depend only on seed"
+    rest = remaining(rows, {r["id"] for r in d})
+    assert len(rest) == 5 and not {r["id"] for r in rest} & {r["id"] for r in d}, "rest excludes already-screened"
     print("selftest ok")
 
 

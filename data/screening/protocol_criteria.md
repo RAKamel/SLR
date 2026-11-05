@@ -138,6 +138,11 @@ Fixed before any Jev call. **[YOU] reword.**
   - The run prints progress only (row count and record ID), never a decision.
   - Everything else above (model, input, questions, rule, metrics) is unchanged.
 
+## Amendment 2026-11-06 (your decisions, after the T1.4 results): full human title/abstract screen; published versions only
+Recorded by Claude Code from your chat answers. **[YOU] reword.**
+- **Rest of the title/abstract screen:** you blind-screen the other 306 records the AI sent on (AI include or maybe, not on the v2 sheet; R0499 is judged in T1.3 and R0697 is a duplicate). Sheet `rescreen_v3.xlsx`, seed 701, same columns and criteria as v2; the AI decisions are in `rescreen_v3_key.csv`. After this, every title/abstract decision on the 784 records is yours. The v3 sheet has no decoys, so you know the AI sent all of them on. The blind estimate of agreement on AI inclusions comes from the 60 v2 decoys.
+- **Report version:** only the published version of a report counts. A preprint (arXiv or another submitted version) of a paper with a published version does not stand in for it. A record whose published version cannot be obtained is **not retrieved (EC6)**. Records whose only version is the preprint (no other venue) are unaffected. Impact list: `data/extraction/preprint_policy_impact.md`.
+
 ## Quality assessment (all full-text-assessed papers; no exclusion on quality)
 | Code | Question | Score |
 |---|---|---|

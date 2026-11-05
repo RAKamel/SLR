@@ -1,0 +1,307 @@
+id,ai_ta_decision,ai_ta_ec_code,ai_ta_note,is_decoy
+R0001,include,,"re-adjudicated (you) after AI screening: kept include; Codex exclude EC4, agy exclude EC4",False
+R0004,include,,"re-adjudicated (you) after AI screening: kept include; Codex exclude EC4, agy exclude EC3",False
+R0006,maybe,,"re-adjudicated (you) after AI screening: changed include to maybe; Codex exclude EC2, agy exclude EC2",False
+R0007,maybe,,"re-adjudicated (you) after AI screening: changed include to maybe; Codex exclude EC4, agy exclude EC4",False
+R0008,include,,,False
+R0009,include,,,False
+R0010,include,,,False
+R0012,include,,"re-adjudicated (you) after AI screening: kept include; Codex exclude EC1, agy exclude EC1",False
+R0013,include,,"you (in chat); raters: Codex include, agy include",False
+R0014,include,,"you (in chat); raters: Codex include, agy include",False
+R0015,include,,"you (your blind spot-check answer (chat)); raters: Codex include, agy include",False
+R0016,include,,"you (in chat); raters: Codex exclude EC2, agy exclude EC2",False
+R0017,include,,"you (in chat); raters: Codex include, agy include",False
+R0019,include,,"you (in chat); raters: Codex include, agy include",False
+R0020,include,,"you (in chat); raters: Codex exclude EC3, agy exclude EC3",False
+R0021,include,,"you (in chat); raters: Codex exclude EC2, agy exclude EC2",False
+R0022,include,,AI-decided (Codex + agy agreement),False
+R0025,include,,"AI-decided (Codex adjudication: ""automated anomaly investigation, and adaptive optimization of FL parameters""); raters: Codex include, agy exclude EC2",False
+R0029,include,,AI-decided (Codex + agy agreement),False
+R0032,include,,"you (your blind spot-check answer (chat)); raters: Codex exclude EC2, agy exclude EC4",False
+R0035,include,,AI-decided (Codex + agy agreement),False
+R0037,include,,AI-decided (Codex + agy agreement),False
+R0038,include,,AI-decided (Codex + agy agreement),False
+R0039,include,,AI-decided (Codex + agy agreement),False
+R0040,include,,AI-decided (Codex + agy agreement),False
+R0043,include,,AI-decided (Codex + agy agreement),False
+R0044,include,,AI-decided (Codex + agy agreement),False
+R0049,include,,AI-decided (Codex + agy agreement),False
+R0051,include,,AI-decided (Codex + agy agreement),False
+R0054,include,,"AI-decided (Codex adjudication: ""a Chain-of-Thought (CoT)-driven Semantic Consistency Reflector for result-aware semantic validation""); raters: Codex include, agy exclude EC2",False
+R0057,include,,AI-decided (Codex + agy agreement),False
+R0058,include,,AI-decided (Codex + agy agreement),False
+R0059,include,,"you (your blind spot-check answer (chat)); raters: Codex include, agy include",False
+R0060,include,,AI-decided (Codex + agy agreement),False
+R0061,include,,"you (your blind spot-check answer (chat)); raters: Codex exclude EC2, agy exclude EC2",False
+R0068,include,,AI-decided (Codex + agy agreement),False
+R0069,include,,AI-decided (Codex + agy agreement),False
+R0070,include,,AI-decided (Codex + agy agreement),False
+R0074,include,,AI-decided (Codex + agy agreement),False
+R0075,include,,AI-decided (Codex + agy agreement),False
+R0076,include,,"you (your blind spot-check answer (chat)); raters: Codex exclude EC2, agy exclude EC2",False
+R0079,maybe,,"AI-decided (Codex adjudication: ""Autonomous and generative AI systems have turned cybersecurity into an adaptive environment""); raters: Codex exclude EC1, agy include",False
+R0082,include,,AI-decided (Codex + agy agreement),False
+R0083,include,,"you (your blind spot-check answer (chat)); raters: Codex exclude EC2, agy exclude EC2",False
+R0089,include,,AI-decided (Codex + agy agreement),False
+R0091,include,,"AI-decided (Codex adjudication: ""Security Sentinel Network (SSN) detects threats and ensures safety.""); raters: Codex include, agy exclude EC4",False
+R0092,include,,AI-decided (Codex + agy agreement),False
+R0095,include,,AI-decided (Codex + agy agreement),False
+R0097,include,,AI-decided (Codex + agy agreement),False
+R0099,include,,AI-decided (Codex + agy agreement),False
+R0102,include,,AI-decided (Codex + agy agreement),False
+R0104,maybe,,"AI-decided (Codex adjudication: ""The use of LLM-based agents in cybersecurity presents promising new directions to combat digital threats.""); raters: Codex exclude EC2, agy maybe",False
+R0107,include,,AI-decided (Codex + agy agreement),False
+R0108,include,,AI-decided (Codex + agy agreement),False
+R0110,include,,AI-decided (Codex + agy agreement),False
+R0115,include,,AI-decided (Codex + agy agreement),False
+R0116,include,,AI-decided (Codex + agy agreement),False
+R0117,include,,"AI-decided (Codex adjudication: ""systematically explore application interfaces and collect multi-dimensional ad-related evidence""); raters: Codex exclude EC2, agy maybe",False
+R0120,include,,AI-decided (Codex + agy agreement),False
+R0121,include,,AI-decided (Codex + agy agreement),False
+R0124,include,,AI-decided (Codex + agy agreement),False
+R0130,include,,AI-decided (Codex + agy agreement),False
+R0132,include,,AI-decided (Codex + agy agreement),False
+R0138,include,,"AI-decided (Codex adjudication: ""dynamically optimizes them through multi-agent feedback""); raters: Codex exclude EC1, agy include",False
+R0139,include,,AI-decided (Codex + agy agreement),False
+R0142,include,,"AI-decided (Codex adjudication: ""LLMs to automate the resolution and mitigation of these attacks in real-time""); raters: Codex exclude EC2, agy include",False
+R0144,include,,AI-decided (Codex + agy agreement),False
+R0156,include,,AI-decided (Codex + agy agreement),False
+R0158,include,,AI-decided (Codex + agy agreement),False
+R0161,include,,AI-decided (Codex + agy agreement),False
+R0162,include,,AI-decided (Codex + agy agreement),False
+R0164,include,,"AI-decided (Codex adjudication: ""enhances proactive network management and threat detection""); raters: Codex include, agy exclude EC4",False
+R0165,include,,AI-decided (Codex + agy agreement),False
+R0167,include,,AI-decided (Codex + agy agreement),False
+R0168,include,,AI-decided (Codex + agy agreement),False
+R0169,include,,AI-decided (Codex + agy agreement),False
+R0171,include,,AI-decided (Codex + agy agreement),False
+R0173,include,,AI-decided (Codex + agy agreement),False
+R0174,include,,AI-decided (Codex + agy agreement),False
+R0179,include,,"AI-decided (Codex adjudication: ""tackle both the defense and penetration testing in context of IoT-based systems security""); raters: Codex maybe, agy include",False
+R0182,include,,"AI-decided (Codex adjudication: ""including reconnaissance, vulnerability scanning, and exploit simulation, within a controlled environment""); raters: Codex maybe, agy include",False
+R0184,include,,AI-decided (Codex + agy agreement),False
+R0186,include,,"AI-decided (Codex adjudication: ""Each agent collaborates in attack modeling, intelligence analysis, defense response, and strategy optimization""); raters: Codex include, agy maybe",False
+R0188,include,,AI-decided (Codex + agy agreement),False
+R0190,include,,AI-decided (Codex + agy agreement),False
+R0191,include,,AI-decided (Codex + agy agreement),False
+R0193,include,,AI-decided (Codex + agy agreement),False
+R0196,maybe,,"AI-decided (Codex adjudication: ""dynamic payload generation and adaptive exploitation""); raters: Codex maybe, agy exclude EC2",False
+R0197,include,,AI-decided (Codex + agy agreement),False
+R0200,include,,AI-decided (Codex + agy agreement),False
+R0201,include,,AI-decided (Codex + agy agreement),False
+R0202,include,,AI-decided (Codex + agy agreement),False
+R0204,include,,AI-decided (Codex + agy agreement),False
+R0206,include,,AI-decided (Codex + agy agreement),False
+R0208,include,,AI-decided (Codex + agy agreement),False
+R0209,include,,AI-decided (Codex + agy agreement),False
+R0210,include,,AI-decided (Codex + agy agreement),False
+R0213,include,,AI-decided (Codex + agy agreement),False
+R0214,include,,AI-decided (Codex + agy agreement),False
+R0217,maybe,,"AI-decided (Codex adjudication: ""agent that utilizes multiple sources inputs to generate and generalize rules""); raters: Codex include, agy exclude EC2",False
+R0219,include,,AI-decided (Codex + agy agreement),False
+R0223,maybe,,"AI-decided (Codex adjudication: ""mimics human expertise via LLM-based agent for addressing rule-related challenges""); raters: Codex include, agy exclude EC2",False
+R0224,include,,AI-decided (Codex + agy agreement),False
+R0227,include,,AI-decided (Codex + agy agreement),False
+R0228,include,,AI-decided (Codex + agy agreement),False
+R0230,include,,AI-decided (Codex + agy agreement),False
+R0234,include,,AI-decided (Codex + agy agreement),False
+R0237,maybe,,"AI-decided (Codex adjudication: ""integrate with popular penetration test tools and deal with real cyber threats""); raters: Codex maybe, agy exclude EC2",False
+R0238,include,,"AI-decided (Codex adjudication: ""an end-to-end cooperative multi-agent collaboration based red teaming system""); raters: Codex maybe, agy include",False
+R0239,include,,AI-decided (Codex + agy agreement),False
+R0243,maybe,,"AI-decided (Codex adjudication: ""This talk presents a practical, end-to-end pipeline""); raters: Codex exclude EC5, agy include",False
+R0244,maybe,,"AI-decided (Codex adjudication: ""proactive cross-layer security mechanisms supported by large models and intelligent agents""); raters: Codex maybe, agy exclude EC4",False
+R0245,include,,AI-decided (Codex + agy agreement),False
+R0246,include,,"AI-decided (Codex adjudication: ""autonomous agent loops with embedded task prioritisation""); raters: Codex include, agy exclude EC4",False
+R0247,include,,AI-decided (Codex + agy agreement),False
+R0249,include,,"AI-decided (Codex adjudication: ""LLM-powered automation across the full adversarial pipeline within realistic environments""); raters: Codex maybe, agy include",False
+R0254,include,,"AI-decided (Codex adjudication: ""framework based on Large Language Models (LLMs) supported by a Multi-Agent layer""); raters: Codex include, agy exclude EC4",False
+R0255,include,,AI-decided (Codex + agy agreement),False
+R0256,include,,AI-decided (Codex + agy agreement),False
+R0258,maybe,,"AI-decided (Codex adjudication: ""incorporating a verification system""); raters: Codex exclude EC2, agy include",False
+R0260,maybe,,"AI-decided (Codex adjudication: ""a hierarchical multi-agent framework grounded in Dempster-Shafer (D-S) Evidence Theory""); raters: Codex exclude EC1, agy maybe",False
+R0261,include,,AI-decided (Codex + agy agreement),False
+R0262,include,,AI-decided (Codex + agy agreement),False
+R0270,maybe,,"AI-decided (Codex adjudication: ""GAI can autonomously address common security issues, detect novel threats, and augment human intervention""); raters: Codex exclude EC2, agy maybe",False
+R0272,include,,AI-decided (Codex + agy agreement),False
+R0273,include,,AI-decided (Codex + agy agreement),False
+R0274,include,,AI-decided (Codex + agy agreement),False
+R0275,include,,AI-decided (Codex + agy agreement),False
+R0276,include,,AI-decided (Codex + agy agreement),False
+R0278,include,,AI-decided (Codex + agy agreement),False
+R0280,include,,"AI-decided (Codex adjudication: ""dynamically adjusts responses (ALLOW, MONITOR, or BLOCK) through online policy adaptation""); raters: Codex include, agy exclude EC2",False
+R0284,include,,AI-decided (Codex + agy agreement),False
+R0285,include,,AI-decided (Codex + agy agreement),False
+R0288,include,,AI-decided (Codex + agy agreement),False
+R0289,include,,AI-decided (Codex + agy agreement),False
+R0291,include,,AI-decided (Codex + agy agreement),False
+R0293,include,,"AI-decided (Codex adjudication: ""The LLM was connected to perform cybersecurity tasks using an MCP server""); raters: Codex exclude EC2, agy include",False
+R0297,include,,AI-decided (Codex + agy agreement),False
+R0300,include,,AI-decided (Codex + agy agreement),False
+R0301,include,,"AI-decided (Codex adjudication: ""explore how LLMs and multi-agent systems can augment dynamic and static analysis""); raters: Codex maybe, agy include",False
+R0302,include,,AI-decided (Codex + agy agreement),False
+R0309,include,,AI-decided (Codex + agy agreement),False
+R0310,include,,AI-decided (Codex + agy agreement),False
+R0311,include,,AI-decided (Codex + agy agreement),False
+R0315,include,,AI-decided (Codex + agy agreement),False
+R0316,maybe,,"AI-decided (Codex adjudication: ""autonomous micro-agents at each node perform local traffic analysis and anomaly detection""); raters: Codex exclude EC1, agy maybe",False
+R0317,include,,AI-decided (Codex + agy agreement),False
+R0318,include,,AI-decided (Codex + agy agreement),False
+R0319,include,,AI-decided (Codex + agy agreement),False
+R0320,include,,AI-decided (Codex + agy agreement),False
+R0322,include,,AI-decided (Codex + agy agreement),False
+R0325,include,,AI-decided (Codex + agy agreement),False
+R0328,include,,AI-decided (Codex + agy agreement),False
+R0330,include,,AI-decided (Codex + agy agreement),False
+R0334,include,,"AI-decided (Codex adjudication: ""including anomaly detection systems, common repositories, collaborative platforms, and large language models""); raters: Codex include, agy exclude EC1",False
+R0336,include,,AI-decided (Codex + agy agreement),False
+R0339,include,,AI-decided (Codex + agy agreement),False
+R0340,include,,AI-decided (Codex + agy agreement),False
+R0343,include,,AI-decided (Codex + agy agreement),False
+R0345,include,,AI-decided (Codex + agy agreement),False
+R0346,include,,AI-decided (Codex + agy agreement),False
+R0347,include,,AI-decided (Codex + agy agreement),False
+R0348,include,,"AI-decided (Codex adjudication: ""autonomously identifies malicious payloads, retrieves relevant domain knowledge, and produces human-readable reports""); raters: Codex include, agy exclude EC2",False
+R0352,include,,AI-decided (Codex + agy agreement),False
+R0354,include,,"AI-decided (Codex adjudication: ""combines anomaly detection, LLM-based reasoning, and reinforcement learning to automate cybersecurity operations""); raters: Codex exclude EC2, agy include",False
+R0355,include,,AI-decided (Codex + agy agreement),False
+R0357,include,,AI-decided (Codex + agy agreement),False
+R0358,include,,AI-decided (Codex + agy agreement),False
+R0359,maybe,,"AI-decided (Codex adjudication: ""We analyse state-of-the-art techniques in network management and security""); raters: Codex maybe, agy exclude EC4",False
+R0361,include,,AI-decided (Codex + agy agreement),False
+R0364,include,,AI-decided (Codex + agy agreement),False
+R0365,include,,AI-decided (Codex + agy agreement),False
+R0366,include,,AI-decided (Codex + agy agreement),False
+R0367,include,,AI-decided (Codex + agy agreement),False
+R0369,maybe,,"AI-decided (Codex adjudication: ""autonomous actions including {IGNORE, BLOCK_ALERT, UPDATE_DB}""); raters: Codex include, agy maybe",False
+R0371,include,,AI-decided (Codex + agy agreement),False
+R0374,include,,AI-decided (Codex + agy agreement),False
+R0375,include,,AI-decided (Codex + agy agreement),False
+R0376,include,,AI-decided (Codex + agy agreement),False
+R0383,include,,"AI-decided (Codex adjudication: ""multi-agent system integrating static analysis, dynamic sandboxing, threat intelligence enrichment, explainable machine learning""); raters: Codex maybe, agy include",False
+R0384,maybe,,"AI-decided (Codex adjudication: ""SatGuard enables semi-automated vulnerability analysis and exploitation""); raters: Codex exclude EC2, agy maybe",False
+R0386,include,,AI-decided (Codex + agy agreement),False
+R0388,include,,AI-decided (Codex + agy agreement),False
+R0389,include,,AI-decided (Codex + agy agreement),False
+R0390,include,,AI-decided (Codex + agy agreement),False
+R0393,include,,AI-decided (Codex + agy agreement),False
+R0396,maybe,,"AI-decided (Codex adjudication: ""AI agents execute multi-step workflows""); raters: Codex exclude EC5, agy include",False
+R0397,include,,AI-decided (Codex + agy agreement),False
+R0398,include,,AI-decided (Codex + agy agreement),False
+R0403,maybe,,"AI-decided (Codex adjudication: ""combines automation with generative AI (GenAI) to optimise ethical hacking workflows""); raters: Codex include, agy maybe",False
+R0408,include,,AI-decided (Codex + agy agreement),False
+R0416,include,,AI-decided (Codex + agy agreement),False
+R0418,include,,AI-decided (Codex + agy agreement),False
+R0420,include,,"AI-decided (Codex adjudication: ""agentic, large language model (LLM)-augmented systems-for anomaly detection""); raters: Codex maybe, agy include",False
+R0421,include,,AI-decided (Codex + agy agreement),False
+R0422,include,,AI-decided (Codex + agy agreement),False
+R0423,include,,AI-decided (Codex + agy agreement),False
+R0424,include,,AI-decided (Codex + agy agreement),False
+R0427,include,,AI-decided (Codex + agy agreement),False
+R0429,include,,AI-decided (Codex + agy agreement),False
+R0431,maybe,,"AI-decided (Codex adjudication: ""Review of Path Planning and Decision-Making in Automated Penetration Testing""); raters: Codex exclude EC1, agy maybe",False
+R0433,include,,AI-decided (Codex + agy agreement),False
+R0435,include,,"AI-decided (Codex adjudication: ""Design and Implementation of a Multi-Agent Threat Intelligence Assistant Based on Generative AI""); raters: Codex exclude EC2, agy include",False
+R0438,include,,AI-decided (Codex + agy agreement),False
+R0439,include,,AI-decided (Codex + agy agreement),False
+R0440,include,,"AI-decided (Codex adjudication: ""Our agent can autonomously train the LoRA adapters, search online documentation""); raters: Codex exclude EC4, agy include",False
+R0445,include,,AI-decided (Codex + agy agreement),False
+R0447,include,,AI-decided (Codex + agy agreement),False
+R0448,include,,AI-decided (Codex + agy agreement),False
+R0449,include,,"AI-decided (Codex adjudication: ""Security Operations Centers (SOCs) are leveraging AI, large language models and agent-based approaches""); raters: Codex exclude EC2, agy include",False
+R0450,include,,"AI-decided (Codex adjudication: ""framework’s ability to autonomously identify, filter, and exploit vulnerabilities""); raters: Codex include, agy exclude EC2",False
+R0451,include,,AI-decided (Codex + agy agreement),False
+R0452,include,,AI-decided (Codex + agy agreement),False
+R0453,include,,AI-decided (Codex + agy agreement),False
+R0455,include,,AI-decided (Codex + agy agreement),False
+R0456,include,,AI-decided (Codex + agy agreement),False
+R0464,include,,AI-decided (Codex + agy agreement),False
+R0466,include,,AI-decided (Codex + agy agreement),False
+R0469,include,,AI-decided (Codex + agy agreement),False
+R0471,maybe,,"AI-decided (Codex adjudication: ""independent vulnerability remediation model""); raters: Codex include, agy exclude EC2",False
+R0472,include,,AI-decided (Codex + agy agreement),False
+R0474,include,,AI-decided (Codex + agy agreement),False
+R0479,include,,AI-decided (Codex + agy agreement),False
+R0480,include,,AI-decided (Codex + agy agreement),False
+R0481,include,,AI-decided (Codex + agy agreement),False
+R0482,include,,AI-decided (Codex + agy agreement),False
+R0483,include,,AI-decided (Codex + agy agreement),False
+R0484,include,,AI-decided (Codex + agy agreement),False
+R0485,include,,AI-decided (Codex + agy agreement),False
+R0491,include,,AI-decided (Codex + agy agreement),False
+R0501,include,,AI-decided (Codex + agy agreement),False
+R0503,include,,AI-decided (Codex + agy agreement),False
+R0507,include,,AI-decided (Codex + agy agreement),False
+R0509,include,,AI-decided (Codex + agy agreement),False
+R0511,include,,"AI-decided (Codex adjudication: ""hierarchical planning design within multi-agent cooperation""); raters: Codex exclude EC4, agy include",False
+R0512,include,,AI-decided (Codex + agy agreement),False
+R0513,include,,AI-decided (Codex + agy agreement),False
+R0515,include,,"AI-decided (Codex adjudication: ""an alternating adversarial training framework for LLM-based network incident response""); raters: Codex exclude EC1, agy include",False
+R0518,include,,AI-decided (Codex + agy agreement),False
+R0522,include,,AI-decided (Codex + agy agreement),False
+R0523,include,,AI-decided (Codex + agy agreement),False
+R0524,include,,"AI-decided (Codex adjudication: ""MCP wrappers around established penetration testing suites being the most prevalent option""); raters: Codex exclude EC5, agy include",False
+R0526,include,,AI-decided (Codex + agy agreement),False
+R0527,include,,AI-decided (Codex + agy agreement),False
+R0528,include,,AI-decided (Codex + agy agreement),False
+R0531,include,,AI-decided (Codex + agy agreement),False
+R0532,include,,"AI-decided (Codex adjudication: ""AI agent’s Cognitive Core (a generative AI model)""); raters: Codex exclude EC3, agy include",False
+R0535,include,,AI-decided (Codex + agy agreement),False
+R0536,include,,"AI-decided (Codex adjudication: ""a vulnerability analyzer that enriches CVE data from the National Vulnerability Database and ExploitDB""); raters: Codex include, agy exclude EC4",False
+R0539,include,,AI-decided (Codex + agy agreement),False
+R0541,include,,AI-decided (Codex + agy agreement),False
+R0544,include,,AI-decided (Codex + agy agreement),False
+R0552,include,,AI-decided (Codex + agy agreement),False
+R0553,include,,AI-decided (Codex + agy agreement),False
+R0555,maybe,,"AI-decided (Codex adjudication: ""multi-agent systems that simulate human security expert collaboration""); raters: Codex maybe, agy include",False
+R0556,include,,"AI-decided (Codex adjudication: ""two LLM agents to present arguments for or against the classification task""); raters: Codex exclude EC2, agy include",False
+R0558,include,,AI-decided (Codex + agy agreement),False
+R0559,include,,"AI-decided (Codex adjudication: ""scheduler continuously optimizes incident-to-analyst assignments based on operational outcomes""); raters: Codex maybe, agy exclude EC2",False
+R0564,include,,AI-decided (Codex + agy agreement),False
+R0566,include,,AI-decided (Codex + agy agreement),False
+R0567,include,,"AI-decided (Codex adjudication: ""an Analyst agent for impact and exploitation assessment""); raters: Codex include, agy exclude EC4",False
+R0569,include,,"AI-decided (Codex adjudication: ""an adaptive retrieval agent that adjusts context size in real time""); raters: Codex include, agy exclude EC2",False
+R0572,include,,AI-decided (Codex + agy agreement),False
+R0573,include,,"AI-decided (Codex adjudication: ""The four agents operate on a shared blackboard with closed-loop feedback""); raters: Codex include, agy exclude EC2",False
+R0581,include,,AI-decided (Codex + agy agreement),False
+R0582,include,,AI-decided (Codex + agy agreement),False
+R0583,include,,AI-decided (Codex + agy agreement),False
+R0600,include,,AI-decided (Codex + agy agreement),False
+R0605,include,,AI-decided (Codex + agy agreement),False
+R0613,include,,AI-decided (Codex + agy agreement),False
+R0615,include,,"AI-decided (Codex adjudication: ""embed the AIGC repair engine into an automated ‘detection-repair-verification’ loop""); raters: Codex include, agy exclude EC4",False
+R0619,include,,AI-decided (Codex + agy agreement),False
+R0621,include,,AI-decided (Codex + agy agreement),False
+R0626,include,,AI-decided (Codex + agy agreement),False
+R0637,include,,AI-decided (Codex + agy agreement),False
+R0645,include,,AI-decided (Codex + agy agreement),False
+R0655,include,,AI-decided (Codex + agy agreement),False
+R0660,include,,AI-decided (Codex + agy agreement),False
+R0661,include,,AI-decided (Codex + agy agreement),False
+R0663,include,,AI-decided (Codex + agy agreement),False
+R0677,include,,AI-decided (Codex + agy agreement),False
+R0681,include,,"AI-decided (Codex adjudication: ""implementing instant network segmentation configurations deduced from IoT sensor data and network telemetry data""); raters: Codex exclude EC2, agy include",False
+R0691,include,,AI-decided (Codex + agy agreement),False
+R0692,maybe,,"AI-decided (Codex adjudication: ""integrating a Blue agent with live network observations, risk analytics, and interactive human decision support""); raters: Codex include, agy maybe",False
+R0693,include,,AI-decided (Codex + agy agreement),False
+R0698,include,,AI-decided (Codex + agy agreement),False
+R0699,include,,AI-decided (Codex + agy agreement),False
+R0701,include,,AI-decided (Codex + agy agreement),False
+R0703,include,,AI-decided (Codex + agy agreement),False
+R0704,include,,AI-decided (Codex + agy agreement),False
+R0707,include,,AI-decided (Codex + agy agreement),False
+R0713,include,,AI-decided (Codex + agy agreement),False
+R0717,maybe,,"AI-decided (Codex adjudication: ""Transformers and large language models for efficient intrusion detection systems: A comprehensive survey""); raters: Codex maybe, agy maybe",False
+R0721,maybe,,"AI-decided (Codex adjudication: ""This review explores the burgeoning landscape of LLM applications in cyber security""); raters: Codex maybe, agy exclude EC2",False
+R0730,include,,AI-decided (Codex + agy agreement),False
+R0735,include,,AI-decided (Codex + agy agreement),False
+R0746,include,,AI-decided (Codex + agy agreement),False
+R0755,maybe,,"AI-decided (Codex adjudication: ""Next gen cybersecurity paradigm towards artificial general intelligence""); raters: Codex maybe, agy exclude EC4",False
+R0756,maybe,,"AI-decided (Codex adjudication: ""Benchmarking Large Language Models for Log Analysis, Security, and Interpretation""); raters: Codex maybe, agy maybe",False
+R0758,maybe,,"AI-decided (Codex adjudication: ""agentic AI to automate critical tasks within Security Operations Centers (SOCs)""); raters: Codex exclude EC1, agy include",False
+R0759,include,,"AI-decided (Codex adjudication: ""Generative AI and LLMs in enhancing CIP and present insights on applying Agentic AI""); raters: Codex exclude EC2, agy include",False
+R0772,include,,"AI-decided (Codex adjudication: ""The iterative refinement process""); raters: Codex include, agy exclude EC2",False
+R0773,maybe,,"AI-decided (Codex adjudication: ""Cross-domain alert correlation methodology for industrial control systems""); raters: Codex maybe, agy exclude EC1",False
+R0775,maybe,,"AI-decided (Codex adjudication: ""MCP-driven real-time security monitoring: A hybrid LLM and behavior-aware framework""); raters: Codex maybe, agy include",False
+R0777,maybe,,"AI-decided (Codex adjudication: ""Towards adaptive and continuous offensive security""); raters: Codex maybe, agy maybe",False
+R0782,include,,"AI-decided (Codex adjudication: ""multi-agent framework for Arabic scam analysis, with roles for classification, behavioural interpretation and educational guidance""); raters: Codex include, agy exclude EC2",False
