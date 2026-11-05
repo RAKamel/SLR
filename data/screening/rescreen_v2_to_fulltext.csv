@@ -1,0 +1,78 @@
+id,title,author_decision,author_note,ai_ta_decision,ai_ta_ec_code,jev_decision
+R0003,Simulating Emergency Teamwork Behavior with Multi-Agent LLMs: Reproducing Human Training Patterns Using Persona-Based Agents,maybe,"Agentic CSIRT training is plausible, but the scenario's cybersecurity operations content is unspecified.",exclude,EC4,maybe
+R0031,AI-Augmented Human Decision-Making in Secure Space Operations,maybe,"Envisions AI agent support, but its connection to the LLM and cyber tasks is unclear.",exclude,EC2,exclude
+R0034,"Network Penetration Testing: A Comprehensive Review of Tools, Vulnerabilities, and AI-Driven Solutions",maybe,"Discusses LLMs and autonomous pentesting frameworks, but their agentic connection is unclear.",exclude,EC2,maybe
+R0042,Self-Reasoning Language Models for Hallucination-Resistant Cyber Threat Intelligence Ecosystems,include,"CTI framework explicitly uses retrieval, verification, and iterative self-reflection.",exclude,EC2,maybe
+R0045,"Cognitive Autonomy for Machine-Centric IoT: A Foundation-Model Blueprint for Secure, Real-Time Automation at the Edge",maybe,Foundation-model decision loops are explicit; cybersecurity-operational use of those loops is unclear.,exclude,EC4,exclude
+R0053,GAI-AVRS: Generative AI-driven Autonomous Vulnerability Response System,include,,exclude,EC2,maybe
+R0056,EMPOWERING RED TEAMS WITH GENERATIVE AI: TRANSFORMING PENETRATION TESTING THROUGH ADAPTIVE INTELLIGENCE,maybe,"Pentesting framework uses ShellGPT, but suggestions versus agentic planning or execution is unclear.",exclude,EC2,maybe
+R0073,Advancing Ethical Hacking with AI: A Linux-Based Experimental Study,maybe,"Multi-stage pentesting study, but LLM planning, tool use, or feedback-driven action is unclear.",exclude,EC2,exclude
+R0077,GenTI: Benchmarking LLMs for Autonomous IDPS Rule Generation for Unseen Attacks,include,,exclude,EC2,maybe
+R0098,Application of Large Language Models in Cybersecurity: A Systematic Literature Review,maybe,Broad offensive/defensive LLM survey; agentic coverage is not established by the abstract.,exclude,EC2,maybe
+R0114,Enhancing Autonomous System Security and Resilience With Generative AI: A Comprehensive Survey,maybe,"LLMs and adaptive cyber response are covered, but their connection to agentic workflows is unclear.",exclude,EC2,maybe
+R0128,AUVAP: A Policy-Aware Automated Vulnerability Assessment and Penetration Testing Framework,maybe,"Tool orchestration and sandboxed acting are explicit, but the model underlying generative code synthesis is unclear.",exclude,EC1,maybe
+R0146,AI-driven Website Vulnerability Scanners: Towards Hybrid Trustworthy Framework,maybe,"Discusses agent-based scanners and LLMs, but their integration is unclear.",exclude,EC2,maybe
+R0163,AttackLLM: LLM-based Attack Pattern Generation for an Industrial Control System,maybe,"Multi-agent LLM approach, but unclear whether it performs offensive testing or only generates synthetic attack data.",exclude,EC2,maybe
+R0166,"Trustworthy Deep Learning for Cybersecurity: A Structured Review Across Detection, Robustness, Privacy, Explainability, and Deployment",maybe,"Survey mentions LLM-enabled SOC controls and agentic LLMs, but operational agent coverage is unclear.",exclude,EC2,maybe
+R0172,A Framework for Embedding Generative and Agentic AI in Open Source Intelligence,maybe,"Agentic LLM framework, but cybersecurity operations applicability is unclear; demonstration concerns missing persons.",exclude,EC4,maybe
+R0176,Pungoe Pentest: Orchestration of Web Penetration Testing Tools with Assistance Based on Large Language Model (LLM) Pentest-AI and Retrieval-augmented Generation (RAG),maybe,"Pentest tool orchestration is explicit, but whether the LLM controls tools or only advises users is unclear.",exclude,EC2,exclude
+R0178,Review on Application of Satellite Network Penetration Testing; [卫星网络渗透测试应用研究综述],maybe,Agentic coverage of LLM pentesting and publication language are unclear.,exclude,EC1,exclude
+R0211,Evaluating Multimodal LLMs for Context-Aware Forensic Image Interpretation,include,,exclude,EC4,maybe
+R0220,Application of Generative Artificial Intelligence in Minimizing Cyber Attacks on Vehicular Networks,maybe,"GenAI threat-intelligence framework, but its LLM component and agentic workflow are unspecified.",exclude,EC2,maybe
+R0268,CrawLLMentor: An LLM-Powered Tool to Assist Pen Testers in Identifying Business Logic Vulnerabilities,maybe,"Pentesting assistant is plausible, but LLM-directed tool use or an agent loop is unclear.",exclude,EC2,exclude
+R0312,Towards Evaluation and Understanding of Large Language Models for Cyber Operation Automation,maybe,"Reviews LLM cyber operations, but agentic evaluation or coverage is unspecified.",exclude,EC2,maybe
+R0331,Using Natural Language Processing Tools to Infer Adversary Techniques and Tactics Under the Mitre ATT&CK Framework,maybe,"Conceptual extension suggests autonomous defense, but an agentic framework is not clearly specified.",exclude,EC2,exclude
+R0360,Artifact-assisted Red-Team PWN Template Generation by Leveraging Large Language Model,maybe,"Progressive synthesis uses exploitation state, but autonomous planning or a feedback loop is unclear.",exclude,EC2,exclude
+R0362,Autonomous LLM Agent for Real-Time DDoS Attack Classification and Mitigation Rule Generation,maybe,"Title claims an autonomous agent, but the abstract describes RAG-based recommendations without a clear agent loop.",exclude,EC2,maybe
+R0372,Autonomic Microservice Management via Agentic AI and MAPE-K Integration,maybe,"Agentic remediation framework, but LLM use and cybersecurity-specific operations are unclear.",exclude,EC4,maybe
+R0401,"Never trust, always verify: a zero trust security framework for internet of robotic things ecosystems",include,LLMs dynamically enforce contextual access controls alongside attack detection.,exclude,EC2,maybe
+R0407,Research on the Penetration Testing Model in the Vertical Field Using Generative AI Technology,maybe,"LLM-based automated pentesting is plausible, but planning, tool use, and agent execution are unspecified.",exclude,EC2,maybe
+R0413,Generative AI for web application pentesting,maybe,"ShellGPT supports exploitation, but autonomous tool use versus user-executed command generation is unclear.",exclude,EC2,include
+R0428,Beyond Detection: Large Language Models and Next-Generation Cybersecurity,maybe,"Cybersecurity survey mentions autonomous agents, but substantive agentic coverage is unclear.",exclude,EC2,maybe
+R0442,BAIT: A Social Engineering Practice Platform,maybe,AI implementation in a pentesting practice platform is unspecified; LLM use and agency are unclear.,exclude,EC4,maybe
+R0443,Generative AI for Synthetic Cyber Threat Simulation and Defense Training,maybe,"LLMs and adversarial agents are described, but their integration into an LLM-based operational agent is unclear.",exclude,EC2,maybe
+R0446,Generative AI-Enhanced Neuro-Symbolic Quantum Architectures for Secure Communications and Networking,maybe,"Autonomous security decision-making is proposed, but an LLM component and agentic mechanisms are unclear.",exclude,EC1,maybe
+R0460,Leveraging Intra- and Inter-References in vulnerability detection using Multi-Agent collaboration based on LLMs,include,,exclude,EC4,maybe
+R0476,Adaptive Ticket Routing through Retrieval-Augmented In-Context Learning from Analyst Behaviour at CERT-EU,include,,exclude,EC2,maybe
+R0478,Data validation: SOC and LLM approaches,maybe,"Conceptual LLM-agent validation architecture is described, but its role in an in-scope SOC task is unclear.",exclude,EC4,maybe
+R0493,BRETAGNE: Building a Reproducible and Efficient Training AI Gym for Network Environments,maybe,"Autonomous defense agents and LLMs are described, but their integration is unclear.",exclude,EC2,maybe
+R0497,Gamification Empowered by LLM-Based Agents: A Systematic Literature Review,maybe,"Reviews LLM agents in cyber defense, but operational tasks are unspecified.",exclude,EC4,exclude
+R0498,"Security of LLM-based agents regarding attacks, defenses, and applications: A comprehensive survey",include,Also explicitly surveys LLM-agent cyber-offense and cyber-defense applications.,exclude,EC3,exclude
+R0500,Towards Robust Autonomous Cyber Defence Agents Using Hybrid AI Models,include,Conceptual autonomous cyber-defence framework explicitly incorporates LLMs.,exclude,EC1,maybe
+R0502,Explaining Hybrid RL Agents for Cyber Defense using SHAP and Reward Decomposition,include,,exclude,EC2,maybe
+R0519,The AI-Cybersecurity Nexus: How Large Language Models are Reshaping Threat Intelligence and Digital Defense,maybe,"Reviews relevant cybersecurity workflows, but coverage of LLM-based agentic systems is unclear.",exclude,EC2,maybe
+R0520,A Four-Axis Systematization of AI and Cybersecurity in the Era of Large Language Models,maybe,"Relevant survey of LLM cyber operations, but coverage of agentic approaches is unclear.",exclude,EC2,maybe
+R0533,Generating Phishing Attacks and Novel Detection Algorithms in the Era of Large Language Models,maybe,"Reflection and beam-search optimization may be agentic, but an operational offensive-agent workflow is unclear.",exclude,EC2,maybe
+R0540,LLM-Driven Security and Resilience in 6G Mission-Critical Communication Networks,maybe,"In-scope LLM security survey, but agentic workflows are unclear from the abstract.",exclude,EC2,maybe
+R0542,MultiFuzz: A Dense Retrieval-based Multi-Agent System for Network Protocol Fuzzing,include,,exclude,EC4,maybe
+R0543,"Large Language Models in Cybersecurity: A PRISMA-ScR-Guided Scoping Review of Threats, Defenses, and Emerging Applications",maybe,"Reviews in-scope operational applications, but agentic coverage is not specified.",exclude,EC2,maybe
+R0549,Searching for Diamonds: Cross-Domain Opportunities in Cyber Threat Intelligence,include,,exclude,EC2,include
+R0565,Large Language Models in the Crosshairs: A Systematic Review of Modern Cybersecurity Challenges and Applications,maybe,"Operational LLM applications are surveyed, but agentic coverage is unspecified.",exclude,EC2,maybe
+R0571,AI-Based Attacker Models for Enhancing Multi-Stage Cyberattack Simulations in Smart Grids Using Co-Simulation Environments,maybe,"Autonomous attack agent is present, but its integration with the explored LLMs is unclear.",exclude,EC1,maybe
+R0576,Good News for Script Kiddies? Evaluating Large Language Models for Automated Exploit Generation,maybe,"LLM-based attacker is plausible, but systematic prompting alone does not establish an agent loop.",exclude,EC2,maybe
+R0580,LLM-Assisted Security Vulnerability Analysis for Educational Websites: Risk Identification via LLM-EduAttackGraph,maybe,"Penetration-path identification may involve planning, but the assistant's agentic mechanisms are unspecified.",exclude,EC2,maybe
+R0587,AI as a tool for cyber attacks,maybe,"Reviews LLM-enabled cyber offense, but coverage of agentic systems is unclear.",exclude,EC2,maybe
+R0593,Net-GPT: A LLM-Empowered Man-in-the-Middle Chatbot for Unmanned Aerial Vehicle,include,"LLM-powered system crafts packets and launches MITM attacks, acting on the network.",exclude,EC2,maybe
+R0594,Beekeeper: Accelerating Honeypot Analysis With LLM-Driven Feedback,include,,exclude,EC2,maybe
+R0596,Integrating Large Language Models for Automated Vulnerability Scanning and Reporting in Network Hosts,maybe,"LLM-integrated scanning and vulnerability resolution suggest acting, but tool use and agentic control are insufficiently described.",exclude,EC2,maybe
+R0608,Transforming Cybersecurity Research: AI as Our Research Assistant in Academia,maybe,"Discusses LLM assistance for operational tasks, but an agentic framework or workflow is unclear.",exclude,EC4,maybe
+R0614,Designing a Maritime Cybersecurity Risk Intelligence Model with Generative AI and Real-Time Interviews,maybe,Adaptive LLM interview workflow is agentic; operational threat intelligence versus general risk assessment is unclear.,exclude,EC4,maybe
+R0643,"ProteusFuzz: From Static Harness Generation to Adaptive, Agent-Guided Library Fuzzing",include,,exclude,EC4,maybe
+R0659,Generative AI-Based Tool for Brute Forcing IoT Devices' Default Credentials,include,Automated GPT-assisted workflow integrates scanning and credential attacks against devices.,exclude,EC2,maybe
+R0664,LLM-Powered Brute Force Attacks: An Iterative SSDLC Approach for Authentication Process Evasion,maybe,"Autonomous LLM attacks are claimed, but the implemented LLM component and agentic behavior are unclear.",exclude,EC2,maybe
+R0668,SheildSentry: Linux Auditing with Gen.AI,maybe,"Cybersecurity auditing is in scope, but LLM use and agentic behavior are unspecified.",exclude,EC2,exclude
+R0669,A Security Closed Loop-based Framework for Addressing Security Challenges in 6G Networks,include,Conceptual security closed-loop framework integrates LLMs for security-service customization.,exclude,EC1,maybe
+R0670,Cybersecurity is the True Frontier for Generative AI Success or Failure,maybe,"Discusses LLM agents orchestrating security tools, but an agentic framework or survey contribution is unclear.",exclude,EC2,maybe
+R0672,LabOrchestrator: An AI Framework for End-to-End Security in Medical Research Environments,include,,exclude,EC4,maybe
+R0684,AI-enabled Cybersecurity in the Internet of Things,maybe,"Survey includes LLM-based IoT cybersecurity, but agentic coverage is unspecified.",exclude,EC2,maybe
+R0702,ATLAS: Discovering Agent Strategies through LLM-Guided Abstraction and Automata Learning,include,Analyzes and transfers strategies of LLM penetration-testing agents.,exclude,EC4,maybe
+R0729,"Transformative Role of LLMs in Digital Forensic Investigation: Exploring Tools, Challenges, and Emerging Opportunities",maybe,In-scope LLM forensics review; agentic coverage is unclear.,exclude,EC2,maybe
+R0734,"Large Language Models for Cybersecurity Intelligence, Threat Hunting, and Decision Support",maybe,In-scope LLM review; agentic coverage and English publication are unconfirmed.,exclude,EC2,exclude
+R0737,Бенчмаркинг возможностей больших языковых моделей в задачах тестирования на проникновение: Двумерная структура оценки на основе матрицы MITRE ATT&CK,maybe,Agentic pentesting is explicit; the bilingual abstract does not establish full-paper English.,exclude,EC5,exclude
+R0739,From Trace to Line: An Empirical Study of What Drives LLM-Based OSS Vulnerability Localization,include,,exclude,EC4,maybe
+R0744,LLMs in Cyber Security: Bridging Practice and Education,maybe,"Operational LLM survey, but agentic coverage is not established by the abstract.",exclude,EC2,maybe
+R0747,The rise of ransomware: Forensic analysis for windows based ransomware attacks,maybe,No abstract; LLM involvement and agency cannot be determined.,exclude,EC1,exclude
+R0757,From Vulnerability to Defense: The Role of Large Language Models in Enhancing Cybersecurity,maybe,"Reviews operational cybersecurity applications, but agentic coverage is unclear.",exclude,EC2,maybe
+R0765,"Large Language Models for Networking: Workflow, Advances, and Challenges",maybe,"Networking survey mentions security, but coverage of agentic cybersecurity operations is unclear.",exclude,EC4,exclude
+R0780,LLM-HGAN: LLM-Enhanced Heterogeneous Graph Attention Networks for Advanced Persistent Threat Detection,maybe,"Continuous operational rule updates could be agentic, but LLM control and feedback are unclear.",exclude,EC2,maybe
+R0784,"THE DUAL ROLE OF LARGE LANGUAGE MODELS IN CYBERSECURITY: THREATS, DEFENSES, AND RESEARCH DIRECTIONS",include,,exclude,EC2,exclude
