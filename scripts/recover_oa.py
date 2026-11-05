@@ -566,6 +566,22 @@ def load_records(workbook=WORKBOOK, earlier_pass=EARLIER_PASS):
         book.close()
 
 
+def load_rescreen(csv_path=ROOT / 'data' / 'screening' / 'rescreen_v2_to_fulltext.csv',
+                  corpus=ROOT / 'data' / 'screening' / 'corpus.xlsx'):
+    """T1.4 overturns: records the author sent to full text after the AI excluded them."""
+    wanted = [row['id'] for row in read_csv(csv_path)]
+    book = load_workbook(corpus, read_only=True, data_only=True)
+    try:
+        rows = book['corpus'].iter_rows(values_only=True)
+        head = [str(v or '').strip() for v in next(rows)]
+        by_id = {r['id']: r for r in (dict(zip(head, c)) for c in rows) if r.get('id')}
+    finally:
+        book.close()
+    if missing := [i for i in wanted if i not in by_id]:
+        raise ValueError(f'not in corpus: {missing}')
+    return [Record(i, str(by_id[i]['title'] or '').strip(), normalise_doi(by_id[i]['doi']), []) for i in wanted]
+
+
 def previous_results(log_dir):
     results = {}
     for path in sorted(log_dir.glob('oa_recovery_????-??-??.csv')):
@@ -804,13 +820,14 @@ def main(argv=None):
     parser.add_argument('--limit', type=int, help='process at most N selected EC6 records')
     parser.add_argument('--ids', help='comma-separated EC6 IDs')
     parser.add_argument('--selftest', action='store_true', help='run deterministic offline assertions')
+    parser.add_argument('--rescreen', action='store_true', help='recover the T1.4 overturns (rescreen_v2_to_fulltext.csv) instead of EC6')
     args = parser.parse_args(argv)
     if args.selftest:
         selftest()
         return 0
     if args.limit is not None and args.limit < 0:
         parser.error('--limit must be nonnegative')
-    records = load_records()
+    records = load_rescreen() if args.rescreen else load_records()
     if args.ids is not None:
         selected = {value.strip() for value in args.ids.split(',') if value.strip()}
         unknown = selected - {r.record_id for r in records}
@@ -826,7 +843,7 @@ def main(argv=None):
     client, previous = HttpClient(), previous_results(LOG_DIR)
     with ThreadPoolExecutor(max_workers=4) as executor:
         rows = list(executor.map(lambda record: recover(record, client, RECOVERED_DIR, previous), records))
-    output = LOG_DIR / f'oa_recovery_{date.today().isoformat()}.csv'
+    output = LOG_DIR / f'oa_recovery_{"rescreen_" if args.rescreen else ""}{date.today().isoformat()}.csv'
     write_log(output, rows)
     for row in rows:
         print(f'{row["record_id"]}: {row["source"] or "none"} | {row["status"]}')

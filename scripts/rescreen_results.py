@@ -118,7 +118,8 @@ def main():
           f"- Jev routed {sum(route(J[i]) == 'fulltext' for i in de_ids)}/60 to full text.",
           "",
           "Decoys you excluded (AI had sent them on; all were later *not retrieved*, none is an included study). "
-          "In T1.8 they move from \"sought, not retrieved\" to \"excluded at title/abstract\":",
+          "**R decides** whether these change the PRISMA flow in T1.8: only 60 of the AI's include/maybe records had a human look, "
+          "so applying this to the 6 alone is a methods choice (the plan, gaps_mit.html T1.4, covers only your includes/maybes on AI exclusions):",
           "",
           "| id | your EC | your note |",
           "|---|---|---|",
