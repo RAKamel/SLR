@@ -145,6 +145,79 @@ def main():
     print("\n".join(L))
 
 
+def read_sheet(path):
+    ws = openpyxl.load_workbook(path, read_only=True).active
+    return {r[1]: {"dec": norm(r[6]), "ec": str(r[7] or "").strip().upper(), "note": r[8] or "", "title": r[2]}
+            for r in list(ws.iter_rows(values_only=True))[1:] if r[1]}
+
+
+def read_key(path):
+    with open(path, encoding="utf-8") as f:
+        return {r["id"]: r for r in csv.DictReader(f)}
+
+
+def v3():
+    """T1.4b: author's blind screen of the 306 remaining AI include/maybe records, plus the 784-record tally."""
+    sys.stdout.reconfigure(encoding="utf-8")
+    me3, k3 = read_sheet(SHEET.with_name("rescreen_v3.xlsx")), read_key(KEY.with_name("rescreen_v3_key.csv"))
+    me2, k2 = read_sheet(SHEET), read_key(KEY)
+    assert set(me3) == set(k3) and len(me3) == 306 and not set(me3) & set(me2)
+    assert all(m["dec"] in CATS for m in me3.values())
+    wb = openpyxl.load_workbook(ROOT / "data/extraction/extraction_v2.xlsx", read_only=True)
+    rows = list(wb["fulltext_qa"].iter_rows(values_only=True))
+    ft = {r[0]: ("included" if r[5] == "include" else f"excluded at full text ({r[6]})" if r[5] == "exclude"
+                 else f"not retrieved ({r[6] or 'EC6'})") for r in rows[1:] if r[0]}
+
+    ids = sorted(me3)
+    R, A = {i: me3[i]["dec"] for i in ids}, {i: k3[i]["ai_ta_decision"] for i in ids}
+    ex = [i for i in ids if R[i] == "exclude"]
+    p, lo, hi = wilson(len(ex), len(ids))
+    decoys = [i for i in k2 if k2[i]["is_decoy"] == "True"]
+    ex_all = ex + [i for i in decoys if me2[i]["dec"] == "exclude"]
+    pa, loa, hia = wilson(len(ex_all), len(ids) + len(decoys))
+    po3, k3c = kappa([R[i] for i in ids], [A[i] for i in ids])
+    by_ft = Counter(ft.get(i, "?") for i in ex)
+
+    human = {i: me2[i]["dec"] for i in me2} | R
+    on = [i for i in human if route(human[i]) == "fulltext"]
+    L = ["# T1.4b results: blind human screen of the remaining AI-included records",
+         "",
+         "Computed by `scripts/rescreen_results.py --v3` (Claude Code, 2026-11-07) after all 306 author decisions were saved.",
+         "",
+         "## Author decisions on the 306",
+         "",
+         f"include {sum(R[i] == 'include' for i in ids)}, maybe {sum(R[i] == 'maybe' for i in ids)}, exclude {len(ex)}.",
+         "",
+         "## AI false-inclusion rate (AI sent on, you exclude)",
+         "",
+         f"- On this sheet: **{len(ex)}/{len(ids)} = {p:.1%}** (Wilson 95% CI {lo:.1%}–{hi:.1%}). Not blind to the AI's route: every row was an AI include/maybe.",
+         f"- Blind estimate from the 60 v2 decoys: 6/60. Both sets together: {len(ex_all)}/{len(ids) + len(decoys)} = {pa:.1%} (CI {loa:.1%}–{hia:.1%}).",
+         f"- Three-category agreement with the AI on the 306: po = {po3:.3f}, κ = {k3c:.3f}. Route κ is undefined here, because the AI routed every row to full text.",
+         "",
+         f"## Where the {len(ex)} you excluded stand now",
+         "",
+         "| full-text status | n |",
+         "|---|---|",
+         *[f"| {s} | {n} |" for s, n in sorted(by_ft.items())],
+         "",
+         "**R decides** what an exclusion at title/abstract means for a record that was already *included* at full text (see the list in "
+         "`rescreen_v3_excluded.csv`). Under the protocol a title/abstract exclusion ends the record, but these were judged on the full paper.",
+         "",
+         "## All 784 screened records now carry a human title/abstract decision",
+         "",
+         f"- v2 sheet {len(me2)} + v3 sheet {len(me3)} = {len(human)}; plus R0499 (decided in T1.3) and R0697 (duplicate, removed) = {len(human) + 2}.",
+         f"- You route **{len(on)}** to full text ({sum(human[i] == 'include' for i in on)} include, {sum(human[i] == 'maybe' for i in on)} maybe), plus R0499.",
+         "- The original AI screen sought 367. Applied in T1.8.",
+         ""]
+    (ROOT / "data/screening/rescreen_v3_results.md").write_text("\n".join(L), encoding="utf-8")
+    with open(ROOT / "data/screening/rescreen_v3_excluded.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "title", "author_ec", "author_note", "ai_ta_decision", "ft_status"])
+        for i in sorted(ex, key=lambda i: (ft.get(i, ""), i)):
+            w.writerow([i, me3[i]["title"], me3[i]["ec"], me3[i]["note"], A[i], ft.get(i, "?")])
+    print("\n".join(L))
+
+
 def selftest():
     po, k = kappa(["a"] * 25 + ["b"] * 25, ["a"] * 20 + ["b"] * 5 + ["a"] * 10 + ["b"] * 15)
     assert round(po, 3) == 0.700 and round(k, 3) == 0.400, (po, k)
@@ -155,4 +228,4 @@ def selftest():
 
 
 if __name__ == "__main__":
-    selftest() if "--selftest" in sys.argv else main()
+    selftest() if "--selftest" in sys.argv else v3() if "--v3" in sys.argv else main()
