@@ -40,7 +40,7 @@ def why_filtered(w):
     if not (Y1 <= y <= Y2):
         return f'year {y} outside {Y1}-{Y2}'
     src = ((w.get('primary_location') or {}).get('source') or {})
-    if w.get('type') not in ('article', 'review') or src.get('type') not in ('journal', 'conference') \
+    if w.get('type') not in ('article', 'review', 'conference-paper') or src.get('type') not in ('journal', 'conference') \
             or 'arxiv' in (src.get('display_name') or '').lower():
         return f"not peer-reviewed venue (type={w.get('type')}, source={src.get('type')})"
     return ''
@@ -83,6 +83,9 @@ def selftest():
     assert abstract({'agents': [1], 'LLM': [0], 'hack': [2]}) == 'LLM agents hack'
     ok = {'publication_year': 2025, 'type': 'article', 'primary_location': {'source': {'type': 'conference', 'display_name': 'CCS'}}}
     assert why_filtered(ok) == ''
+    assert why_filtered({**ok, 'type': 'conference-paper'}) == ''
+    assert why_filtered({**ok, 'type': 'conference-paper', 'primary_location': {
+        'source': {'type': 'repository', 'display_name': 'arXiv'}}}).startswith('not peer')
     assert why_filtered({**ok, 'publication_year': 2019}).startswith('year')
     assert why_filtered({**ok, 'type': 'preprint'}).startswith('not peer')
     assert why_filtered({**ok, 'primary_location': {'source': {'type': 'repository', 'display_name': 'arXiv'}}}).startswith('not peer')

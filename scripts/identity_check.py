@@ -4,10 +4,11 @@ PowerShell (from the repository root):
     py -3 -P scripts\identity_check.py [--selftest]
 
 Title matching normalizes Unicode/case and removes punctuation and whitespace
-from the first 3,000 characters (tolerating word-wrap hyphens). DOI and version
-evidence use only the first two form-feed-delimited pages, avoiding markers in
-later references. A cache without page boundaries is re-extracted in memory for
-that two-page window.
+from the first 3,000 characters (tolerating word-wrap hyphens). DOI evidence uses
+the first two form-feed-delimited pages. Version markers use only page-one front
+matter (before the abstract/body/references), plus standalone page-one arXiv
+side stamps with a subject class and date. A cache without page boundaries is
+re-extracted in memory for the two-page DOI window.
 
 DOI matching is case-insensitive and ignores resolver prefixes and trailing
 sentence punctuation. It is Y if any extracted DOI matches, N if both sides
@@ -50,12 +51,22 @@ CSV_FIELDS = (
 )
 DOI_PATTERN = re.compile(r'\b10\.\d{4,9}/[^\s<>"{}\\]+', re.IGNORECASE)
 ARXIV_STAMP = re.compile(
-    r"\barxiv\s*:\s*(?P<id>(?:\d{4}\.\d{4,5}|"
-    r"[a-z-]+(?:\.[a-z]{2})?/\d{7})(?:v\d+)?)\b",
-    re.IGNORECASE,
+    r"^[ \t]*arxiv\s*:\s*(?P<id>(?:\d{4}\.\d{4,5}|"
+    r"[a-z-]+(?:\.[a-z]{2})?/\d{7})(?:v\d+)?)"
+    r"\s*\[[a-z][a-z.\- ]*\]\s*"
+    r"\d{1,2}\s+[a-z]{3,9}\s+\d{4}[ \t]*$",
+    re.IGNORECASE | re.MULTILINE,
+)
+FRONT_MATTER_END = re.compile(
+    r"^[ \t]*(?:abstract\b|(?:\d+|[ivx]+)[.\s]+introduction\b|"
+    r"introduction\b|(?:\d+[.\s]+)?references\b|bibliography\b)",
+    re.IGNORECASE | re.MULTILINE,
+)
+REFERENCES_START = re.compile(
+    r"^[ \t]*(?:(?:\d+|[ivx]+)[.\s]+)?(?:references|bibliography)\b",
+    re.IGNORECASE | re.MULTILINE,
 )
 MARKER_PATTERNS = (
-    ("arxiv", ARXIV_STAMP),
     ("submitted to", re.compile(r"\bsubmitted\s+to\b", re.IGNORECASE)),
     ("under review", re.compile(r"\bunder\s+review\b", re.IGNORECASE)),
     ("may be revised", re.compile(r"\bmay\s+be\s+revised\b", re.IGNORECASE)),
@@ -99,11 +110,28 @@ def find_dois(text):
                               for m in DOI_PATTERN.finditer(text)))
 
 
+def version_front_matter(text):
+    page_one = text.split("\f", 1)[0]
+    boundary = FRONT_MATTER_END.search(page_one)
+    return page_one[:boundary.start()] if boundary else page_one[:3000]
+
+
 def find_markers(text):
-    arxiv_ids = list(dict.fromkeys(m.group("id") for m in ARXIV_STAMP.finditer(text)))
+    """Use page-one front matter and full arXiv side stamps, never citations."""
+    page_one = text.split("\f", 1)[0]
+    # pdftotext may emit a vertical side stamp after the body text. Requiring
+    # a standalone ID + class + date distinguishes it from a cited arXiv ID.
+    references = REFERENCES_START.search(page_one)
+    stamp_area = page_one[:references.start()] if references else page_one
+    stamps = list(ARXIV_STAMP.finditer(stamp_area))
+    arxiv_ids = list(dict.fromkeys(m.group("id") for m in stamps))
     labels, matches = set(), []
+    if stamps:
+        labels.add("arxiv")
+        matches.extend(" ".join(m.group(0).split()) for m in stamps)
+    front_matter = version_front_matter(text)
     for label, pattern in MARKER_PATTERNS:
-        for match in pattern.finditer(text):
+        for match in pattern.finditer(front_matter):
             labels.add(label)
             value = " ".join(match.group(0).split())
             if value.casefold() not in {item.casefold() for item in matches}:
@@ -148,6 +176,7 @@ def check_identity(record, pdf_path, text, page_text=None):
     doi_match = ("absent" if not canonical_doi or not dois
                  else "Y" if canonical_doi in dois else "N")
     arxiv_ids, labels, markers = find_markers(evidence)
+    version_doi_match = "Y" if canonical_doi in find_dois(version_front_matter(evidence)) else "absent"
     row = {
         "id": str(record["id"]).strip(),
         "pdf_path": str(pdf_path),
@@ -157,7 +186,7 @@ def check_identity(record, pdf_path, text, page_text=None):
         "doi_match": doi_match,
         "arxiv_id": "; ".join(arxiv_ids),
         "preprint_markers": "; ".join(markers),
-        "version_guess": guess_version(labels, doi_match, canonical_doi),
+        "version_guess": guess_version(labels, version_doi_match, canonical_doi),
     }
     row["flag"] = "CHECK" if check_reasons(row) else "OK"
     return row
@@ -286,7 +315,7 @@ def selftest():
         "OK", "Y", "published"), published
 
     # (b) The real preprint-versus-published mismatch, even if a matching DOI appears.
-    preprint_text = (f"{title}\narXiv:2510.05605v1 [cs.CR]\n"
+    preprint_text = (f"{title}\narXiv:2510.05605v1 [cs.CR] 9 Apr 2026\n"
                      "This paper is submitted to TrustCom 2025 and may be revised "
                      "following the review process.\fPage 2\f")
     preprint = check_identity(record, "R0057.pdf", preprint_text)
@@ -320,6 +349,27 @@ def selftest():
     assert (limited["doi_match"], limited["version_guess"], limited["flag"]) == (
         "absent", "unknown", "OK"), limited
     assert limited["preprint_markers"] == ""
+    # Publisher first-page references may cite arXiv IDs and preprint notices.
+    publisher_references = check_identity(record, "R0057.pdf", (
+        f"{title}\n{published_doi}\nAbstract\nPublisher abstract.\nReferences\n"
+        "[1] Smith. A preprint, arXiv:2508.05674v2 [cs.CR], 2026.\n"
+        "arXiv:2508.05674v2 [cs.CR] 9 Apr 2026\fPage 2\f"))
+    assert (publisher_references["version_guess"], publisher_references["flag"],
+            publisher_references["arxiv_id"]) == ("published", "OK", ""), publisher_references
+    # A real standalone page-one stamp can follow the abstract in extracted order.
+    stamped = check_identity(record, "R0057.pdf", (
+        f"{title}\n{published_doi}\nAbstract\nAn abstract.\n"
+        "arXiv:2508.05674v2 [cs.CR] 9 Apr 2026\fPage 2"))
+    assert (stamped["version_guess"], stamped["arxiv_id"]) == (
+        "preprint", "2508.05674v2"), stamped
+    page_two_stamp = check_identity(record, "R0057.pdf", (
+        f"{title}\n{published_doi}\f"
+        "arXiv:2508.05674v2 [cs.CR] 9 Apr 2026\npreprint"))
+    assert page_two_stamp["version_guess"] == "published", page_two_stamp
+    reference_doi = check_identity(arxiv_record, "R0057.pdf", (
+        f"{title}\nAbstract\nPublisher abstract.\nReferences\n"
+        "[1] Related work. 10.48550/arXiv.2510.05605\f"))
+    assert reference_doi["doi_match"] == "Y" and reference_doi["version_guess"] == "unknown"
     accepted = check_identity(record, "R0057.pdf",
                               f"{title}\narXiv:2510.05605v2 Accepted for\npublication; camera-ready")
     assert accepted["version_guess"] == "accepted" and accepted["flag"] == "CHECK", accepted
