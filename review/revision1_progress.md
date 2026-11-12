@@ -34,3 +34,14 @@ Status: **done** · **in progress** · **waiting on R** (an author decision; AI 
 
 Notes on method changes from the plan:
 - Python runs as `py -3 -P` rather than `py -3 -I`: `-I` disables user site-packages, where `openpyxl` is installed. `-P` still keeps the current directory off `sys.path`.
+
+## Status 2026-11-12 (supersedes the Phase 1 rows above)
+
+Phase 1 is closed on the data in hand. T1.3, T1.3b, T1.5, T1.6, T1.7, T1.8 and T1.10: **done** (author decisions in `protocol_criteria.md`, amendment 2026-11-12). Flow: 783 screened, 411 sought, 356 not retrieved, 55 assessed, 4 excluded, **51 reports = 50 studies included** (`scripts/build_flow.py` → `data/screening/record_status.csv`; `prisma.py` reconciles).
+
+Open:
+- T1.2 author requests and the 2026-11-07 published-version requests: late arrivals get one more pass.
+- T1.9: rerun `retrieval_bias.py` on the new flow; **waiting on R** for the 50-record sample and the threats paragraph.
+- κ for the Step 5 decisions (19 ready rows): R vs Codex po 0.63, κ 0.07 (n 19); R vs agy po 0.72, κ 0.33 (n 18), before the author's changes on R0737, R0543 and R0211.
+- Phase 3: 13 newly included reports (R0001, R0170, R0172, R0219, R0221, R0237, R0346, R0348, R0380, R0428, R0503, R0729, R0734) have no QA scores, extraction row or codes yet. 13 earlier included reports are now EC6 (preprint-only) and leave the tables.
+- `paper/` still describes the 60-study corpus; `paper/figures/prisma_flow.tex` is not yet replaced by the regenerated `figures/prisma_flow.tex`.
