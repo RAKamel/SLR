@@ -45,3 +45,7 @@ Open:
 - κ for the Step 5 decisions (19 ready rows): R vs Codex po 0.63, κ 0.07 (n 19); R vs agy po 0.72, κ 0.33 (n 18), before the author's changes on R0737, R0543 and R0211.
 - Phase 3: 13 newly included reports (R0001, R0170, R0172, R0219, R0221, R0237, R0346, R0348, R0380, R0428, R0503, R0729, R0734) have no QA scores, extraction row or codes yet. 13 earlier included reports are now EC6 (preprint-only) and leave the tables.
 - `paper/` still describes the 60-study corpus; `paper/figures/prisma_flow.tex` is not yet replaced by the regenerated `figures/prisma_flow.tex`.
+
+## Status 2026-11-13
+
+T3.3 step 1 **done**: evidence packs for all 51 included reports in `data/extraction/packs/` (brief `review/briefs/T3.3_evidence_packs.md`). Scripted check: 1215/1215 quotes are verbatim on the cited page. **Waiting on R**: blind-code 6 random studies before opening any pack (hold-out, seed 701), then confirm the seven codes per report. Facts the packs surfaced against current codes: R0440 (coded no/no; the paper's Data Availability Statement gives a GitHub link), R0447 (data code carries a URL; the paper says "on request"), R0703 (coded not stated; the paper has artifact and dataset sentences), R0249 (the GitHub URL in the data code is not in the paper text).

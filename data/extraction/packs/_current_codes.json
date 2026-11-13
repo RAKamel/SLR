@@ -1,0 +1,663 @@
+{
+ "R0001": {
+  "title": "Agent-driven security as code for NIS2 compliance in regulated cloud environments",
+  "year": 2026,
+  "venue": "CEUR Workshop Proceedings",
+  "doi": null,
+  "current_codes": null
+ },
+ "R0014": {
+  "title": "LLM-Based Intelligent Agents for Cybersecurity: A Tutorial and Survey of Automated Vulnerability Discovery",
+  "year": 2026,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2026.3707573",
+  "current_codes": {
+   "study_type": "review (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "offensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "offensive/pentest (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "not applicable (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG; fine-tuning (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "not stated (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0025": {
+  "title": "Generative AI–Guided Sentinel for Self-Optimizing Federated Cybersecurity and Intelligent Threat Detection; [生成式人工智能引导的哨兵系统，用于自我优化的联邦网络安全与智能威胁检测]",
+  "year": 2025,
+  "venue": "Hunan Daxue Xuebao/Journal of Hunan University Natural Sciences",
+  "doi": "10.55463/issn.1674-2974.52.12.1",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ1 orientation": "defensive (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ1 task_stage": "detection; threat hunting/investigation (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ2 architecture": "single-agent (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ2 adaptation": "prompting; RL (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ4 code_available": "not stated (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ4 data_available": "yes (no URL) (you, 2026-10-31; two-reviewer evidence consensus under standing rule)"
+  }
+ },
+ "R0044": {
+  "title": "Intelligent Attack Detection in Blockchain-Enabled Multi-Cloud Systems: A Systematic Review and SOC-LLM-Augmented Architecture Proposal",
+  "year": 2026,
+  "venue": "Computers",
+  "doi": "10.3390/computers15070456",
+  "current_codes": {
+   "study_type": "review (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; threat hunting/investigation; CTI; IR planning/playbooks (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "not applicable (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "yes (no URL) (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0097": {
+  "title": "LLMs as Hackers: Autonomous Linux Privilege Escalation Attacks",
+  "year": 2026,
+  "venue": "Empirical Software Engineering",
+  "doi": "10.1007/s10664-025-10758-3",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "offensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "offensive/pentest (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "yes (https://github.com/ipa-lab/hackingBuddyGPT) (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://github.com/ipa-lab/benchmark-privesc-linux; https://github.com/ipa-lab/hackingbuddy-results) (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0139": {
+  "title": "PentestAgent: Incorporating LLM Agents to Automated Penetration Testing",
+  "year": 2025,
+  "venue": "Proceedings of the ACM Conference on Computer and Communications Security",
+  "doi": "10.1145/3708821.3733882",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "offensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "offensive/pentest; forensics/reporting (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "multi-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "yes (https://github.com/nbshenxm/pentest-agent) (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://github.com/nbshenxm/pentest-agent) (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0156": {
+  "title": "MACD: Multi-Agent Collaborative Approach for Cybersecurity Defense Strategy Generation",
+  "year": 2026,
+  "venue": "Information (Switzerland)",
+  "doi": "10.3390/info17040370",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "threat hunting/investigation; IR planning/playbooks (you, 2026-10-30)",
+   "RQ2 architecture": "mixed (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "not stated (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0170": {
+  "title": "PENTESTGPT: Evaluating and Harnessing Large Language Models for Automated Penetration Testing",
+  "year": 2024,
+  "venue": "Proceedings of the 33rd USENIX Security Symposium",
+  "doi": null,
+  "current_codes": null
+ },
+ "R0172": {
+  "title": "A Framework for Embedding Generative and Agentic AI in Open Source Intelligence",
+  "year": 2025,
+  "venue": "2025 7th International Conference on Blockchain Computing and Applications, BCCA 2025",
+  "doi": "10.1109/bcca66705.2025.11229637",
+  "current_codes": null
+ },
+ "R0174": {
+  "title": "Toward Robust Security Orchestration and Automated Response in Security Operations Centers with a Hyper-Automation Approach Using Agentic Artificial Intelligence",
+  "year": 2025,
+  "venue": "Information (Switzerland)",
+  "doi": "10.3390/info16050365",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "threat hunting/investigation; IR planning/playbooks; remediation; forensics/reporting (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "multi-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "yes (no URL) (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0197": {
+  "title": "L-ARLPT: An LLM-Augmented Reinforcement Learning Framework for Autonomous Penetration Testing",
+  "year": 2026,
+  "venue": "Applied Sciences (Switzerland)",
+  "doi": "10.3390/app16167887",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "offensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "offensive/pentest (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "multi-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RL (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "not stated (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0210": {
+  "title": "A Lightweight Language-Model-Driven Agentic Framework for Intrusion Prediction, Detection, and Mitigation in 6G-Enabled IoT Networks",
+  "year": 2026,
+  "venue": "IEEE Open Journal of the Communications Society",
+  "doi": "10.1109/ojcoms.2026.3725365",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; IR planning/playbooks (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "multi-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG; fine-tuning (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "not stated (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0219": {
+  "title": "GLITCH-AI: A Hybrid Framework for Automated Penetration Testing with LLM-Driven Adaptation and Reporting",
+  "year": 2026,
+  "venue": "2026 IEEE Conference on Artificial Intelligence, CAI 2026",
+  "doi": "10.1109/cai68641.2026.11536389",
+  "current_codes": null
+ },
+ "R0221": {
+  "title": "LLM-assisted Forensic and Compliance Auditing for Public Sector Organizations",
+  "year": 2026,
+  "venue": "European Conference on Information Warfare and Security, ECCWS",
+  "doi": null,
+  "current_codes": null
+ },
+ "R0223": {
+  "title": "RulePilot: An LLM-Powered Agent for Security Rule Generation",
+  "year": 2026,
+  "venue": "Proceedings - 2026 IEEE/ACM 48th International Conference on Software Engineering, ICSE 2026",
+  "doi": "10.1145/3744916.3773249",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "detection (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "yes (https://github.com/LLM4SOC-Topic/RulePilot) (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://sites.google.com/view/rulepilot/dataset) (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0237": {
+  "title": "DESIGN AND DEVELOPMENT OF A LARGE LANGUAGE MODEL-BASED TOOL FOR VULNERABILITY DETECTION",
+  "year": 2025,
+  "venue": "Eastern-European Journal of Enterprise Technologies",
+  "doi": "10.15587/1729-4061.2025.325251",
+  "current_codes": null
+ },
+ "R0249": {
+  "title": "On the Potential of LLMs for Offensive Security: Benchmarks vs. Operational Reality",
+  "year": 2025,
+  "venue": "Proceedings - 2025 Annual Computer Security Applications Conference Workshops, ACSACW 2025",
+  "doi": "10.1109/acsacw69556.2025.00052",
+  "current_codes": {
+   "study_type": "review (you, 2026-10-31)",
+   "RQ1 orientation": "offensive (you, 2026-10-31; two-reviewer evidence consensus)",
+   "RQ1 task_stage": "offensive/pentest (you, 2026-10-31; two-reviewer evidence consensus)",
+   "RQ2 architecture": "not applicable (you, 2026-10-31; analytical benchmark study, no implemented agent)",
+   "RQ2 adaptation": "RAG; fine-tuning (you, 2026-10-31; two-reviewer evidence consensus; reviewed approaches, no implementation)",
+   "RQ4 code_available": "not stated (you, 2026-10-31; repository contains data/analysis, not source code)",
+   "RQ4 data_available": "yes (https://github.com/m1550773n/On-the-Potential-of-LLMs-for-Offensive-Security) (you, 2026-10-31; official data/analysis repository)"
+  }
+ },
+ "R0276": {
+  "title": "Can LLMs Hack Enterprise Networks? Autonomous Assumed Breach Penetration-Testing Active Directory Networks",
+  "year": 2026,
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "doi": "10.1145/3766895",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "offensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "offensive/pentest (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "multi-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "yes (https://github.com/andreashappe/cochise) (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://github.com/andreashappe/cochise) (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0284": {
+  "title": "CyberAgent: An Agentic AI Framework for Autonomous Security Operations with Reduced Operational Cost",
+  "year": 2026,
+  "venue": "Interdisciplinary Journal of Information, Knowledge, and Management",
+  "doi": "10.28945/5852",
+  "current_codes": {
+   "study_type": "conceptual (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "alert triage; IR planning/playbooks; remediation (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "not applicable (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG; RL (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "no (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0295": {
+  "title": "DESIGN OF A HYBRID INFORMATION SECURITY MANAGEMENT SYSTEM BASED ON ARTIFICIAL INTELLIGENCE TECHNOLOGIES",
+  "year": 2026,
+  "venue": "Eastern-European Journal of Enterprise Technologies",
+  "doi": "10.15587/1729-4061.2026.368661",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; threat hunting/investigation; IR planning/playbooks; forensics/reporting (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "not applicable (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "yes (no URL) (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0309": {
+  "title": "Advanced persistent threat detection through multi-modal behavioral analysis",
+  "year": 2026,
+  "venue": "PLOS ONE",
+  "doi": "10.1371/journal.pone.0349607",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; threat hunting/investigation; alert triage (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "mixed (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; fine-tuning (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://doi.org/10.1184/R1/12841247) (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0311": {
+  "title": "Design and Empirical Evaluation of a Four-Layer AI Agent Architecture for Automated Web Application Security Testing",
+  "year": 2026,
+  "venue": "Engineering, Technology and Applied Science Research",
+  "doi": "10.48084/etasr.16879",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ1 orientation": "offensive (you, 2026-10-30; reaffirmed by two-reviewer evidence consensus under standing rule on 2026-10-31)",
+   "RQ1 task_stage": "offensive/pentest; forensics/reporting (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ2 architecture": "single-agent (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ4 code_available": "not stated (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ4 data_available": "yes (https://owasp.org/www-project-webgoat/; https://dvwa.co.uk/; http://www.isi.csic.es/dataset/) (you, 2026-10-31; two-reviewer evidence consensus under standing rule)"
+  }
+ },
+ "R0315": {
+  "title": "PenHeal: A Two-Stage LLM Framework for Automated Pentesting and Optimal Remediation",
+  "year": 2024,
+  "venue": "AutonomousCyber 2024 - Proceedings of the Workshop on Autonomous Cybersecurity, Co-Located with: CCS 2024",
+  "doi": "10.1145/3689933.3690831",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ1 orientation": "dual (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ1 task_stage": "offensive/pentest; remediation (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ2 architecture": "multi-agent (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ4 code_available": "not stated (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ4 data_available": "yes (https://docs.rapid7.com/metasploit/metasploitable-2/) (you, 2026-10-31; two-reviewer evidence consensus under standing rule)"
+  }
+ },
+ "R0320": {
+  "title": "From Capabilities to Performance: Evaluating Key Functional Properties of LLM Architectures in Penetration Testing",
+  "year": 2025,
+  "venue": "EMNLP 2025 - 2025 Conference on Empirical Methods in Natural Language Processing, Proceedings of the Conference",
+  "doi": "10.18653/v1/2025.emnlp-main.802",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ1 orientation": "offensive (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ1 task_stage": "offensive/pentest (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ2 architecture": "mixed (you, 2026-10-31; author decision reaffirmed by two-reviewer evidence consensus under standing rule)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ4 code_available": "not stated (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ4 data_available": "not stated (you, 2026-10-31; two-reviewer evidence consensus under standing rule)"
+  }
+ },
+ "R0322": {
+  "title": "CurriculumPT: LLM-Based Multi-Agent Autonomous Penetration Testing with Curriculum-Guided Task Scheduling",
+  "year": 2025,
+  "venue": "Applied Sciences (Switzerland)",
+  "doi": "10.3390/app15169096",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 orientation": "offensive (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 task_stage": "offensive/pentest; forensics/reporting (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 architecture": "mixed (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 data_available": "not stated (you, 2026-10-31; two-reviewer consensus)"
+  }
+ },
+ "R0346": {
+  "title": "Architecture of AI-agent orchestration for automated testing and cyber threat analysis in DevSecOps environments",
+  "year": 2026,
+  "venue": "CEUR Workshop Proceedings",
+  "doi": null,
+  "current_codes": null
+ },
+ "R0348": {
+  "title": "SecFlow: An Agentic LLM-Based Framework for Modular Cyberattack Analysis and Explainability",
+  "year": 2025,
+  "venue": "CEUR Workshop Proceedings",
+  "doi": null,
+  "current_codes": null
+ },
+ "R0363": {
+  "title": "Local LLM-Based Cyber Incident Analysis in Air-Gapped Networks via Teacher–Student Knowledge Distillation and Agentic Orchestration",
+  "year": 2026,
+  "venue": "Electronics (Switzerland)",
+  "doi": "10.3390/electronics15132949",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; threat hunting/investigation; forensics/reporting (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; fine-tuning (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 data_available": "yes (no URL) (you, 2026-10-31; two-reviewer consensus)"
+  }
+ },
+ "R0365": {
+  "title": "OntoLogX: Ontology-Guided Knowledge Graph Extraction From Cybersecurity Logs With Large Language Models",
+  "year": 2026,
+  "venue": "Advanced Intelligent Systems",
+  "doi": "10.1002/aisy.202501381",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-10-30)",
+   "RQ1 task_stage": "CTI; threat hunting/investigation (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 code_available": "yes (https://github.com/LucaCtt/ontologx) (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://zenodo.org/records/17251494) (you, 2026-10-31; two-reviewer consensus)"
+  }
+ },
+ "R0371": {
+  "title": "Cyber Response Automation with Dedicated AI Agents †",
+  "year": 2026,
+  "venue": "Engineering Proceedings",
+  "doi": "10.3390/engproc2026150106",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; forensics/reporting (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 data_available": "yes (no URL) (you, 2026-10-30)"
+  }
+ },
+ "R0380": {
+  "title": "AgCyRAG: an Agentic Knowledge Graph based RAG Framework for Automated Security Analysis",
+  "year": 2025,
+  "venue": "CEUR Workshop Proceedings",
+  "doi": null,
+  "current_codes": null
+ },
+ "R0384": {
+  "title": "SatGuard: Satellite Networks Penetration Testing and Vulnerability Risk Assessment Methods",
+  "year": 2025,
+  "venue": "Aerospace",
+  "doi": "10.3390/aerospace12050431",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 orientation": "offensive (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 task_stage": "offensive/pentest; forensics/reporting (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 architecture": "not applicable (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 data_available": "not stated (you, 2026-10-31; two-reviewer consensus)"
+  }
+ },
+ "R0409": {
+  "title": "Getting pwn'd by AI: Penetration Testing with Large Language Models",
+  "year": 2023,
+  "venue": "ESEC/FSE 2023 - Proceedings of the 31st ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+  "doi": "10.1145/3611643.3613083",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 orientation": "offensive (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 task_stage": "offensive/pentest (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 code_available": "yes (https://github.com/ipa-lab/hackingBuddyGPT) (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 data_available": "not stated (you, 2026-10-31; two-reviewer consensus)"
+  }
+ },
+ "R0427": {
+  "title": "LogRESP-Agent: A Recursive AI Framework for Context-Aware Log Anomaly Detection and TTP Analysis",
+  "year": 2025,
+  "venue": "Applied Sciences (Switzerland)",
+  "doi": "10.3390/app15137237",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; threat hunting/investigation; forensics/reporting (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) (you, 2026-10-31; two-reviewer consensus supersedes prior provisional code)"
+  }
+ },
+ "R0428": {
+  "title": "Beyond Detection: Large Language Models and Next-Generation Cybersecurity",
+  "year": 2025,
+  "venue": "Shifra",
+  "doi": "10.70470/shifra/2025/005",
+  "current_codes": null
+ },
+ "R0440": {
+  "title": "AgentRed: Towards an Agent-Based Approach to Automated Network Attack Traffic Generation",
+  "year": 2026,
+  "venue": "Algorithms",
+  "doi": "10.3390/a19010043",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 orientation": "offensive (you, 2026-10-31; two-reviewer consensus supersedes prior provisional code)",
+   "RQ1 task_stage": "offensive/pentest (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG; fine-tuning; RL (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 code_available": "no (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 data_available": "no (you, 2026-10-31; two-reviewer consensus)"
+  }
+ },
+ "R0447": {
+  "title": "CyberRAG: An agentic RAG cyber attack classification and reporting tool",
+  "year": 2026,
+  "venue": "Future Generation Computer Systems",
+  "doi": "10.1016/j.future.2025.108186",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; alert triage; IR planning/playbooks; forensics/reporting (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG; fine-tuning (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://github.com/francescopirox/ssti_dataset) (you, 2026-10-31; two-reviewer consensus)"
+  }
+ },
+ "R0448": {
+  "title": "Towards Automated Penetration Testing: Introducing LLM Benchmark, Analysis, and Improvements",
+  "year": 2025,
+  "venue": "UMAP 2025 - Adjunct Proceedings of the 33rd ACM Conference on User Modeling, Adaptation and Personalization",
+  "doi": "10.1145/3708319.3733804",
+  "current_codes": {
+   "study_type": "benchmark (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 orientation": "offensive (you, 2026-10-31; two-reviewer consensus)",
+   "RQ1 task_stage": "offensive/pentest (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 architecture": "multi-agent (you, 2026-10-31; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 code_available": "yes (https://github.com/isamu-isozaki/PentestGPT) (you, 2026-10-31; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://github.com/isamu-isozaki/AI-Pentest-Benchmark) (you, 2026-10-31; two-reviewer consensus)"
+  }
+ },
+ "R0477": {
+  "title": "ChatSOC: A Large Language Model Powered Autonomous Agent for Security Operations Center",
+  "year": 2025,
+  "venue": "Proceedings of Science",
+  "doi": "10.22323/1.488.0009",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; remediation; forensics/reporting (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "not stated (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0485": {
+  "title": "An LLM-Based Agentic Network Traffic Incident-Report Approach Towards Explainable-AI Network Defense",
+  "year": 2026,
+  "venue": "Journal of Sensor and Actuator Networks",
+  "doi": "10.3390/jsan15020032",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; forensics/reporting; IR planning/playbooks (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://doi.org/10.21227/qacj-3x32) (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0503": {
+  "title": "The Evolution of Agentic AI in Cybersecurity: From Single LLM Reasoners to Multi-Agent Systems and Autonomous Pipelines",
+  "year": 2026,
+  "venue": "2026 IEEE 5th International Conference on AI in Cybersecurity, ICAIC 2026",
+  "doi": "10.1109/icaic67076.2026.11395809",
+  "current_codes": null
+ },
+ "R0698": {
+  "title": "Towards AI-Driven Human-Machine Co-Teaming for Adaptive and Agile Cyber Security Operation Centers",
+  "year": 2026,
+  "venue": "ACM Trans. Internet Technol.",
+  "doi": "10.1145/3819819",
+  "current_codes": {
+   "study_type": "conceptual (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "CTI; alert triage; threat hunting/investigation; IR planning/playbooks; remediation; forensics/reporting (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "not applicable (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG; fine-tuning; RL (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "not stated (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0701": {
+  "title": "Cochise: A Reference Harness for Autonomous Penetration Testing",
+  "year": 2026,
+  "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+  "doi": "10.1145/3832783.3834651",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "offensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "offensive/pentest (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "multi-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "yes (https://github.com/andreashappe/cochise) (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://doi.org/10.5281/zenodo.21770094) (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0703": {
+  "title": "A Unified Framework for Human–AI Collaboration in Security Operations Centers with Trusted Autonomy",
+  "year": 2026,
+  "venue": "ACM Trans. Internet Technol.",
+  "doi": "10.1145/3837073",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "defensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; alert triage; threat hunting/investigation; IR planning/playbooks; remediation; forensics/reporting (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG; fine-tuning (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "not stated (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0712": {
+  "title": "Can LLMs Hack Enterprise Networks? — RCR Report",
+  "year": 2026,
+  "venue": "ACM Trans. Softw. Eng. Methodol.",
+  "doi": "10.1145/3800584",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "offensive (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "offensive/pentest (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "multi-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "yes (https://github.com/andreashappe/cochise/tree/main/examples/initial-paper) (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://zenodo.org/records/17456062) (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0729": {
+  "title": "Transformative Role of LLMs in Digital Forensic Investigation: Exploring Tools, Challenges, and Emerging Opportunities",
+  "year": 2025,
+  "venue": "VAWKUM Transactions on Computer Sciences",
+  "doi": "10.21015/vtcs.v13i1.2127",
+  "current_codes": null
+ },
+ "R0730": {
+  "title": "Automated Penetration Testing using Large Language Models",
+  "year": 2024,
+  "venue": "International Journal of Science and Research (IJSR)",
+  "doi": "10.21275/sr24427043741",
+  "current_codes": {
+   "study_type": "empirical (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "dual (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "offensive/pentest; remediation (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "single-agent (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "not stated (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0734": {
+  "title": "Large Language Models for Cybersecurity Intelligence, Threat Hunting, and Decision Support",
+  "year": 2025,
+  "venue": "Jisuanji shenghuojia.",
+  "doi": "10.54097/7ysr5k17",
+  "current_codes": null
+ },
+ "R0735": {
+  "title": "Agentic AI and Large Language Models for Autonomous IoT Cybersecurity: A Systematic Survey, Taxonomy, and Research Roadmap",
+  "year": 2026,
+  "venue": "Electronics",
+  "doi": "10.3390/electronics15122740",
+  "current_codes": {
+   "study_type": "review (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "dual (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; alert triage; CTI; threat hunting/investigation; IR planning/playbooks; remediation; offensive/pentest (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "not applicable (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG; fine-tuning; RL (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "yes (https://github.com/vnageshwaran-de/agentic-iot-security) (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "yes (https://doi.org/10.5281/zenodo.20726552) (you, 2026-11-01; two-reviewer consensus)"
+  }
+ },
+ "R0740": {
+  "title": "LLM-Based Agents for Cybersecurity: A Systematic Review of Architectures, Applications, and Open Challenges",
+  "year": 2026,
+  "venue": "Journal of Cybersecurity and Privacy",
+  "doi": "10.3390/jcp6050159",
+  "current_codes": {
+   "study_type": "review (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ1 orientation": "dual (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ1 task_stage": "CTI; detection; alert triage; threat hunting/investigation; IR planning/playbooks; remediation; forensics/reporting; offensive/pentest (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ2 architecture": "not applicable (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ2 adaptation": "prompting; RAG; fine-tuning; RL (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ4 code_available": "yes (https://doi.org/10.5281/zenodo.22025510) (you, 2026-10-31; two-reviewer evidence consensus under standing rule)",
+   "RQ4 data_available": "yes (https://doi.org/10.5281/zenodo.22025510) (you, 2026-10-31; two-reviewer evidence consensus under standing rule)"
+  }
+ },
+ "R0759": {
+  "title": "Generative AI and LLMs for Critical Infrastructure Protection: Evaluation Benchmarks, Agentic AI, Challenges, and Opportunities",
+  "year": 2025,
+  "venue": "Sensors",
+  "doi": "10.3390/s25061666",
+  "current_codes": {
+   "study_type": "review (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 orientation": "dual (you, 2026-11-01; two-reviewer consensus)",
+   "RQ1 task_stage": "detection; threat hunting/investigation; IR planning/playbooks; remediation; forensics/reporting; offensive/pentest (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 architecture": "not applicable (you, 2026-11-01; two-reviewer consensus)",
+   "RQ2 adaptation": "prompting; RAG; fine-tuning; RL (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 code_available": "not stated (you, 2026-11-01; two-reviewer consensus)",
+   "RQ4 data_available": "no (you, 2026-11-01; two-reviewer consensus)"
+  }
+ }
+}
