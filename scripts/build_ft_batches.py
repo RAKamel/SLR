@@ -4,13 +4,14 @@ import openpyxl
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data/screening/ai_screening/ft3_agy"
-CSV = ROOT / "data/fulltext/version_downloads_2026-11-24.csv"
+CSV = ROOT / os.environ.get("T112_CSV", "data/fulltext/version_downloads_2026-11-24.csv")
+STATUS = os.environ.get("T112_STATUS", "ok")
 CAP_CHARS = 450_000
 MAX_IDS = 4
 
 
 def load():
-    rows = [r for r in csv.DictReader(open(CSV, encoding="utf-8")) if r["status"] == "ok"]
+    rows = [r for r in csv.DictReader(open(CSV, encoding="utf-8")) if r["status"] == STATUS]
     wb = openpyxl.load_workbook(ROOT / "data/screening/corpus.xlsx", read_only=True)
     ws = wb["corpus"]
     it = ws.iter_rows(values_only=True)
@@ -28,6 +29,9 @@ def text_path(r):
 def main(only=None):
     global OUT, MAX_IDS, CAP_CHARS
     rows, meta = load()
+    if os.environ.get("T112_OUT"):
+        OUT = ROOT / os.environ["T112_OUT"]
+        CAP_CHARS = 190_000
     if only == {"--rest"}:  # smaller batches for ids whose first-round batch failed (large prompts failed headless)
         base = ROOT / "data/screening/ai_screening/ft3_agy"
         done = set()
@@ -49,7 +53,7 @@ def main(only=None):
         txt = tp.read_text(encoding="utf-8")
         title, doi = meta.get(r["id"], ("", ""))
         npages = txt.count("=== PDF page ")
-        items.append(dict(id=r["id"], title=title, doi=doi or "none", version=r["version_type"], text=txt, pages=npages, src=tp.name))
+        items.append(dict(id=r["id"], title=title, doi=doi or "none", version=r.get("version_type") or "published", text=txt, pages=npages, src=tp.name))
     batches, cur, size = [], [], 0
     for it in items:
         n = len(it["text"])

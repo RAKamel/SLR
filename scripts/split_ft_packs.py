@@ -20,7 +20,7 @@ def main(only=None):
     mine = set(LOG.read_text().split()) if LOG.exists() else set()
     done = []
     ap = BASE.parent
-    for d in sorted(list(BASE.glob("s??")) + list((ap / "ft3_agy_b2").glob("s??")) + list((ap / "ft3_agy_rerun").glob("R????"))):
+    for d in sorted(list(BASE.glob("s??")) + list((ap / "ft3_agy_b2").glob("s??")) + list((ap / "ft3_agy_r3").glob("s??")) + list((ap / "ft3_agy_rerun").glob("R????"))):
         f = d / "last.txt"
         if not f.exists():
             continue
