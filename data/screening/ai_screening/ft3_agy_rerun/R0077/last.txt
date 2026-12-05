@@ -1,0 +1,93 @@
+=====BEGIN R0077=====
+# R0077 — GenTI: Benchmarking LLMs for Autonomous IDPS Rule Generation for Unseen Attacks
+Venue/year: arXiv, 2026  ·  DOI: 10.1109/tnse.2026.3716998
+Text: 13 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> none found
+### IC2
+> p.12: "In this paper, we presented GenTI, a CTI-aware LLM framework that turns analyst prompts and attack payloads into verified IDPS and YARA rules."
+### IC3
+> p.7: "GenTI then enters an iterative refinement loop, where each rule candidate rk is evaluated on both attack and benign traffic."
+> p.13: "Overall, GENTI demonstrated that LLMs can move beyond simply copying existing signatures and instead act as CTI-aware agents for expanding and maintaining IDS rulebases against evolving real-world threats."
+### IC4
+> p.1: "The generated rules are executed in real time on (Snort/Suricata) and evaluated by syntax accuracy, semantic similarity, CTI coverage, security effectiveness as well as unseen attacks detection."
+> p.2: "To address these issues, we propose GenTI, a benchmark dataset (GTI) and LLM-driven workflow for automatic NIDPS rule generation."
+### EC1
+> none found
+### EC2
+> p.2: "After that, a three-stage prompt design is applied in which LLMs generate the initial rules and Chain-of-Thought (CoT) prompting refines the rule logic."
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "Overall, GenTI establishes the first large-scale benchmark that tightly couples rule-level CTI with LLM-based automation, enabling adaptive, self-evolving IDPS."
+> p.2: "To address these issues, we propose GenTI, a benchmark dataset (GTI) and LLM-driven workflow for automatic NIDPS rule generation."
+> p.9: "In this section, we present the experimental evaluation of GenTI, relying on the CTI-enriched GTI corpus introduced in Section IV."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "The generated rules are executed in real time on (Snort/Suricata) and evaluated by syntax accuracy, semantic similarity, CTI coverage, security effectiveness as well as unseen attacks detection."
+> p.2: "Secondly, we incorporate YARA-style payload-level signatures and translate them into IDPS-compatible logic, enabling the automatic generation of both detection as well as prevention rules (e.g., alert, drop, reject) at the payload level."
+> p.6: "Eighth, the system employs a multi-model LLM architecture to achieve robust and nearly accurate CTI enrichment of the security ruleset for those rules which have missing IOCs and or highly simple rules (step 11)."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Among these, NIDPS are particularly critical, as they monitor network traffic, identify suspicious or abnormal behavior, and generate alerts or protective actions to support security analysts."
+> p.5: "The same context is passed through the D3F3ND ontology to obtain corresponding defensive techniques and countermeasures."
+> p.7: "In this section, we introduce the GenTI framework, which transforms CTI-aware analyst prompts and representative attack payloads into verified IDPS rules."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.6: "Eighth, the system employs a multi-model LLM architecture to achieve robust and nearly accurate CTI enrichment of the security ruleset for those rules which have missing IOCs and or highly simple rules (step 11)."
+> p.6: "Furthermore, all intricate human language-based tasks, including the generation of use cases, the building of rationale, and linguistic enrichment for auto prompt refinement, are delegated to the DeepSeek-7B model."
+> p.7: "GenTI operates as an end-to-end pipeline that integrates prompt analysis, LLMbased rule synthesis, CTI-driven attack mapping, COT, iterative rule refinement, and a structured CoVe stage."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.7: "Using indicators extracted from r0 and the payloads, this module queries the CTI store built from AlienVault OTX, MISP and MITRE ATT&CK/D3FEND."
+> p.8: "The LLM component inside GenTI is trained not only on plain rule–prompt pairs, but also on auxiliary examples that encourage explicit reasoning and self-verification."
+> p.10: "The proposed GenTI model, trained with QLoRA, curriculum learning, and CoT/CoV-based augmentation, outperforms all baselines on every metric."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.13: "The dataset and code used in this study are available at https://figshare.com/s/f34cd4706de24eecf0d6"
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.2: "Firstly, to the best of our knowledge, we introduce GTI, the first benchmark dataset and CTI-enriched corpus tailored to LLM-based NIDPS rule generation."
+> p.13: "The dataset and code used in this study are available at https://figshare.com/s/f34cd4706de24eecf0d6"
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.7: "The process begins with an analyst describing the suspected threat in natural language (e.g., QakBot C2 traffic to a known Feodo Tracker host)."
+> p.7: "If Mk does not satisfy configurable thresholds, a feedback message Fk+1 is constructed and fed back into the LLM to produce a refined rule rk+1."
+> p.8: "The deployment guide summarises how the rule should be tested, monitored, and tuned before production use."
+> p.10: "Syntax accuracy measures whether the generated rules are accepted by the target engine without manual correction."
+
+## Reported results (verbatim numbers)
+> p.1: "Furthermore, our GenTI instantiation achieves a composite rule-quality score of 89.4%, with 94.8% CTI coverage, improving unseen attacks detection from 45% to 87.4% and reducing the false-positive rate from 8.5% to 2.3%."
+> p.10: "GenTI attains SA = 89.5%, SS = 87.2%, CC = 94.8% and SE 89.4, resulting in the highest composite score of 89.4%."
+> p.11: "In Fig. 7 (a), the detection rate for known attacks increases moderately from about 92% at baseline to 98.2% for GenTI."
+> p.11: "Although unseen attacks performance remains slightly below that for known attacks (88.4% versus 94.2%), the gap is substantially narrower than at baseline and is achieved with a significantly lower FP rate."
+=====END R0077=====

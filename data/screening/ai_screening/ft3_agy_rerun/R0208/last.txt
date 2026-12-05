@@ -1,0 +1,89 @@
+=====BEGIN R0208=====
+# R0208 — “Send to which account?” Evaluation of an LLM-based Scambaiting System
+Venue/year: arXiv 2025  ·  DOI: 10.1109/ecrime66972.2025.11327722
+Text: 13 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "According to the Federal Trade Commission (FTC), consumers reported over $12.5 billion in fraud losses in 2024, a 25% increase over the prior year."
+> p.1: "Moreover, 38% of individuals who reported fraud experienced a financial loss, representing an 11% rise from 2023."
+### IC2
+> p.1: "This paper presents the first large-scale, real-world evaluation of a scambaiting system powered by large language models (LLMs)."
+> p.2: "In this paper, we present the first large-scale evaluation of a real-world deployment of such a system."
+### IC3
+> p.2: "Recent research highlights the potential of LLM-based agents to autonomously converse with scammers [10], [11]."
+> p.4: "In this mode, the system autonomously generated all responses to scammers. The messages were sent to scammers without any edit."
+### IC4
+> p.1: "To bridge this gap, a proactive and emerging strategy involves using conversational honeypots to engage scammers and extract actionable threat intelligence."
+> p.2: "Despite growing interest in LLM-driven security applications, measuring the effectiveness of LLM-powered scambaiting for scam intelligence collection remains largely unexplored."
+### EC1
+> none found
+### EC2
+> p.3: "The system operates using a single-prompt architecture, in which a prompt is submitted to a ChatGPT-based model to generate the next best response in an ongoing engagement with a scammer."
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "This paper presents the first large-scale, real-world evaluation of a scambaiting system powered by large language models (LLMs)."
+> p.2: "To our knowledge, this is the first large-scale evaluation of an operational LLM-based scambaiting system engaging real-world scammers over a five-month deployment."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "To bridge this gap, a proactive and emerging strategy involves using conversational honeypots to engage scammers and extract actionable threat intelligence."
+> p.1: "Scambaiting refers to the proactive engagement with scammers by impersonating victims through deceptive engagements, with the goals of wasting the attacker’s time, disrupting their operations, and gathering threat intelligence."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.5: "Despite its defensive potential, scambaiting introduces important ethical and legal considerations."
+> p.12: "Our findings underline the potential of combining sophisticated conversational models with strategic human oversight, laying the groundwork for more robust, scalable, and adaptive active-defense solutions against evolving scam threats."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "The system operates using a single-prompt architecture, in which a prompt is submitted to a ChatGPT-based model to generate the next best response in an ongoing engagement with a scammer."
+> p.4: "The system supports multiple email accounts and predefined personas that impersonate different types of scam targets."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "In this context, a gen model (e.g., ChatGPT) can be prompted to produce responses that convincingly impersonate a potential victim."
+> p.4: "Since this system is deployed in a real-world setting, both the prompt templates and response strategies have evolved organically throughout the five-month data collection period."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "We acquired a dump of the system’s message database under a confidentiality agreement with the platform administrators."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "In this mode, the system autonomously generated all responses to scammers. The messages were sent to scammers without any edit."
+> p.4: "However, for safety reasons, a human operator was still required to manually review messages before sending."
+> p.4: "In this mode, human operators reviewed and optionally edited LLM-generated messages before they were sent."
+> p.4: "In some cases, human experts intervened to manually craft or refine responses, especially in high-stakes or ambiguous exchanges."
+
+## Reported results (verbatim numbers)
+> p.1: "Over a five-month deployment, the system initiated over 2,600 engagements with actual scammers, resulting in a dataset of more than 18,700 messages."
+> p.1: "It achieved an Information Disclosure Rate (IDR) of approximately 32%, successfully extracting sensitive financial information such as mule accounts."
+> p.1: "Additionally, the system maintained a Human Acceptance Rate (HAR) of around 70%, indicating strong alignment between LLM-generated responses and human operator preferences."
+> p.7: "Out of 2,638 seeded engagements, 466 led to mule account disclosures, corresponding to an overall Information Disclosure Rate (IDR) of 17.66%."
+=====END R0208=====

@@ -1,0 +1,96 @@
+=====BEGIN R0114=====
+# R0114 — Enhancing Autonomous System Security and Resilience With Generative AI: A Comprehensive Survey
+Venue/year: IEEE Access, 2024  ·  DOI: 10.1109/access.2024.3439363
+Text: 24 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 12 July 2024, accepted 31 July 2024, date of publication 6 August 2024, date of current version 16 August 2024."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Junho Hong ."
+> p.2: "The field of Generative Artificial Intelligence (GenAI) has seen significant expansion, prompting a comprehensive review of peer-reviewed surveys to highlight its progress and pinpoint areas for further research."
+### IC3
+> p.11: "Pioneering work by TII researchers has introduced multiagent LLMs that operate on individual devices, collaborating to plan and execute tasks."
+> p.12: "REAL [99] integrates LLMs into autonomous aerial robots’ control and mission planning frameworks for improved resilience and adaptability."
+### IC4
+> p.14: "Integrating GenAI and LLMs is transforming cybersecurity, especially in penetration testing and vulnerability assessments."
+> p.16: "This underscores the need for improvements in utilizing Twitter data for real-time Cyber Threat Intelligence (CTI) detection and enhancing NER accuracy."
+### EC1
+> p.8: "Generative Adversarial Networks (GAN) are instrumental in synthesizing these rare categories, thus augmenting the training data available for machine learning models [54]."
+> p.10: "At the heart of predictive maintenance are traditional ML algorithms that employ metrics like Remaining Useful Life (RUL) and Health Indicators to identify motor anomalies."
+### EC2
+> p.14: "Similarly, SecurityBERT leverages the BERT model to detect cyber threats in IoT networks with an impressive 98.2% accuracy, utilizing advanced encoding techniques such as Privacy-Preserving Fixed-Length Encoding (PPFLE) and the Byte-level Byte-Pair Encoder (BBPE) Tokenizer."
+> p.16: "The study focuses on how these models handle binary classification and Named Entity Recognition (NER) tasks."
+### EC3
+> p.17: "Prompt Injection attacks manipulate inputs to elicit specific, often malicious responses, often crafting seemingly normal prompts to trigger unintended model behaviors."
+> p.17: "Jailbreak attacks exploit the model’s safety and ethical guidelines, which are designed to prevent the generation of harmful content from producing prohibited outputs."
+### EC4
+> p.2: "We explore the technological foundations and novel applications of GenAI in scenarios such as Cybersecurity Enhancements in UxV operations, Predictive Maintenance for autonomous vehicles, Adaptive Traffic Management systems, and Robotic Automation."
+> p.7: "Research in this area is exploring applications that include improving self-awareness, anomaly detection, autonomous driving, predictive maintenance, fault management, self-healing, and safe landing capabilities."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "ABSTRACT This survey explores the transformative role of Generative Artificial Intelligence (GenAI) in enhancing the trustworthiness, reliability, and security of autonomous systems such as Unmanned Aerial Vehicles (UAVs), self-driving cars, and robotic arms."
+> p.2: "This survey categorizes existing research to underscore GenAI’s impact on cybersecurity, decision-making processes, and the development of resilient architectures."
+> p.2: "The field of Generative Artificial Intelligence (GenAI) has seen significant expansion, prompting a comprehensive review of peer-reviewed surveys to highlight its progress and pinpoint areas for further research."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.14: "Integrating GenAI and LLMs is transforming cybersecurity, especially in penetration testing and vulnerability assessments."
+> p.14: "Extensive research has focused on how GenAI techniques, particularly GANs and VAEs, can improve malware detection and intrusion prevention."
+> p.16: "LLMs are particularly adept at aggregating unstructured data from diverse sources, yet there has been limited research on their application in integrating threat intelligence."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.14: "In the dynamic field of cybersecurity, the roles of LLMs and GenAI have increasingly diversified into defensive and offensive capacities."
+> p.14: "Net-GPT, an offensive chatbot, utilizes LLMs to conduct Man-in-the-Middle (MiTM) attacks by manipulating UAV communications with Ground Control Stations (GCS), demonstrating the dual-use potential of these technologies [139]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "We focus on individual edge devices like robots and the aggregated information from the entire fleet."
+> p.10: "Generative Artificial Intelligence (GenAI) plays a crucial role in enhancing swarm intelligence, coordination, and the robustness of communication networks in autonomous fleets."
+> p.11: "Pioneering work by TII researchers has introduced multiagent LLMs that operate on individual devices, collaborating to plan and execute tasks."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "Techniques like continual pre-training and supervised fine-tuning are highlighted, along with proposed future research directions to improve LLM integration in cybersecurity."
+> p.9: "Their approach utilizes specialized prompting structures and high-level APIs for language models to manage robotics tasks."
+> p.14: "Additionally, BadGPT presents a novel backdoor attack against Reinforcement Learning (RL) fine-tuning in language models, highlighting vulnerabilities where attackers can manipulate the generated text by compromising the reward model during fine-tuning [140]."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.11: "These algorithms are often structured hierarchically, enhancing autonomy at multiple levels and reducing the need for human oversight, focusing on refining control and estimation capabilities at individual and fleet-wide scales."
+> p.13: "The Human Machine Teaming (HMT) Paradigm advances beyond human-in-the-loop systems to promote dynamic teamwork between people and autonomous systems within a feedback loop [101]."
+> p.17: "Observations in the industry highlight that despite substantial investments surpassing $100 billion in autonomous vehicles, these systems continue to struggle with edge cases and frequently require human intervention [150]."
+> p.18: "This involves providing human operators with tools to understand and verify the logic behind access control decisions and trust assessments."
+
+## Reported results (verbatim numbers)
+> p.11: "This approach refines sample trajectories and policy models across the fleet, achieving a 73.3% increase in cooperative search efficiency compared to traditional Deep Reinforcement Learning (DRL) methods [72]."
+> p.14: "Similarly, SecurityBERT leverages the BERT model to detect cyber threats in IoT networks with an impressive 98.2% accuracy, utilizing advanced encoding techniques such as Privacy-Preserving Fixed-Length Encoding (PPFLE) and the Byte-level Byte-Pair Encoder (BBPE) Tokenizer."
+> p.15: "The Document Level Analysis Model (DLAM) achieves an impressive 98% accuracy, while sentence-level models have shown diverse performance, with the highest reaching an 86% accuracy rate."
+> p.16: "For example, WGAN has been shown to generate malicious traffic such that the detection using traditional IDS drops from 97.3% to 47.6% [147]."
+=====END R0114=====

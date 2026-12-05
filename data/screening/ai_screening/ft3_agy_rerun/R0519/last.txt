@@ -1,0 +1,96 @@
+=====BEGIN R0519=====
+# R0519 — The AI-Cybersecurity Nexus: How Large Language Models are Reshaping Threat Intelligence and Digital Defense
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3658308
+Text: 30 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 29 December 2025, accepted 22 January 2026, date of publication 28 January 2026, date of current version 2 February 2026."
+> p.1: "2026 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License."
+### IC2
+> p.2: "This review advances the current body of knowledge on the intersection of large language models (LLMs) and cybersecurity through a comprehensive bibliometric and thematic assessment."
+> p.6: "This review follows established guidelines for reporting systematic reviews. In particular, the study adopts the PRISMA framework to ensure transparency across the identification, screening, eligibility, and inclusion stages of the literature selection process [67]."
+### IC3
+> p.11: "Study [74] presents MAD-CTI, a multi-agent framework powered by LLMs. MAD-CTI autonomously scrapes, classifies, and analyzes dark web content related to vulnerabilities, malware, and hacking activities."
+> p.17: "Study [4] introduces AUTOATTACKER, a modular LLM-driven system that automates cyberattacks using reasoning, planning, and command extraction."
+### IC4
+> p.11: "In parallel, study [34] presents GenDFIR, a context-aware LLM framework. GenDFIR combines Llama 3.1 with RAG to enhance digital forensics and incident response (DFIR)."
+> p.14: "The convergence of network security and LLMs has significantly reshaped the capabilities of Intrusion Detection Systems (IDS). This enables deeper contextual analysis, greater adaptability, and more precise identification of anomalous or malicious behavior."
+### EC1
+> p.6: "A total of 31 studies were excluded at this stage for the following primary reasons: i absence of a clear LLM component, ii lack of substantive cybersecurity focus, iii or insufficient methodological detail."
+> p.9: "Temporal analysis indicates that early studies (2015–2018) predominantly addressed classical machine learning and natural language processing techniques for cybersecurity tasks such as intrusion detection and log analysis."
+### EC2
+> p.10: "Study [70] evaluates LLM-based chatbots, like ChatGPT, for binary classification and Named Entity Recognition (NER) in OSINT processing. It identifies both the promise and current limits of these tools compared to domain-specific models."
+> p.12: "Study [42] tests five LLM chatbots—ChatGPT-4, ChatGPT-3.5, Claude, Bard/Gemini 1, and LLaMA-2—on 104 OWASP Top 10 vulnerabilities and 97 patched PHP samples. It focuses on diagnostic precision and false-positive rates."
+### EC3
+> p.3: "Studies [16], [17], [18], [19], [20], and [21] emphasize the security risks and adversarial threats associated with LLMs themselves. These include model-level attacks such as prompt injection and parameter extraction, as well as application-level vulnerabilities seen in real-world scenarios."
+> p.16: "As LLMs become integral to cybersecurity workflows, their susceptibility to adversarial manipulation is a critical concern. These vulnerabilities include prompt injection, jailbreaking, model inversion, backdoor attacks, and data poisoning."
+### EC4
+> p.6: "In the screening stage, titles and abstracts of the 198 records were reviewed. As a result, 49 records were excluded for being irrelevant to large language models or cybersecurity, leaving 149 articles for full-text evaluation."
+> p.13: "Study [41] addresses trust issues in decentralized finance (DeFi) by proposing a multi-model AI framework. This framework calculates TrustScore ratings for DeFi projects."
+### EC5
+> p.8: "No truncation operators were applied in order to maintain semantic precision and reduce false-positive results. Only publications written in English were considered."
+> p.9: "The corpus consists predominantly of peer-reviewed journal and conference publications, complemented by a smaller number of preprints and conceptual works."
+
+## study_type
+Current value: not coded yet
+> p.2: "To address this gap, this study adopts a bibliometric and thematic review approach to analyze research at the intersection of LLMs and cybersecurity."
+> p.26: "This study presented a comprehensive bibliometric and thematic review of research at the intersection of large language models and cybersecurity."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Originally developed for general-purpose Natural Language Processing (NLP) tasks, LLMs are now being actively explored in cybersecurity contexts ranging from threat intelligence analysis to vulnerability detection and incident response [3]."
+> p.11: "In parallel, study [34] presents GenDFIR, a context-aware LLM framework. GenDFIR combines Llama 3.1 with RAG to enhance digital forensics and incident response (DFIR)."
+> p.12: "Studies [45], [87], and [88] explore the integration of LLMs into offensive cybersecurity practices, particularly automated penetration testing and SQL injection mitigation."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.9: "The coexistence of defensive applications and offensive or dual-use studies highlights the evolving dual role of LLMs in contemporary cybersecurity research."
+> p.21: "Answer to RQ4: The review confirms that LLMs exhibit a pronounced dual-use character, enabling both defensive cybersecurity applications and adversarial misuse, including automated attack generation and prompt manipulation."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "By covering literature published between 2015 and 2025, including both primary research and review studies, the analysis captures the transition from early NLP-driven security solutions to recent LLM-centric architectures, such as Retrieval-Augmented Generation (RAG) and multi-agent systems."
+> p.11: "Study [74] presents MAD-CTI, a multi-agent framework powered by LLMs. MAD-CTI autonomously scrapes, classifies, and analyzes dark web content related to vulnerabilities, malware, and hacking activities."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.5: "Through fine-tuning and prompt engineering, LLMs can adapt to specialized tasks not encountered during pretraining. This enhances their effectiveness in real-world and domain-specific scenarios [31]."
+> p.5: "RAG augments LLMs with external knowledge retrieved from a knowledge database [44]. RAG is a strategy used in LLMs to improve accuracy and specificity."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.9: "These exported datasets formed the basis for all subsequent bibliometric and scientometric analyses."
+> p.9: "Following duplicate removal and screening, a total of 118 primary research articles and 31 review papers published between 2015 and 2025 were included in the final analytical corpus."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Their ability to analyze unstructured textual data, summarize complex reports, and assist human analysts has led to growing interest in both defensive and offensive cybersecurity applications [4], [5]."
+> p.12: "Accordingly, current evidence suggests that LLMs should be viewed as supportive analytical components rather than mature, standalone cybersecurity solutions, highlighting the need for extensive benchmarking, real-world validation, and human-in-the-loop deployment strategies."
+> p.19: "However, ensuring provenance, explainability, and operational reliability remains contingent on controlled deployment settings and the integration of human-in-the-loop validation mechanisms [95], [110]."
+> p.26: "Overall, this review highlights that the current value of LLMs in cybersecurity lies primarily in augmenting human expertise rather than replacing established security infrastructures."
+
+## Reported results (verbatim numbers)
+> p.6: "During the identification stage, the database search yielded 226 records. After removing duplicate records (n = 28), 198 unique studies remained for further assessment."
+> p.6: "Finally, 118 primary research articles and 31 review papers met all inclusion criteria and were retained for the qualitative synthesis and bibliometric analysis."
+> p.14: "Experimental results on real-world datasets show that GPT-4 can achieve accuracy and F1 Scores above 95% with only 10 in-context examples."
+> p.17: "The framework achieved an average jailbreak success rate of 69.21% across various sensitive content categories."
+=====END R0519=====

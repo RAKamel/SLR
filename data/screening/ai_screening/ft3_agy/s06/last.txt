@@ -1,0 +1,350 @@
+=====BEGIN R0200=====
+# R0200 — Securing LLM-Generated Embedded Firmware Through AI Agent-Driven Validation and Patching
+Venue/year: arXiv 2025  ·  DOI: 10.1109/cascon66301.2025.00044
+Text: 9 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Ontario Tech University akramul.azim@ontariotechu.ca arXiv:2509.09970v1 [cs.CR] 12 Sep 2025"
+### IC2
+> p.1: "Ontario Tech University akramul.azim@ontariotechu.ca arXiv:2509.09970v1 [cs.CR] 12 Sep 2025"
+> p.1: "This paper proposes a three-phase methodology that combines LLM-based firmware generation with automated security validation and iterative refinement in a virtualized environment."
+### IC3
+> p.1: "Specialized AI agents for Threat Detection, Performance Optimization, and Compliance Verification collaborate to improve detection and remediation."
+> p.3: "This entire process is augmented by specialized AI agents that work alongside the LLM, providing domain-specific expertise in threat detection, performance optimization, and compliance verification."
+### IC4
+> p.1: "Identified issues are categorized using CWE, then used to prompt targeted LLM-generated patches in an iterative loop."
+> p.4: "By automating this iterative fuzz-patch cycle with intelligent agent oversight, the framework continuously improves LLM-generated firmware with minimal human intervention."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> p.1: "However, they also introduce risks such as prompt injection and task hijacking, especially in adversarial settings."
+### EC4
+> p.3: "In the context of LLM-generated firmware for embedded systems, we identify three primary security threats that our methodology aims to address: buffer overflow, race conditions, and denial of service (DoS) [17]."
+### EC5
+> p.1: "Ontario Tech University akramul.azim@ontariotechu.ca arXiv:2509.09970v1 [cs.CR] 12 Sep 2025"
+
+## study_type
+Current value: not coded yet
+> p.1: "Experiments show a 92.4% Vulnerability Remediation Rate (37.3% improvement), 95.8% Threat Model Compliance, and 0.87 Security Coverage Index."
+> p.8: "The comparative evaluation presented in Table III demonstrates the substantial impact of AI agent integration on firmware quality across multiple performance dimensions."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Identified issues are categorized using CWE, then used to prompt targeted LLM-generated patches in an iterative loop."
+> p.4: "The Large Language Model (LLM) processes detailed error reports containing stack traces, memory dumps, and timing violations to generate potential remediation patches."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "This process enhances firmware security and performance while contributing an open-source dataset for future research."
+> p.4: "By automating this iterative fuzz-patch cycle with intelligent agent oversight, the framework continuously improves LLM-generated firmware with minimal human intervention."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "Specialized AI agents for Threat Detection, Performance Optimization, and Compliance Verification collaborate to improve detection and remediation."
+> p.5: "In contrast to traditional single-model approaches, the multi-agent system allows for parallel analysis, cross-validation of findings, and more comprehensive code assessments to be conducted."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "Using structured prompts, models like GPT-4 generate firmware for networking and control tasks, deployed on FreeRTOS via QEMU."
+> p.4: "The LLM is prompted to generate a revised version of the firmware with targeted fixes for the reported issues, with improvements further refined by the Compliance Verification Agent to ensure industry standard adherence."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.7: "The complete implementation, including all referenced source files and AI agent integration components, is available in our public repository1."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.7: "Plans for an open repository of discovered vulnerabilities, logs, and fuzz inputs. Some basic structure demonstrated."
+> p.9: "We also plan to expand our JSON-based vulnerability logs into a publicly available dataset to support reproducibility and community-driven improvements."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "This collaborative multi-agent approach requires minimal human validation before patches are merged into the codebase."
+> p.4: "By automating this iterative fuzz-patch cycle with intelligent agent oversight, the framework continuously improves LLM-generated firmware with minimal human intervention."
+> p.9: "Second, although our AI agents significantly reduce human effort, minimal manual oversight remains necessary for edge-case vulnerabilities and hardware-specific constraints."
+
+## Reported results (verbatim numbers)
+> p.1: "Experiments show a 92.4% Vulnerability Remediation Rate (37.3% improvement), 95.8% Threat Model Compliance, and 0.87 Security Coverage Index."
+> p.1: "Real-time metrics include 8.6ms worst-case execution time and 195µs jitter."
+> p.8: "Specifically, the combined agent approach achieved a Vulnerability Remediation Rate (VRR) of 92.4%, representing a 37.3% improvement over the LLMonly baseline of 67.3%."
+> p.8: "The Security Coverage Index (SCI) similarly increased from 0.65 to 0.87, indicating substantially improved security posture."
+=====END R0200=====
+=====BEGIN R0208=====
+# R0208 — “Send to which account?” Evaluation of an LLM-based Scambaiting System
+Venue/year: arXiv 2025  ·  DOI: 10.1109/ecrime66972.2025.11327722
+Text: 13 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Department of Computer Science, UNCW, Wilmington, USA jafarikhaht@uncw.edu arXiv:2509.08493v1 [cs.CR] 10 Sep 2025"
+### IC2
+> p.1: "Department of Computer Science, UNCW, Wilmington, USA jafarikhaht@uncw.edu arXiv:2509.08493v1 [cs.CR] 10 Sep 2025"
+> p.1: "This paper presents the first large-scale, real-world evaluation of a scambaiting system powered by large language models (LLMs)."
+### IC3
+> p.2: "Recent research highlights the potential of LLM-based agents to autonomously converse with scammers [10], [11]."
+> p.4: "In this mode, the system autonomously generated all responses to scammers."
+### IC4
+> p.1: "To bridge this gap, a proactive and emerging strategy involves using conversational honeypots to engage scammers and extract actionable threat intelligence."
+> p.1: "Scambaiting refers to the proactive engagement with scammers by impersonating victims through deceptive engagements, with the goals of wasting the attacker’s time, disrupting their operations, and gathering threat intelligence."
+### EC1
+> none found
+### EC2
+> p.3: "The system operates using a single-prompt architecture, in which a prompt is submitted to a ChatGPT-based model to generate the next best response in an ongoing engagement with a scammer."
+### EC3
+> none found
+### EC4
+> p.1: "Index Terms—Scambaiting, Large Language Models, Conversational Honeypots, Financial Fraud, Generative AI, Autonomous Cyber Defense"
+### EC5
+> p.1: "Department of Computer Science, UNCW, Wilmington, USA jafarikhaht@uncw.edu arXiv:2509.08493v1 [cs.CR] 10 Sep 2025"
+
+## study_type
+Current value: not coded yet
+> p.1: "Over a five-month deployment, the system initiated over 2,600 engagements with actual scammers, resulting in a dataset of more than 18,700 messages."
+> p.2: "To our knowledge, this is the first large-scale evaluation of an operational LLM-based scambaiting system engaging real-world scammers over a five-month deployment."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "To bridge this gap, a proactive and emerging strategy involves using conversational honeypots to engage scammers and extract actionable threat intelligence."
+> p.1: "Scambaiting refers to the proactive engagement with scammers by impersonating victims through deceptive engagements, with the goals of wasting the attacker’s time, disrupting their operations, and gathering threat intelligence."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Index Terms—Scambaiting, Large Language Models, Conversational Honeypots, Financial Fraud, Generative AI, Autonomous Cyber Defense"
+> p.5: "Active defense framework [16] provides essential guidelines to ensure that proactive security measures, such as deceptive engagements and honeypot interactions, remain both legally compliant and ethically sound."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "The system operates using a single-prompt architecture, in which a prompt is submitted to a ChatGPT-based model to generate the next best response in an ongoing engagement with a scammer."
+> p.4: "The system supports multiple email accounts and predefined personas that impersonate different types of scam targets."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "In this context, a gen model (e.g., ChatGPT) can be prompted to produce responses that convincingly impersonate a potential victim."
+> p.3: "The system operates using a single-prompt architecture, in which a prompt is submitted to a ChatGPT-based model to generate the next best response in an ongoing engagement with a scammer."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "We acquired a dump of the system’s message database under a confidentiality agreement with the platform administrators."
+> p.5: "In this work, all data was handled carefully by an enterprise entity operating fully within the bounds of U.S. law and industry best practices."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "A human operator then reviews the suggestion, optionally edits it, and approves it for sending."
+> p.4: "In this mode, the system autonomously generated all responses to scammers."
+> p.4: "In this mode, human operators reviewed and optionally edited LLM-generated messages before they were sent."
+
+## Reported results (verbatim numbers)
+> p.1: "It achieved an Information Disclosure Rate (IDR) of approximately 32%, successfully extracting sensitive financial information such as mule accounts."
+> p.1: "Additionally, the system maintained a Human Acceptance Rate (HAR) of around 70%, indicating strong alignment between LLM-generated responses and human operator preferences."
+> p.1: "In particular, the system struggled with engagement takeoff: only 48.7% of scammers responded to the initial seed message sent by defenders."
+> p.7: "Among the 466 successful engagements, disclosures occurred after an average of 10.3 message turns, with a median of 8.0 turns and a range from 2 to 60."
+=====END R0208=====
+=====BEGIN R0211=====
+# R0211 — Evaluating Multimodal LLMs for Context-Aware Forensic Image Interpretation
+Venue/year: 2025  ·  DOI: 10.1007/s44227-026-00102-6
+Text: 20 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Posted Date: December 15th, 2025 DOI: https://doi.org/10.21203/rs.3.rs-7372632/v1 License: This work is licensed under a Creative Commons Attribution 4.0 International License."
+### IC2
+> p.1: "Posted Date: December 15th, 2025 DOI: https://doi.org/10.21203/rs.3.rs-7372632/v1 License: This work is licensed under a Creative Commons Attribution 4.0 International License."
+> p.1: "Research Article Keywords: Multimodal Large Language Models (LLMs), Artificial Intelligence in Forensics, Mobile Forensics, Automated Image Recognition, Agentic Architectures, CrewAI, LangGraph, Explainable AI (XAI), Forensic Automation and Orchestration"
+### IC3
+> p.2: "To enhance interpretability and reduce false positives, we integrated an agentic orchestration layer using CrewAI and LangGraph, which structured multimodal reasoning through dedicated sub-agents for provenance validation, perception, mannequin discrimination, and evidence-grounded attribution."
+> p.4: "We extend this baseline framework by integrating an agentic architecture that coordinates multimodal inference with explicit verification, abstention logic, and evidence-based reasoning."
+### IC4
+> p.2: "Digital forensics is vital for analyzing extensive image data from mobile devices to identify individuals and activities in investigations."
+> p.8: "This process was chosen to mimic how images might be recovered during a real-world mobile device investigation."
+### EC1
+> none found
+### EC2
+> p.2: "This study assesses multimodal Large Language Models (LLMs) - Google’s Gemini 1.5 Pro, open-source LLAVA, and GPT-4o for detecting military personnel in 434 mobile device images, including military personnel, mannequins, and civilians."
+### EC3
+> none found
+### EC4
+> p.2: "Digital forensics is vital for analyzing extensive image data from mobile devices to identify individuals and activities in investigations."
+> p.2: "This study assesses multimodal Large Language Models (LLMs) - Google’s Gemini 1.5 Pro, open-source LLAVA, and GPT-4o for detecting military personnel in 434 mobile device images, including military personnel, mannequins, and civilians."
+### EC5
+> p.1: "Posted Date: December 15th, 2025 DOI: https://doi.org/10.21203/rs.3.rs-7372632/v1 License: This work is licensed under a Creative Commons Attribution 4.0 International License."
+
+## study_type
+Current value: not coded yet
+> p.2: "This study assesses multimodal Large Language Models (LLMs) - Google’s Gemini 1.5 Pro, open-source LLAVA, and GPT-4o for detecting military personnel in 434 mobile device images, including military personnel, mannequins, and civilians."
+> p.7: "To conduct our experiments, we assembled a dataset of 434 images comprising three distinct categories:"
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "Digital forensics is vital for analyzing extensive image data from mobile devices to identify individuals and activities in investigations."
+> p.8: "This process was chosen to mimic how images might be recovered during a real-world mobile device investigation."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "Digital forensics is vital for analyzing extensive image data from mobile devices to identify individuals and activities in investigations."
+> p.14: "The reproducibility of LangGraph outputs makes it particularly well aligned with evidentiary standards such as NIST SP 800 − 101 and ISO/IEC 27037."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "To enhance interpretability and reduce false positives, we integrated an agentic orchestration layer using CrewAI and LangGraph, which structured multimodal reasoning through dedicated sub-agents for provenance validation, perception, mannequin discrimination, and evidence-grounded attribution."
+> p.8: "Beyond single-pass prompting, we implemented an agentic orchestration layer using two frameworks: (i) CrewAI for cooperative, conversational sub-agents, and (ii) LangGraph for a deterministic directed acyclic graph (DAG) pipeline."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.8: "Tooling included YOLOv8 for person/insignia bounding boxes, Tesseract for text on patches, and CLIP embeddings for retrieval against a small curated insignia/patch gallery (5 exemplars per country/branch)."
+> p.8: "The prompts were designed to elicit information about the presence of military personnel in the images and related attributes."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.8: "The images were sourced from a combination of publicly available datasets and online image repositories."
+> p.8: "For more details on the image acquisition and iOS backup extraction process, please refer to our previous research [19]."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "This manual process is not only timeconsuming and resource-intensive, but also prone to human error, potentially leading to missed leads or inaccurate conclusions."
+> p.13: "This suggests that such models can serve as valuable tools for triaging large image datasets in digital forensic investigations but remain limited for autonomous decision-making."
+
+## Reported results (verbatim numbers)
+> p.2: "The models achieved strong recall (0.99 for Gemini, 0.98 for LLAVA, and 0.91 for GPT-4o) but only moderate precision (0.69, 0.69, and 0.67 respectively), reflecting a notable rate of mannequininduced false positives.]"
+> p.2: "These agentic frameworks substantially improved forensic reliability: CrewAI achieved 0.88 precision with a mannequin false-positive rate of 0.12, while LangGraph reached 0.90 precision and reduced false positives to 0.08."
+> p.12: "The baseline precision, averaged across Gemini (0.69), LLAVA (0.69), and GPT-4o (0.67), was approximately 0.68."
+> p.12: "The false positive rate on mannequin images decreased from an average of 0.27 across LLMs to 0.12 for CrewAI and 0.08 for LangGraph."
+=====END R0211=====
+=====BEGIN R0255=====
+# R0255 — ARuleCon: Agentic Security Rule Conversion
+Venue/year: WWW '26 (2026)  ·  DOI: 10.1145/3774904.3792458
+Text: 12 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "In Proceedings of the ACM Web Conference 2026 (WWW ’26), April 13–17, 2026, Dubai, United Arab Emirates. ACM, New York, NY, USA, 12 pages."
+> p.1: "WWW ’26, Dubai, United Arab Emirates © 2026 Copyright held by the owner/author(s)."
+### IC2
+> p.1: "In Proceedings of the ACM Web Conference 2026 (WWW ’26), April 13–17, 2026, Dubai, United Arab Emirates. ACM, New York, NY, USA, 12 pages."
+> p.1: "Hoon Wei Lim Cyber Special Ops-R&D, NCS Group Singapore, Singapore hoonwei.lim@ncs.com.sg arXiv:2604.06762v1 [cs.CR] 8 Apr 2026"
+### IC3
+> p.1: "In this paper, we propose ARuleCon, an agentic SIEM-rule conversion approach."
+> p.2: "Then, two autonomous reflection agents including Agentic-RAG pipeline and Python-based consistency check are introduced to dynamically correct the draft rules, ensuring faithful conversion between keyword remapping, logic preserving, and functional equivalence."
+### IC4
+> p.1: "Security Information and Event Management (SIEM) systems make it possible for detecting intrusion anomalies in real-time manner by their applied security rules."
+> p.1: "Security Operation Centers (SOCs) serve as frontline defense, tasked with continuously monitoring and responding to these threats in real time."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "Hoon Wei Lim Cyber Special Ops-R&D, NCS Group Singapore, Singapore hoonwei.lim@ncs.com.sg arXiv:2604.06762v1 [cs.CR] 8 Apr 2026"
+
+## study_type
+Current value: not coded yet
+> p.2: "Running ARuleCon upon 1,492 pairs of rule conversion across five mainstream SIEM platforms, results show that ARuleCon consistently improves logic alignment, semantic validity, and execution success, outperforming general LLMs by around 15% in similarity alignment."
+> p.2: "We conduct a comprehensive evaluation of ARuleCon, using models of GPT-5, DeepSeek-V3, LLaMa-3."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Security Information and Event Management (SIEM) systems make it possible for detecting intrusion anomalies in real-time manner by their applied security rules."
+> p.3: "Patternmatching languages such as Google Chronicle’s YARA-L adopt a more declarative style, describing conditions and (optionally) ordered event sequences over a unified data model, which favors concise, reusable matching logic for threat hunting."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Security Operation Centers (SOCs) serve as frontline defense, tasked with continuously monitoring and responding to these threats in real time."
+> p.1: "Security Information and Event Management (SIEM) systems make it possible for detecting intrusion anomalies in real-time manner by their applied security rules."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "Then, two autonomous reflection agents including Agentic-RAG pipeline and Python-based consistency check are introduced to dynamically correct the draft rules, ensuring faithful conversion between keyword remapping, logic preserving, and functional equivalence."
+> p.4: "To handle the heterogeneous rule syntax, our source agent is tasked with parsing the core logic of source rules into a vendor-agnostic template of IR, enabling the model to prioritize semantic logic over syntactic details."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "In addition, we introduce two agentic reflection mechanisms that enable ARuleCon to dynamically refine structural, syntactic, and semantic nuances during conversion."
+> p.4: "Third, an Agentic RAG process refines this draft through a to-do list of subtasks, enabling iterative retrieval from vendor documentation."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.2: "We release the source codes 1 for community development, while the prototype is being commercialized by our industry partners."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Rule conversion can be performed manually by security experts, which are slow and imposes a heavy workload."
+> p.2: "Manually validating detection behavior against real logs is costly and slow, particularly when dealing with nested conditions, custom macros, or event aggregation."
+> p.2: "Finally, we perform case studies and interview with our industry collaborators in Singtel Singapore, which showcases that ARuleCon can significantly save expert’s time on understanding cross-SIEM’s documentation and remapping logic."
+
+## Reported results (verbatim numbers)
+> p.1: "We present a comprehensive evaluation of ARuleCon ranging from textual alignment and the execution success, showcasing ARuleCon can convert rules with higher fidelity, outperforming the baseline LLM models by 15% averagely."
+> p.2: "Running ARuleCon upon 1,492 pairs of rule conversion across five mainstream SIEM platforms, results show that ARuleCon consistently improves logic alignment, semantic validity, and execution success, outperforming general LLMs by around 15% in similarity alignment."
+=====END R0255=====

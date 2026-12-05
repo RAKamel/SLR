@@ -1,0 +1,192 @@
+=====BEGIN R0359=====
+# R0359 — Recent Advances in Generative Artificial Intelligence for Communication Networks
+Venue/year: IEEE OJCOMS, 2026  ·  DOI: 10.1109/ojcoms.2026.3734283
+Text: 26 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Date of publication 16 September 2026; date of current version 6 October 2026."
+> p.1: "© 2026 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License."
+### IC2
+> p.1: "Received 13 August 2026; revised 11 September 2026; accepted 13 September 2026."
+> p.1: "This paper surveys recent advances in applying GenAI to networking, structured around unifying operational patterns (Intent→Plan→Act, Predict→Allocate→Adapt, Detect→Explain→Recover)."
+### IC3
+> p.8: "A GenAI model, typically an LLM, performs semantic parsing and grounds the intent against the current network context."
+> p.13: "In the context of GenAI, LLMs act as reasoning agents that process telemetry data, develop plans and initiate appropriate network actions."
+### IC4
+> p.6: "This makes GANs a structurally natural ﬁt for adversarial traﬃc generation and penetration testing simulation [18], [19]."
+> p.9: "A technique is assigned DER as its primary pattern when its dominant contribution is anomaly or attack detection, root-cause explanation, hypothesis generation, mitigation, or recovery."
+### EC1
+> p.1: "Unlike traditional machine learning approaches that focus on prediction or classiﬁcation, GenAI models learn the underlying structure of data and generate new instances resembling the observed distribution."
+> p.2: "Recent advances in generative modeling have produced four major model families directly relevant to networking: Generative Adversarial Networkss (GANs), Variational Autoencoders (VAEs), diﬀusion models, and transformerbased Large Language Models (LLMs)."
+### EC2
+> p.4: "Traditional ML approaches for networking are predominantly discriminative: they model P(y|x) to classify, regress, or predict from observed inputs."
+> p.6: "The autoregressive generation process enables coherent text generation, conﬁguration synthesis, policy generation, and reasoning over sequential network events."
+### EC3
+> p.3: "This survey therefore addresses both domains within a uniﬁed framework, making their interdependencies explicit through the IPA, PAA and DER patterns, as well as through Table 9."
+> p.18: "Adversaries can exploit vulnerabilities in GenAI pipelines by crafting adversarial inputs that evade detection, injecting poisoned updates into distributed training, or leveraging hallucinations to mislead operators and automation systems."
+### EC4
+> p.4: "The remainder of this paper is organized as follows. Section II discusses how GenAI integrates with core network management functions, including orchestration, optimization and fault management."
+> p.14: "Beyond traﬃc-level optimization, GenAI is increasingly applied to physical and link layer tasks in the RAN."
+### EC5
+> p.1: "Received 13 August 2026; revised 11 September 2026; accepted 13 September 2026."
+> p.1: "Date of publication 16 September 2026; date of current version 6 October 2026."
+
+## study_type
+Current value: not coded yet
+> p.1: "This paper surveys recent advances in applying GenAI to networking, structured around unifying operational patterns (Intent→Plan→Act, Predict→Allocate→Adapt, Detect→Explain→Recover)."
+> p.2: "Several surveys have recently examined the role of GenAI in communication systems."
+> p.4: "The novelty of this survey lies in three dimensions:"
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.6: "This makes GANs a structurally natural ﬁt for adversarial traﬃc generation and penetration testing simulation [18], [19]."
+> p.9: "A technique is assigned DER as its primary pattern when its dominant contribution is anomaly or attack detection, root-cause explanation, hypothesis generation, mitigation, or recovery."
+> p.20: "It then explains the suspected incident by correlating traﬃc features, alarms, logs, topology information, and model provenance to produce a root-cause narrative or ranked hypothesis list."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.6: "From a communication network perspective, the adversarial objective directly reﬂects the cat-and-mouse dynamics of network security: the generator models an attacker synthesizing traﬃc to evade detection, while the discriminator models the intrusion detection system."
+> p.17: "For operational security, we use the DER pattern as the primary unifying framework because most of the reviewed methods detect anomalous or adversarial behaviour, explain or localize its likely cause, and initiate mitigation or recovery."
+> p.19: "From a security perspective, GenAI complements privacy-preserving mechanisms by enabling data-driven threat modeling and adaptive defense strategies, though with important limitations."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.11: "Techniques such as drift-aware monitoring and periodic retraining of planner agents can mitigate this risk."
+> p.13: "In the context of GenAI, LLMs act as reasoning agents that process telemetry data, develop plans and initiate appropriate network actions."
+> p.13: "This pipeline forms a closed-loop system where GenAI agents iteratively reﬁne operations in response to network state changes."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.6: "Instruction tuning, Retrieval-Augmented Generation (RAG), and Reinforcement Learning from Human Feedback (RLHF) further adapt pretrained LLMs to networking tasks while improving robustness and domain-speciﬁc reasoning."
+> p.9: "GenAI models, typically LLMs with RAG, retrieve the relevant logs and topology information from D."
+> p.10: "The primary mitigation strategies, quantization, knowledge distillation, Low-Rank Adaptation (LoRA)-based ﬁne-tuning and latent diﬀusion, each involve a capability-eﬃciency trade-oﬀ:"
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.8: "Plans that fail validation are returned to fI or escalated for human-in-the-loop review."
+> p.9: "If bt = 1 but ρD < ρmin, the event is routed for human-inthe-loop review instead of triggering automatic recovery."
+> p.10: "Outputs that fail validation are looped back to the intent or to human-in-the-loop review, as critical decisions in high-assurance environments should be reviewed by network operators [52]."
+> p.18: "In safety-critical systems, such hallucinations can trigger misconﬁgurations and countermeasures include grounding outputs via domain-speciﬁc schemas, validating them against digital twin simulations [14], [28] and enforcing human-in-the-loop oversight."
+
+## Reported results (verbatim numbers)
+> p.18: "Ferrag et al. [19] highlight how poisoning in 6G IoT digital twins can reduce anomaly detection accuracy by more than 60%."
+> p.19: "Ferrag et al. [19] demonstrate that poisoning attacks become substantially more eﬀective when malicious clients exploit distribution shift to avoid detection, reducing multi-class intrusion detection accuracy from 94.18% to 30.04% under non-iid conditions."
+=====END R0359=====
+=====BEGIN R0372=====
+# R0372 — Autonomic Microservice Management via Agentic AI and MAPE-K Integration
+Venue/year: arXiv, 2025  ·  DOI: 10.1007/978-3-032-04403-7_11
+Text: 14 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2506.22185v1 [cs.SE] 27 Jun 2025 Autonomic Microservice Management via Agentic AI and MAPE-K Integration"
+### IC2
+> p.1: "arXiv:2506.22185v1 [cs.SE] 27 Jun 2025 Autonomic Microservice Management via Agentic AI and MAPE-K Integration"
+> p.12: "In this vision paper, we presented our framework, which is the first to unify the autonomic computing theory and the MAPE-K cycle with the novel scenarios enabled by the agentic AI in the context of microservice architecture."
+### IC3
+> p.1: "We propose a framework based on MAPE-K, which leverages agentic AI, for autonomous anomaly detection and remediation to address the daunting task of highly distributed system management."
+> p.8: "Previous research showed that AI models such as LLMs can perform preliminary security risk analysis [17,18]; therefore, AAI can leverage LLM to evaluate the risk associated with the formulated plan."
+### IC4
+> p.5: "When anomalies are detected, the Agent not only alerts the practitioner but also provides actionable insights and recommended solutions."
+> p.6: "This section presents the envisioned framework for autonomous anomaly detection and remediation leveraging Agentic AIs."
+### EC1
+> p.4: "Previous empirical work has demonstrated the potential benefits on the use of MAPE-K in combination with AI, with techniques such as Markov decision processes [27], artificial neural networks [28] and Long-Short Term Memory (LSTM) models [14]."
+> p.8: "Previous research showed that AI models such as LLMs can perform preliminary security risk analysis [17,18]; therefore, AAI can leverage LLM to evaluate the risk associated with the formulated plan."
+### EC2
+> p.2: "An Agentic AI system can sense its environment, reason through different courses of action, and make decisions to reach specific goals."
+> p.2: "AAI is proactive; in other words, it initiates actions and does not merely react to explicit commands or input."
+### EC3
+> p.1: "While microservices are revolutionizing cloud computing by offering unparalleled scalability and independent deployment, their decentralized nature poses significant security and management challenges that can threaten system stability."
+> p.12: "Continuous data collection and analysis raise privacy and security concerns, especially when considering the organizational layer."
+### EC4
+> p.1: "Practitioners and researchers can customize the framework to enhance system stability, reduce downtime, and monitor broader system quality attributes such as system performance level, resilience, security, and anomaly management, among others."
+> p.3: "This layer concerns the static components of a microservice, e.g., source code."
+### EC5
+> p.1: "arXiv:2506.22185v1 [cs.SE] 27 Jun 2025 Autonomic Microservice Management via Agentic AI and MAPE-K Integration"
+> p.12: "In this vision paper, we presented our framework, which is the first to unify the autonomic computing theory and the MAPE-K cycle with the novel scenarios enabled by the agentic AI in the context of microservice architecture."
+
+## study_type
+Current value: not coded yet
+> p.11: "Thus, the future empirical validation will lay the cornerstone of AAI for microservice anomaly detection and remediation."
+> p.12: "In this vision paper, we presented our framework, which is the first to unify the autonomic computing theory and the MAPE-K cycle with the novel scenarios enabled by the agentic AI in the context of microservice architecture."
+> p.12: "Our future research effort will focus on implementing the proposed framework, empirically validating it, and overcoming the highlighted limitations."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "We propose a framework based on MAPE-K, which leverages agentic AI, for autonomous anomaly detection and remediation to address the daunting task of highly distributed system management."
+> p.5: "When anomalies are detected, the Agent not only alerts the practitioner but also provides actionable insights and recommended solutions."
+> p.8: "The AAI will collect the results of the analysis step, particularly the identified anomalies, from the knowledge base to formulate the action plan."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Our framework offers practical, industry-ready solutions for maintaining robust and secure microservices."
+> p.2: "Our approach significantly enhances the resilience and adaptability of microservices environments, addressing faults, emerging threats, and operational challenges."
+> p.5: "To avert such disastrous failures, there is a need for complexity to be handled in a stronger and automated way [15]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "In this context, the AAI implements the framework as the managing system."
+> p.5: "When anomalies are detected, the Agent not only alerts the practitioner but also provides actionable insights and recommended solutions."
+> p.8: "To allow autonomous planning and execution, we design this step, specifically the AI agent, to formulate the plan in a machine-understandable format."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.7: "The Agent’s continuous learning mechanism should leverage the knowledge stored in the KB in this stage to provide exhaustive data-driven decisions and robust reinforcement learning of the models used in the KB for future analysis cycles."
+> p.8: "Previous research showed that AI models such as LLMs can perform preliminary security risk analysis [17,18]; therefore, AAI can leverage LLM to evaluate the risk associated with the formulated plan."
+> p.10: "Continually update and retrain such models with new data to enable them to continue learning and responding to the system changes."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "Our choice is aimed at averting critical failures of the system, but keeping the managing system as autonomous as possible in handling the managed system."
+> p.8: "According to our proposed sample risk levels, an AAI can perform LR and MR actions freely, directly issuing commands through the CLI actuators."
+> p.8: "When the value α is reached, AAI should stop taking actions and alert a human agent to take those on its behalf (Figure 2)."
+> p.10: "For high-risk actions, the AAI will alert human operators when it reaches the autonomic threshold, α, and requires human intervention to execute such actions."
+
+## Reported results (verbatim numbers)
+> none found
+=====END R0372=====

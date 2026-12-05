@@ -1,0 +1,100 @@
+=====BEGIN R0565=====
+# R0565 — Large Language Models in the Crosshairs: A Systematic Review of Modern Cybersecurity Challenges and Applications
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3718389
+Text: 30 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 12 July 2026, accepted 26 July 2026, date of publication 31 July 2026, date of current version 11 August 2026."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Shashikant Patil ."
+> p.2: "In this context, the article offers a systematic literature review designed to summarize and organize current research on how Large Language Models are applied in cybersecurity."
+### IC3
+> p.12: "Nevertheless, current solutions still have significant shortcomings in carrying out automated recovery procedures, confirming successful system restoration, or independently coordinating recovery activities after an incident."
+> p.23: "In practice, multi-agent designs are used to split tasks like detection, reasoning, and reporting across different components, while RAG-based approaches help models use external sources such as logs, threat intelligence, and historical data."
+### IC4
+> p.2: "Also, integrating LLMs with anomaly detection reveals promise in spotting unusual system behaviors and logs more effectively, reducing on false positives and helping with human decision making [2]."
+> p.26: "The most useful applications are those embedded in real workflows, where analysts retain decision authority and models accelerate tasks such as log triage, threat interpretation, incident communication, and knowledge synthesis."
+### EC1
+> p.4: "CI1. Articles that contain information on classifications or categories of LLM usage in cybersecurity are included."
+> p.6: "The results indicate that the GPT family is the most frequently referenced architecture."
+### EC2
+> p.12: "The reviewed studies suggest that present large language model applications mainly enable recovery-related work via incident documentation, report writing, knowledge retrieval, and communication with stakeholders."
+> p.23: "Rather than replacing analysts, these systems are used to help them manage large volumes of information and support tasks such as analysis, prioritization, and reporting."
+### EC3
+> p.8: "In addition, the reviewed studies point to emerging technical challenges specific to LLM based systems, which introduce new types of challenges that involve technical risks, such as prompt injection."
+> p.24: "(f) Issues such as prompt injection, data leakage, and adversarial manipulation have not been extensively tested within real-world cybersecurity deployments [38]."
+### EC4
+> p.1: "Cybersecurity analysts and incident response teams face the daunting challenge of managing massive amounts of malicious activity while navigating the complexity of modern attack methods"
+> p.2: "The field of cybersecurity involves a cross-functional effort to defend the core pillars of data security like confidentiality, integrity, and availability, against a wide range of risks, whether they originate from inside or outside an organization [7]."
+### EC5
+> p.1: "Received 12 July 2026, accepted 26 July 2026, date of publication 31 July 2026, date of current version 11 August 2026."
+> p.25: "Finally, another limitation is that only studies published in English were included."
+
+## study_type
+Current value: not coded yet
+> p.1: "Consistent with the PRISMA 2020 protocols, the systematic review addressed academic articles published between January 2020 and January 2026."
+> p.2: "In this context, the article offers a systematic literature review designed to summarize and organize current research on how Large Language Models are applied in cybersecurity."
+> p.3: "Based on the systematic literature review method proposed by Kitchenham [15], we planned the research questions and the review methodology; next, we carried out an analysis of the studies and finally presented the findings derived from the research."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "Also, integrating LLMs with anomaly detection reveals promise in spotting unusual system behaviors and logs more effectively, reducing on false positives and helping with human decision making [2]."
+> p.23: "Open-source solutions such as HuntGPT, IRCopilot, SecurityBERT, Audit-LLM, Nissist, DepsRAG, and AutoBnB are strongly aligned with specific relationships, supporting tasks such as adverse event analysis, monitoring, reporting, and risk assessment."
+> p.26: "The most useful applications are those embedded in real workflows, where analysts retain decision authority and models accelerate tasks such as log triage, threat interpretation, incident communication, and knowledge synthesis."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "In practice, these approaches indicate that Large Language Models help reduce the burden on human experts and make automated defense systems more effective."
+> p.2: "At the same time, attackers are beginning to exploit LLMs as malicious instruments."
+> p.2: "Some applications, such as the RatGPT proofof-concept, demonstrate that online LLMs can be abused as proxies in malware attacks, enabling covert communication between a victim and a command-and-control server while evading intrusion detection systems [3]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.23: "From a practical perspective, LLM-based solutions are often implemented using approaches such as multi-agent systems and Retrieval-Augmented Generation (RAG)."
+> p.23: "In practice, multi-agent designs are used to split tasks like detection, reasoning, and reporting across different components, while RAG-based approaches help models use external sources such as logs, threat intelligence, and historical data."
+> p.25: "Fourth, among the architectural approaches available, multi-agent systems and Retrieval-Augmented Generation (RAG) are particularly effective in operational settings."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "Retrieval-Augmented Generation (RAG) is an architectural paradigm that combines a retriever module with a generative language model, allowing responses to be grounded in external and query-relevant knowledge sources rather than relying only on parametric memory [11]."
+> p.2: "From an operational perspective, RAG-based designs are increasingly used to support incident investigation, contextual summarization, and response reporting, especially when organizations need domain-specific answers anchored to verifiable evidence."
+> p.25: "Organizations adopting RAG-based architectures should nonetheless pair them with governance controls such as source validation and access management, since retrieval grounding reduces but does not eliminate the risk of manipulation."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.6: "The full script in python is available in the Appendix F."
+> p.27: "APPENDIX F PYTHON SCRIPT FOR CORRESPONDENCE ANALYSIS The full script in python is available in the following link: https://doi.org/10.5281/zenodo.20018043."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.27: "APPENDIX G CO-OCCURRENCE ANALYSIS TABLES A complete set of co-occurrence analysis tables is provided in the following link: https://doi.org/10.5281/zenodo.19966095."
+> p.27: "APPENDIX H CORRESPONDENCE ANALYSIS TABLES A complete set of correspondence analysis is provided in the following link: https://doi.org/10.5281/zenodo.19966226."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.12: "Nevertheless, current solutions still have significant shortcomings in carrying out automated recovery procedures, confirming successful system restoration, or independently coordinating recovery activities after an incident."
+> p.23: "Rather than replacing analysts, these systems are used to help them manage large volumes of information and support tasks such as analysis, prioritization, and reporting."
+> p.25: "Mitigating these risks requires ongoing result verification and sustained human oversight of the system."
+> p.26: "The most useful applications are those embedded in real workflows, where analysts retain decision authority and models accelerate tasks such as log triage, threat interpretation, incident communication, and knowledge synthesis."
+
+## Reported results (verbatim numbers)
+> p.1: "Furthermore, an analysis of the studies was performed to assess potential biases using the ROBINS-I and ROBIS tools, and 78 studies were ultimately included based on the eligibility criteria."
+> p.5: "The average kappa was 0.772 and the overall (global) kappa was 0.737, indicating substantial agreement."
+> p.6: "The BERT family with 14% represents the second most prominent group, including domain-specific variants such as SecurityBERT [20] and CySecBERT [22]."
+> p.17: "While most of the evidence concentrates on the Protect and Govern functions, the Recover function appears in only 2.6% of the coded references."
+=====END R0565=====

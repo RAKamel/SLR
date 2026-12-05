@@ -1,0 +1,96 @@
+=====BEGIN R0670=====
+# R0670 — Cybersecurity is the True Frontier for Generative AI Success or Failure
+Venue/year: arXiv 2026  ·  DOI: 10.1109/eurospw72509.2026.00035
+Text: 11 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2606.28929v1 [cs.CR] 27 Jun 2026"
+### IC2
+> p.1: "In this article, we argue that cybersecurity is a useful and fertile proving ground for the expansive claims of generative AI’s proponents."
+### IC3
+> p.1: "Cybersecurity is a real-life test-bed for many machine learning problems at once, especially when considering modern strides in using Large Language Models (LLMs) to automate processes as “agents.”"
+> p.3: "Finally, existing static analysis tools themselves may be leveraged effectively by LLM-based agentic systems."
+### IC4
+> p.1: "Static analysis of binary portable executable (PE) files is often used to determine whether an executable is malicious, similar to known prior samples, and to support other analyses that enable determining, preventing, and remediating the impacts of malicious files."
+> p.3: "Another well-regarded tool is XBOW, a fully autonomous AI-driven penetration tester."
+### EC1
+> p.3: "Well before LLMs rose to prominence, the United States’ Defense Advanced Research Projects Agency (DARPA) hosted the Cyber Grand Challenge, a tournament designed to spur interest in and development of automated security systems."
+> p.5: "Conventional machine learning approaches continue to empower very fruitful cybersecurity analysis."
+### EC2
+> p.1: "As a motivating example, we will focus specifically on static analysis of software binaries. Static analysis is the task of determining whether a specific software executable is malicious."
+> p.4: "Auto-regressive generative AI fails to produce satisfying assembly on a whole-binary scale due to inconsistencies with the machine code specification [67, 68]."
+### EC3
+> p.5: "Naturally, there is also an adversarial dynamic in GenAI: malicious actors want to use these tools to further their aims, while the GenAI developers want to curtail certain activities."
+> p.5: "Moreover, while cybersecurity practitioners would like to leverage the promise of AI-based detectors to protect their customers, these AI systems may, themselves, provide a new attack surface."
+### EC4
+> p.1: "In short, the amount of complexity cybersecurity is greater than that of natural language and computer vision, and thus we posit that cybersecurity is the better test-case for general AI progress than other, well-studied fields."
+> p.2: "Some may consider coding assistants to be significant progress and a representative path toward judging the greater success of generative AI. We argue that this is not the case."
+### EC5
+> p.1: "arXiv:2606.28929v1 [cs.CR] 27 Jun 2026"
+
+## study_type
+Current value: not coded yet
+> p.1: "In this article, we argue that cybersecurity is a useful and fertile proving ground for the expansive claims of generative AI’s proponents. As a motivating example, we will focus specifically on static analysis of software binaries."
+> p.1: "We examine four themes in which the application of current generative AI technologies to static analysis is, at best, incomplete. While generative AI holds great promise in these areas, it also comes with its own distinct challenges."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Static analysis of binary portable executable (PE) files is often used to determine whether an executable is malicious, similar to known prior samples, and to support other analyses that enable determining, preventing, and remediating the impacts of malicious files."
+> p.3: "Another well-regarded tool is XBOW, a fully autonomous AI-driven penetration tester. Recently, XBOW achieved the #1 on HackerRank[44], a community for bug-bounty programs."
+> p.6: "An analyst working in a Security Operation Center (SOC) will experience hundreds or thousands of alerts producing “alert fatigue” [96, 97]."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.5: "Cybersecurity is inherently an adversarial domain: where adversaries iteratively improve and adapt their tactics to evade detection and achieve their goals."
+> p.5: "Simultaneously, as defenders are adopting powerful AI systems to automate workflows and provide new detection capabilities, adversaries are also conducting their own research and development to understand how new tools, techniques, and procedures can be used to avoid detection."
+> p.3: "Another well-regarded tool is XBOW, a fully autonomous AI-driven penetration tester."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "Cisco, the network technology company, published a study using multiple GenAI agents to analyze a relatively simple piece of malware [38]."
+> p.3: "Google, the internet advertising company, has shown similar, more preliminary public work on having LLMs operate in a fixed workflow to perform basic malware analysis tasks [39]."
+> p.4: "There are tantalizing opportunities to construct an intelligent system that will make autonomous decisions about when and how to employ the different tools enumerated here."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.5: "In-context learning, continuous pre-training, and other strategies may be viable mitigation methods, but need significant exploration and validation."
+> p.6: "Traditional supervised models quickly lose effectiveness in detecting cyberattack, so few-shot and zero-shot learning are important for detecting threats quickly [91, 92]."
+> p.1: "Artificial intelligence has made great advances in translation of both human and computer languages, code generation, summarizing large corpora of data, and retrieving relevant documents; however, it is not yet a panacea for cybersecurity defenders."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.5: "Data accessibility to researchers outside of industry is also notoriously difficult."
+> p.5: "In the case of static analysis, software copyrights prevent sharing a corpus of benign software, as that would constitute piracy."
+> p.5: "Finally, data sovereignty and data localization requirements preclude the construction of a centralized, globally representative dataset."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "A second challenge lies in how the tools are incorporated into cybersecurity workflows. Ultimately, GenAI tools will be used by human cybersecurity professionals (even if the human users are at some remove), who will ultimately be responsible for their results."
+> p.3: "Hybrid workflows in which triage systems direct simpler cases to AI and more challenging cases to humans could economically divide labor."
+> p.4: "There are tantalizing opportunities to construct an intelligent system that will make autonomous decisions about when and how to employ the different tools enumerated here."
+> p.6: "Being able to explain why an alert is likely correct, reducing the analyst’s time to confirm, is of extreme value."
+
+## Reported results (verbatim numbers)
+> p.3: "The agents spent 46 minutes analyzing the single malware sample, which was not particularly large and did not contain significant countermeasures."
+> p.3: "Recently, XBOW achieved the #1 on HackerRank[44], a community for bug-bounty programs."
+> p.1: "Although less than 20% of attempted breaches used malware [7], the static analysis task is straightforward to grasp and is well-studied in academic literature [8, 9, 10, 11, 12, 13, 14, 15, 16]."
+=====END R0670=====

@@ -1,0 +1,97 @@
+=====BEGIN R0519=====
+# R0519 — The AI-Cybersecurity Nexus: How Large Language Models Are Reshaping Threat Intelligence and Digital Defense
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3658308
+Text: 30 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 29 December 2025, accepted 22 January 2026, date of publication 28 January 2026, date of current version 2 February 2026."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Domenico Rosaci ."
+### IC3
+> p.11: "Study [74] presents MAD-CTI, a multi-agent framework powered by LLMs. MAD-CTI autonomously scrapes, classifies, and analyzes dark web content related to vulnerabilities, malware, and hacking activities."
+> p.17: "Study [4] introduces AUTOATTACKER, a modular LLM-driven system that automates cyberattacks using reasoning, planning, and command extraction."
+### IC4
+> p.10: "Studies [2], [68], [69], and [70] examine how LLMs fit into CTI workflows. Their findings highlight the growing influence of LLMs in enhancing threat awareness, extracting intelligence, and supporting decision-making."
+> p.14: "Studies [106] and [107] highlight the significant potential of LLMs to enhance network intrusion detection systems (IDSs). Study [106] introduces a BERT-based framework that converts network traffic into natural language."
+### EC1
+> p.9: "Temporal analysis indicates that early studies (2015–2018) predominantly addressed classical machine learning and natural language processing techniques for cybersecurity tasks such as intrusion detection and log analysis."
+### EC2
+> p.10: "Study [70] evaluates LLM-based chatbots, like ChatGPT, for binary classification and Named Entity Recognition (NER) in OSINT processing. It identifies both the promise and current limits of these tools compared to domain-specific models."
+> p.13: "Study [37] introduces IPSDM, a fine-tuned BERT model that performs well on balanced and imbalanced datasets. Study [53] proposes an optimized DistilBERT-based pipeline that enhances phishing detection through data preprocessing and class imbalance handling."
+### EC3
+> p.3: "Studies [16], [17], [18], [19], [20], and [21] emphasize the security risks and adversarial threats associated with LLMs themselves. These include model-level attacks such as prompt injection and parameter extraction, as well as application-level vulnerabilities seen in real-world scenarios."
+> p.16: "As LLMs become integral to cybersecurity workflows, their susceptibility to adversarial manipulation is a critical concern. These vulnerabilities include prompt injection, jailbreaking, model inversion, backdoor attacks, and data poisoning."
+### EC4
+> p.4: "For example, study [41] uses advanced NLP models, particularly BERT, to conduct sentiment analysis on social media discourse related to decentralized finance (DeFi) projects."
+> p.6: "In the screening stage, titles and abstracts of the 198 records were reviewed. As a result, 49 records were excluded for being irrelevant to large language models or cybersecurity, leaving 149 articles for full-text evaluation."
+### EC5
+> p.8: "No truncation operators were applied in order to maintain semantic precision and reduce false-positive results. Only publications written in English were considered."
+> p.9: "The corpus consists predominantly of peer-reviewed journal and conference publications, complemented by a smaller number of preprints and conceptual works."
+
+## study_type
+Current value: not coded yet
+> p.2: "To address this gap, this study adopts a bibliometric and thematic review approach to analyze research at the intersection of LLMs and cybersecurity."
+> p.3: "Our article takes a different approach: a bibliometric and scientometric analysis. Instead of conducting another domain-specific review, we examine the structure, development, and trends in the research landscape that connect cybersecurity and LLMs."
+> p.26: "This study presented a comprehensive bibliometric and thematic review of research at the intersection of large language models and cybersecurity."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "Their integration into cybersecurity workflows— from threat intelligence extraction to intrusion detection and automated vulnerability remediation—has accelerated."
+> p.11: "GenDFIR combines Llama 3.1 with RAG to enhance digital forensics and incident response (DFIR). It enables detailed interpretation of cyber incident timelines by analyzing artifacts, timestamps, and metadata."
+> p.17: "Study [140] introduces PENTEST-AI, a novel framework that employs LLM-powered agents to automate penetration testing. The system leverages the MITRE ATT&CK knowledge base."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Their ability to analyze unstructured textual data, summarize complex reports, and assist human analysts has led to growing interest in both defensive and offensive cybersecurity applications [4], [5]."
+> p.9: "The coexistence of defensive applications and offensive or dual-use studies highlights the evolving dual role of LLMs in contemporary cybersecurity research."
+> p.21: "Answer to RQ4: The review confirms that LLMs exhibit a pronounced dual-use character, enabling both defensive cybersecurity applications and adversarial misuse, including automated attack generation and prompt manipulation."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "By covering literature published between 2015 and 2025, including both primary research and review studies, the analysis captures the transition from early NLP-driven security solutions to recent LLM-centric architectures, such as Retrieval-Augmented Generation (RAG) and multi-agent systems."
+> p.11: "Study [74] presents MAD-CTI, a multi-agent framework powered by LLMs. MAD-CTI autonomously scrapes, classifies, and analyzes dark web content related to vulnerabilities, malware, and hacking activities."
+> p.21: "Recent studies show how LLMs can autonomously conduct offensive operations. For instance, AUTOATTACKER [4] automates post-exploitation tasks through agent-based reasoning and planning, while Net-GPT [138] generates protocol-aware malicious packets for AAV communications."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "This section outlines the main concepts behind LLMs. It covers their architectures, fine-tuning methods, and RAG. It then examines their evolving role in CTI and modern security operations."
+> p.5: "Through fine-tuning and prompt engineering, LLMs can adapt to specialized tasks not encountered during pretraining. This enhances their effectiveness in real-world and domain-specific scenarios [31]."
+> p.12: "Study [45] introduces an automated pentesting system that uses a locally deployed Mistral 7B model. This model is enhanced with Low-Rank Adaptation (LoRA) and RAG."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.9: "These exported datasets formed the basis for all subsequent bibliometric and scientometric analyses."
+> p.9: "Following duplicate removal and screening, a total of 118 primary research articles and 31 review papers published between 2015 and 2025 were included in the final analytical corpus."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.12: "Accordingly, current evidence suggests that LLMs should be viewed as supportive analytical components rather than mature, standalone cybersecurity solutions, highlighting the need for extensive benchmarking, real-world validation, and human-in-the-loop deployment strategies."
+> p.19: "However, ensuring provenance, explainability, and operational reliability remains contingent on controlled deployment settings and the integration of human-in-the-loop validation mechanisms [95], [110]."
+> p.21: "Their approach utilizes human-in-the-loop prompting for LLM-generated fixes, demonstrating that collaborative intelligence—where AI assists but does not replace experts—is essential."
+> p.26: "Overall, this review highlights that the current value of LLMs in cybersecurity lies primarily in augmenting human expertise rather than replacing established security infrastructures."
+
+## Reported results (verbatim numbers)
+> p.6: "Finally, 118 primary research articles and 31 review papers met all inclusion criteria and were retained for the qualitative synthesis and bibliometric analysis."
+> p.14: "Experimental results on real-world datasets show that GPT-4 can achieve accuracy and F1 Scores above 95% with only 10 in-context examples."
+> p.14: "Study [96] introduces bjCnet, a framework that combines a code-focused LLM, supervised contrastive learning, and code retrieval to improve classification accuracy (F1-score 0.948) over existing methods."
+> p.17: "The framework achieved an average jailbreak success rate of 69.21% across various sensitive content categories."
+=====END R0519=====

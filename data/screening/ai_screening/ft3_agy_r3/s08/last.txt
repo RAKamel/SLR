@@ -1,0 +1,277 @@
+=====BEGIN R0298=====
+# R0298 — Research on Artificial Intelligence-based Cybersecurity Review and Security Effectiveness Verification Methods
+Venue/year: 2025 5th International Conference on Big Data, Artificial Intelligence and Risk Management (ICBAR 2025), 2025  ·  DOI: 10.1145/3800227.3800390
+Text: 6 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "In 2025 5th International Conference on Big Data, Artificial Intelligence and Risk Management (ICBAR 2025), December 12–14, 2025, Dongguan, China."
+> p.1: "ICBAR 2025, Dongguan, China © 2025 Copyright held by the owner/author(s)."
+### IC2
+> p.1: "In 2025 5th International Conference on Big Data, Artificial Intelligence and Risk Management (ICBAR 2025), December 12–14, 2025, Dongguan, China. ACM, New York, NY, USA, 6 pages."
+### IC3
+> p.3: "The Attack Simulation Layer consists of two modules: the Qwen2.5-Coder model generates multi-language vulnerability exploitation codes and scanning scripts supporting automatic compilation and execution;"
+> p.3: "the cross-toolchain intelligent orchestration module schedules tools such as Nmap, Nessus, SQLMap, and Metasploit to complete full attack chain simulation covering “information collection - vulnerability scanning - attack execution - lateral movement” [10]."
+### IC4
+> p.1: "Keywords Cybersecurity review, security effectiveness verification, artificial intelligence, automated penetration testing"
+> p.1: "Automated penetration testing technology has evolved from early rule-based and script-execution approaches (e.g., the Metasploit framework) to reinforcement learning-driven intelligent path discovery and optimization."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.3: "The performance of the AI-driven security effectiveness verification system is verified from five aspects: In terms of automation, end-to-end automation reduces manual involvement to ≤10% and improves multi-scenario verification efficiency by over 80%."
+> p.3: "Simulate the real critical information infrastructure architecture, divided into public network area, DMZ area, and core area. The specific configuration is shown in Table 1."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Keywords Cybersecurity review, security effectiveness verification, artificial intelligence, automated penetration testing"
+> p.3: "the cross-toolchain intelligent orchestration module schedules tools such as Nmap, Nessus, SQLMap, and Metasploit to complete full attack chain simulation covering “information collection - vulnerability scanning - attack execution - lateral movement” [10]."
+> p.3: "The state space includes network security status, attack progress, and environmental feedback; the action space integrates 14 categories of attack techniques from the MITRE ATT&CK framework;"
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "This method enhances the intelligence and practical combat capabilities of cybersecurity supervision and inspection, providing efficient technical support for critical information infrastructure."
+> p.3: "The Reinforcement Optimization Layer builds an attack-defense confrontation model based on Markov Decision Process (MDP) and adopts the Proximal Policy Optimization (PPO) algorithm for strategy optimization."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "This paper proposes an AI-driven intelligent security verification system, which adopts a four-layer collaborative architecture to achieve automated and dynamic verification."
+> p.3: "As shown in Figure 1, the AI-driven security verification system proposed in this paper comprises a four-layer core architecture, with each layer collaborating to achieve end-to-end intelligent verification:"
+> p.5: "compared with the multi-agent attack-defense game research by Wang Wenqing et al. (2025), this paper integrates large language models and knowledge graphs to enhance the logic and authenticity of attack path generation,"
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "generates attack-related suggestions through the “Prompt Template + Chainof-Thought” mechanism, and reduces hallucination risks via dual static and dynamic verification [7]."
+> p.3: "The Reinforcement Optimization Layer builds an attack-defense confrontation model based on Markov Decision Process (MDP) and adopts the Proximal Policy Optimization (PPO) algorithm for strategy optimization."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.3: "Simulate the real critical information infrastructure architecture, divided into public network area, DMZ area, and core area. The specific configuration is shown in Table 1."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "In terms of automation, end-to-end automation reduces manual involvement to ≤10% and improves multi-scenario verification efficiency by over 80%."
+> p.3: "It is complemented by an extended control mechanism including Prompt constraints, security sandbox preview, and manual review, ensuring the safety and accuracy of results."
+> p.3: "Through mechanisms such as sandbox preview, the false positive rate is reduced by 75%, the missed detection rate is 4.8%, and mandatory manual review is implemented for high-risk conclusions[10]."
+
+## Reported results (verbatim numbers)
+> p.3: "The vulnerability detection rate reaches 94%, markedly higher than that of traditional tools, with the missed detection rate reduced by over 60%, enabling the identification of logical vulnerabilities and zero-day risks."
+> p.3: "A one-way ANOVA was performed on core metrics including automation level, vulnerability detection rate, and attack authenticity. The results showed p<0.01, indicating statistically significant differences between the AI method group and the traditional method group."
+> p.5: "It effectively identifies known vulnerabilities, logical flaws, and latent zero-day risks, with both false positive rates and hallucination path rate kept below 10%."
+=====END R0298=====
+=====BEGIN R0300=====
+# R0300 — Toward LLM-Driven Adaptive Policy Orchestration for Host-Based Intrusion Detection Systems in IoT Environments
+Venue/year: IEEE Network, 2025  ·  DOI: 10.1109/mnet.2025.3579532
+Text: 8 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Digital Object Identifier: 10.1109/MNET.2025.3579532 Date of Current Version: 16 September 2025 Date of Publication: 13 June 2025"
+> p.1: "0890-8044 © 2025 IEEE. All rights reserved, including rights for text and data mining,"
+### IC2
+> p.1: "Digital Object Identifier: 10.1109/MNET.2025.3579532 Date of Current Version: 16 September 2025 Date of Publication: 13 June 2025"
+> p.2: "The rest of this paper is organised as follows."
+### IC3
+> p.4: "Initially, the Policy Generator receives the instruction prompt alongside filtered network traffic data to generate a set of policies. These policies are then passed through the Policy Evaluator tool, which assesses their performance on a test set."
+> p.4: "The Persistence Filter plays a critical role in determining which policies should be stored in the long-term memory."
+### IC4
+> p.1: "One critical area is IoT security, particularly in intrusion detection systems (IDS), where LLM agents hold the potential to enhance the effectiveness of existing solutions significantly."
+> p.2: "Motivated by these factors, this work focuses on the development of a signature-based HIDS with built-in alert reasoning capabilities to empower security practitioners and to fortify IoT deployments against emerging cyberthreats."
+### EC1
+> none found
+### EC2
+> p.1: "It enables efficient policy deployment without needing LLM inference during policy execution."
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "We validate the effectiveness of the proposed framework through experiments conducted on five real-world IDS datasets."
+> p.5: "The experiments were conducted utilising three cloud-hosted LLM APIs gpt-4o, gemini-1.5-pro, and claude-3.5-sonnet."
+> p.5: "The framework was orchestrated using langgraph v0.2.60 within a Python 3.11 environment."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "One critical area is IoT security, particularly in intrusion detection systems (IDS), where LLM agents hold the potential to enhance the effectiveness of existing solutions significantly."
+> p.5: "Each generated policy, corresponding to a specific feature in the network entry, is evaluated individually to predict the potential attack class."
+> p.5: "Based on these grounded facts, Analyst provides detailed reasoning for the detected attack event."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Intrusion detection systems (IDS) serve as a primary defence mechanism against these attacks."
+> p.2: "Motivated by these factors, this work focuses on the development of a signature-based HIDS with built-in alert reasoning capabilities to empower security practitioners and to fortify IoT deployments against emerging cyberthreats."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "To meet these criteria, we propose a signature-based HIDS where signatures or policies are dynamically orchestrated using advanced LLM agents."
+> p.4: "At the heart of this process lies the LLM invocation layer, comprising two components: the Policy Generator and the Persistence Filter, each serving distinct purposes."
+> p.5: "the LLM agent Analyst calls another agent Fact Finder to retrieve relevant information from trusted databases such as the CVE database and historical incident logs."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "For this, we employ a RAG-based data retrieval method, thereby mitigating the context window limitation and burden of handling larger datasets."
+> p.4: "Inspired by this innovative paradigm, we leveraged LLMs to generate a comprehensive action plan to evaluate the generated policies, facilitating validation and iterative refinement."
+> p.8: "This paper presents a novel framework for hostbased intrusion detection in IoT environments, leveraging LLM agents optimised for minimal token usage through RAG-based prompting."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.5: "The source code is publicly accessible in our GitHub repository3 for reproducibility and further exploration."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.3: "Following a comprehensive evaluation, five datasets spanning the period from 2015 to 2023 were selected: CICIoT2023 [10], WUSTL-IIoT-2021 [11], TON_ IoT [3], Bot-IoT [12], and UNSW-NB15 [13]."
+> p.3: "These datasets are delivered in structured formats along with raw data, significantly reducing the pre-processing overhead."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "It enables efficient policy deployment without needing LLM inference during policy execution."
+> p.5: "In this approach, each device can be equipped with a unique policy set, enabling it to operate independently without relying on any external component."
+> p.5: "This report is then delivered to security specialists or automated attack prevention systems to take the necessary countermeasures."
+> p.5: "Notably, this automated approach significantly reduces the workload of security specialists while accelerating attack mitigation efforts."
+
+## Reported results (verbatim numbers)
+> p.1: "The results demonstrate that the framework achieves over 97% precision on three IoT network datasets and over 80% on two more challenging datasets."
+> p.1: "Notably, our framework reduces the detection latency by 50% compared to traditional machine learning (ML) models with the requirement of fewer than 10k total completion tokens, offering a highly cost-effective, efficient, and scalable solution."
+> p.6: "Specifically, it achieves a 2x reduction in detection time compared to decision trees and an 18x speedup over random forests."
+> p.7: "This optimisation resulted in an average inference cost of $0.17, $0.92, and $0.43 for gpt-4o, gemini-1.5-pro, and claude-3.5-sonnet, respectively."
+=====END R0300=====
+=====BEGIN R0302=====
+# R0302 — COAPT: Bridging Semantic-Operational Divide in Autonomous Penetration Testing Through LLM-Driven Cognitive Planning
+Venue/year: Big Data Mining and Analytics, June 2026  ·  DOI: 10.26599/bdma.2025.9020078
+Text: 17 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "BIG DATA MINING AND ANALYTICS ISSN 2096-0654 09/15 pp788−804 DOI: 10.26599/BDMA.2025.9020078 Volume 9, Number 3, June 2026"
+> p.1: "© The author(s) 2026. The articles published in this open access journal are distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/)."
+### IC2
+> p.1: "BIG DATA MINING AND ANALYTICS ISSN 2096-0654 09/15 pp788−804 DOI: 10.26599/BDMA.2025.9020078 Volume 9, Number 3, June 2026"
+> p.1: "© The author(s) 2026. The articles published in this open access journal are distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/)."
+### IC3
+> p.1: "COAPT introduces three key innovations: (1) A cognitive planning architecture combining retrieval-augmented generation with chain-of-thought reasoning, grounding decisions in verified cybersecurity knowledge;"
+> p.1: "Hierarchical multi-agent coordination that maintains tactical consistency across reconnaissance, exploitation, privilege escalation, and defense recommendation phases."
+### IC4
+> p.1: "Key words: autonomous penetration testing; large language model (LLM); semantic-operational interface; multiagent; retrieval-augmented generation (RAG)"
+> p.2: "Design and implementation of specialized agents automating network reconnaissance, payload generation/exploitation, privilege escalation, and attacker-centric defense recommendations through LLM-driven coordination."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.2: "Comprehensive evaluation across platforms demonstrating superior vulnerability detection/exploitation rates versus DeepExploit and AutoPentest-DRL, with significant advantages in privilege escalation tasks compared to Wintermute."
+> p.10: "In this section, we use the widely recognized penetration testing platform, Vulnhub[52], as a benchmark to evaluate the performance of COAPT."
+> p.10: "A virtual network environment is created using VMware, comprising a testing machine equipped with COAPT and multiple target systems."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "Design and implementation of specialized agents automating network reconnaissance, payload generation/exploitation, privilege escalation, and attacker-centric defense recommendations through LLM-driven coordination."
+> p.5: "Reconnaissance agent: It performs environment scanning and information gathering. Metasploit framework agent (MSF-agent) automates exploitation tasks. Privilege escalation agent (Priv-agent) focuses on elevating access permissions. Defense agent generates and validates defensive strategies."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "The architecture’s ability to autonomously chain multi-stage attacks and generate ATT&CK-mapped defense strategies establishes a new paradigm for cybersecurity automation that preserves human expert workflows at machine execution scales."
+> p.14: "As a system capable of autonomously chaining multi-stage attacks, COAPT embodies the dual-use dilemma inherent in AI cybersecurity tools."
+> p.14: "Future work will also explore robust governance frameworks and safeguards to ensure COAPT’s capabilities are exclusively leveraged for legitimate, defensive security validation, contributing to a safer digital ecosystem through human-AI collaboration."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.4: "As illustrated in Fig. 1, the COAPT architecture comprises two interdependent subsystems: the cognitive planning subsystem (penetration brain) and the technical execution subsystem (penetration agents)."
+> p.5: "Technical execution subsystem (penetration agents) consists of specialized agents, each equipped with context-aware adapters for interacting with specific security tools via API bindings:"
+> p.8: "Our framework addresses these limitations through a hierarchical orchestration architecture grounded in PTES phase decomposition, as illustrated in Fig. 4."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "Second, the hybrid reasoning system synergizes chain- of-thought prompting[13, 14] with retrieval-augmented generation[15], creating a cognitive engine that grounds decisions in verified cybersecurity knowledge while mitigating hallucination risks."
+> p.7: "The Priv-agent addresses privilege escalation challenges (ATT&CK TA0004) through a novel integration of RAG with expert-curated security knowledge."
+> p.8: "Second, the TTP mapping engine leverages RAG with MITRE ATT&CK STIX data[41], performing semantic matching between observed attacker behaviors (e.g., “sudo privilege escalation via GTFObin”) and official technique IDs (T1548.003)."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.10: "In this section, we use the widely recognized penetration testing platform, Vulnhub[52], as a benchmark to evaluate the performance of COAPT."
+> p.11: "We create a vulnerability dataset that includes the CVE[57] identifier, vulnerability type, and CVSS score. Table 2 presents the details of the constructed vulnerability dataset."
+> p.11: "Since DeepExploit uses a deep reinforcement learning model that requires training, we set Metasploitable 2[58] as the training server, which is one of the recommended training environments."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "A novel collaborative architecture integrating hierarchical planning with message-passing mechanisms to enable fully autonomous penetration testing without human intervention."
+> p.10: "This enables a large language modeldriven system to directly impact real-world environments without the need for a security expert intermediary."
+> p.14: "The framework demonstrates practical viability by successfully automating reconnaissance, exploitation, privilege escalation, and defense recommendation tasks without requiring preconfigured target profiles or human intervention."
+> p.14: "Future work will also explore robust governance frameworks and safeguards to ensure COAPT’s capabilities are exclusively leveraged for legitimate, defensive security validation, contributing to a safer digital ecosystem through human-AI collaboration."
+
+## Reported results (verbatim numbers)
+> p.10: "The data indicate that COAPT can complete automated penetration testing on most target machines in 10 min."
+> p.11: "It successfully exploited 5 vulnerabilities with an average exploitation time of 73 s, significantly outperforming DeepExploit, which exploited 2 vulnerabilities with an average time of 4091 s, and Autopentest-DRL, which failed to exploit any vulnerabilities."
+> p.12: "Priv-agent demonstrates a high success rate in most tests and is less affected by the performance of the LLMs, achieving success rates of 216/250 and 220/250 when driven by GLM-4 and GPT-4o, respectively."
+> p.13: "Priv-agent successfully resolves 23 of the 25 configuration flaws, with an average completion time of 24 s. In contrast, COAPTNoRAG successfully addresses only 14 targets, with an average time of 42 s."
+=====END R0302=====

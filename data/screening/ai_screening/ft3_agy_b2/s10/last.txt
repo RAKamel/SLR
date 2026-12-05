@@ -1,0 +1,187 @@
+=====BEGIN R0484=====
+# R0484 — Context, Reasoning, and Hierarchy: A Cost-Performance Study of Compound LLM Agent Design in an Adversarial POMDP
+Venue/year: ACM CAIS ’26, 2026  ·  DOI: 10.1145/3786335.3813149
+Text: 29 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "In ACM Conference on AI and Agentic Systems (ACM CAIS ’26), May 26–29, 2026, San Jose, CA, USA. ACM, New York, NY, USA, 29 pages. https://doi.org/10.1145/3786335.3813149"
+> p.1: "ACM CAIS ’26, San Jose, CA, USA © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2415-2/26/05 https://doi.org/10.1145/3786335.3813149"
+### IC2
+> p.1: "In ACM Conference on AI and Agentic Systems (ACM CAIS ’26), May 26–29, 2026, San Jose, CA, USA. ACM, New York, NY, USA, 29 pages. https://doi.org/10.1145/3786335.3813149"
+> p.1: "ACM CAIS ’26, San Jose, CA, USA © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2415-2/26/05 https://doi.org/10.1145/3786335.3813149"
+### IC3
+> p.1: "We systematically vary context representation (raw observations vs. a deterministic, programmatic environment state-tracking layer with compressed history), deliberation (self-questioning, self-critique, and self-improvement tools, with optional chain-of-thought prompting), and hierarchical decomposition (monolithic ReAct vs. delegation to specialized sub-agents)."
+> p.2: "Agents follow a ReAct [24] loop, iterating between deliberation and tool use until emitting an answer."
+### IC4
+> p.1: "We present a controlled study of compound LLM agent design in CybORG CAGE-2, a cyber defense environment modeled as a Partially Observable Markov Decision Process (POMDP)."
+> p.2: "The defender chooses from five actions (Monitor, Analyse, Remove, Restore, Decoy) with asymmetric costs."
+### EC1
+> none found
+### EC2
+> p.14: "The ActionChooser has no tools, it is a pure generation agent that receives a situation JSON and returns a ranked action list."
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "We present a controlled study of compound LLM agent design in CybORG CAGE-2, a cyber defense environment modeled as a Partially Observable Markov Decision Process (POMDP)."
+> p.1: "Our evaluation spans five model families, six models, and twelve configurations (3,475 episodes) with tokenlevel cost accounting."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "The defender chooses from five actions (Monitor, Analyse, Remove, Restore, Decoy) with asymmetric costs."
+> p.29: "Analyse hostname=X (free, diagnostic): Deeper inspection of a host. Returns process- and connection-level details that may reveal compromise indicators not visible in the standard observation."
+> p.29: "Restore hostname=X (guaranteed cleanup, high penalty): Reset the host to its known-good baseline."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "We present a controlled empirical study of these interactions within a compound LLM agent defending a network in the CybORG CAGE-2 POMDP."
+> p.10: "All experiments run within the simulated CybORG CAGE-2 environment [22]; no real networks, live attack infrastructure, or human-subject data are involved. The work is strictly defensive in scope."
+> p.11: "You are the strategic decision-maker for the Blue team's cybersecurity defense. Your role is to select ONE action per step that best defends the network."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "We systematically vary context representation (raw observations vs. a deterministic, programmatic environment state-tracking layer with compressed history), deliberation (self-questioning, self-critique, and self-improvement tools, with optional chain-of-thought prompting), and hierarchical decomposition (monolithic ReAct vs. delegation to specialized sub-agents)."
+> p.2: "RQ2 (Reasoning): impact of deliberation tools in monolithic vs. hierarchical agents; and RQ3 (Composition): when decomposition helps or hurts."
+> p.4: "(3) Axis 3 (Hierarchy): 2 configs: hier-base (delegation to Analyst/ActionChooser, deliberation tools OFF) and hier-delib (delegation + deliberation tools ON on all agents, CoT inactive)."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "Agents receive only a one-sentence role instruction and a compact action reference table."
+> p.4: "All models use deterministic decoding (temperature 0). All models receive identical prompt templates and tool definitions. No per-model tuning is performed."
+> p.4: "(4) COT (includes #13): an explicit chain-of-thought instruction [10, 23] is added to the system prompt, providing reasoning scaffolding on top of the tools."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.9: "The archived artifact is available at https://doi.org/10.5281/zenodo.19908100; the development repository is available at https://github.com/isbogdanov/ agent-design-study."
+> p.10: "The artifact supporting this paper is archived on Zenodo at https: //doi.org/10.5281/zenodo.19908100. The development repository is available at https://github.com/isbogdanov/agent-design-study."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.10: "We release the source code, exact YAML configuration snapshots, episode-allocation metadata, container specification, API-key template, and experiment runner needed to rerun the evaluated variants."
+> p.11: "Full raw LLM-provider transcripts are not bundled due to storage size; original run seeds are also not included, so the artifact supports executable reruns rather than bit-for-bit log regeneration. Original logs may be available upon request."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "It then starts a fresh step-level Planner instance, validates the emitted action, retries on invalid outputs, and submits the validated action to the environment (Figure 1)."
+> p.3: "The Planner retains sole authority over environment actions but may delegate to two subagents whose outputs are advisory."
+> p.10: "All experiments run within the simulated CybORG CAGE-2 environment [22]; no real networks, live attack infrastructure, or human-subject data are involved."
+
+## Reported results (verbatim numbers)
+> p.1: "Our evaluation spans five model families, six models, and twelve configurations (3,475 episodes) with tokenlevel cost accounting."
+> p.1: "Programmatic state abstraction delivers the largest returns per token spent (RPTS), improving mean return by up to 76% over raw observations."
+> p.6: "Devstral worsens by 3.37× (−37.8 → −127.4), Grok by 1.68×, and Llama by 1.55×, while token costs typically double (1.8-2.7×)."
+> p.9: "Across a three-axis ablation of context representation (6 configurations), deliberation depth (4 cumulative levels), and hierarchical decomposition (2 configurations), we evaluated 72 model-configuration pairs spanning five model families, totaling 3,475 episodes and 283.9M tokens."
+=====END R0484=====
+=====BEGIN R0496=====
+# R0496 — Exploring Traffic Simulation and Cybersecurity Strategies Using Large Language Models
+Venue/year: not stated  ·  DOI: 10.1109/spw67851.2025.00048
+Text: 6 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> none found
+### IC2
+> none found
+### IC3
+> p.1: "This study presents a novel multiagent framework leveraging Large Language Models (LLMs) to enhance traffic simulation and cybersecurity testing."
+> p.2: "In this research, we propose a multi-agent system architecture (see Figure 1) that leverages LLM-based agents, each with a specialized role in creating, managing, and testing traffic scenarios under potential cyberattacks."
+### IC4
+> p.3: "The experiment utilizes a multi-agent LLM framework to simulate, attack, defend, and evaluate a connected vehicle traffic system."
+> p.3: "The second agent, acting as a hacker, designs a cyberattack strategy targeting Vehicle 0 by manipulating its broadcasted speed to 0 m/s and introducing a position offset of -500 m."
+### EC1
+> none found
+### EC2
+> p.5: "In this study, the LLM agents directly generated Python code for traffic simulation."
+### EC3
+> none found
+### EC4
+> p.2: "Recently, LLMs are being integrated with traffic simulation to enhance various aspects of traffic simulation, analysis, and control [19]."
+> p.5: "• Simulation Complexity: The current simulation scenario is relatively simple. Future work should explore more complex scenarios and extend the simulation to other transportation sectors, such as transit, ports, and aviation."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "A case study demonstrates the framework’s ability to simulate a cyberattack targeting connected vehicle broadcasts, evaluate its impact, and implement a defense mechanism that significantly mitigates traffic delays."
+> p.2: "This case study presents an investigation into the application of multi-agent LLMs for creating, attacking, defending, and evaluating a traffic simulation of connected vehicles."
+> p.3: "The experiment utilizes a multi-agent LLM framework to simulate, attack, defend, and evaluate a connected vehicle traffic system."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "The framework automates the creation of traffic scenarios, the design of cyberattack strategies, and the development of defense mechanisms."
+> p.3: "The second agent, acting as a hacker, designs a cyberattack strategy targeting Vehicle 0 by manipulating its broadcasted speed to 0 m/s and introducing a position offset of -500 m."
+> p.3: "To counter this, the third agent develops a defense mechanism based on decentralized consensus."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "The framework automates the creation of traffic scenarios, the design of cyberattack strategies, and the development of defense mechanisms."
+> p.3: "The experiment utilizes a multi-agent LLM framework to simulate, attack, defend, and evaluate a connected vehicle traffic system."
+> p.5: "The results demonstrate that the proposed framework can create autonomous connected vehicle simulation and design both cyberattack and defense strategies."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "In this research, we propose a multi-agent system architecture (see Figure 1) that leverages LLM-based agents, each with a specialized role in creating, managing, and testing traffic scenarios under potential cyberattacks."
+> p.2: "A Central Coordination System oversees agent interactions, ensuring synchronized tasks and efficient resource management."
+> p.3: "The experiment uses multiple AutoGen agents. Each agent handles a specific task. We tested different APIs, including ChatGPT and Deepseek, to evaluate their performance."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "Table II provides a simplified prompt for each agent, outlining their respective tasks and strategies."
+> p.4: "We developed a series of prompts to guide LLM outputs for different components of the traffic simulation framework."
+> p.4: "Next, a cyberattack prompt instructed the LLM to simulate an attack by replacing vehicles’ legitimate broadcasted traveltime data with artificially modified values for selected links, inducing rerouting toward congested corridors."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.3: "The dataset includes simulated trajectories for five connected vehicles (labeled 0 to 4) on a 5 km road, with each vehicle’s position, speed, acceleration, broadcasted position, and broadcasted speed recorded at 0.1second intervals."
+> p.3: "The simulation parameters, as shown in Table I, define the physical and behavioral properties of the vehicles and the road."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "The framework automates the creation of traffic scenarios, the design of cyberattack strategies, and the development of defense mechanisms."
+> p.4: "We developed a series of prompts to guide LLM outputs for different components of the traffic simulation framework."
+> p.4: "These results validate the system’s ability to autonomously generate, test, and respond to complex traffic scenarios."
+> p.5: "When agent 2 was asked to choose the best attack on the simulated connected vehicles, the agent is able to choose the first vehicle through reasonsing and pick up the appropriate fake speed and location information to be broadcasted."
+
+## Reported results (verbatim numbers)
+> p.1: "Results show a 10.2% increase in travel time during an attack, which is reduced by 3.3% with the defense strategy."
+> p.4: "The Attack-Only scenario shows a mean travel time of 184.2 seconds, a 10.2% increase due to a cyberattack on vehicle 0’s broadcasted data, causing trailing vehicles to perceive a stationary or overlapping leader and triggering emergency braking."
+> p.4: "The Attack + Defense scenario reduces the delay to 178.1 seconds, a 3.3% improvement over the Attack-Only scenario, as the defense mechanism averages hacked broadcast data with actual follower data."
+=====END R0496=====

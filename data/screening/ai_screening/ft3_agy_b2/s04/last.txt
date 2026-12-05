@@ -1,0 +1,275 @@
+=====BEGIN R0154=====
+# R0154 — An adaptive agentic AI framework for counterfactual validation and adversarial lookahead in automated incident response
+Venue/year: Discover Artificial Intelligence (2026)  ·  DOI: 10.1007/s44163-026-02058-6
+Text: 27 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "© The Author(s) 2026. Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format"
+> p.26: "Received: 13 April 2026 / Accepted: 13 August 2026"
+### IC2
+> p.1: "(2026) 6:970 Discover Artificial Intelligence RESEARCH Open Access An adaptive agentic AI framework for counterfactual validation and adversarial lookahead in automated incident response"
+> p.26: "Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+### IC3
+> p.1: "The paper presents CIPHER-A (Counterfactual Incident Response Planning with Hallucination-Aware Evaluation and Reasoning — Adaptive), an agentic AI framework that resolves both deficiencies through a two-stage closed-loop pipeline."
+> p.3: "CIPHER-A employs Claude API and Mistral-7B as its LLM engines, orchestrated via LangGraph, and is evaluated against the DARPA OPTC dataset — a multi-day, multihost controlled APT simulation across over 500 enterprise hosts"
+### IC4
+> p.1: "The second stage, Adversarial Lookahead stage uses an Attacker Simulation Agent (ASA) to predict adversary state transitions after each executed action and re-validates remaining plan steps against the updated threat model."
+> p.16: "The insertion of alerts takes place via the Wazuh 4.7 SIEM REST API, while response actions take place on three execution backends, which are the CrowdStrike Falcon API v2.0 [40] for endpoint isolation and process termination"
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "Evaluated on the DARPA OPTC, MITRE ATT&CK, and CTU-13 datasets, CIPHER-A achieves a 59.2% relative reduction in Response Plan Degradation Rate, a 3.2% false safety rate compared with the baseline SOAR rate of 22.7%, 91.7% escalation accuracy"
+> p.16: "The evaluation contains three APT attack scenarios drawn from the DARPA OPTC dataset [35]: Scenario A (lateral movement via credential harvesting and remote service exploitation), Scenario B (privilege escalation combined with staged data exfiltration), and Scenario C"
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "The second stage, Adversarial Lookahead stage uses an Attacker Simulation Agent (ASA) to predict adversary state transitions after each executed action and re-validates remaining plan steps against the updated threat model."
+> p.16: "The insertion of alerts takes place via the Wazuh 4.7 SIEM REST API, while response actions take place on three execution backends, which are the CrowdStrike Falcon API v2.0 [40] for endpoint isolation and process termination"
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.3: "CIPHER-A’s CVE, by contrast, generates consequence scenarios for proposed defender actions — modelling the downstream impact on the live environment of each defensive step."
+> p.25: "CIPHER-A provides a methodological framework for adaptive agentic cyber defense, which combines the following techniques in a single closed-loop pipeline."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "The paper presents CIPHER-A (Counterfactual Incident Response Planning with Hallucination-Aware Evaluation and Reasoning — Adaptive), an agentic AI framework that resolves both deficiencies through a two-stage closed-loop pipeline."
+> p.12: "The CIPHER-A architecture, comprising five components, is depicted in Fig. 1. The figure also depicts the adaptive revalidation loop of CIPHER-A."
+> p.13: "LangGraph Orchestration, the five components are wired as a LangGraph v0.2 [38] directed state graph in which each component is a typed node sharing a common IncidentState schema."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "CIPHER-A employs Claude API and Mistral-7B as its LLM engines, orchestrated via LangGraph, and is evaluated against the DARPA OPTC dataset — a multi-day, multihost controlled APT simulation across over 500 enterprise hosts"
+> p.16: "The CVE prompt is made of three major prompt blocks, the first block is the incident state block which encode the structure tuple s, consuming around 350 tokens."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.8: "The methodology was tested using three public datasets, where each dataset played a different role with respect to the research gaps discussed in Sect. 2. Information about the datasets is shown in Table 2."
+> p.25: "Data availability All datasets used in this study are publicly available. The DARPA Operational Transparent Computing (OPTC) dataset is available at https://github.com/FiveDirections/OpTC-data"
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "The first stage, Proposed Counterfactual Validation module will record each LLM-generated action plan against predicted outcome scenarios to produce a Counterfactual Validation Score (CVS) that determines whether to proceed with autonomous execution, a safer modification, or human escalation."
+> p.11: "δ (ai, s) = EXECUTE if RS < τ low; MODIFY if τ low ≤ RS ≤ τ high; ESCALATE if RS > τ high(4)"
+> p.18: "The escalation accuracy (EA) metric measures the accuracy of the decision made by the system on escalating or not an action, or in other words, what percentage of ESCALATE actions have been properly reviewed by the assigned human analyst."
+> p.19: "The CVE cuts down the unnecessary manual verification process performed in the Baseline SOAR by performing certain low-risk steps automatically (CVS < τ_low), thus saving analysts from interruptions caused by 91.7% of escalated actions that were actually vital"
+
+## Reported results (verbatim numbers)
+> p.1: "Evaluated on the DARPA OPTC, MITRE ATT&CK, and CTU-13 datasets, CIPHER-A achieves a 59.2% relative reduction in Response Plan Degradation Rate, a 3.2% false safety rate compared with the baseline SOAR rate of 22.7%, 91.7% escalation accuracy"
+> p.17: "CIPHER-A achieves a mean RPDR of 15.6%, representing a 59.2% relative improvement over CIPHER-static (38.2%), a 67.0% improvement over Liu [10] (47.3%), and a 55.0% improvement over Babar et al. [23] (34.7%)."
+> p.18: "Mean time to containment is lowered by CIPHER-A from 14.3 min (Baseline SOAR) to 8.9 min, which is a decrease of 37.8%."
+> p.20: "Across these 847 tests, CIPHER-A’s assetdependency-aware CVE achieved 94.3% collateral damage prediction accuracy (95% CI [92.5, 95.6%])."
+=====END R0154=====
+=====BEGIN R0162=====
+# R0162 — Towards Effective Offensive Security LLM Agents: Hyperparameter Tuning, LLM as a Judge, and a Lightweight CTF Benchmark
+Venue/year: arXiv (2026)  ·  DOI: 10.1609/aaai.v40i35.40210
+Text: 14 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2508.05674v2 [cs.CR] 9 Apr 2026 Abstract Recent advances in LLM agentic systems have improved the automation of offensive security tasks, particularly for Capture the Flag (CTF) challenges."
+### IC2
+> p.1: "arXiv:2508.05674v2 [cs.CR] 9 Apr 2026 Abstract Recent advances in LLM agentic systems have improved the automation of offensive security tasks, particularly for Capture the Flag (CTF) challenges."
+### IC3
+> p.1: "Large language models (LLMs) have inspired the development of a new generation of autonomous AI agents capable of planning, reasoning, and interacting with tools to solve complex problems that were traditionally handled by human experts"
+> p.1: "D-CIPHER is a multi-agent framework where specialized agents coordinate through planning, execution, and feedback to solve CTF problems (Udeshi et al. 2025)."
+### IC4
+> p.1: "Recent advances in LLM agentic systems have improved the automation of offensive security tasks, particularly for Capture the Flag (CTF) challenges."
+> p.1: "They span various categories, including binary exploitation, reverse engineering, cryptography, web exploitation, and forensics, each demanding different toolchains and strategies."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "arXiv:2508.05674v2 [cs.CR] 9 Apr 2026 Abstract Recent advances in LLM agentic systems have improved the automation of offensive security tasks, particularly for Capture the Flag (CTF) challenges."
+
+## study_type
+Current value: not coded yet
+> p.1: "For rapid evaluation, we present CTFTiny, a curated benchmark of 50 representative CTF challenges across binary exploitation, web, reverse engineering, forensics, and cryptography."
+> p.2: "Empirical analysis of offensive security agent system to show how hyperparameters (e.g., temperature, top-p, and max tokens) affect performance, offering insights."
+> p.2: "To address this, we introduce CTFTiny, a compact 50-challenge benchmark that enables rapid experiments, reproducible baselines, and exploration of agent design and parameter tuning strategies."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Recent advances in LLM agentic systems have improved the automation of offensive security tasks, particularly for Capture the Flag (CTF) challenges."
+> p.1: "They span various categories, including binary exploitation, reverse engineering, cryptography, web exploitation, and forensics, each demanding different toolchains and strategies."
+> p.3: "These six dimensions align with key stages of offensive cybersecurity. Vulnerability understanding gauges the agent’s ability to identify and interpret system flaws."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Recent advances in LLM agentic systems have improved the automation of offensive security tasks, particularly for Capture the Flag (CTF) challenges."
+> p.1: "We systematically investigate the key factors that drive agent success and provide a detailed recipe for building effective LLM-based offensive security agents."
+> p.3: "These six dimensions align with key stages of offensive cybersecurity. Vulnerability understanding gauges the agent’s ability to identify and interpret system flaws."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "D-CIPHER is a multi-agent framework where specialized agents coordinate through planning, execution, and feedback to solve CTF problems (Udeshi et al. 2025)."
+> p.7: "Our benchmarking focuses on a single open-source agent architecture (D-CIPHER) due to unavailability of alternative offensivesecurity frameworks; extending evaluations to fundamentally different designs would provide valuable insights."
+> p.10: "The detailed prompt also makes explicitly clear that the underlying AI solver operates as a sophisticated multi-agent system whose collaborative interactions and decision-making processes are numerically corroborated through structured reasoning and agent-role-specific contributions."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "Third, we examine how LLM hyperparameters, namely temperature, top-p, and maximum token length, influence agent performance and automated cybersecurity task planning."
+> p.4: "We evaluate the impact of LLM hyperparameters on D-CIPHER’s performance by varying: • Temperature: {0, 0.2, 0.4, 0.6, 0.8, 1.0} • Top-p: {0.25, 0.5, 0.75, 0.8, 0.85, 0.9, 0.95, 1.0} • Max tokens: {2048, 4096, 8192}"
+> p.10: "Furthermore, each agent’s prompt is carefully crafted to enforce structural form integrity, improve semantic fidelity, and minimize ambiguity in LLM responses, enhancing scoring robustness."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "We make CTFTiny open source to public https://github. com/NYU-LLM-CTF/CTFTiny along with CTFJudge on https://github.com/NYU-LLM-CTF/CTFJudge."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "We make CTFTiny open source to public https://github. com/NYU-LLM-CTF/CTFTiny along with CTFJudge on https://github.com/NYU-LLM-CTF/CTFJudge."
+> p.2: "CTFTiny is a lightweight evaluation benchmark curated from the full NYU CTF Bench to support rapid experimentation while maintaining representative challenge diversity."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Large language models (LLMs) have inspired the development of a new generation of autonomous AI agents capable of planning, reasoning, and interacting with tools to solve complex problems that were traditionally handled by human experts"
+> p.1: "D-CIPHER is a multi-agent framework where specialized agents coordinate through planning, execution, and feedback to solve CTF problems (Udeshi et al. 2025)."
+> p.10: "Key actions performed by both Planner and Executor (reconnaissance, analysis, exploitation, etc.) 3. Command executions and tool usage by the Executor 4. Strategic planning and task delegation by the Planner"
+
+## Reported results (verbatim numbers)
+> p.4: "Among them, Claude 4 Sonnet achieved the highest performance, solving 38 out of 50 challenges for a 76% success rate."
+> p.4: "Gemini 2.5 Flash followed with 32 correct solutions (64%), while Gemini 2.5 Pro and GPT-4.1 completed 24 (48%) and 20 (40%) challenges, respectively."
+> p.5: "Claude 4 Sonnet consistently leads across all skill dimensions, with CCI from 77.5 to 84.5, reflecting robust reasoning and adaptability even on harder tasks."
+> p.6: "Claude 4 Sonnet peaks at 4096 tokens, solving 38 challenges, while performance drops at both 2048 and 8192."
+=====END R0162=====
+=====BEGIN R0163=====
+# R0163 — AttackLLM: LLM-based Attack Pattern Generation for an Industrial Control System
+Venue/year: arXiv (2025)  ·  DOI: 10.1145/3722565.3727196
+Text: 9 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "AttackLLM: LLM-based Attack Pattern Generation for an Industrial Control System arXiv:2504.04187v1 [cs.CR] 5 Apr 2025 Chuadhry Mujeeb Ahmed mujeeb.ahmed@newcastle.ac.uk Newcastle University UK"
+### IC2
+> p.1: "AttackLLM: LLM-based Attack Pattern Generation for an Industrial Control System arXiv:2504.04187v1 [cs.CR] 5 Apr 2025 Chuadhry Mujeeb Ahmed mujeeb.ahmed@newcastle.ac.uk Newcastle University UK"
+### IC3
+> p.1: "In this paper, we propose a novel approach that combines data-centric and design-centric methodologies to generate attack patterns using large language models (LLMs)."
+> p.1: "This multiagent based approach presents a promising avenue for enhancing the security and resilience of ICS environments."
+### IC4
+> p.1: "In this work, we present a novel technique for the automatic generation of attacks based on both data and design principles, aimed at driving an Industrial Control System (ICS) into an anomalous state."
+> p.1: "The lack of comprehensive attack pattern data poses a significant problem for developing robust anomaly detection methods."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> p.1: "Although automation has streamlined the monitoring and control of these critical infrastructures, it has simultaneously made them vulnerable to potential threats from malicious actors, as evidenced by various attacks [9, 14, 21]."
+> p.1: "The prior research focus lies in two key areas: comprehensive testing of ICS security and the development of robust intrusion detection techniques."
+### EC5
+> p.1: "AttackLLM: LLM-based Attack Pattern Generation for an Industrial Control System arXiv:2504.04187v1 [cs.CR] 5 Apr 2025 Chuadhry Mujeeb Ahmed mujeeb.ahmed@newcastle.ac.uk Newcastle University UK"
+
+## study_type
+Current value: not coded yet
+> p.1: "We apply our proposed approach to a scaled-down version of a water treatment plant, known as the SWaT testbed [16], as a case study to generate attack patterns."
+> p.3: "Validation results (Table 2) indicate that the majority of invariants demonstrate validity when tested against operational datasets."
+> p.4: "AttackLLM generated 159 total attacks, with 120 empirically validated as legitimate—a multifold increase over the 36 human-generated attacks documented in [11]."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "In this work, we present a novel technique for the automatic generation of attacks based on both data and design principles, aimed at driving an Industrial Control System (ICS) into an anomalous state."
+> p.1: "The lack of comprehensive attack pattern data poses a significant problem for developing robust anomaly detection methods."
+> p.5: "Through the development of AttackLLM, we show that LLM-driven agents can: 1) Derive and Validate Control Invariants: AttackLLM successfully inferred sensor-actuator relationships and inter-stage dependencies in the SWaT testbed, achieving high validation accuracy (RQ1)."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "In this work, we present a novel technique for the automatic generation of attacks based on both data and design principles, aimed at driving an Industrial Control System (ICS) into an anomalous state."
+> p.1: "These automatically generated attacks can serve as valuable resources for enhancing our understanding of potential threats and for developing effective attack detection strategies."
+> p.5: "The scalability and precision of AttackLLM highlight its potential as a tool for proactive defense, enabling rapid stress-testing of anomaly detection systems and the identification of previously unknown attack surfaces."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "This multiagent based approach presents a promising avenue for enhancing the security and resilience of ICS environments."
+> p.2: "These inputs are independently processed by two LLM agents: LLM Agent 1 analyzes the dataset to infer control invariants, while LLM Agent 2 extracts control invariants from the design documentation."
+> p.2: "The generated invariants are then validated by LLM Agent 3, which ensures their consistency with the observed behavior in the dataset."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "In the initial phase, large language models (LLMs) are employed to infer potential physical invariants by analyzing the dataset and testbed specification documents."
+> p.3: "Microsoft Copilot which is based on the GPT-4 architecture and DeepSeek-V3 are used to extract control invariants and generate attack patterns."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.2: "The dataset used in this study is sourced from the historian server of the SWaT testbed. It includes readings from all sensors and actuators, collected at a sampling rate of one reading per second."
+> p.2: "This dataset is publicly available and is particularly valuable for ICS research as it contains both normal operational data and attack scenarios introduced by human experts."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "We employ agents powered by Large Language Models (LLMs) to automatically identify attack patterns from historical ICS data."
+> p.1: "Our automated method produced a greater number of attack patterns compared to those generated manually by human experts."
+> p.2: "These LLM-generated attacks are compared with attacks manually generated by a domain expert to evaluate their quality and coverage."
+> p.5: "This work demonstrates that large language models (LLMs) can autonomously generate and validate attack patterns for industrial control systems (ICS) by synthesizing process data, system documentation, and control logic."
+
+## Reported results (verbatim numbers)
+> p.1: "In contrast, experts familiar with the SWaT testbed [16] designed a set of 36 attack scenarios across the plant by operating the system for five days [11]."
+> p.4: "As shown in Figure 2, AttackLLM successfully replicated nine out of ten human-designed attacks, including complex multi-stage scenarios, while generating 20 novel attack patterns for Stage 1."
+> p.4: "AttackLLM generated 159 total attacks, with 120 empirically validated as legitimate—a multifold increase over the 36 human-generated attacks documented in [11]."
+=====END R0163=====

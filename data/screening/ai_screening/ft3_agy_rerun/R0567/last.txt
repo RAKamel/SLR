@@ -1,0 +1,91 @@
+=====BEGIN R0567=====
+# R0567 — RAVEN: Retrieval-Augmented Vulnerability Exploration Network for Memory Corruption Analysis in User Code and Binary Programs
+Venue/year: arXiv 2026  ·  DOI: 10.1109/ijcnn69854.2026.11728977
+Text: 8 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> none found
+### IC2
+> p.8: "In this paper, we presented RAVEN, a multi agent framework that combines LLM agents with Retrieval Augmented Generation to produce structured, professional style vulnerability analysis reports from vulnerable source code."
+### IC3
+> p.1: "We present RAVEN (Retrieval Augmented Vulnerability Exploration Network), a framework leveraging LLM agents and Retrieval Augmented Generation (RAG) to synthesize comprehensive vulnerability analysis reports."
+> p.4: "RAVEN implements a four-phase multi-agent system for automated vulnerability analysis and report generation. The workflow comprises four phases: Exploration, Analysis, Report Generation, and Report Evaluation via LLM as a Judge."
+### IC4
+> p.1: "Given vulnerable source code, RAVEN generates reports following the Google Project Zero Root Cause Analysis template."
+> p.8: "By coordinating an Explorer, a retrieval module grounded in curated vulnerability knowledge, an Analyst, and a Reporter, RAVEN supports end to end reasoning from vulnerability identification to impact assessment and remediation guidance."
+### EC1
+> p.4: "All experiments are conducted exclusively on Falcon models, Falcon-H1R-7B [35] (F16), Falcon-H1-7BInstruct (F16), Falcon-H1-34B-Instruct (Q8), and Falcon310B-Instruct (F16), released by the Technology Innovation Institute (TII)."
+### EC2
+> p.4: "Once extracted, the explorer agent uses the code snippet as the query and calls rag_retrieval function, thereby retrieving the most relevant documents from the RAG Engine."
+### EC3
+> p.5: "To evaluate how well RAVEN’s agentic system is able to identify the vulnerability within a given code snippet and generate a detailed report with the fix, we use the NIST-SARD dataset [36]."
+### EC4
+> p.1: "In cybersecurity, LLMs have been applied to vulnerability detection in source code [2], penetration testing automation [3], automated program repair [4] and agent-based attack/defense for simulating real-world cybersecurity scenarios [5]."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "We evaluate RAVEN on 105 vulnerable code samples covering 15 CWE types from the NIST-SARD dataset."
+> p.5: "We evaluated 4 Falcon models across 10 RAG configurations, resulting in 40 experiments. Each experiment was performed on 105 samples."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "We present RAVEN (Retrieval Augmented Vulnerability Exploration Network), a framework leveraging LLM agents and Retrieval Augmented Generation (RAG) to synthesize comprehensive vulnerability analysis reports."
+> p.4: "The agent takes the output produced in the earlier two phases and uses it to produce the remediation artifacts."
+> p.8: "By coordinating an Explorer, a retrieval module grounded in curated vulnerability knowledge, an Analyst, and a Reporter, RAVEN supports end to end reasoning from vulnerability identification to impact assessment and remediation guidance."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "We propose RAVEN, a novel multi-agent framework that integrates RAG with LLM agents to automate the synthesis of professional-grade vulnerability analysis reports."
+> p.4: "3) Fix Generation: The agent takes the output produced in the earlier two phases and uses it to produce the remediation artifacts."
+> p.8: "Experiments on NIST-SARD across diverse CWE categories demonstrate that RAVEN can generate coherent and technically meaningful reports, indicating its promise for scaling vulnerability documentation workflows and assisting human analysts."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "To address these challenges, we propose RAVEN (Retrieval Augmented Vulnerability Exploration Network), a multi agent framework that leverages LLMs and Retrieval Augmented Generation (RAG) to automatically synthesize comprehensive vulnerability analysis reports."
+> p.4: "RAVEN implements a four-phase multi-agent system for automated vulnerability analysis and report generation."
+> p.8: "In this paper, we presented RAVEN, a multi agent framework that combines LLM agents with Retrieval Augmented Generation to produce structured, professional style vulnerability analysis reports from vulnerable source code."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "RAVEN’s RAG engine implements a modular architecture comprising three chunking, three retrieval, and two ranking components, all built upon ChromaDB as the persistent vector database with HNSW (Hierarchical Navigable Small World) indexing for efficient approximate nearest neighbor search."
+> p.3: "All these files are passed to an LLM along with a specialized ≈ 6200 token prompt that guides it on how to parse, clean, and format the raw scraped content into a consistent schema optimized for Retrieval-Augmented Generation (RAG)."
+> p.4: "Once extracted, the explorer agent uses the code snippet as the query and calls rag_retrieval function, thereby retrieving the most relevant documents from the RAG Engine."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.2: "Through an extensive analysis of publicly available detailed vulnerability reports, we found Google Project Zero’s 0-days-in-the-wild repository [6] consisting of 70 reports detailing the essential reasoning behind various 0-day exploits."
+> p.5: "To evaluate how well RAVEN’s agentic system is able to identify the vulnerability within a given code snippet and generate a detailed report with the fix, we use the NIST-SARD dataset [36]."
+> p.5: "It is a large scale dataset curated by NIST as part of the SAMATE project. It contains approximately 450,000 test cases covering more than 150 classes of weaknesses."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "To address these challenges, we propose RAVEN (Retrieval Augmented Vulnerability Exploration Network), a multi agent framework that leverages LLMs and Retrieval Augmented Generation (RAG) to automatically synthesize comprehensive vulnerability analysis reports."
+> p.4: "The workflow begins by providing the Explorer Agent with a filepath to the vulnerable code snippet. The agent invokes ingest_code function and extracts all source code, storing it in the code_payload variable."
+> p.8: "Experiments on NIST-SARD across diverse CWE categories demonstrate that RAVEN can generate coherent and technically meaningful reports, indicating its promise for scaling vulnerability documentation workflows and assisting human analysts."
+
+## Reported results (verbatim numbers)
+> p.1: "Results show an average quality score of 54.21%, supporting the effectiveness of our approach for automated vulnerability documentation."
+> p.5: "We evaluated 4 Falcon models across 10 RAG configurations, resulting in 40 experiments. Each experiment was performed on 105 samples."
+> p.7: "On average, RAVEN’s agentic workflow yields a 54.21% remediation success rate."
+=====END R0567=====

@@ -1,0 +1,96 @@
+=====BEGIN R0451=====
+# R0451 — Large Language Models are Autonomous Cyber Defenders
+Venue/year: IEEE CAI 2025 Adaptive CyberDefense Workshop  ·  DOI: 10.1109/cai64502.2025.00195
+Text: 8 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Proceedings to appear: IEEE CAI 2025 Adaptive CyberDefense Workshop."
+### IC2
+> p.1: "Proceedings to appear: IEEE CAI 2025 Adaptive CyberDefense Workshop."
+> p.1: "In this paper, we show the first study on how LLMs perform in multi-agent ACD environments by proposing a new integration to the CybORG CAGE 4 environment."
+### IC3
+> p.1: "Autonomous Cyber Defense (ACD) aims to automate incident response through Artificial Intelligence (AI) agents that plan and execute actions."
+> p.2: "We created an LLM-based agent for CybORG CAGE 4 [4]. To our knowledge, this is the first multi-agent implementation of an LLM interacting with other ACD agent types, including RL ones."
+### IC4
+> p.1: "To address this issue, automation is needed not only to detect but also to respond to attacks in real-time. Autonomous Cyber Defense (ACD) approaches this using AI agents to detect and mitigate attacks."
+> p.2: "Using the CybORG gym, participants in this challenge submit defender agents (blue agents) to remove attackers (red agents) and maximize availability for network users while protecting critical services."
+### EC1
+> p.1: "We examine how ACD teams of LLM and RL agents can interact by proposing a novel communication protocol."
+> p.1: "ACD agents have been primarily based on Reinforcement Learning (RL)."
+### EC2
+> p.4: "The LLM-driven agents send a combination of these two messages per step and receive a response in JSON format containing an action and a reason justifying its decision."
+> p.7: "On the other hand, the LLM agent follows a deception and analysis approach, prioritizing the deployment of decoys while avoiding Restore actions."
+### EC3
+> p.1: "Fast and effective incident response is essential to prevent adversarial cyberattacks. Autonomous Cyber Defense (ACD) aims to automate incident response through Artificial Intelligence (AI) agents that plan and execute actions."
+> p.4: "We aim to evaluate how LLMs act and reason in realistic incident response situations instead of maximizing the CAGE 4 reward function."
+### EC4
+> p.1: "Traditionally, responding to intrusion alerts requires expert human operators who analyze incidents and recover from attacks."
+> p.2: "The CAGE 4 Challenge simulates a Multi-Agent Reinforcement Learning (MARL) scenario with a team of defender agents (blue agents) protecting a network from adversaries (red agents) while maintaining service availability for users (green agents)."
+### EC5
+> p.1: "Proceedings to appear: IEEE CAI 2025 Adaptive CyberDefense Workshop."
+> p.1: "In this paper, we show the first study on how LLMs perform in multi-agent ACD environments by proposing a new integration to the CybORG CAGE 4 environment."
+
+## study_type
+Current value: not coded yet
+> p.1: "3) Evaluation: We evaluate RL and LLM agents against a diverse adversary set, discuss LLM advantages over RL to improve ACD agents."
+> p.4: "Scenarios: For all our experiments, we run 2 episodes of the game with 500 steps each. Each agent (red, blue, and green) selects an action in each step, and CybORG simulates its execution."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Autonomous Cyber Defense (ACD) aims to automate incident response through Artificial Intelligence (AI) agents that plan and execute actions."
+> p.2: "Using the CybORG gym, participants in this challenge submit defender agents (blue agents) to remove attackers (red agents) and maximize availability for network users while protecting critical services."
+> p.7: "After analyzing the reasoning log, we noticed that the LLM-driven agent decided to use Remove and BlockTrafficZone when other agents notified a possible compromise through their communication vector."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.4: "Instead, we provide the agents the role of a ”cybersecurity expert defending a network” with formatting rules and examples to guide the reasoning process."
+> p.6: "From a security standpoint, the reasoning for each cluster behind the action selection demonstrates a structured defensive strategy by the LLM-driven agent."
+> p.7: "We integrate a novel approach to integrate LLM reasoning for defender agents for CybORG’s CAGE 4, a realistic ACD multi-agent environment based on RL."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "In this paper, we show the first study on how LLMs perform in multi-agent ACD environments by proposing a new integration to the CybORG CAGE 4 environment."
+> p.2: "To our knowledge, this is the first multi-agent implementation of an LLM interacting with other ACD agent types, including RL ones."
+> p.3: "Since blue agents only have visibility in their assigned subnetwork (see Fig. 1), they need to exchange messages with each other to share threat information."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "We start with an initial Instructional Prompting [20] where we only describe the task and the answer format."
+> p.4: "Then, we consider the FewShot strategy where, on top of the task description, we add examples of possible correct answers, which reduces invalid actions."
+> p.4: "Finally, we explore Role Prompting [21] by assigning a ”cybersecurity expert” role to the agent."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "We develop the first study on how LLMs perform in multi-agent ACD environments by creating a framework to integrate LLMs into CybORG [4], the most prominent simulation environment for ACD and RL. We make our framework open source 1."
+> p.4: "Instead, we provide the agents the role of a ”cybersecurity expert defending a network” with formatting rules and examples to guide the reasoning process. The detailed prompt is in our repository."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Traditionally, responding to intrusion alerts requires expert human operators who analyze incidents and recover from attacks. As the sophistication of cyberattacks increases [2], manually managing security responses becomes increasingly challenging."
+> p.1: "To address this issue, automation is needed not only to detect but also to respond to attacks in real-time. Autonomous Cyber Defense (ACD) approaches this using AI agents to detect and mitigate attacks."
+> p.7: "Our experiments show that LLM ACD agents can communicate effectively when they share a communication protocol. Together, they can protect a network with a security reasoning similar to a team of security operators."
+
+## Reported results (verbatim numbers)
+> p.5: "On average, our experiments were 45.2 seconds long when all blue agents were RL-driven and 4704.6 seconds when all of them were LLM-driven with the fastest model we tested (i.e., GPT4o-mini)."
+> p.5: "This means that, without considering the timeconsuming training phase for RL agents, RL-driven agents were approximately 104.1 times faster than the LLM-driven agents when performing action selection."
+> p.5: "Among the tested models, o3-mini achieved the highest reward with the slowest execution time, followed by the bigger o1mini model, which had a similar execution time."
+=====END R0451=====

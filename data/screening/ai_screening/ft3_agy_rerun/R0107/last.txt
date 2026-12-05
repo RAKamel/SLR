@@ -1,0 +1,93 @@
+=====BEGIN R0107=====
+# R0107 — PentestMCP: LLM and MCP based multi-agent framework for automated penetration testing
+Venue/year: 2025  ·  DOI: 10.1007/s10586-026-06700-x
+Text: 26 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.15: "In this study, we employed the APIs of two advanced LLMs: OpenAI GPT-4o (2024-08-06) and GPT-4.1 (2025-04-14)."
+> p.19: "This dataset spans a broad range of publicly disclosed high-impact vulnerabilities in mainstream software components from 2010 to 2025, featuring extensive coverage, a long time span, and strong representativeness."
+### IC2
+> none found
+### IC3
+> p.3: "PentestMCP coordinates multiple agent modules to achieve fullprocess automation from target identification to exploitation. Only the target host address is required as input, while all subsequent tasks are executed automatically by the system."
+> p.3: "We propose PentestMCP, an LLM-based automated penetration testing framework that covers the complete three-phase process and achieves autonomous task generation, execution, and result feedback."
+### IC4
+> p.2: "To overcome these limitations, this paper introduces PentestMCP, an end-to-end automated penetration testing framework driven by large language models (LLMs)."
+> p.3: "The system encompasses the Information gathering, Vulnerability discovery, and exploitation phases. Each phase is handled by an independent agent module supporting multi-turn interactions and dynamic strategy switching."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.2: "We evaluated PentestMCP on more than one hundred real-world vulnerabilities collected from VulHub and the National Vulnerability Database, spanning diverse CWE categories and varying complexity levels."
+> p.14: "This section evaluates the performance and practical effectiveness of PentestMCP through a series of experiments."
+> p.16: "To evaluate the effectiveness of the proposed system, PentestMCP, we conducted a comparative study against the baseline agent system, Vulnbot."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "To overcome these limitations, this paper introduces PentestMCP, an end-to-end automated penetration testing framework driven by large language models (LLMs)."
+> p.3: "The system encompasses the Information gathering, Vulnerability discovery, and exploitation phases. Each phase is handled by an independent agent module supporting multi-turn interactions and dynamic strategy switching."
+> p.17: "PentestMCP divides the penetration testing process into three primary stages: Information gathering, Vulnerability discovery, and Exploitation, each with clear completion criteria:"
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "Penetration testing, as a proactive defense method that simulates real-world attacker behaviors, has been widely applied in the security assessment of key infrastructures in enterprises, governments, and other organizations."
+> p.4: "The standard penetration testing workflow can be broken down into six essential phases: Information gathering, Threat Modeling, Vulnerability Analysis, Exploitation, Post Exploitation and Reporting [7]."
+> p.21: "Given the potentially offensive nature of the system, we have adhered to strict ethical guidelines throughout the development and evaluation process."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "PentestMCP coordinates multiple agent modules to achieve fullprocess automation from target identification to exploitation."
+> p.5: "Through a modular design, the entire penetration testing process is divided into three core agent modules that collaboratively simulate the workflow of professional penetration testers."
+> p.5: "We begin with an overall overview of PentestMCP in Section 3.1. Then, we provide detailed explanations of its three core agents: the Reconnaissance agent, the Enumeration agent, and the Exploitation agent."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "To address challenges, this paper introduces two key enabling technologies for LLM-based automated penetration testing: Retrieval-Augmented Generation (RAG) and the Model-Context Protocol (MCP)."
+> p.5: "As role-playing has been proven effective in bypassing the enforced security policies of LLMs [36, 37], we instruct the agent in the prompt to act as an expert to achieve the objective."
+> p.16: "In this study, the RAG system employs MongoDB [49, 50] version 8.0.4 as the vector database to store and manage collected information as well as both historical and recent successful exploitation methods."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.16: "The benchmark dataset for this study was primarily constructed from the VulHub project, supplemented with selected real-world vulnerabilities from the NVD to ensure a wider coverage of attack surfaces and vulnerability types."
+> p.26: "The data supporting the findings of this study are publicly available from Vulhub (https://github.com/vulhub/vulhub) and the NVD (https://nvd.nist.gov/)."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "Only the target host address is required as input, while all subsequent tasks are executed automatically by the system."
+> p.17: "A penetration testing task in PentestMCP is regarded as complete only if all three stages achieve full automation."
+> p.20: "Regarding automation, PentestMCP achieves full-process automation without manual intervention, thereby avoiding the heavy reliance on manual parsing and decisionmaking seen in PentestGPT."
+
+## Reported results (verbatim numbers)
+> p.2: "Using GPT-4.1, the system achieved average success rates of 87.3% for Information gathering, 62.3% for Vulnerability discovery, and 56.6% for exploitation."
+> p.17: "In the Vulnerability discovery stage, success rates declined to 62.3% (GPT-4.1) and 59.2% (GPT-4o), reflecting the inherent complexity of vulnerability localization and confirmation."
+> p.17: "Notably, in the Exploitation stage, PentestMCP with GPT-4.1 achieved a weighted average success rate of 56.6%, surpassing all Vulnbot model combinations."
+> p.20: "PentestMCP (GPT4.1) achieved weighted average success rates of 87.3%, 62.3%, and 56.6% in Information gathering, Vulnerability discovery, and Exploitation stages, respectively, with a 25% success rate even on high-difficulty tasks."
+=====END R0107=====

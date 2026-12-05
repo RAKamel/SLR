@@ -1,0 +1,183 @@
+=====BEGIN R0214=====
+# R0214 — CyberFluxAI: A GenAI-Powered System for Rapid and Explainable Cybersecurity Incident Response
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3688669
+Text: 29 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 7 April 2026, accepted 21 April 2026, date of publication 29 April 2026, date of current version 14 May 2026."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Mueen Uddin ."
+### IC3
+> p.2: "Upon detecting suspicious activity, CyberFluxAI uses a generative planner to fetch organizational context playbooks, segmentation rules, legal and regulatory policies, past cases, and MITRE ATT&CK mappings and suggests actionable containment steps."
+> p.10: "CyberFluxAI employs three cooperative agents: a data agent, a query agent, and a formatting agent."
+### IC4
+> p.2: "It proposes to quarantine the endpoint for thirty minutes, revoke the suspicious token while leaving the underlying account intact, and block the destination domain at the egress filter."
+> p.9: "Automated report generation in CyberFluxAI effectively summarizes complex telemetry and analytics into short, incident summaries that are based on evidence and hence suitable for making operational decisions and for audits."
+### EC1
+> none found
+### EC2
+> p.10: "The generative stage focuses exclusively on converting validated data into human-readable incident narratives, while reasoning, verification, and data querying are handled by the agentic orchestration layer."
+### EC3
+> p.1: "We also discuss risks such as prompt injection and over-automation, along with safeguards including input sanitization, constrained tool usage, allow-listed actions, PII minimization, and audit logging."
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.4: "We did not deploy the system in a production firewall or live SOC environment due to access and privacy constraints; therefore, evaluation is conducted using benchmark datasets and controlled simulations."
+> p.20: "First, experiments were performed on the CIDDS dataset [34], which contains real network traffic traces and represents the real-world evaluation component of this study."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.9: "The central report_generator orchestration layer coordinates five components: (1) RAGbased contextual retrieval, (2) LLM-assisted narrative generation, (3) faithfulness verification, (4) detector training with SHAP-based explainability, and (5) visualization generation."
+> p.18: "We created and developed a fully automated detection and response pipeline."
+> p.18: "Enforcement decisions are driven by policy and purposely conservative. The detector produces broad categorizations of outcomes: (1) no action, (2) automatic block, or (3) request for approval."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "In short, the primary contribution of this work is an integrated incident-response architecture that closes the loop from detection to defensible action."
+> p.20: "This allowed the evaluation to measure not only precision and recall but also decision latency, a critical factor for prototype evaluation under controlled conditions for defensive operations."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.10: "Within CyberFluxAI, the agentic layer functions as an orchestration mechanism that coordinates detection, validation, and response workflows rather than serving as an independent contribution."
+> p.10: "CyberFluxAI employs three cooperative agents: a data agent, a query agent, and a formatting agent."
+> p.10: "While the LLM produces natural-language narratives, the agentic framework performs structured querying, aggregation, and verification [17]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.11: "Beyond numerical attribution, contextual grounding is strengthened through a Retrieval-Augmented Generation subsystem that indexes prior telemetry and incident reports using sentence-transformer embeddings and a FAISS vector database."
+> p.13: "The chatbot uses prompt engineering to ensure clarity, context-aware reasoning, and evidence-based answers:"
+> p.13: "• Few-Shot Examples: Demonstrates desired response patterns such as evidence-grounded answers, explicit confidence levels, and structured investigative guidance."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "The Coburg Intrusion Detection Data Sets (CIDDS) [34] were used for this study as the primary source of network flow data. The CIDDS collection is designed for benchmarking anomaly based intrusion detection systems and is publicly accessible."
+> p.4: "The dataset version used in this study corresponds to the publicly released CIDDS benchmark [34], accessed via the Kaggle mirror repository for reproducibility."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "High impact steps service account disablement, subnet isolation in production, changes with legal implications remain human only [23]."
+> p.18: "Automatic blocking is issued for what are considered the most egregious violation levels (example: a flow above a high global percentile, or, for example, a composite risk score above a high risk threshold)."
+> p.18: "For the intermediate value of risk, where blocking would clearly impact operational capacity, the detector will automatically formulate a formal request for approval, and append the request into a pending approval queue."
+> p.19: "The approval server shows the list of pending responses, the complete evidence package for the analyst in review, and allows an approve or deny response."
+
+## Reported results (verbatim numbers)
+> p.21: "The synthetic simulation environment produced an average MTTD of 1.43 seconds, while the CIDDS dataset showed a slightly increased latency of 1.92 seconds resulting from the presence of diverse traffic and event noise."
+> p.21: "The automated subsystem illustrated in Table 8, consistently carried out blocking actions under one second, indicating almost immediate containment after detection."
+> p.22: "Random Forest’s 96.02% test accuracy and 96.00% (± 0.0009%) CV score closely matched its superior performance."
+> p.22: "Table 9 gives the main results, CyberFluxAI got an average faithfulness score of 0.97, with single values spanning from 0.93 to 1.00 over the simulation runs."
+=====END R0214=====
+=====BEGIN R0289=====
+# R0289 — MAD-CTI: Cyber Threat Intelligence Analysis of the Dark Web Using a Multi-Agent Framework
+Venue/year: IEEE Access, 2025  ·  DOI: 10.1109/access.2025.3547172
+Text: 11 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 27 December 2024, accepted 16 February 2025, date of publication 3 March 2025, date of current version 10 March 2025."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Claudia Raibulet ."
+### IC3
+> p.1: "Our tool is developed using the state-of-the-art GPT-4o mini [3] model from OpenAI, coupled with the multi-agent system framework Microsoft AutoGen [4]."
+> p.1: "These agents work together sequentially to scrape dark web pages, decipher human conversations, classify data relevancy, and label the relevant data into the appropriate categories of interest: Hack, Malware, or Vulnerability."
+### IC4
+> p.1: "This paper introduces MAD-CTI, a novel multi-agent framework based on Large Language Models (LLM) designed to extract insights from dark web sources."
+> p.1: "MAD-CTI is a novel multi-agent large language model (LLM) tool that scrapes dark web forums for insights on future attacks, vulnerabilities, and malware."
+### EC1
+> none found
+### EC2
+> p.5: "The division of this categorization task aims to enhance accuracy; the classifier’s exclusive objective is to render a decision while the analysis agent is tasked solely with examining the text."
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.2: "We test agents against the CoDA [5] dataset consisting of dark web page extractions relating to the cybersecurity domain."
+> p.5: "Before running the workflow on live websites, we fed the workflow 650 pieces of cyber threat-related texts from the CoDA database."
+> p.6: "We compared the results of this CSV file with the pre-labeled dataset and achieved the results found in Table 2."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "This paper introduces MAD-CTI, a novel multi-agent framework based on Large Language Models (LLM) designed to extract insights from dark web sources."
+> p.5: "Its primary function is to classify the underlying text as a potential hack/attack, malware, or vulnerability since these are 3 of the most common types of cyber threats."
+> p.7: "We have engineered a tool capable of accurately interpreting intricate human dialogues, facilitating the requisite classification and analysis of cyber threats, thus aiding end users in initiating suitable remediation actions within their systems."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "This novel intel supports proactive threat analysis and the creation of safeguards before attacks, as many vulnerabilities are discussed first on the dark web."
+> p.10: "Our approach prioritized research integrity and the responsible use of dark web intelligence, focusing solely on gathering insights to enhance cybersecurity defenses."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "Unlike a single-agent or purely LLM-based approach, we are able to build an all-inclusive tool that combines the success stories of previous research and leverage parallelism to handle complex tasks efficiently."
+> p.7: "In order to demonstrate the efficacy of the multi-agent architecture, we conducted an experiment utilizing a singular agent to execute the identical tasks."
+> p.8: "We also highlight the advantages of a specialized, taskspecific multi-agent system over traditional single-agent approaches."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.5: "Then, through an iterative approach of testing and evaluating each individual agent, the prompts were fine-tuned to provide the agents with increasingly specific instructions on what to look for within the texts to perform their assigned task(s)."
+> p.5: "We refined the agent’s prompts with more specific criteria and negative samples, repeating the process until achieving a harvest rate of 45.15%, aligning closer to the actual rate."
+> p.5: "Examples of hacks and malware were provided to aid differentiation, enhancing workflow performance."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.4: "A sample Dark Web Scraper Tool is included in this project’s GitHub repository that may be easily integrated with an AutoGen agent."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "For ethical and accessibility reasons, this study uses the CoDA database, which compiles text from various forums, blogs, and articles that might be hard to access legally."
+> p.10: "In order to access this dataset, we had to apply for use and accept all terms of use associated with it."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "With the advancements in the artificial intelligence field, this concept can be applied to develop AI/LLM-based agents that can prompt and communicate with one another, with little-to-no human input."
+> p.4: "This approach allows for enhanced performance and efficiency as the agents prompt each other and conduct the appropriate knowledge transfers, requiring very little human intervention."
+> p.5: "A user starts the initial chat and sets termination instructions, initiating the workflow."
+> p.8: "Our research addresses critical gaps in existing cyber threat intelligence approaches by leveraging a sophisticated multi-agent architecture that can comprehensively analyze complex dark web conversations with little-to-no human intervention."
+
+## Reported results (verbatim numbers)
+> p.6: "The agents do a good job of balancing this tradeoff with a weighted average F1-score of 0.68 (calculated using Support values as weights) and total accuracy of 68.01%."
+> p.6: "When comparing our ‘‘Relevant’’ label F1-score with DarkBERT’s raw ‘‘noteworthy thread detection’’ results, we observe an 18.90% increase in performance."
+> p.7: "The standard, single-agent approach yielded an overall accuracy for the relevancy label of 62.56% compared to 68.01% from the multi-agent approach, an 8.01% decrease."
+> p.7: "Table 7 shows how the single-agent category labeling accuracy dropped to 54.89%. This is a 13.59% reduction from the multi-agent model."
+=====END R0289=====

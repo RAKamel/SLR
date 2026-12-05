@@ -1,0 +1,96 @@
+=====BEGIN R0350=====
+# R0350 — IRSDA: An Agent-Orchestrated Framework for Enterprise Intrusion Response
+Venue/year: arXiv, 2025  ·  DOI: 10.1109/bigdata66926.2025.11402393
+Text: 10 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2511.19644v1 [cs.CR] 24 Nov 2025"
+> p.1: "By 2025, more than 5.5 billion individuals (representing nearly 68% of the global population) use the internet [1]."
+### IC2
+> p.1: "arXiv:2511.19644v1 [cs.CR] 24 Nov 2025"
+> p.1: "The remainder of this paper is structured as follows. Section II reviews related work and foundational concepts in intrusion response and self-adaptive systems."
+### IC3
+> p.1: "It uses agentic AI to coordinate response agents across distributed system partitions, allowing them to retrieve contextual data from a centralized knowledge-graph base and apply actions that are aligned with system policies and operational boundaries."
+> p.1: "In order to support agent-based orchestration, IRSDA incorporates a large language model (LLM) that has been finetuned on large corpora of cybersecurity texts."
+### IC4
+> p.1: "To address this gap, we propose the Intrusion Response System Digital Assistant (IRSDA), an integrated framework that connects both intrusion detection and automated intrusion response."
+> p.4: "In our system, LLMs are designated to automate incident triage, prioritize response actions, and support root cause investigations by synthesizing logs, network traces, and related telemetry stored in the IRSKG enterprise data warehouse."
+### EC1
+> p.1: "In order to support agent-based orchestration, IRSDA incorporates a large language model (LLM) that has been finetuned on large corpora of cybersecurity texts."
+### EC2
+> p.3: "The Agentic Brain (AB) coordinates the assignment of tasks to partition-specific agents, which retrieve contextual information from IRSKG and generate responses using IRSLLM."
+> p.6: "Within the IRSDA framework, however, it is restricted to two primary tasks: question answering and summarization and can be enforced via prompt whitelisting [39]."
+### EC3
+> p.9: "Even with modular design and compartmentalized communication, machine learning frameworks may still be compromised by adversaries [53]. To remain within the research scope, we do not address these adversarial scenarios."
+### EC4
+> p.1: "To address these challenges, we present the Intrusion Response System Digital Assistant (IRSDA), an agent-based framework designed to deliver autonomous and policy-compliant cyber defense."
+> p.6: "We structure this case study around a hypothetical security breach scenario in which the front-end service of OB is compromised, enabling an attacker to send unsolicited emails by abusing the email service."
+### EC5
+> p.1: "arXiv:2511.19644v1 [cs.CR] 24 Nov 2025"
+> p.1: "The remainder of this paper is structured as follows. Section II reviews related work and foundational concepts in intrusion response and self-adaptive systems."
+
+## study_type
+Current value: not coded yet
+> p.1: "We introduce Intrusion Response System Digital Assistant (IRSDA), a modular framework that integrates intrusion detection with automated response via iterative agentic orchestration, a property graph knowledge base, and a cybersecurity-tuned LLM."
+> p.1: "We assess the system using a representative real-world microservices application, demonstrating its ability to automate containment, enforce compliance, and provide traceable outputs for security analyst interpretation."
+> p.6: "To demonstrate the practical applicability of the IRSDA architecture described in Section III, we delineate its components within the context of an e-commerce enterprise system."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "To address this gap, we propose the Intrusion Response System Digital Assistant (IRSDA), an integrated framework that connects both intrusion detection and automated intrusion response."
+> p.4: "In our system, LLMs are designated to automate incident triage, prioritize response actions, and support root cause investigations by synthesizing logs, network traces, and related telemetry stored in the IRSKG enterprise data warehouse."
+> p.9: "Through this orchestrated workflow, IRSDA is able to detect the breach in the frontend-service, enforce the relevant ROE, and generate timely, context-aware responses for containment."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "To address these challenges, we present the Intrusion Response System Digital Assistant (IRSDA), an agent-based framework designed to deliver autonomous and policy-compliant cyber defense."
+> p.1: "This work outlines a modular and agent-driven approach to cyber defense that emphasizes explainability, system-state awareness, and operational control in intrusion response."
+> p.9: "The IRSDA platform thus demonstrates its ability to deliver adaptive, explainable, and resilient defense across the enterprise environment."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "The architecture employs an ‘n-tier’ design [26] that incorporates ‘client-server (CS)’ [27] and ‘multi-agent system (MAS)’ [28] models."
+> p.6: "Our IRSDAAO architecture adopts a multi-agent system (MAS) design centered around an orchestration component we refer to as the ‘agentic brain’ (AB)."
+> p.9: "This implementation employs the Python-based ADK [46], in which a root agent serves as the central agentic brain (AB) and coordinates three subordinate sub agents (AA1, AA2, AA3) in a parent-child hierarchy to manage distributed workflows."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "To ensure factual relevance and minimize hallucination, graph-based retrieval-augmented generation (RAG) is used to ground model output using real-time enterprise data and dynamic Rules-of-Engagement (ROE) [8]–[10]."
+> p.4: "We further adapt this model to the enterprise by fine tuning it on curated IRSKG corpora using low rank adaptation (LoRA) [37]."
+> p.6: "To guide model output, we maintain a set of prompt templates T , with one template per prompting strategy Ti (multi-shot, zero-shot, and chain-of-thought) [25]."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.6: "Specifically, we leverage the open-source Online Boutique (OB) 2.0 web application by Google, which serves as a representative microservice-based online retail platform comprising eleven distinct services [47]."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "To address these challenges, we present the Intrusion Response System Digital Assistant (IRSDA), an agent-based framework designed to deliver autonomous and policy-compliant cyber defense."
+> p.2: "By integrating fine-tuned, LLM-based digital assistants into the Intrusion Response System Digital Assistant (IRSDA) framework, security operations can benefit from seamless communication between human operators and adaptive cyber defense agents."
+> p.3: "At Tier I, the web-based IRS Digital Assistant Chatbot (IRSDAC) serves as the client-facing (dedicated for security analyst as users) interface and enables users to interact with the system using natural language."
+> p.9: "Our case study on a microservices-based system demonstrated that IRSDA can effectively retrieve context-specific evidence, generate explainable and policy-aligned recommendations, and contain threats without manual intervention."
+
+## Reported results (verbatim numbers)
+> p.6: "Specifically, we leverage the open-source Online Boutique (OB) 2.0 web application by Google, which serves as a representative microservice-based online retail platform comprising eleven distinct services [47]."
+> p.6: "In our current implementation, the system comprises three subagents (as shown in Figure 2): one responsible for executing user requests, a second for synthesizing results, and a third for monitoring and logging IRSDA system functionality."
+> p.8: "In this case, it produces two results. The result in tabbed format, U1, ‘1) yes, frontend-service is compromised. 2) yes, frontendservice is attempting to connect to the email-service which is prohibited by the admin’."
+=====END R0350=====

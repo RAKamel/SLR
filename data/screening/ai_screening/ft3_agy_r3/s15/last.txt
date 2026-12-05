@@ -1,0 +1,191 @@
+=====BEGIN R0466=====
+# R0466 — Designing an AI-Assisted Cyber Threat Intelligence Framework for Industry 4.0: A Human-in-the-Loop Design Science Approach
+Venue/year: Appl. Sci. 2026, 16, 7646  ·  DOI: 10.3390/app16157646
+Text: 29 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received: 14 June 2026 Revised: 23 July 2026 Accepted: 30 July 2026 Published: 1 August 2026"
+### IC2
+> p.1: "Academic Editors: Shawon Rahman and Shuva Paul Received: 14 June 2026 Revised: 23 July 2026 Accepted: 30 July 2026 Published: 1 August 2026"
+> p.1: "Copyright: © 2026 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license."
+### IC3
+> p.1: "This paper presents an AI-assisted CTI framework tailored to ICS and Industry 4.0 environments, integrating multi-source data ingestion, a Retrieval-Augmented Generation (RAG) knowledge store, a modular chainof-agents architecture, and an explicit human-in-the-loop verification gate."
+> p.8: "The CTI processing pipeline is organized as a chain of cooperating agents, each focused on a specific phase of the CTI life cycle and designed to produce a clear, inspectable output."
+### IC4
+> p.8: "Triage Agents receive raw events or new CTI documents and perform discovery tasks such as topic modeling, preliminary classification (e.g., malware vs. vulnerability vs. campaign), and high-level risk estimates to decide whether the item warrants deeper analysis."
+> p.12: "The prototype was designed to demonstrate how the framework can process heterogeneous cyber threat intelligence (CTI) sources, support evidence-grounded reasoning, and maintain human oversight within an Industry 4.0 context."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> p.26: "The Retrieval Agent and downstream reasoning components may be exposed to prompt injection attacks if retrieved documents contain malicious or misleading instructions intended to influence model behavior."
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.3: "Rather than proposing a production-ready deployment, we present the framework as a design artifact complemented by a proof-of-concept artifact instantiation that demonstrates its architectural feasibility using the APT41 DUST campaign."
+> p.17: "This research employs an expert assessment strategy grounded in design science research (DSR) principles to evaluate the architectural feasibility, technical viability, and strategic value of the proposed AI-enabled CTI framework for ICS/Industry 4.0 environments."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "This paper presents an AI-assisted CTI framework tailored to ICS and Industry 4.0 environments, integrating multi-source data ingestion, a Retrieval-Augmented Generation (RAG) knowledge store, a modular chainof-agents architecture, and an explicit human-in-the-loop verification gate."
+> p.8: "Triage Agents receive raw events or new CTI documents and perform discovery tasks such as topic modeling, preliminary classification (e.g., malware vs. vulnerability vs. campaign), and high-level risk estimates to decide whether the item warrants deeper analysis."
+> p.8: "Finally, Reporting Agents transform the reasoning outputs into stakeholder-specific intelligence products. Following human verification, the approved products are disseminated through the Alert Agent component shown in Figure 1."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Keywords: natural language processing; cyber threat intelligence; manufacturing cybersecurity; Industry 4.0; social media intelligence; MITRE ATT&CK; proactive security"
+> p.5: "First, the safety-first principle ensures that AI components never execute autonomous changes on industrial assets; instead, all intelligence products undergo human-in-the-loop verification before any operational decision is made [22]."
+> p.11: "Above the technical pipeline, the framework embeds CTI operations into the broader governance cycle of initiating, planning, and monitoring Industry 4.0 cybersecurity programs."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.8: "The CTI processing pipeline is organized as a chain of cooperating agents, each focused on a specific phase of the CTI life cycle and designed to produce a clear, inspectable output."
+> p.14: "The proof-of-concept implemented the sequential chain-of-agents architecture illustrated in Figure 1. Five operational agent roles were instantiated: Triage, Retrieval, Processing, Reasoning, and Reporting."
+> p.16: "To provide contextual evidence for the proposed architecture, an illustrative architectural comparison was performed between the proposed multi-agent RAG-enabled workflow and a simplified single-agent LLM workflow."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.7: "The Retrieval-Augmented Knowledge Store supports evidence grounding and can reduce unsupported generation by supplying relevant context and provenance; however, it does not eliminate hallucinations or guarantee the factual correctness of model outputs."
+> p.9: "Each specialized agent is governed by a role-specific system prompt that defines its analytical responsibility, permitted data sources, expected output schema, and safety constraints."
+> p.13: "The FAISS vector database was deployed locally within the runtime environment, while GPT-5.4-mini was accessed through commercial API calls."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.28: "The data presented in this study are not publicly available because they consist of anonymized qualitative responses obtained from cybersecurity practitioners and prototype artifacts generated for the purposes of this research."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.28: "The data presented in this study are not publicly available because they consist of anonymized qualitative responses obtained from cybersecurity practitioners and prototype artifacts generated for the purposes of this research."
+> p.28: "Access to anonymized data may be made available from the corresponding author upon reasonable request and subject to ethical and confidentiality considerations."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.5: "First, the safety-first principle ensures that AI components never execute autonomous changes on industrial assets; instead, all intelligence products undergo human-in-the-loop verification before any operational decision is made [22]."
+> p.11: "Most importantly, no agent is authorized to initiate an operational change within an ICS environment; the Human Verification Gate remains the final authority for approval, modification, rejection, and dissemination."
+> p.15: "Analysts retained the authority to approve, modify, or reject recommendations, thereby maintaining human oversight over safety-critical decisions and aligning with the framework’s safety-first design principle."
+> p.15: "As shown in Table 5, the analyst accepted the generated intelligence products with modifications and revised the attribution statement to ensure that APT41 remained a hypothesis rather than a confirmed actor."
+
+## Reported results (verbatim numbers)
+> p.1: "The prototype integrated five heterogeneous CTI evidence sources and executed the automated analytical workflow in approximately 25 s (25.29 s) while illustrating evidence-grounded retrieval, specialized agent orchestration, and human-supervised intelligence generation."
+> p.15: "The complete analytical workflow executed in approximately 25 s. Retrieval operations required less than 0.1 s, whereas the majority of processing time was associated with GPT-5.4-mini inference during the processing, reasoning, and reporting stages."
+> p.16: "Table 6. Prototype Runtime Across Agent Stages. Component Runtime (s) Triage Agent 2.89 Retrieval Layer 0.07 Processing Agent 7.34 Reasoning Agent 8.28 Reporting Agent 6.71 Total Automated Pipeline 25.29"
+> p.18: "We recruited 12 cybersecurity and industrial systems professionals with direct experience in SOC operations, threat intelligence analysis, or Industrial Control Systems security."
+=====END R0466=====
+=====BEGIN R0476=====
+# R0476 — Adaptive Ticket Routing through Retrieval-Augmented In-Context Learning from Analyst Behaviour at CERT-EU
+Venue/year: KDD ’26  ·  DOI: 10.1145/3770855.3818313
+Text: 11 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "KDD ’26, Jeju Island, Republic of Korea © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2259-2/2026/08 https://doi.org/10.1145/3770855.3818313"
+> p.1: "In Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2 (KDD ’26), August 09–13, 2026, Jeju Island, Republic of Korea."
+### IC2
+> p.1: "In Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2 (KDD ’26), August 09–13, 2026, Jeju Island, Republic of Korea. ACM, New York, NY, USA, 11 pages."
+> p.8: "In accordance with KDD 2026 submission guidelines, we disclose that large language models were used to assist with editing and refining portions of this manuscript’s prose."
+### IC3
+> p.1: "Deployed at CERT-EU1, the system operates in two modes: assisted routing, where analysts receive recommendations based on similar historical cases (2× speedup); and selective autonomy, where tickets assigned to high-confidence queues are routed automatically (22× speedup)."
+> p.4: "• Selective autonomy: The system automatically routes the ticket to the predicted queue without requiring analyst intervention. Used only for high-confidence queues after empirical validation. Analysts retain override authority and can correct any prediction."
+### IC4
+> p.1: "Ticket routing is a critical operational task: organisations must triage incoming requests to specialised teams, typically via queues, but routing policies are organisation-specific and evolve continuously."
+> p.4: "New tickets initially arrive in a generic Inbox queue, from which analysts triage them to specialised queues. The system’s goal is to accelerate this triage by predicting the appropriate specialised queue."
+### EC1
+> p.3: "When demonstrations disagree, we employ an on-premise LLM to synthesise the evidence."
+> p.6: "Of the 1900 evaluation tickets, 56% (1064) followed the consensus path where all retrieved demonstrations agreed unanimously, bypassing LLM inference entirely; the remaining 44% (836) required LLM conflict resolution."
+### EC2
+> p.2: "We adapt in-context learning [2, 6] to ticket routing by dynamically retrieving similar previously routed tickets as demonstrations."
+> p.10: "OUTPUT REQUIREMENTS: Respond with ONLY the queue name that exists in the similar tickets above. No explanations, justifications, or additional text."
+### EC3
+> none found
+### EC4
+> p.2: "While our deployment is in cybersecurity, these challenges apply broadly to healthcare, legal services, government, and other domains handling sensitive data."
+> p.8: "While deployed in a cybersecurity context, the approach generalises to any domain with queue-based ticket routing under data-sovereignty constraints."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "Over six months of production deployment (1900 tickets), it achieves 86.3% weighted F1, outperforming supervised baselines by 4.5 points and zero-shot LLM inference by 15 points."
+> p.2: "Production validation: Six months deployment at CERT-EU achieving 86.3% F1 and 5.5× speedup, demonstrating that retrieval-augmented ICL outperforms both traditional ML (+4.5pp vs. XGBoost) and parameter-efficient fine-tuning (+2.9pp vs. Low-Rank Adaptation) while adapting continuously without retraining."
+> p.4: "We evaluated system performance on 1900 tickets sampled to match production queue distribution, processed during months 5–6 (mature system operation)."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Ticket routing is a critical operational task: organisations must triage incoming requests to specialised teams, typically via queues, but routing policies are organisation-specific and evolve continuously."
+> p.4: "New tickets initially arrive in a generic Inbox queue, from which analysts triage them to specialised queues. The system’s goal is to accelerate this triage by predicting the appropriate specialised queue."
+> p.4: "• Threat Intelligence: Q7 handles threat analysis, advisories, and intelligence products • Incident Response: Q9 handles active security tickets requiring investigation and remediation"
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "1CERT-EU is the cybersecurity service provider for European Union entities."
+> p.4: "• Incident Response: Q9 handles active security tickets requiring investigation and remediation • Information Sharing: Q1–Q5 handle notifications and reports from partner organisations, threat intelligence feeds, and coordination networks"
+> p.8: "This work was conducted by the AI team at CERT-EU as part of operational improvements to cybersecurity services."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "We present an adaptive ticket routing system that frames routing as retrieval-augmented in-context learning with temporal feedback learning."
+> p.3: "When demonstrations disagree, we employ an on-premise LLM to synthesise the evidence."
+> p.10: "Table 8: System stack. All inference runs on-premise. Component Hardware LLM Dense Emb. Sparse Emb. Reranking Vector DB Monitoring Queue Technology Mac Studio M3 Ultra Qwen3:32B nomic-embed-text BM25 ColBERT v2 Qdrant Redis Apache Kafka"
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "We present an adaptive ticket routing system that frames routing as retrieval-augmented in-context learning with temporal feedback learning."
+> p.1: "Rather than training a static model, the system retrieves similar successfully routed tickets as demonstrations, grounding predictions in accumulated organisational expertise."
+> p.2: "We adapt in-context learning [2, 6] to ticket routing by dynamically retrieving similar previously routed tickets as demonstrations. This architecture eliminates retraining entirely: the system adapts by adding new demonstrations to organisational memory rather than updating model parameters."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "Queue structure. The organisation structures ticket handling into specialised queues reflecting operational responsibilities. Queue names have been anonymised for confidentiality; we use generic identifiers (Q1–Q11) throughout."
+> p.8: "The complete system runs entirely on-premise—no ticket data is transmitted to external services."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Deployed at CERT-EU1, the system operates in two modes: assisted routing, where analysts receive recommendations based on similar historical cases (2× speedup); and selective autonomy, where tickets assigned to high-confidence queues are routed automatically (22× speedup)."
+> p.4: "• Assisted routing: The system provides a recommendation in the ticket management interface, but the analyst makes the final routing decision."
+> p.4: "• Selective autonomy: The system automatically routes the ticket to the predicted queue without requiring analyst intervention. Used only for high-confidence queues after empirical validation. Analysts retain override authority and can correct any prediction."
+> p.8: "Analysts retain override authority for all routing decisions, and autonomous routing is limited to empirically validated high-confidence queues."
+
+## Reported results (verbatim numbers)
+> p.1: "Over six months of production deployment (1900 tickets), it achieves 86.3% weighted F1, outperforming supervised baselines by 4.5 points and zero-shot LLM inference by 15 points."
+> p.2: "Production validation: Six months deployment at CERT-EU achieving 86.3% F1 and 5.5× speedup, demonstrating that retrieval-augmented ICL outperforms both traditional ML (+4.5pp vs. XGBoost) and parameter-efficient fine-tuning (+2.9pp vs. Low-Rank Adaptation) while adapting continuously without retraining."
+> p.5: "The system achieves 86.1% accuracy (1636/1900 correct), with Precision=86.9%, Recall=86.1%, Weighted F1=86.3%."
+> p.7: "Selective autonomy achieves 22× speedup for qualifying tickets, with near-minute median routing that eliminates triage bottlenecks for predictable ticket types."
+=====END R0476=====

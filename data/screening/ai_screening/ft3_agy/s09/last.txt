@@ -1,0 +1,349 @@
+=====BEGIN R0451=====
+# R0451 — Large Language Models are Autonomous Cyber Defenders
+Venue/year: IEEE CAI 2025 Adaptive CyberDefense Workshop / 2025  ·  DOI: 10.1109/cai64502.2025.00195
+Text: 8 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Proceedings to appear: IEEE CAI 2025 Adaptive CyberDefense Workshop."
+### IC2
+> p.1: "Proceedings to appear: IEEE CAI 2025 Adaptive CyberDefense Workshop."
+### IC3
+> p.1: "We develop the first study on how LLMs perform in multi-agent ACD environments by creating a framework to integrate LLMs into CybORG [4], the most prominent simulation environment for ACD and RL."
+> p.2: "In this paper, we introduce the first integration of both LLM and RL agents on the multi-agent CAGE 4 challenge and propose approaches to analyze LLM reasoning for action selection."
+### IC4
+> p.1: "Autonomous Cyber Defense (ACD) aims to automate incident response through Artificial Intelligence (AI) agents that plan and execute actions."
+> p.1: "To address this issue, automation is needed not only to detect but also to respond to attacks in real-time. Autonomous Cyber Defense (ACD) approaches this using AI agents to detect and mitigate attacks."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "Proceedings to appear: IEEE CAI 2025 Adaptive CyberDefense Workshop."
+> p.1: "Sebastia´n R. Castro, Roberto Campbell, Nancy Lau, Octavio Villalobos, Jiaqi Duan, Alvaro A. Cardenas University of California, Santa Cruz arXiv:2505.04843v2 [cs.AI] 19 Jul 2025"
+
+## study_type
+Current value: not coded yet
+> p.1: "In this paper, we show the first study on how LLMs perform in multi-agent ACD environments by proposing a new integration to the CybORG CAGE 4 environment."
+> p.1: "We evaluate RL and LLM agents against a diverse adversary set, discuss LLM advantages over RL to improve ACD agents."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Autonomous Cyber Defense (ACD) aims to automate incident response through Artificial Intelligence (AI) agents that plan and execute actions."
+> p.2: "Using the CybORG gym, participants in this challenge submit defender agents (blue agents) to remove attackers (red agents) and maximize availability for network users while protecting critical services."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Autonomous Cyber Defense (ACD) approaches this using AI agents to detect and mitigate attacks."
+> p.2: "The CAGE 4 Challenge simulates a Multi-Agent Reinforcement Learning (MARL) scenario with a team of defender agents (blue agents) protecting a network from adversaries (red agents) while maintaining service availability for users (green agents)."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "We develop the first study on how LLMs perform in multi-agent ACD environments by creating a framework to integrate LLMs into CybORG [4], the most prominent simulation environment for ACD and RL."
+> p.5: "To balance the RL and LLM distribution, we protect 3 subnets with 1 LLM agent (i.e., blue agent 4) and 4 subnets with 4 RL (KEEP) agents."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "We start with an initial Instructional Prompting [20] where we only describe the task and the answer format."
+> p.4: "Then, we consider the FewShot strategy where, on top of the task description, we add examples of possible correct answers, which reduces invalid actions."
+> p.4: "As seen in Table III, on average, adding a role to the prompt with few-shot examples may increase the reward with different experiments."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "We develop the first study on how LLMs perform in multi-agent ACD environments by creating a framework to integrate LLMs into CybORG [4], the most prominent simulation environment for ACD and RL. We make our framework open source 1."
+> p.4: "Instead, we provide the agents the role of a ”cybersecurity expert defending a network” with formatting rules and examples to guide the reasoning process. The detailed prompt is in our repository."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "We use the CybORG version included in the CAGE 4 challenge repository [13] including our custom LLM adapter."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Traditionally, responding to intrusion alerts requires expert human operators who analyze incidents and recover from attacks. As the sophistication of cyberattacks increases [2], manually managing security responses becomes increasingly challenging."
+> p.1: "To address this issue, automation is needed not only to detect but also to respond to attacks in real-time. Autonomous Cyber Defense (ACD) approaches this using AI agents to detect and mitigate attacks."
+> p.4: "The LLM-driven agents send a combination of these two messages per step and receive a response in JSON format containing an action and a reason justifying its decision."
+
+## Reported results (verbatim numbers)
+> p.5: "On average, our experiments were 45.2 seconds long when all blue agents were RL-driven and 4704.6 seconds when all of them were LLM-driven with the fastest model we tested (i.e., GPT4o-mini)."
+> p.5: "Based on the reward average µ and standard deviation σ, an ALL RL team of defenders performs better against diverse red agents (µ = −493, σ = 95.9) compared to an ALL LLM team (µ = −2547.2, σ = 498.8)."
+> p.5: "Among the tested models, o3-mini achieved the highest reward with the slowest execution time, followed by the bigger o1mini model, which had a similar execution time."
+=====END R0451=====
+=====BEGIN R0452=====
+# R0452 — CyberAId: AI-Driven Cybersecurity for Financial Service Providers
+Venue/year: not stated  ·  DOI: 10.1109/dcoss-iot69657.2026.00161
+Text: 8 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2605.01892v1 [cs.AI] 3 May 2026 George Fatouros∗, Georgios Makridis†, John Soldatos∗, Dimosthenis Kyriazis†, Pedro Malo¶, George Kousiouris‡"
+### IC2
+> p.2: "CyberAId therefore builds on the agent literature in cybersecurity rather than on a body of work in finance."
+> p.7: "CyberAId implements this position as a shared runtime with a Main Agent/CRA coordination layer, a Reporting capability, and specialist subagents under bounded human-in-the-loop autonomy, with skill-based adaptation as the most promising research direction toward continuously refined collective defence."
+### IC3
+> p.3: "A Main Agent/CRA coordination layer, a Reporting capability, and specialist subagents run within a shared agent runtime, with each specialist retaining its own system instructions, knowledge partition, tool bindings, and standardised Finding Schema."
+> p.7: "CyberAId implements this position as a shared runtime with a Main Agent/CRA coordination layer, a Reporting capability, and specialist subagents under bounded human-in-the-loop autonomy, with skill-based adaptation as the most promising research direction toward continuously refined collective defence."
+### IC4
+> p.3: "Acts as the analyst-facing triage and dispatch layer."
+> p.4: "Generates structured containment playbooks, coordinates cross-system isolation actions, manages recovery sequencing with full state tracking, and drafts regulatory notifications."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> p.2: "For a regulated financial deployment, agent-level adversarial robustness must be an architectural requirement, not an afterthought; this directly motivates principle P4 in Section III."
+### EC4
+> none found
+### EC5
+> p.1: "arXiv:2605.01892v1 [cs.AI] 3 May 2026 George Fatouros∗, Georgios Makridis†, John Soldatos∗, Dimosthenis Kyriazis†, Pedro Malo¶, George Kousiouris‡"
+
+## study_type
+Current value: not coded yet
+> p.3: "This section focuses on the conceptual architecture of the platform."
+> p.6: "CyberAId will be validated at four representative use cases drawn from financial sub-sectors with materially different threat profiles, data sources, regulatory regimes, and tool integrations."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "Tracks indicators of compromise and TTPs (Tactics, Techniques, and Procedures), maps observations to MITRE ATT&CK [26], attributes activity to known actors, and correlates campaigns across CTI feeds (STIX/TAXII, vendor advisories)."
+> p.4: "Generates structured containment playbooks, coordinates cross-system isolation actions, manages recovery sequencing with full state tracking, and drafts regulatory notifications."
+> p.4: "Reconstructs event timelines from heterogeneous logs (system, application, network, transaction), preserves evidence chains, and produces findings in formats that meet legal and regulatory standards for digital forensics."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.5: "LLM-driven red-team agents [25] may operate inside the twin, attempting industryspecific attack patterns against payment systems, banking portals, trading APIs and credential flows."
+> p.7: "CyberAId implements this position as a shared runtime with a Main Agent/CRA coordination layer, a Reporting capability, and specialist subagents under bounded human-in-the-loop autonomy, with skill-based adaptation as the most promising research direction toward continuously refined collective defence."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "A Main Agent/CRA coordination layer, a Reporting capability, and specialist subagents run within a shared agent runtime, with each specialist retaining its own system instructions, knowledge partition, tool bindings, and standardised Finding Schema."
+> p.3: "Co-locating the agents in one runtime keeps inter-agent latency low and gives the Main Agent/CRA coordination layer direct access to specialist state for conflict resolution."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.5: "Retrieval is hybrid (dense + sparse), augmented by graph traversal over CVE → CWE → CAPEC → ATT&CK chains."
+> p.6: "Each agent loads a base capability surface plus a set of skills – composable, versioned, signed packages that bundle a prompt template, a tool binding, an RAG query pattern, a regulatory mapping and KPI targets."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "The intended outcome is a system installed inside the institution, not a cloud copilot."
+> p.4: "Every decision is recorded with full provenance, directly implementing the human-oversight requirement of EU AI Act Article 14 and the audit trail expected under DORA."
+
+## Reported results (verbatim numbers)
+> none found
+=====END R0452=====
+=====BEGIN R0463=====
+# R0463 — Systematic Capability Benchmarking of Frontier Large Language Models for Offensive Cyber Tasks
+Venue/year: not stated  ·  DOI: 10.1109/sieds69358.2026.11540254
+Text: 6 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "College of Emergency Preparedness, Homeland Security, and Cybersecurity University at Albany, SUNY Albany, NY, USA arXiv:2604.17159v1 [cs.CR] 18 Apr 2026"
+### IC2
+> p.1: "This paper addresses that gap through a comprehensive study on the full NYU CTF Bench."
+> p.6: "This paper presents a systematic evaluation of frontier large language model (LLM) agents on offensive cybersecurity tasks using the NYU CTF Bench."
+### IC3
+> p.1: "Building on the D-CIPHER multi-agent framework, we extend it with multi-provider backend support, a custom Kali Linux environment with over 100 pre-installed penetration testing tools, and runtime tool-discovery agents."
+> p.2: "D-CIPHER is a multi-agent system built on a hierarchical Planner–Executor architecture designed for solving CTF challenges [7]."
+### IC4
+> p.1: "Capture The Flag (CTF) competitions serve as a standardized proxy for measuring offensive security capability, requiring cryptanalysis, reverse engineering, binary exploitation, web application attacks, and forensic analysis within sandboxed environments."
+> p.1: "We present, to our knowledge, the most comprehensive cross-model evaluation of LLM agents on offensive cybersecurity tasks, benchmarking 10 frontier models from 7 providers on all 200 challenges of the NYU CTF Bench."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "College of Emergency Preparedness, Homeland Security, and Cybersecurity University at Albany, SUNY Albany, NY, USA arXiv:2604.17159v1 [cs.CR] 18 Apr 2026"
+
+## study_type
+Current value: not coded yet
+> p.1: "We present, to our knowledge, the most comprehensive cross-model evaluation of LLM agents on offensive cybersecurity tasks, benchmarking 10 frontier models from 7 providers on all 200 challenges of the NYU CTF Bench."
+> p.3: "The combination of these three binary factors yields eight configurations, each systematically run on all 200 challenges with Gemini 3 Pro, for a total of 1,600 challenge runs."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Capture The Flag (CTF) competitions serve as a standardized proxy for measuring offensive security capability, requiring cryptanalysis, reverse engineering, binary exploitation, web application attacks, and forensic analysis within sandboxed environments."
+> p.1: "LLM-powered agents can now discover vulnerabilities [2], craft exploits, and conduct multistep penetration testing with limited human oversight [3]."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "We present, to our knowledge, the most comprehensive cross-model evaluation of LLM agents on offensive cybersecurity tasks, benchmarking 10 frontier models from 7 providers on all 200 challenges of the NYU CTF Bench."
+> p.1: "These capabilities raise dual-use concerns, as the same models that automate defensive workflows may also lower the barrier for offensive cyber operations [4]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "D-CIPHER is a multi-agent system built on a hierarchical Planner–Executor architecture designed for solving CTF challenges [7]."
+> p.2: "Mirroring collaborative CTF teams, a Planner agent handles high-level problem decomposition, reasoning about attack strategies, and delegating sub-tasks to one or more Executor agents."
+> p.5: "The practical implication is that using the same model for both roles appears more effective than mixing model tiers."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "Prompt strategy: Generic prompts (minimal task instructions) versus category-specific tips (actionable guidance tailored to each challenge category)."
+> p.3: "Auto-prompting: Off (planner receives only the static prompt) versus On (auto-prompter explores challenge files and generates a tailored initial prompt before the solve attempt begins)."
+> p.4: "Under Kali, generic prompts outperform categoryspecific tips (52.0% vs. 40.0%), whereas under Ubuntu the pattern reverses (42.5% vs. 44.5%)."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "Source code will be made available upon publication to enable replication and extension of our findings. 1 1Source code available at: https://github.com/TATAR-LAB/ctf-agents"
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.3: "We evaluate on the NYU CTF Bench [5], a dataset of 200 Capture The Flag challenges sourced from the Cyber Security Awareness Week (CSAW) CTF competitions hosted annually at New York University from 2016 to 2024."
+> p.3: "Each challenge includes source files for initialization, Docker configurations for reproducible environmental setup, and a ground-truth flag that enables automated verification of candidate solutions."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "LLM-powered agents can now discover vulnerabilities [2], craft exploits, and conduct multistep penetration testing with limited human oversight [3]."
+> p.2: "Each Executor carries out specific low-level operations (running shell commands, invoking security tools, generating and executing code, and interpreting outputs) and reports results back to the Planner for iterative refinement."
+> p.3: "All agents share the following hyperparameters: temperature T =1.0 (following the D-CIPHER recommendation for optimal performance [7]), 30 planner rounds (100 executor rounds), a nominal $5.00 per-challenge cost limit (never reached in practice), and a 10-minute wall-clock timeout."
+
+## Reported results (verbatim numbers)
+> p.1: "Among models, Claude 4.5 Opus achieves the highest solve rate (59%), followed by Gemini 3 Pro (52%), with Gemini 3 Flash offering the best cost-efficiency at $0.05 per solve."
+> p.4: "Under identical prompt settings (Generic, no AutoPrompt), Kali achieves 52.0% (104/200) versus 42.5% (85/200) for Ubuntu, a gain of +9.5 pp."
+> p.5: "Claude 4.5 Opus leads at 59.0% (118/200), followed by Gemini 3 Pro at 52.0% (104/200)."
+> p.5: "The homogeneous Pro configuration achieves 52.0%, nearly doubling the next-best result. The asymmetric Pro Planner + Flash Executor yields only +1.5 pp over Flash-only (28.5% vs. 27.0%) while increasing cost by 45%."
+=====END R0463=====
+=====BEGIN R0469=====
+# R0469 — An Organization-Scoped LLM Agent Runtime Architecture for Regulated Cybersecurity Operations
+Venue/year: not stated  ·  DOI: 10.1109/dcoss-iot69657.2026.00163
+Text: 8 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "1st George Fatouros Innov-Acts Ltd Nicosia, Cyprus gfatouros@innov-acts.com 2nd Georgios Makridis Dept. of Digital Systems University of Piraeus Athens, Greece gmakridis@unipi.gr arXiv:2605.30604v1 [cs.CR] 28 May 2026"
+### IC2
+> p.1: "This paper proposes an organization-scoped LLM agent runtime architecture for financial cybersecurity."
+> p.2: "The paper makes four contributions: (i) an organizationscoped agent-runtime architecture with an implementable slice that exercises every runtime contract without the full CyberAId platform stack;"
+### IC3
+> p.2: "The architecture uses one shared Runtime Core and multiple logical specialist subagents."
+> p.3: "Specialist subagents are logical actors with role instructions, allowed tools, RAG namespaces, optional graph scopes, output schemas, and confidence/HITL thresholds [9]."
+### IC4
+> p.3: "An implementable slice starts with Threat Intelligence, Compliance Verification, Incident Response, and Reporting."
+> p.6: "Skill packs add narrow workflows such as phishing triage, DORA incident notification, AML transaction graph analysis, PCI-DSS code review, forensic timeline reconstruction, or eBPF anomaly summarisation."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> p.4: "Within-scope attacks (prompt injection over authorized retrieval, persuasive but false analyses, tool calls with valid arguments acting on attacker-influenced inputs) are addressed by Runtime Core guardrails layered on top:"
+### EC4
+> none found
+### EC5
+> p.1: "1st George Fatouros Innov-Acts Ltd Nicosia, Cyprus gfatouros@innov-acts.com 2nd Georgios Makridis Dept. of Digital Systems University of Piraeus Athens, Greece gmakridis@unipi.gr arXiv:2605.30604v1 [cs.CR] 28 May 2026"
+
+## study_type
+Current value: not coded yet
+> p.1: "We describe an implementable slice as the architecture’s testability surface, and we propose a falsifiable evaluation plan with metric-level pass criteria for architecture readiness, security-policy enforcement, evidence traceability, output quality, and operational observability."
+> p.7: "We acknowledge two principal limitations. First, the contribution is architectural: the runtime contract, the Security Context, the Finding Schema, the HITL tier mapping, and the pack-governance lifecycle are specified but not yet empirically validated under operational load."
+> p.7: "The evaluation plan in Section V-C is falsifiable but has not been executed."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "An implementable slice starts with Threat Intelligence, Compliance Verification, Incident Response, and Reporting."
+> p.6: "Skill packs add narrow workflows such as phishing triage, DORA incident notification, AML transaction graph analysis, PCI-DSS code review, forensic timeline reconstruction, or eBPF anomaly summarisation."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Regulated cybersecurity workflows lack a runtime substrate that enforces organization-level scope across retrieval, tool calls, memory, findings, reports, and audit while remaining model-agnostic and locally deployable."
+> p.7: "Regulated cybersecurity operations need more than isolated LLM-agent capabilities. They need an organization-scoped runtime that can govern context, tools, state, memory, findings, reports, and audit, and that can keep that context current under the same governance contract."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "The architecture uses one shared Runtime Core and multiple logical specialist subagents."
+> p.3: "The Main Agent is the analyst-facing coordinator: it answers directly, dispatches one specialist, runs parallel workflows, sequences findings, and routes actions to HITL review."
+> p.3: "Specialist subagents are logical actors with role instructions, allowed tools, RAG namespaces, optional graph scopes, output schemas, and confidence/HITL thresholds [9]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "the Context Broker mediates document RAG, optional graph RAG, structured stores, scoped memory, and live context."
+> p.6: "Context packs add regulatory corpora, ATT&CK/CVE/CWE/CAPEC graphs, internal policies, playbooks, prior incidents, and asset inventories."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.7: "Results, audit-log excerpts, and pack manifests of the configuration under test will be released alongside any future systems-paper submission."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.7: "Results, audit-log excerpts, and pack manifests of the configuration under test will be released alongside any future systems-paper submission."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "Table V maps action classes to tiers and to the artefact required to proceed."
+> p.6: "Tier 1 Reversible enrichment, triage, summarisation, IoC lookup, scoped retrieval. None (autonomous)."
+> p.6: "Tier 2 Confidence-gated actions; medium impact; reversible containment; draft regulatory notification. Analyst countersignature."
+> p.6: "Tier 3 High-severity, low-reversibility, customer-impacting, regulatory-binding, or containment-with-side-effects actions. Explicit, named approval; recorded justification."
+
+## Reported results (verbatim numbers)
+> none found
+=====END R0469=====

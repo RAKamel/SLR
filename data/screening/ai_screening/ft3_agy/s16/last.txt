@@ -1,0 +1,180 @@
+=====BEGIN R0756=====
+# R0756 — Benchmarking Large Language Models for Log Analysis, Security, and Interpretation
+Venue/year: arXiv, 2023  ·  DOI: 10.1007/s10922-024-09831-x
+Text: 26 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2311.14519v1 [cs.NI] 24 Nov 2023 Benchmarking Large Language Models for Log Analysis, Security, and Interpretation"
+### IC2
+> p.1: "arXiv:2311.14519v1 [cs.NI] 24 Nov 2023 Benchmarking Large Language Models for Log Analysis, Security, and Interpretation"
+> p.7: "The code for the LLM4Sec pipeline will be made publicly available upon acceptance."
+### IC3
+> none found
+### IC4
+> p.2: "Specifically, their research highlights the efficacy of employing DistilRoBERTa, a prominent LLM, for generating sentence embeddings from raw log data, by evaluating its ability to disambiguate abnormal events using unsupervised machine learning methods."
+> p.7: "The results of this study provide a benchmark and foundation for LLM-based feature extraction in log analysis for intrusion detection."
+### EC1
+> none found
+### EC2
+> p.2: "It also evaluates the advantages of domain adaptation through the individual fine-tuning of LLMs using sequence classification, a supervised classification method."
+> p.14: "For sequence classification tasks using models like BERT, a dense fully connected linear layer is typically added after the final layer of the model."
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "arXiv:2311.14519v1 [cs.NI] 24 Nov 2023 Benchmarking Large Language Models for Log Analysis, Security, and Interpretation"
+> p.7: "The code for the LLM4Sec pipeline will be made publicly available upon acceptance."
+
+## study_type
+Current value: not coded yet
+> p.1: "Specifically, 60 fine-tuned languagemodels for log analysis are deployed and bechmarked."
+> p.23: "This research has provided a benchmark for five LLMs over six datasets for the task of log analysis in security using sequence classification."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.7: "The results of this study provide a benchmark and foundation for LLM-based feature extraction in log analysis for intrusion detection."
+> p.17: "The results highlight that fine-tuning is not only significant but also consistently observed across models. This improvement is particularly pertinent to the precision required in intrusion detection, where the F1-Scores of classification are integral to the model’s loss function during fine-tuning."
+> p.22: "Additionally, the tranSHAP visualizations, which provide an in-depth analysis of the specific elements in a log line that identify it as an anomaly, could be highly beneficial in security analysis, particularly in cyber forensics."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "This continuous activity implies that log files are generated at the same rate by applications, services, systems, and networks; where log files are integral to cybersecurity monitoring, forensics, and alert mechanisms."
+> p.19: "When inspecting the false positive rates in Table 13, it becomes apparent that without comprehensive fine-tuning of the underlying LLM, the ability to classify sequences accurately for intrusion detection is significantly compromised, frequently mistaking ANOMALOUS activities for NORMAL ones."
+> p.22: "This feature demonstrates the potential of an LLMbased approach to log analysis as a powerful tool for interpretable and accurate identification of security threats."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "This work explores LLMs with different architectures (BERT, RoBERTa, DistilRoBERTa, GPT-2, and GPT-Neo) that are benchmarked for their capacity to better analyze application and system log files for secruity."
+> p.14: "For sequence classification tasks using models like BERT, a dense fully connected linear layer is typically added after the final layer of the model."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "The resulting models demonstrate that they can be used to perform log analysis effectively with finetuning being particularly important for appropriate domain adaptation to specific log types."
+> p.2: "Furthermore, this study investigates the benefits of domain adaptation via the fine-tuning of LLMs."
+> p.16: "In this research, we fine-tune each of the five chosen Language Model Models (LLMs) using sequence classification tasks on a common computing pipeline (Table 9)."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.7: "The code for the LLM4Sec pipeline will be made publicly available upon acceptance."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.8: "Therefore, six publicly available datasets are employed in this research. Each dataset represents a different real-life system as summarized below, in Table 3 and 5."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.20: "The attention mechanisms in the LLM have been tuned to identify unique patterns present in the NORMAL and ANOMALOUS logs."
+> p.22: "Subsequent analysis through SHAP would be of value to a security analyst since important parts of the log file which deserve further exploration are highlighted for the security analyst."
+> p.23: "Such a visualization would enable security experts to see clearly why a log is considered outside of normal."
+
+## Reported results (verbatim numbers)
+> p.1: "The best-performing fine-tuned sequence classification model (DistilRoBERTa) outperforms the current state-of-the-art; with an average F1-Score of 0.998 across six datasets from both web application and system log sources."
+> p.22: "Despite DistilRoBERTa nearly halving the time required for fine-tuning and inference, it remains resource-intensive, achieving a maximum classification rate of 135 logs per second and requiring over an hour for fine-tuning."
+=====END R0756=====
+=====BEGIN R0765=====
+# R0765 — Large Language Models for Networking: Workflow, Advances, and Challenges
+Venue/year: arXiv, 2024  ·  DOI: 10.1109/mnet.2024.3510936
+Text: 7 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Large Language Models for Networking: Workflow, Advances and Challenges Chang Liu, Xiaohui Xie, Xinggong Zhang Senior Member, IEEE, Yong Cui, Member, IEEE arXiv:2404.12901v2 [cs.NI] 29 Apr 2024"
+### IC2
+> p.1: "By reviewing recent advances, we present an abstract workflow to describe the fundamental process involved in applying LLM for Networking."
+> p.2: "Compared to a prior publication that merely focuses on a domain-adapted LLM framework with access to various external network tools [9], our comprehensive survey presents a condensed overview of existing LLMN research and the lessons learned from it."
+### IC3
+> p.5: "Concurrently, Zhou et al. [6] developed an interactive software agent aimed at aiding in the investigation of internet incidents. This agent is structured around four key components: role definition, information retrieval, knowledge memory, and knowledge testing with self-learning capabilities."
+> p.5: "Utilizing AutoGPT 6, the agent autonomously gathers relevant information from the internet, enhancing its reasoning and query response abilities."
+### IC4
+> p.2: "Instead of directly incorporating LLMs to solve the end-to-end problem, the IM process can be broken down into three sub-tasks: hypothesis formation, hypothesis testing, and mitigation planning [10]."
+> p.6: "Considering existing AI-driven methods for DDoS defense have certain limitations in practical application, including lack of explainability and lack of mitigation instructions, Wang et al. [12] have proposed a LLM-based DDoS defense framework named ShieldGPT to solve these shortcomings."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> p.1: "We categorize these advancements into several key fields of networking, including network design, network configuration, network diagnosis, and network security, and elaborate on how they are performed at each stage of the LLMN workflow."
+> p.1: "Efficient solutions for network tasks such as network design, network configuration, network diagnosis, and network security are essential for ensuring network stability and scalability."
+### EC5
+> p.1: "Large Language Models for Networking: Workflow, Advances and Challenges Chang Liu, Xiaohui Xie, Xinggong Zhang Senior Member, IEEE, Yong Cui, Member, IEEE arXiv:2404.12901v2 [cs.NI] 29 Apr 2024"
+
+## study_type
+Current value: not coded yet
+> p.1: "Given the growing interest in large language models for networking (LLMN), we believe that it is the right time to survey the current literature."
+> p.2: "Compared to a prior publication that merely focuses on a domain-adapted LLM framework with access to various external network tools [9], our comprehensive survey presents a condensed overview of existing LLMN research and the lessons learned from it."
+> p.7: "For a deeper comprehension, we summarize the recent advances of LLMs in the networking domain, covering various important subfields including design, configuration, diagnostics, and security."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "Instead of directly incorporating LLMs to solve the end-to-end problem, the IM process can be broken down into three sub-tasks: hypothesis formation, hypothesis testing, and mitigation planning [10]."
+> p.5: "Concurrently, Zhou et al. [6] developed an interactive software agent aimed at aiding in the investigation of internet incidents."
+> p.6: "Mutation-based protocol fuzzing is a security testing technique that assesses protocol implementations by fuzzing seed messages, aiming to uncover potential vulnerabilities."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.5: "Network security is a critical concern for individuals, companies, and governments, involving a continuous process of offense and defense."
+> p.6: "The emergence of LLMs introduces new approaches for both offense and defense, marking a new stage in network security."
+> p.6: "Experimental results demonstrate that compared to the baseline AFLNet, ChatAFL achieves improved state transition coverage, state coverage, and code coverage, while also identifying more security vulnerabilities."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.5: "Concurrently, Zhou et al. [6] developed an interactive software agent aimed at aiding in the investigation of internet incidents. This agent is structured around four key components: role definition, information retrieval, knowledge memory, and knowledge testing with self-learning capabilities."
+> p.5: "Furthermore, Ciri enhances reliability by aggregating insights from multiple LLMs, such as Code-Davinci-002, GPT-3.5-turbo, and GPT-4, through a voting mechanism."
+> p.5: "Utilizing AutoGPT 6, the agent autonomously gathers relevant information from the internet, enhancing its reasoning and query response abilities."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "However, due to prompt length limitations, we need to include only closely relevant information, which can be achieved through Retrieval Augmented Generation (RAG) techniques."
+> p.3: "To address these challenges, few-shot learning and Chain-of-thought are proposed to guide LLMs in generalizing and generating accurate results with limited input-output examples, proving to be highly effective."
+> p.3: "Fine-tuning LLMs using the latest network data is a common practice, considering the high cost of training from scratch and the dynamic nature of network environments."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "However, by incorporating existing configuration verifiers like Batfish 4 and Campion 5, which offer actionable feedback to address uncertainties and invalidities, LLMs can significantly reduce the need for human intervention [4]."
+> p.5: "Utilizing AutoGPT 6, the agent autonomously gathers relevant information from the internet, enhancing its reasoning and query response abilities."
+> p.5: "Despite the advancements, they emphasize the continued importance of human oversight in refining LLMgenerated configurations to ensure the precision required for router setups."
+> p.7: "Additionally, ensuring the reliability and safety of LLM outputs often requires manual verification and iterative execution, posing challenges for meeting realtime requirements."
+
+## Reported results (verbatim numbers)
+> p.5: "When evaluated against leading natural language interfaces for databases, DIO Copilot demonstrated superior performance, achieving 66% execution accuracy on a benchmark dataset."
+=====END R0765=====

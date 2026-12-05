@@ -1,0 +1,93 @@
+=====BEGIN R0347=====
+# R0347 — SoK: Measuring what Matters for Closed-Loop Security Agents
+Venue/year: 2025 IEEE International Conference on Data Mining Workshops (ICDMW)  ·  DOI: 10.1109/icdmw69685.2025.00151
+Text: 11 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "This is the accepted author manuscript for the 2025 IEEE International Conference on Data Mining Workshops (ICDMW)."
+### IC2
+> p.1: "This is the accepted author manuscript for the 2025 IEEE International Conference on Data Mining Workshops (ICDMW)."
+> p.5: "This SoK synthesizes how autonomous agents are being used across core security functions."
+### IC3
+> p.3: "The agentic functions defines the autonomous capabilities that enable AI systems to operate effectively in cybersecurity contexts."
+> p.2: "The cybersecurity landscape is undergoing a fundamental transformation driven by the rapid adoption of Large Language Models (LLMs) agents in offensive operations."
+### IC4
+> p.3: "Exploit Confirmation is the evidence-based evaluation of the realized security effects of a successfully triggered vulnerability under scoped, controlled conditions. [18]"
+> p.3: "Patch Synthesis is the systematic evaluation of a security patch’s correctness and robustness. [20]"
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "This is the accepted author manuscript for the 2025 IEEE International Conference on Data Mining Workshops (ICDMW)."
+
+## study_type
+Current value: not coded yet
+> p.5: "This SoK synthesizes how autonomous agents are being used across core security functions."
+> p.2: "By applying CLASP to 21 representative works, we map where systems demonstrate strengths, and where capability gaps persist."
+> p.5: "We preregister inclusion criteria, query templates, screening rules, and coding rubrics, and we release all queries and screening artifacts for reproducibility."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "Exploit Confirmation is the evidence-based evaluation of the realized security effects of a successfully triggered vulnerability under scoped, controlled conditions. [18]"
+> p.3: "Root Cause Analysis (RCA) is the systematic investigation of security incidents to identify not only the immediate technical fault but also the contributing causal chain and underlying systemic weaknesses that enabled the incident. [19]"
+> p.3: "Patch Synthesis is the systematic evaluation of a security patch’s correctness and robustness. [20]"
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "While mostly considered an attacker function, reconnaissance and exploitation activities are useful for enterprises to understand their own gaps and thus improve their defenses [6]."
+> p.2: "This escalating threat environment, combined with increasing incident dwell times [4] and breach costs [5], demands for defensive actors to also operate at similar speed with autonomous capabilities."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.6: "PENTESTAGENT [68] adds a multi-agent design with RAG, a planner, and explicit tool routing, while RAPIDPEN [73] couples scanners and command execution to realize end-to-end IP-to-shell reconnaissance."
+> p.6: "A hierarchical team planned multiple steps ahead and unlocked unknown-vulnerability exploitation that one-step agents could not achieve [74]."
+> p.7: "INVISIBLE HANDS pairs a fixer with a validator that drives refinement through regression feedback [80]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.6: "Reconnaissance evolved from semi-automated, memory less prompting to planned, tightly orchestrated tool use."
+> p.6: "PENTESTAGENT [68] adds a multi-agent design with RAG, a planner, and explicit tool routing, while RAPIDPEN [73] couples scanners and command execution to realize end-to-end IP-to-shell reconnaissance."
+> p.6: "Whereas, prompt-only baselines without feedback often wandered without progress [71]."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.5: "The full evidence tables underlying the rubric scores can be found on our GitHub repository [67]."
+> p.5: "Configuration: gpt-4.1-2025-04-14, temperature 0.0, top-p 1.0; prompts and parsing scripts are released."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.5: "We preregister inclusion criteria, query templates, screening rules, and coding rubrics, and we release all queries and screening artifacts for reproducibility."
+> p.5: "For each scored cell we release the page/section pointer and the final human-verified excerpt."
+> p.5: "The full evidence tables underlying the rubric scores can be found on our GitHub repository [67]."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.6: "Early attempts relied on semi-automation with human guidance."
+> p.6: "Human-guided plans gave way to structured planning with explicit stop conditions."
+> p.5: "Human coders always verified/edited/rejected suggestions and made final scoring decisions."
+
+## Reported results (verbatim numbers)
+> p.5: "Pre-reconciliation macro κ = 0.73 [95% CI: 0.68–0.78]; after a calibration meeting and codebook updates, macro κ = 0.82 [0.79–0.85]."
+> p.5: "Full-corpus overlap agreement: macro κ = 0.80 [0.77–0.83]; per-function κ = Recon 0.81, Exploit 0.79, RCA 0.83, Patch 0.78, Validation 0.80."
+> p.6: "In OneDay Exploit [69], giving the agent the CVE description upfront boosted exploit success from 7% to 87%."
+=====END R0347=====

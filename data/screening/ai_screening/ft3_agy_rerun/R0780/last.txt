@@ -1,0 +1,94 @@
+=====BEGIN R0780=====
+# R0780 — LLM-HGAN: LLM-Enhanced Heterogeneous Graph Attention Networks for Advanced Persistent Threat Detection
+Venue/year: IEEE TRANSACTIONS ON NETWORK SCIENCE AND ENGINEERING, VOL. 13, 2026  ·  DOI: 10.1109/tnse.2026.3687554
+Text: 19 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 8 January 2026; revised 3 April 2026; accepted 20 April 2026. Date of publication 24 April 2026; date of current version 8 May 2026."
+### IC2
+> p.1: "Recommended for acceptance by Dr. Lan Zhang. (Corresponding authors: Gaolei Li; Jianhua Li; Yantao Yu.)"
+> p.1: "To address these challenges, this article proposes LLM-HGAN, a twostage APT detection framework that combines heterogeneous graph attention networks (HGAN) with large language models (LLMs)."
+### IC3
+> p.1: "Finally, LLMs operate in parallel to generate, normalize, and continuously update TTP rules from threat intelligence and system telemetry, ensuring that the detection process remains adaptive to evolving attacker behaviors."
+> p.2: "Simultaneously, the LLM module continuously generates and updates the TTP knowledge base, ensuring the detection framework adapts to evolving attacker behavior."
+### IC4
+> p.2: "To address these challenges, this study presents LLM-HGAN, a novel detection framework that integrates HGAN and LLM to enhance the effectiveness of APT detection."
+> p.5: "LLM-HGAN involves two detection stages: abnormal process detection (Stage I) and attack activity detection (Stage II)."
+### EC1
+> none found
+### EC2
+> p.10: "Inspired by the above research ﬁndings, LLM-HGAN utilizes instruction prompts and contextual learning to generate APT attack TTPs by calling the LLM interface, as shown in Fig. 6."
+> p.10: "The LLM-based TTP generation module identiﬁes atomic operations based on attack steps from network threat intelligence, then outputs them according to the output template, thereby mapping the APT attack process into ATT&CK TTP."
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.15: "Empirical evaluations demonstrate that LLM-HGAN effectively withstands detection evasion techniques, complex attack patterns, and prolonged covert activities across four experimental scenarios, establishing itself as a highly promising innovative approach."
+> p.15: "To evaluate the performance of the four methods, this experiment conducted ablation experiments on 100 distinct APT attack process samples, each generated using cyberattack tools randomly selected from Appendix B."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.5: "LLM-HGAN involves two detection stages: abnormal process detection (Stage I) and attack activity detection (Stage II)."
+> p.10: "The LLM-based TTP generation module identiﬁes atomic operations based on attack steps from network threat intelligence, then outputs them according to the output template, thereby mapping the APT attack process into ATT&CK TTP."
+> p.15: "First, it combines similarity learning with a heterogeneous graph attention network to improve the detection rate of abnormal processes."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "To address these challenges, this study presents LLM-HGAN, a novel detection framework that integrates HGAN and LLM to enhance the effectiveness of APT detection."
+> p.13: "This precisely reﬂects the long-term self-learning and optimisation process of LLM-HGAN in countering unknown attack threats."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.5: "From an algorithmic perspective, the LLM-HGAN model consists of three functional modules: an HGAN-based anomaly detection module, a TTP-based attack detection module, and an LLM-based TTP generation module, with their functions and deployment locations detailed in Table I."
+> p.11: "The mitigation measure of LLM-HGAN is to propose an ensemble learning framework based on model collision, which utilizes the complementary advantages of multiple heterogeneous LLMs and the majority voting mechanism to improve generation accuracy."
+> p.11: "In the LLM-HGAN study, t = 3, corresponding to the use of three models: Qwen2.5-7B-Instruct, GPT-3.5 Turbo, and DeepSeek R1-0528-7B."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.5: "By leveraging extensive pre-trained security knowledge, semantically modeling natural language descriptions, and employing ﬂexible in-context learning mechanisms, these models can effectively identify, generate, reason about, and simulate TTP-related behaviors."
+> p.10: "Inspired by the above research ﬁndings, LLM-HGAN utilizes instruction prompts and contextual learning to generate APT attack TTPs by calling the LLM interface, as shown in Fig. 6."
+> p.10: "To streamline research, this study adopts an established combination of Dedupe, PyKEEN, and LLM Prompt to tackle entity and relation matching tasks."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.12: "LLM-HGAN incorporates ATLAS to address this gap, as both datasets are publicly accessible for direct download."
+> p.12: "Family behavior analysis utilized the APTnotes, AlienVault OTX, and MalwareBazaar datasets (excluded from training)."
+> p.12: "Realworld unknown APT samples are unavailable due to security, stakeholder, and privacy concerns."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "On one hand, LLMs enable automated updates to TTPs, thereby achieving dynamic enhancement of LLM-HGAN itself. On the other hand, HGANs help control the scale of the provenance graph."
+> p.5: "This approach signiﬁcantly diminishes dependence on labor-intensive manual analysis inherent in conventional techniques."
+> p.12: "3 analysts with cyber security expertise conducted detailed, independent examinations of these reports and constructed TTPs along with annotated data based on a predeﬁned ontology."
+> p.15: "In addition, the system leverages LLMs to enable automated and continuous updating of the TTP rule base."
+
+## Reported results (verbatim numbers)
+> p.7: "Experiments show LLM-HGAN cuts APT success rates (using ﬁle deletion/concealment in benign ﬁles) by at least 50%, thanks to induced anomalies in ﬁle access/generation/deletion patterns detected by ﬁne-grained execution-path tracing."
+> p.13: "Based on extensive experimentation, the convergence behavior summarized in Fig. 8(b) shows that the detection accuracy stabilizes at approximately 98.9%, while the loss value converges to around 0.004."
+> p.14: "The number of false negative and false positive cases in Table IV does not exceed 2, indicating that LLM-HGAN adopts ensemble learning voting mechanism, which can effectively control the output error of LLMs."
+> p.15: "Experimental results show that the LLM-HGAN architecture achieves the highest APT detection accuracy, while LLM+GCN yields the lowest."
+=====END R0780=====

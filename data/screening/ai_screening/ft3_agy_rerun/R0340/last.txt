@@ -1,0 +1,95 @@
+=====BEGIN R0340=====
+# R0340 — Agentic AI for 6G: A New Paradigm for Autonomous RAN Security Compliance
+Venue/year: arXiv, 2026  ·  DOI: 10.1109/mcomstd.2026.3681685
+Text: 15 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> none found
+### IC2
+> p.1: "In this article, we propose a framework that leverages LLM-based AI agents integrated with a retrievalaugmented generation (RAG) pipeline to enable intelligent and autonomous enforcement of security compliance."
+### IC3
+> p.1: "In this paradigm, LLMs operate within autonomous agents capable of defining goals, invoking tools, leveraging real-time information, and executing actions with minimal human intervention."
+> p.2: "Embedded within the RAN architecture, these agents can interpret live network states, enforce policies, and coordinate responses to security or performance deviations."
+### IC4
+> p.1: "An initial case study demonstrates how an agent can assess configuration files for compliance with O-RAN Alliance and 3GPP standards, generate explainable justifications, and propose automated remediation if needed."
+> p.5: "For non-compliant cases, autonomously generates updated configuration or code artifacts to bring the system back into compliance."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> p.1: "Securing the RAN is a key area, particularly through automating the security compliance process, as traditional methods often struggle to keep pace with evolving specifications and realtime changes."
+> p.7: "Security of the AI Agents Themselves: This is one of the most critical considerations. Granting AI agents the authority to modify source code and configuration files makes them high-value targets in next-generation RAN environments."
+### EC4
+> p.1: "Among the emerging applications of LLMs in telecommunications is network security. Researchers are increasingly investigating how LLMs can enhance threat modeling, vulnerability assessment, and anomaly detection."
+> p.3: "Within this architecture, agentic AI systems can play a critical role in both security operations (SecOps) and application security (AppSec)."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "In this article, we propose a framework that leverages LLM-based AI agents integrated with a retrievalaugmented generation (RAG) pipeline to enable intelligent and autonomous enforcement of security compliance."
+> p.5: "To demonstrate the feasibility of the proposed framework, we developed an initial case study of an agentic AI system capable of assessing the static security compliance of Central Unit (CU) network function configuration files."
+> p.6: "Furthermore, Figure 4 and Table II present a preliminary comparative analysis of the case study across different retrieval configurations."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "An initial case study demonstrates how an agent can assess configuration files for compliance with O-RAN Alliance and 3GPP standards, generate explainable justifications, and propose automated remediation if needed."
+> p.3: "Importantly, the agent can detect misconfigurations or violations in real time and alert operators or autonomously initiate corrective actions."
+> p.5: "For non-compliant cases, autonomously generates updated configuration or code artifacts to bring the system back into compliance."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Securing the RAN is a key area, particularly through automating the security compliance process, as traditional methods often struggle to keep pace with evolving specifications and realtime changes."
+> p.3: "Within this architecture, agentic AI systems can play a critical role in both security operations (SecOps) and application security (AppSec)."
+> p.8: "Ultimately, this work contributes to the broader vision of Zero-Touch, SelfHealing Networks, where AI agents not only enhance the security posture of RAN environments but also ensure ongoing compliance with evolving standards, intelligently, and with minimal human intervention."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.4: "Moreover, beyond producing an initial compliance decision and a corrected configuration or source code through the Compliance Assessment Agent, the proposed solution also provides human-interpretable justifications and supports iterative validation and refinement through the Reflection Agent."
+> p.6: "We evaluate three setups: No-RAG, RAG, in which the compliance agent generates search queries for the knowledge base, and Agentic RAG, which incorporates a dedicated RAG Query Generator Agent."
+> p.7: "Such decisions may affect the reliability of the agent, however, several mechanisms such as RAG, advance prompting strategies or even multi-agent cross validation (compliance agent and reflection agent) can help to substantially improve this."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "In this article, we propose a framework that leverages LLM-based AI agents integrated with a retrievalaugmented generation (RAG) pipeline to enable intelligent and autonomous enforcement of security compliance."
+> p.5: "To enable semantic search over the knowledge base, we employed OpenAI embeddings with a dimensionality of 1536, and similarity matching was performed using cosine similarity."
+> p.5: "To further improve retrieval precision, a re-ranking tool was applied on the top retrieved candidates to reorder specification chunks based on their contextual relevance to the submitted configuration files."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.5: "Additionally, configuration files were obtained from OpenAirInterface (OAI), a widely used open RAN emulator, to support testing."
+> p.5: "Four configuration files were analyzed, and each file was evaluated three times to enhance the consistency of the comparative analysis."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "In this paradigm, LLMs operate within autonomous agents capable of defining goals, invoking tools, leveraging real-time information, and executing actions with minimal human intervention."
+> p.7: "In operational environments, this may lead to temporary service disruptions, that can be safely mitigated through controlled rollback (last safe version) and human-in-the-loop approval before changes are enforced."
+> p.8: "Until that trust is established, the system must maintain a human-in-the-loop approach, where the AI handles compliance tasks but human operators remain involved to validate actions, catch errors, and override decisions when necessary."
+> p.8: "Ultimately, this work contributes to the broader vision of Zero-Touch, SelfHealing Networks, where AI agents not only enhance the security posture of RAN environments but also ensure ongoing compliance with evolving standards, intelligently, and with minimal human intervention."
+
+## Reported results (verbatim numbers)
+> p.5: "Four configuration files were analyzed, and each file was evaluated three times to enhance the consistency of the comparative analysis."
+> p.6: "These gains, however, come at the cost of substantially increased inference time, with Agentic RAG incurring latency overheads of approximately 74% for GPT-4.1 Mini, 189% for Gemini 2.5 Flash, and 126% for Mistral relative to the No-RAG baseline."
+> p.6: "In particular, accuracy decreases across all three models, dropping from 0.58 to 0.25 for GPT-4.1 Mini, from 0.67 to 0.17 for Gemini 2.5 Flash, and from 0.50 to 0.33 for Mistral."
+> p.6: "Finally, contextual similarity remains consistently high across all experiments, with BERTScore values exceeding 0.85 for every combination of language model and retrieval configuration."
+=====END R0340=====

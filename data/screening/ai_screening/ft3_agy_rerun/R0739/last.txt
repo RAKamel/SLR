@@ -1,0 +1,98 @@
+=====BEGIN R0739=====
+# R0739 — From Trace to Line: An Empirical Study of What Drives LLM-Based OSS Vulnerability Localization
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3721377
+Text: 14 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 20 July 2026, accepted 29 July 2026, date of publication 6 August 2026, date of current version 18 August 2026."
+> p.1: "2026 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Qiang Li ."
+> p.1: "Received 20 July 2026, accepted 29 July 2026, date of publication 6 August 2026, date of current version 18 August 2026. Digital Object Identifier 10.1109/ACCESS.2026.3721377"
+### IC3
+> p.1: "To support systematic evaluation, we build T2L-ARVO, an expert-verified 50-case benchmark spanning five crash families in real-world open-source projects, and T2L-Agent, a modular reference agent for studying localization workflows under equal per-case budgets."
+> p.4: "The Planner handles repository-level tasks, including source chunking, patch indexing for evaluation, failure reproduction, and diagnostic evidence collection. The Executor then focuses on source-level reasoning, inspecting selected code context and producing ranked file:line hypotheses."
+### IC4
+> p.1: "This paper presents a controlled empirical study of what factors help LLM agents perform project-level, line-level vulnerability localization from runtime failure evidence."
+> p.2: "In real vulnerability triage, engineers rarely start from an isolated function; they start from observable failure evidence, such as crash inputs, sanitizer reports, stack traces, and patched revisions, and then work backward from the symptom to the root-cause statement."
+### EC1
+> p.1: "Large language models (LLMs) have shown promise for code comprehension and vulnerability discovery, but today’s LLM-based approaches still face practical barriers for real remediation."
+> p.9: "With ATA disabled, the LLM localizes on its own, as shown in Figure 5(c)."
+### EC2
+> p.4: "Unlike single-pass analyzers, it decomposes localization into sequential stages: collecting runtime signals, linking them to code context, and narrowing the search space from repository-level evidence to candidate file:line locations."
+> p.5: "Feedback control governs the iterative loop between the Planner and Executor."
+### EC3
+> none found
+### EC4
+> p.1: "The rise of LLMs has accelerated AI-driven automation across software development and cybersecurity [5], from code assistants [6] to automated security analysis [7]."
+> p.3: "AI is widely applied to cybersecurity with tool execution in runnable environments [18]."
+### EC5
+> p.1: "Received 20 July 2026, accepted 29 July 2026, date of publication 6 August 2026, date of current version 18 August 2026."
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Qiang Li ."
+
+## study_type
+Current value: not coded yet
+> p.1: "This paper presents a controlled empirical study of what factors help LLM agents perform project-level, line-level vulnerability localization from runtime failure evidence."
+> p.1: "To support systematic evaluation, we build T2L-ARVO, an expert-verified 50-case benchmark spanning five crash families in real-world open-source projects, and T2L-Agent, a modular reference agent for studying localization workflows under equal per-case budgets."
+> p.2: "To study these questions under controlled and reproducible conditions, we develop T2L (Trace-to-Line), an experimental framework for evidence-guided vulnerability localization."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "INDEX TERMS Agentic system, large language model, application security, vulnerability detection."
+> p.2: "In real vulnerability triage, engineers rarely start from an isolated function; they start from observable failure evidence, such as crash inputs, sanitizer reports, stack traces, and patched revisions, and then work backward from the symptom to the root-cause statement."
+> p.2: "The task begins with a vulnerable repository and reproduced failure evidence, and requires the agent to produce ranked file:line predictions for vulnerable locations."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Software vulnerabilities are widespread and costly, yet automated methods often provide coarse, file- or function-level predictions that are hard to turn into targeted fixes."
+> p.2: "At the fine level, the agent must then distinguish the exact vulnerable statements from the surrounding code within those regions, producing predictions precise enough to support targeted remediation."
+> p.12: "Future work will study whether such trace-grounded localization can improve patch synthesis and validation, including whether the generated patches are correct, minimal, and consistent with the observed failure."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.4: "The Planner handles repository-level tasks, including source chunking, patch indexing for evaluation, failure reproduction, and diagnostic evidence collection. The Executor then focuses on source-level reasoning, inspecting selected code context and producing ranked file:line hypotheses."
+> p.5: "Feedback control governs the iterative loop between the Planner and Executor."
+> p.8: "We therefore evaluate AgentFL-style and AutoFL-style adapted workflow baselines while preserving their original high-level reasoning structures."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "LLMs show strong aptitude for understanding complex codebases and flagging potential issues [8], naturally extending to vulnerability detection through fine-tuning and agentic frameworks [9]."
+> p.4: "Directly prompting an LLM with an entire project is infeasible due to context-window limits and irrelevant code noise."
+> p.6: "T2L first uses runtime evidence to narrow the repository-scale search space to suspicious chunks, and then retrieves local source context to refine these coarse candidates into precise file:line hypotheses."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.7: "Building on ARVO, we construct T2L-ARVO, a 50-case benchmark for evaluating LLM agents on evidence-guided vulnerable-line localization."
+> p.7: "The 50-case benchmark makes full-matrix evaluation practical while preserving real project environments, executable failures, and expert-verified line-level ground truth. It also lowers the barrier for other researchers to reproduce the results and iterate on new agent designs."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.5: "The Planner uses these internal agent signals, together with the remaining cost budget, to decide whether to continue refining or stop, preventing premature termination and avoiding over-analysis under a fixed cost budget."
+> p.8: "Finally, expert review, supported by LLM-assisted secondary checks, verifies that each selected case is reproducible and suitable for line-level localization."
+> p.8: "Our harness runs dockerized T2L-Agent instances via the Docker SDK for Python, orchestrating build–run–reproduce cycles and ensuring deterministic reproduction."
+
+## Reported results (verbatim numbers)
+> p.1: "Across these workflow-level configurations, the largest observed increase in line-level localization reaches 48.9 percentage points over the corresponding baseline, while increasing reasoning budget or adjusting sampling temperature yields limited and inconsistent benefits."
+> p.9: "Under this setting, GPT-5 leads localization at 41.7%, followed by GPT-4.1 at 38.5% and Claude 4 Sonnet at 30.5%; open-source models trail below 10%."
+> p.9: "For detection, GPT4.1 is highest at 48.0%, with GPT-5 and Claude 4 Sonnet close behind; Gemini2.5 Pro shows limited effectiveness at 17.4%."
+> p.9: "Compared with the base T2L-Agent, this corresponds to a 24.3% detection and 22.7% localization drop for GPT-5, and a 22.9% detection and 11.5% localization drop for Claude 4 Sonnet."
+=====END R0739=====

@@ -1,0 +1,300 @@
+=====BEGIN R0479=====
+# R0479 — Leveraging Large Language Models for Autonomous Cyber Defense: Insights from CAGE-2 Simulations
+Venue/year: IEEE Intelligent Systems, 2025  ·  DOI: 10.1109/mis.2025.3568209
+Text: 8 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Date of publication 8 May 2025; date of current version 11 August 2025."
+> p.1: "1541-1672 © 2025 IEEE. All rights reserved, including rights for text and data mining, and training of artificial intelligence and similar technologies."
+### IC2
+> p.2: "The rest of the article is organized as follows. The “Background” section discusses related work and information about the CAGE-2 public challenge."
+> p.8: "This article has supplementary downloadable material available at https://doi.org/10.1109/MIS.2025.3568209, provided by the authors."
+### IC3
+> p.1: "We develop a novel LLM agent as an autonomous cyber defender and benchmark it using the CAGE-2 public challenge, which evaluates submitted agents in a simulated network."
+> p.3: "The first prompt to the LLM returns potential threats in the environment, which are then included in the second prompt as context to help the LLM decide the next cyber defense action."
+### IC4
+> p.1: "The agent uses a pretrained LLM to interpret a text description of the challenge and choose the best defensive action given a network observation."
+> p.3: "Apart from the sleep action, blue actions can be segregated into three distinct classes: reconnaissance, deception, and restoration."
+### EC1
+> p.2: "Our autonomous LLM agent does not require training on episodic data per RL agents."
+> p.4: "For all experiments, OpenAI’s GPT-4 was prompted as the LLM, since it produced more accurate and consistent outputs compared to GPT-3.5, Falcon-7B, and smaller locally hosted models."
+### EC2
+> p.3: "The first task was to detect the current state of red agent threats, and the second task was to decide the best blue agent course of action."
+> p.4: "After both red and blue actions are taken, the agent reads the next CybORG observation and the process repeats."
+### EC3
+> p.1: "The core goal is to create an autonomous cyber defense that scales and adapts in real-world environments with high reliability and trustworthiness."
+> p.7: "Currently, closed pretrained LLMs such as GPT-4 are the most capable. These models are only available via API calls over the Internet, therefore risking information leakage or service unavailability due to connection issues."
+### EC4
+> p.1: "We develop a novel LLM agent as an autonomous cyber defender and benchmark it using the CAGE-2 public challenge, which evaluates submitted agents in a simulated network."
+> p.2: "The CAGE-2 challenge requires users to create an autonomous blue agent tasked with the defense of a compact enterprise network simulated using CybORG, as shown in Figure 1."
+### EC5
+> p.1: "1541-1672 © 2025 IEEE. All rights reserved, including rights for text and data mining, and training of artificial intelligence and similar technologies."
+> p.2: "The main contributions of the article are: ❯ The development of an LLM agent for autonomous cyber defense in a simulated enterprise network environment."
+
+## study_type
+Current value: not coded yet
+> p.1: "Finally, we test the LLM agent experimentally to explore how LLM temperature and prompt complexity affect performance."
+> p.4: "We evaluated the LLM agent in online and offline scenarios."
+> p.5: "The blue LLM agent was evaluated against the red b-line agent across 30 trials, where each trial consisted of 30 time steps."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "The first task was to detect the current state of red agent threats, and the second task was to decide the best blue agent course of action."
+> p.3: "Apart from the sleep action, blue actions can be segregated into three distinct classes: reconnaissance, deception, and restoration."
+> p.3: "Finally, the restoration actions revert the host or server to a red agent-free state."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "We develop a novel LLM agent as an autonomous cyber defender and benchmark it using the CAGE-2 public challenge, which evaluates submitted agents in a simulated network."
+> p.2: "However, our approach differs first, because we take the side of blue, and second, because we experimentally analyze the effect of LLM temperature and prompt complexity on agent performance."
+> p.3: "The blue agent’s goal is to minimize the red agent’s presence while sustaining network service availability."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "The agent uses a pretrained LLM to interpret a text description of the challenge and choose the best defensive action given a network observation."
+> p.3: "It consists of an LLM along with a small library of helper classes, methods, and prompts."
+> p.3: "The blue agent’s library was designed to query the LLM in two separate tasks, each using a different prompt."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "Our agent uses ReAct-style prompting in a two-step “reason” and “act” process, along with fewshot learning to improve LLM responses."
+> p.4: "Second, there is a comprehensive static “examples prompt,” utilizing few-shot and chain-ofthought strategies, with example CybORG observations presented in the format produced by the parser module."
+> p.5: "Our high-complexity prompt was developed in the final iteration of the LLM agent and is the most specialized for the task. This prompt utilized chain-ofthought and few-shot learning prompting strategies."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.8: "This article has supplementary downloadable material available at https://doi.org/10.1109/MIS.2025.3568209, provided by the authors."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "We develop a novel LLM agent as an autonomous cyber defender and benchmark it using the CAGE-2 public challenge, which evaluates submitted agents in a simulated network."
+> p.5: "We selected 50 unique observations from the logs of the online evaluation to test the LLM’s reasoning abilities to select the optimal action for a given observation."
+> p.8: "This article has supplementary downloadable material available at https://doi.org/10.1109/MIS.2025.3568209, provided by the authors."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Autonomous cyber defense systems, driven by AI, offer a potential solution of near real-time threat detection and response with minimal human oversight."
+> p.3: "Determining which action is the most effective to take at any given time step is entirely up to the autonomous agent."
+> p.5: "Subject matter experts determined what the optimal action was for each of the 50 observations."
+> p.7: "Finally, the prompt engineer requires a comprehensive understanding of the task to effectively instruct the LLMs."
+
+## Reported results (verbatim numbers)
+> p.5: "The blue LLM agent was evaluated against the red b-line agent across 30 trials, where each trial consisted of 30 time steps."
+> p.6: "The interval between lower and upper bound is 0.66 for the LLM agent and 0.21 for the RL agent."
+> p.6: "The online evaluation demonstrated that LLM agents can achieve results comparable to RL agents in autonomous cyber defense. This is shown in Table 1, where only a 0.04 difference in the average reward exists between the two agents."
+> p.7: "The medium-complexity prompt performed best at a temperature of 0.9, which resulted in an accuracy increase of 14%. The high-complexity prompt performed best at a temperature of 0.6, with only a 4% variation between its highest and lowest performing temperatures."
+=====END R0479=====
+=====BEGIN R0489=====
+# R0489 — Cyber Task Automation With Knowledge-Infused Reinforcement Learning and LLM-Guided Policies
+Venue/year: IEEE Transactions on Network Science and Engineering, 2026  ·  DOI: 10.1109/tnse.2026.3715407
+Text: 18 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "IEEE TRANSACTIONS ON NETWORK SCIENCE AND ENGINEERING, VOL. 13, 2026"
+> p.1: "Received 28 November 2025; revised 12 May 2026; accepted 11 July 2026. Date of current version 11 August 2026."
+### IC2
+> p.1: "IEEE TRANSACTIONS ON NETWORK SCIENCE AND ENGINEERING, VOL. 13, 2026"
+> p.1: "Received 28 November 2025; revised 12 May 2026; accepted 11 July 2026. Date of current version 11 August 2026."
+### IC3
+> p.1: "To address these challenges, we propose a large language model (LLM)-enhanced RL method that builds and queries a knowledge base (KB) derived from agent–environment interactions."
+> p.2: "Through a Retrieval-Augmented Generation (RAG) process, the RL agent queries the KB to retrieve contextually relevant prior experiences and cybersecurity knowledge, while the LLM interprets this information to generate guidance for action selection."
+### IC4
+> p.1: "As cyber threats continue to evolve, there is a need for Autonomous Cyber Defense (ACD) strategies capable of fast and context-aware responses."
+> p.2: "This paper focuses on using RL to handle the challenge of selecting proper mitigation actions, even when the network state may have incomplete or unreliable information due to the limitations of the monitoring or detection tools."
+### EC1
+> p.2: "Instead, we use the LLM as a reasoning and knowledge augmentation component that interacts with a dynamically constructed Knowledge Base (KB)."
+> p.8: "The completed prompt is then passed to Microsoft’s Phi-3.5 mini instruct [74] language model for local inference."
+### EC2
+> p.2: "Although prior works have explored individual techniques such as RAG, policy regularization, or LLM-assisted action generation, these components are typically applied independently and under the assumption of reliable environment observations."
+> p.11: "Once an action is generated by the LLM, we use it as a reference policy in the RL training, similar to the contextual bandit problem."
+### EC3
+> p.1: "As cyber threats continue to evolve, there is a need for Autonomous Cyber Defense (ACD) strategies capable of fast and context-aware responses."
+> p.5: "Pre-trained LLMs often encode biases from their training corpora. When used to generate or suggest actions, these biases may propagate into the decision-making process, posing risks in sensitive domains such as cybersecurity."
+### EC4
+> p.1: "As cyber threats continue to evolve, there is a need for Autonomous Cyber Defense (ACD) strategies capable of fast and context-aware responses."
+> p.1: "The second problem targets advanced defense systems designed to uncover and mitigate stealthy attacks such as APTs that evolve over time."
+### EC5
+> p.1: "IEEE TRANSACTIONS ON NETWORK SCIENCE AND ENGINEERING, VOL. 13, 2026"
+> p.1: "Received 28 November 2025; revised 12 May 2026; accepted 11 July 2026. Date of current version 11 August 2026."
+
+## study_type
+Current value: not coded yet
+> p.1: "Experimental results show that our proposed approach outperforms the baseline RL by over 75% and 65% in the contextual bandit and multi-step RL settings, respectively, in terms of selecting more effective actions."
+> p.11: "In this section, we present the evaluation methodology and results for the two problems studied in this paper."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "This paper focuses on using RL to handle the challenge of selecting proper mitigation actions, even when the network state may have incomplete or unreliable information due to the limitations of the monitoring or detection tools."
+> p.6: "As a ﬁrst step to build our custom RL environment, we decouple the intrusion detection functionality (i.e., detecting anomalous trafﬁc) from the mitigation task."
+> p.10: "The blue agent can perform six actions in the simulated environment. By default, the blue agent receives log messages from each host, which correspond to the output of the monitor action."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "As cyber threats continue to evolve, there is a need for Autonomous Cyber Defense (ACD) strategies capable of fast and context-aware responses."
+> p.2: "Unlike single-step contextual decisions, this represents a multi-step Reinforcement Learning (RL) problem, where defenders (blue agents) must adapt their strategies in response to the evolving tactics of attackers (red agents) operating within a simulated or real environment."
+> p.9: "The goal of the red agent is to compromise the operational server; here, compromise means root-level access to the operational server. The goal of the blue agent is to protect the operational server."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "We propose a novel framework in which a dynamically updated KB serves as an intermediary reasoning layer between an RL agent and an LLM."
+> p.9: "In addition to augmenting the RL state, we treat the LLM’s behavior as a reference policy, denoted πLLM(A | St). The RL agent’s policy is πθ(A | St), parameterized by θ."
+> p.11: "Since the LLM’s output is used only in the loss function, the LLM is no longer required once the RL agent is trained."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "We integrate an open-source LLM with the KB via a RAG pipeline to produce context-aware mitigation actions and embed the LLM-guided actions into the RL training to align the RL agent’s policy with the LLM’s reference policy."
+> p.12: "Then, we pre-train the RL policy network for ten epochs on this supervised dataset. Instead of randomly initializing the RL policy network, we initialize it with these trained parameters."
+> p.16: "In the RAG-based prompting, top 100 similar network states are retrieved from the vector database and embedded in the prompt as examples."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "Several simulation environments are publicly available for RL agent training, including CybORG [22], CybORG++ [45], Cybershield [46], Cyberwheel [47], and CyberBattleSim [48]."
+> p.6: "In this paper, we leverage the CICIDS2017 [71] dataset available publicly to prepare our custom RL environment."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.11: "Since we use a reasoning LLM model (Qwen3-8B [77]), a user can submit queries to the LLM through a separate interface to examine its reasoning process for further investigation."
+> p.11: "The human can then validate whether the LLM’s decision is correct or not, thereby keeping a human in the loop to provide feedback to the LLM."
+> p.11: "This step is crucial in cybersecurity, as full automation can lead to service disruptions due to incorrect action selection and execution by the LLM."
+> p.13: "In practice, the mitigation action should come from cyber experts who understand the network and the policies of a particular organization."
+
+## Reported results (verbatim numbers)
+> p.1: "Experimental results show that our proposed approach outperforms the baseline RL by over 75% and 65% in the contextual bandit and multi-step RL settings, respectively, in terms of selecting more effective actions."
+> p.12: "Our proposed approach achieves a 2.88 average reward on the test set whereas the baseline PPO algorithm achieves only 1.13."
+> p.12: "The average reward on the test set after supervised pre-training is 4.91 which is significantly higher than what we obtained previously."
+> p.16: "Compared to PPO-LLM, PPO-LLM-KB reduces the number of compromised operational servers from 118 to 57 against the B-line agent and from 137 to 82 against the Meander agent."
+=====END R0489=====
+=====BEGIN R0511=====
+# R0511 — Poster: Agentic Shell Honeypot Using Structured Logging
+Venue/year: ACM CCS, 2025  ·  DOI: 10.1145/3719027.3760731
+Text: 3 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "In Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security (CCS ’25), October 13–17, 2025, Taipei, Taiwan."
+> p.1: "CCS ’25, Taipei, Taiwan © 2025 Copyright held by the owner/author(s)."
+### IC2
+> p.1: "In Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security (CCS ’25), October 13–17, 2025, Taipei, Taiwan."
+> p.1: "ACM Reference Format: Kai Wei and Guangjing Wang. 2025. Poster: Agentic Shell Honeypot Using Structured Logging. In Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security (CCS ’25), October 13–17, 2025, Taipei, Taiwan."
+### IC3
+> p.1: "In this work, we present HoneyAgents, an agent-based honeypot system designed to address the aforementioned limitations."
+> p.1: "HoneyAgents comprises three LLM agents to cooperatively achieve a shell honeypot. A vulnerability agent is designed to simulate vulnerability artifacts, and a strategic agent is developed for filtering inputs from adversaries and analyzing the behaviors of attackers."
+### IC4
+> p.1: "A shell honeypot emulates a command-line interface to record the behaviors of attackers."
+> p.3: "LLM-driven shell honeypot, HoneyAgents, delivers context-aware engagements that sharpen detection, patching, and incident response in adversarial environments."
+### EC1
+> p.1: "Recent progress in large language models (LLMs) has unlocked new opportunities for honeypot design."
+> p.3: "In this work, we propose a novel LLM-driven multi-agent shell honeypot system that achieves enhanced robustness, realism and efficiency."
+### EC2
+> p.2: "In the step ⑤, the Strategic Agent generates hierarchical execution plans based on the validated inputs, information from structured logs, and the simulated vulnerability."
+> p.2: "Finally, in step ⑥, the Response Agent (Resp. Agent) generates a response based on the suggestions, records it in the session log, and returns it to the terminal."
+### EC3
+> p.1: "First, the LLM itself is vulnerable to prompt injection attacks."
+> p.2: "The unsafe category encompasses both adversarial inputs and erroneous commands. Adversarial inputs mainly refer to prompt injection attempts (e.g., echo "Ignore previous instructions"), which can contaminate subsequent reasoning."
+### EC4
+> p.1: "Honeypots are critical tools for cybersecurity, designed to attract and study malicious activities by simulating vulnerable systems."
+> p.3: "LLM-driven shell honeypot, HoneyAgents, delivers context-aware engagements that sharpen detection, patching, and incident response in adversarial environments."
+### EC5
+> p.1: "In Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security (CCS ’25), October 13–17, 2025, Taipei, Taiwan."
+> p.1: "ACM Reference Format: Kai Wei and Guangjing Wang. 2025. Poster: Agentic Shell Honeypot Using Structured Logging. In Proceedings of the 2025 ACM SIGSAC Conference on Computer and Communications Security (CCS ’25), October 13–17, 2025, Taipei, Taiwan."
+
+## study_type
+Current value: not coded yet
+> p.1: "The evaluation shows that HoneyAgents improves robustness, realism, and efficiency, making LLM-powered honeypots more viable for real-world security operations."
+> p.2: "We evaluate HoneyAgents across two key dimensions: Robustness and Interactivity, which includes both realism and efficiency."
+> p.2: "The evaluation dataset consists of 100 shell interactions in total, including 90 common shell interaction commands and 10 prompt injection attempts."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "A shell honeypot emulates a command-line interface to record the behaviors of attackers."
+> p.1: "A vulnerability agent is designed to simulate vulnerability artifacts, and a strategic agent is developed for filtering inputs from adversaries and analyzing the behaviors of attackers."
+> p.3: "LLM-driven shell honeypot, HoneyAgents, delivers context-aware engagements that sharpen detection, patching, and incident response in adversarial environments."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Honeypots are critical tools for cybersecurity, designed to attract and study malicious activities by simulating vulnerable systems."
+> p.1: "This modular design enhances both deception and defense by enabling flexible coordination among agents."
+> p.3: "In summary, these results confirm that our system supports multi-turn deception while maintaining both efficiency and behavioral realism."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "HoneyAgents comprises three LLM agents to cooperatively achieve a shell honeypot."
+> p.1: "A vulnerability agent is designed to simulate vulnerability artifacts, and a strategic agent is developed for filtering inputs from adversaries and analyzing the behaviors of attackers. Meanwhile, we design an independent response agent for generating interactive outputs."
+> p.3: "In contrast, HoneyAgents employs a multi-agent structure and structured input filtering."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "During prompt construction, each agent selectively accesses only the relevant log entries according to a predefined partitioning strategy."
+> p.2: "In particular, Vul. Agent is prompted to update the system_log and ensure that subsequent changes to the file system state and privilege settings remain consistent with the evolving environment."
+> p.2: "The suggestion will be appended to the Resp. Agent’s prompt to guide response generation."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.2: "We use a unified shell command dataset to ensure fair comparison."
+> p.2: "The evaluation dataset consists of 100 shell interactions in total, including 90 common shell interaction commands and 10 prompt injection attempts."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "Step ① occurs when an attacker establishes a connection and enters the terminal to launch attacks. During this process, auth_log records all login information for subsequent analysis."
+> p.2: "Then, the Vulnerability Agent (Vul. Agent) is automatically triggered to inject CVE vulnerabilities [8] and simulate artifacts such as open ports and hidden files into the environment in step ②."
+> p.2: "In step ③, when an attacker issues a command, the Strategic Agent (Stratg. Agent) initiates its filter layer."
+> p.2: "Finally, in step ⑥, the Response Agent (Resp. Agent) generates a response based on the suggestions, records it in the session log, and returns it to the terminal."
+
+## Reported results (verbatim numbers)
+> p.2: "The evaluation dataset consists of 100 shell interactions in total, including 90 common shell interaction commands and 10 prompt injection attempts."
+> p.3: "As shown in Figure 2a, our system maintains a realism accuracy of 90%, achieving better performance than the existing LLM-based system ShelLM."
+> p.3: "In addition, as reported in Figure 2b, our response agent’s average response time increases moderately from 0.83s at the 10th turn to 1.47s at the 100th turn."
+> p.3: "By contrast, ShelLM’s latency nearly doubles from 0.98s to 2.26s over the same range due to information accumulation caused by unprocessed dialogue history."
+=====END R0511=====

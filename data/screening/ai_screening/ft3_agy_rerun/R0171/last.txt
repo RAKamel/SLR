@@ -1,0 +1,95 @@
+=====BEGIN R0171=====
+# R0171 — MobiLLM: An Agentic AI Framework for Closed-Loop Threat Mitigation in 6G Open RANs
+Venue/year: arXiv 2025  ·  DOI: 10.1109/milcom64451.2025.11310651
+Text: 6 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2509.21634v2 [cs.CR] 3 Oct 2025"
+### IC2
+> p.1: "arXiv:2509.21634v2 [cs.CR] 3 Oct 2025"
+> p.2: "In this paper, we present MobiLLM to address these gaps by introducing a knowledge-grounded, multi-agent framework dedicated to closed-loop security response in O-RAN environments."
+### IC3
+> p.1: "MobiLLM orchestrates security workflows through a modular multi-agent system powered by Large Language Models (LLMs)."
+> p.4: "We use React-style few-shot prompts that encourage the model to think, reason, and act in an iterative loop. Max iterations for that loop is five."
+### IC4
+> p.1: "To address this critical gap, we present an agentic AI framework for fully automated, end-to-end threat mitigation in 6G O-RAN environments."
+> p.2: "The framework decomposes the complex security pipeline, i.e., from threat analysis to closed-loop mitigation, into three distinct stages."
+### EC1
+> p.1: "MobiLLM orchestrates security workflows through a modular multi-agent system powered by Large Language Models (LLMs)."
+### EC2
+> p.4: "The agents are free to call tools in any fashion (single-turn, multi-turn, multi-step, etc.). We use React-style few-shot prompts that encourage the model to think, reason, and act in an iterative loop."
+### EC3
+> p.1: "To address this critical gap, we present an agentic AI framework for fully automated, end-to-end threat mitigation in 6G O-RAN environments."
+> p.5: "We plan to develop more advanced security guardrails to protect MobiLLM from adversarial attacks like backdoor attacks [16] and prompt injection attacks [14]."
+### EC4
+> p.2: "In this paper, we present MobiLLM to address these gaps by introducing a knowledge-grounded, multi-agent framework dedicated to closed-loop security response in O-RAN environments."
+### EC5
+> p.1: "arXiv:2509.21634v2 [cs.CR] 3 Oct 2025"
+
+## study_type
+Current value: not coded yet
+> p.2: "Evaluation of MobiLLM with a suite of five real-world 5G threat scenarios. We release associated RRC protocol traces and initial incident reports for each threat."
+> p.4: "We construct a 5-case evaluation suite representative of the aforementioned 6G attacks."
+> p.5: "Our per-attack evaluation, summarized in Table I, reveals that MobiLLM achieves high accuracy in threat classification."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "The framework features a Threat Analysis Agent for real-time data triage, a Threat Classification Agent that uses Retrieval-Augmented Generation (RAG) to map anomalies to specific countermeasures, and a Threat Response Agent that safely operationalizes mitigation actions via O-RAN control interfaces."
+> p.2: "The Threat Analysis Agent serves as the initial triage system."
+> p.3: "The final agent in the MobiLLM pipeline is responsible for translating a mitigation plan into safe, real-world action."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Grounded in trusted knowledge bases such as the MITRE FiGHT framework and 3GPP specifications, and equipped with robust safety guardrails, MobiLLM provides a blueprint for trustworthy AI-driven network security."
+> p.2: "In this paper, we present MobiLLM to address these gaps by introducing a knowledge-grounded, multi-agent framework dedicated to closed-loop security response in O-RAN environments."
+> p.6: "MobiLLM is an agentic AI framework designed to provide fully automated, end-to-end security for 6G O-RAN environments. Our approach bridges the critical gap between passive threat detection and active, closed-loop response."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "MobiLLM orchestrates security workflows through a modular multi-agent system powered by Large Language Models (LLMs)."
+> p.2: "To overcome this critical knowledge gap, MobiLLM is built as a multi-agent architecture that augments LLM capabilities with explicit domain awareness."
+> p.2: "The framework decomposes the complex security pipeline, i.e., from threat analysis to closed-loop mitigation, into three distinct stages. Each stage is handled by a specialized LLM-based agent that operates in sequence, creating a streamlined workflow."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "We base the design of MobiLLM’s agentic architecture on two recent LLM advancements: ReAct agents [27], and retrieval-augmented generation (RAG)."
+> p.3: "It uses a Retrieval-Augmented Generation (RAG) process. The natural language description from the report is used as a query to search the vector database."
+> p.4: "We use React-style few-shot prompts that encourage the model to think, reason, and act in an iterative loop. Max iterations for that loop is five."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.2: "Development of MobiLLM, the first multi-tiered agentic framework for cellular threat analysis, planning, and response 1."
+> p.2: "1MobiLLM has been released at https://github.com/5GSEC/MobiLLM"
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.2: "We release associated RRC protocol traces and initial incident reports for each threat."
+> p.2: "1MobiLLM has been released at https://github.com/5GSEC/MobiLLM"
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "The config tuning agent can be invoked autonomously, but the effects are only applied after human approval is gathered."
+> p.4: "The resulting configuration change is then presented for mandatory human approval before being executed by the appropriate tool."
+> p.5: "Before execution, the agentic workflow paused for mandatory human approval. Once granted, the Config Tuning Agent successfully applied the changes using the get ran cu config and update ran cu config tools, resolving the underlying vulnerability."
+
+## Reported results (verbatim numbers)
+> p.4: "We construct a 5-case evaluation suite representative of the aforementioned 6G attacks."
+> p.5: "Table I: Per-sample MITRE FIGHT Technique retrieval performance (Top-3 and Top-1 accuracy), and Per-threat tool correct calling ratio (CCR) across five MobiLLM runs"
+> p.5: "Specifically, the correct MITRE FiGHT mitigation technique was present in the Top-3 retrieved results 94% of the time."
+> p.5: "As shown in Table I, the accuracy for correctly invoking the final mitigation action is considerably lower, at an average of 64%."
+=====END R0171=====

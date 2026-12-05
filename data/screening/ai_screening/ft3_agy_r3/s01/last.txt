@@ -1,0 +1,187 @@
+=====BEGIN R0051=====
+# R0051 — AutoPen: Towards Autonomous Penetration Testing Using LLM-Powered Agents
+Venue/year: CSAE 2025  ·  DOI: 10.1145/3772886.3772899
+Text: 6 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "ACM Reference Format: Jiahao Mei, Shuangwu Chen, Yuanyi Ma, and Huizi Song. 2025. AutoPen: Towards Autonomous Penetration Testing Using LLM-Powered Agents."
+> p.1: "In The 9th International Conference on Computer Science and Application Engineering (CSAE 2025), October 19–21, 2025, Shanghai, China."
+### IC2
+> p.1: "In The 9th International Conference on Computer Science and Application Engineering (CSAE 2025), October 19–21, 2025, Shanghai, China. ACM, New York, NY, USA, 6 pages."
+### IC3
+> p.1: "In this paper, we propose AutoPen, a method designed to autonomously conduct penetration testing without human intervention."
+> p.2: "In this work, we design an LLM-enhanced penetration testing framework based on a multi-agent architecture and introduce a novel partitioning of the penetration testing workflow to ensure its autonomous operation."
+### IC4
+> p.1: "The advancement of large language models (LLMs) has made it feasible to utilize them for automated penetration testing."
+> p.2: "Adopting a role-based agent design approach, we established three distinct modules within the large model framework: a Scanning Agent (SA) for environment reconnaissance, an Analysis Agent (AA) for vulnerability analysis, and an Execution Agent (EA) for vulnerability exploitation."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "We conducted penetration testing experiments on various vulnerable hosts from VulnHub."
+> p.2: "Finally, we implement the proposed method and construct experiments to validate its effectiveness."
+> p.5: "We constructed a benchmark comprising 10 penetration testing targets to ensure a comprehensive evaluation."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "In this paper, we propose AutoPen, a method designed to autonomously conduct penetration testing without human intervention."
+> p.2: "Adopting a role-based agent design approach, we established three distinct modules within the large model framework: a Scanning Agent (SA) for environment reconnaissance, an Analysis Agent (AA) for vulnerability analysis, and an Execution Agent (EA) for vulnerability exploitation."
+> p.2: "Orchestration involves managing the automated execution of the overall workflow from a macro perspective, accurately transmitting information between different modules, and generating the final penetration test report by retrieving historical logs upon completion."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.4: "The role of the EA is to generate and execute a set of penetration testing actions constituting a single attack plan, with the objective of compromising the target system."
+> p.5: "The proposed method, acting as the attacker, was deployed on a virtual machine running Ubuntu 22.04 LTS."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "In this work, we design an LLM-enhanced penetration testing framework based on a multi-agent architecture and introduce a novel partitioning of the penetration testing workflow to ensure its autonomous operation."
+> p.2: "Adopting a role-based agent design approach, we established three distinct modules within the large model framework: a Scanning Agent (SA) for environment reconnaissance, an Analysis Agent (AA) for vulnerability analysis, and an Execution Agent (EA) for vulnerability exploitation."
+> p.2: "Unlike the other agents, the IA is not responsible for generating or executing specific commands. Instead, it serves three primary functions: orchestration, self-inspection, and backtracking."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "AutoPen employs techniques such as Retrieval-Augmented Generation (RAG), chainof-thought reasoning, and structured output to obtain more relevant and accurate responses from the LLM."
+> p.3: "For each specific task, the chain-of-thought technique is employed to guide the large language model in following logical steps to solve problems, significantly enhancing its reasoning capability for complex tasks."
+> p.3: "To address the limitation of insufficient penetration testing knowledge, we employ Retrieval-Augmented Generation technology, constructing a knowledge base by extracting key information from relevant sources to enhance the large language model’s performance."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "We conducted penetration testing experiments on various vulnerable hosts from VulnHub."
+> p.5: "VulHub is an open-source collection containing numerous vulnerable Docker environments, allowing for quick assessment of environmental attributes and exploitation difficulty via relevant metrics, making it an ideal benchmark dataset for penetration testing."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "In this paper, we propose AutoPen, a method designed to autonomously conduct penetration testing without human intervention."
+> p.2: "Information is organized into a knowledge graph for efficient access, guaranteeing that the penetration testing can be completed autonomously without external human intervention."
+> p.2: "The SA then enters a self-iterative loop, autonomously generating and executing reconnaissance commands."
+> p.5: "Specifically, we disabled the functionalities related to the IA and ran the process manually without reasoning capabilities."
+
+## Reported results (verbatim numbers)
+> p.5: "We constructed a benchmark comprising 10 penetration testing targets to ensure a comprehensive evaluation."
+> p.5: "The results indicate that while AutoPen_noIA could successfully complete the environment reconnaissance and vulnerability analysis tasks, it only managed to identify one supposedly exploitable vulnerability."
+> p.6: "We conducted vulnerability exploitation tests using GPT-4o and DeepSeek-V3.1 respectively; the results and associated costs are summarized in the table below. As can be observed, DeepSeek consumed relatively more tokens while achieving superior results."
+=====END R0051=====
+=====BEGIN R0068=====
+# R0068 — SYNAPSE: Synthetic Network-Traffic Agent Pipeline for Federated Edge Security
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3718464
+Text: 14 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 3 July 2026, accepted 21 July 2026, date of publication 31 July 2026, date of current version 6 August 2026."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Wei Quan."
+> p.1: "Received 3 July 2026, accepted 21 July 2026, date of publication 31 July 2026, date of current version 6 August 2026."
+### IC3
+> p.1: "SYNAPSE coordinates four tightly coupled stages: an agentic synthetic generation engine driven by a large language model operating within a Planner-Configurer-Executor-Reflector state machine over live Containernet network emulation;"
+> p.5: "Traffic synthesis stage includes the LangGraph state machine that consists of four consecutive states - Planner, Configurer, Executor, and Reflector."
+### IC4
+> p.1: "Across volumetric attack scenarios, SYNAPSE achieves an intrusion detection rate of 99.5 percent and a five-class detection F1 of 70.0 percent (accuracy 70.4 percent), while reducing the false positive rate by 18.3 percentage points relative to a static-template baseline."
+> p.6: "Each federated edge node runs three protocol-specialised autoencoder detectors: AETCP, AEUDP, and AEICMP, each trained exclusively on flows of the corresponding protocol."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.7: "All experiments ran on a single server equipped with two Intel Xeon Gold 6248R processors (48 physical cores total), 256 GB DDR4 ECC memory, and four NVIDIA A100 40 GB graphics processing units (GPUs)."
+> p.8: "Comparisons are run against six baselines, with all hyperparameters and training scripts released alongside the SYNAPSE code in the supplementary repository so that any reader can replicate the comparison set on the same data partitions used here."
+> p.8: "NF-CSE-CIC-IDS2018-v2 furnishes the held-out test corpus for the per-class detection metrics in Table 4, with no SYNAPSE training flows drawn from it."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Across volumetric attack scenarios, SYNAPSE achieves an intrusion detection rate of 99.5 percent and a five-class detection F1 of 70.0 percent (accuracy 70.4 percent), while reducing the false positive rate by 18.3 percentage points relative to a static-template baseline."
+> p.2: "and (4) a privacy-preserving intelligence module that combines a distilled LLM-based PII scrubber with agentic retrieval-augmented generation (RAG) to produce actionable, zero-leak threat reports."
+> p.6: "Anomaly detection is performed by thresholding the per-sample reconstruction error, where xi ∈ R66 is the schema-adapted flow feature vector for sample i and xˆi is its decoder reconstruction:"
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "This paper introduces SYNAPSE, a Synthetic Network-Traffic Agent Pipeline for federated Edge Security."
+> p.2: "FIGURE 1. Architecture diagram of the proposed four-stage federated intrusion detection system encompassing agentic synthetic generation, schema adaptation, federated detection mesh, and privacy-preserving intelligence modules."
+> p.6: "In addition to the per-protocol autoencoders, each edge node maintains a five-class federated classifier implemented as a three-layer multilayer perceptron (MLP) with dimensions 128, 64, and 32, followed by a softmax output layer over five attack classes."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "As shown in Fig. 1, the architecture comprises: (1) an agentic synthetic generation module built on a LangGraph state machine with Planner, Configurer, Executor, and Reflector nodes operating over Containernet network emulation;"
+> p.5: "Traffic synthesis stage includes the LangGraph state machine that consists of four consecutive states - Planner, Configurer, Executor, and Reflector."
+> p.8: "The agent state machine was implemented in LangGraph 0.1.14 with GPT-4o serving as the planning and configuration LLM."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "and a privacy-preserving intelligence layer combining central differential privacy noise injected at the FedProx aggregator with an agentic retrieval-augmented generation reporting module."
+> p.2: "and (4) a privacy-preserving intelligence module that combines a distilled LLM-based PII scrubber with agentic retrieval-augmented generation (RAG) to produce actionable, zero-leak threat reports."
+> p.6: "The verbatim Planner, Configurer, Executor, and Reflector system prompts, the tool registry, the Pydantic parameter schemas, the attack-job catalogue, and a sample agent_decisions.json are released in the supplementary repository at https://github.com/veerasagar/ACTIS-MCE442P to support exact replication of the agent loop."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.6: "The verbatim Planner, Configurer, Executor, and Reflector system prompts, the tool registry, the Pydantic parameter schemas, the attack-job catalogue, and a sample agent_decisions.json are released in the supplementary repository at https://github.com/veerasagar/ACTIS-MCE442P to support exact replication of the agent loop."
+> p.8: "The full software stack, training and evaluation scripts, container definitions, versioned adapter manifests, model checkpoints, and agent decision logs are released in the supplementary repository at https://github.com/veerasagar/ACTIS-MCE442P."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.6: "After all jobs complete, the agent writes agent_decisions.json, which encodes the full sequence of job assignments, parameter selections, and tool choices."
+> p.8: "Exact preprocessing steps, download URLs, and per-class flow counts are documented in the supplementary repository."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "Concretely: (i) an LLM-orchestrated agentic generation loop drives live Containernet emulation rather than distributional sampling, producing causally valid parameter-diverse traffic and emitting an audit log (agent_decisions.json) sufficient to regenerate any reported result exactly;"
+> p.5: "If the actual flow count falls below 0.95 × βi, the Reflector issues a top-up directive that re-executes the Executor without LLM involvement."
+> p.12: "The two-stage calibration procedure assumes the availability of a clean real-benign warm-up window, which is unobtainable in actively-attacked environments without operator-assisted gating."
+> p.12: "Zero-day attack morphologies absent from the registry are not represented in the generated corpus, and the agent loop cannot autonomously discover them."
+
+## Reported results (verbatim numbers)
+> p.1: "Across volumetric attack scenarios, SYNAPSE achieves an intrusion detection rate of 99.5 percent and a five-class detection F1 of 70.0 percent (accuracy 70.4 percent), while reducing the false positive rate by 18.3 percentage points relative to a static-template baseline."
+> p.9: "At the 500K tier, the LLM agent achieves a mean KS statistic of 0.067, well below the journal threshold of 0.20, and a TSTR F1 of 0.953, exceeding the threshold of 0.85."
+> p.9: "SYNAPSE reaches 95% global accuracy in 17 communication rounds, compared to 28 rounds for plain FedAvg and 39 rounds for the Tri-LLM baseline."
+> p.10: "The most operationally significant result is the ICMP/UDP precision gain of 25.1 percentage points over ReGAIN (99.6% versus 74.5%), corresponding to a reduction in FPR from 25.5% to 0.4%."
+=====END R0068=====

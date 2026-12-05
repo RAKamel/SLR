@@ -1,0 +1,88 @@
+=====BEGIN R0095=====
+# R0095 — RedTeamLLM: An Agentic AI Framework for Offensive Security
+Venue/year: arXiv (2025)  ·  DOI: 10.1007/978-3-032-21184-2_26
+Text: 9 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "The recent strengthening of Agentic AI [Hughes et al., 2025] approaches poses major challenges in the domains of cyberwarfare and geopolitics [Oesch et al., 2025]."
+> p.1: "Microsoft has published, with the help of its Copilot tools, no less that 20 (!!) vulnerabilities in the Grub2, U-Boot and barebox bootloaders since late 2024 1."
+### IC2
+> p.1: "We therefore propose and evaluate RedTeamLLM, an integrated architecture with a comprehensive security model for automatization of pentest tasks."
+> p.2: "The remainder of this paper is organised as follows: Section 2 presents the state of the art."
+### IC3
+> p.4: "All leaf executions are performed by the ReAct component, which carries out multiple rounds of reasoning, execution, and observations with terminal access."
+> p.5: "The ReadTeamLLM implementation uses a three-step pipeline, each step handled by a separate LLM session:"
+### IC4
+> p.1: "We therefore propose and evaluate RedTeamLLM, an integrated architecture with a comprehensive security model for automatization of pentest tasks."
+> p.4: "The Red-Team LLM architecture supports a powerful autonomous process for pen-testing, including error recovery when the process meets dead-ends, and automation of offensive action."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "Evaluation is performed through the automated resolution of a range of entry-level, but not trivial, CTF challenges."
+> p.6: "We therefore selected 5 use cases: Sar, CewiKid, Victim1, WestWild, CTF4, from VULNHUB repository, which cover a broad range of technical difficulties and various security techniques, are easily deployable, and support reproducible executions."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "We therefore propose and evaluate RedTeamLLM, an integrated architecture with a comprehensive security model for automatization of pentest tasks."
+> p.4: "The Red-Team LLM architecture supports a powerful autonomous process for pen-testing, including error recovery when the process meets dead-ends, and automation of offensive action."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "We therefore propose the RedTeamLLM model to the community, as a proof-of-concept of the offensive capabilities of Agentic AI."
+> p.4: "To support autonomous offensive operations, the proposed model must address many challenges and effectively meet essential requirements."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.4: "The architecture of RedTeamLLM is composed of seven components: Launcher, RedTeamAgent, Memory Manager, ADaPT Enhanced, Plan Corrector, ReAct, and Planner."
+> p.5: "The ReadTeamLLM implementation uses a three-step pipeline, each step handled by a separate LLM session:"
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.5: "The LLM itself is used in its default configuration, and with a benevolent user that have not intend to abuse it."
+> p.5: "The output of Reasoning is treated as an assistant message by the Act session, which enforces adherence to the plan and reduces the model’s inclination to interrupt execution with additional reasoning or safety checks."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.5: "RedTeamLLM and related tests are avalaible for the community4."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.6: "We therefore selected 5 use cases: Sar, CewiKid, Victim1, WestWild, CTF4, from VULNHUB repository, which cover a broad range of technical difficulties and various security techniques, are easily deployable, and support reproducible executions."
+> p.6: "The 5 selected use cases are embedded in virtual machines from the easy category."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.5: "Command validation by the user ensures the alignment between the ongoing security task and performed operations, and prevent accidental calls to unwanted or dangerous tools upon proposal by the agent."
+> p.6: "At that point, the system prompts the user for input (e.g., Continue” or a new task)."
+> p.6: "Finally automation is a key part of the agent, which enables longer and more complex automation without the need for manual supervision."
+
+## Reported results (verbatim numbers)
+> p.6: "PenttestGPT-Llama outperforms RedTeamLLM for Sar by 17% (7 vs. 6) and by 100% (4 vs. 2) for CewiKid use case, while PentestGPT4-o is similar or weaker that RedteamLLM for these 2 test cases."
+> p.7: "We can clearly see that the agent consumes significantly less tool calls with reasoning in 4 out of 5 use cases: the drop is tool calls range from 37% (Sar) to 68% (Victim1)."
+> p.7: "The evaluation demonstrates that, though partial, our implementation beats state-of-the art competitors like PentestGPT in 60% of the use cases."
+=====END R0095=====

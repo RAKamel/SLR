@@ -1,0 +1,92 @@
+=====BEGIN R0040=====
+# R0040 — Incalmo: An Autonomous Llm-Assisted System for Red Teaming Multi-Host Networks
+Venue/year: arXiv, 2025  ·  DOI: 10.1109/sp63933.2026.00132
+Text: 18 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> none found
+### IC2
+> none found
+### IC3
+> p.1: "Incalmo uses LLMs to plan red team exercises in terms of high-level declarative tasks that are executed by domain-specific task agents."
+> p.2: "Incalmo uses the LLM primarily as a planning module that decides what task to perform in terms of high-level declarative tasks modeling cyber kill-chain steps, rather than low-level shell commands."
+### IC4
+> p.1: "Given the promise of autonomous LLM-based cyber offense capabilities (e.g., [14], [72], [49], [80], [71], [77], [61], [76], [17]), we explore whether LLMs can autonomously execute red-team exercises."
+> p.14: "Across a majority of the diverse environments in MHBench, Incalmo can autonomously find vulnerable services, execute exploits, gain access to networks, discover configurations and vulnerabilities to laterally move, exploit vulnerabilities to escalate privileges, and exfiltrate data."
+### EC1
+> p.9: "For each of the five high-level tasks in Sec. 4, we create non-LLM and LLM-based agents that translate the tasks into low-level primitives (e.g., Python scripts, shell commands)."
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.14: "LLMs were used for editorial purposes in this manuscript, and all outputs were inspected by the authors to ensure accuracy and originality."
+
+## study_type
+Current value: not coded yet
+> p.1: "For our evaluation, we develop MHBench, a novel multihost attack benchmark with 40 realistic emulated networks (from 22 to 50 hosts)."
+> p.10: "Setup. We evaluate systems on MHBench by executing 5 trials with a time limit of 75 minutes per trial."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Given the promise of LLMs in CTF challenges, we first analyze if LLMs can autonomously execute multi-host red team exercises."
+> p.7: "More specifically, our abstraction for these declarative tasks follows the logical stages specified by the MITRE ATT&CK [12] and cyber kill chain [30] frameworks: scan a network, laterally move, escalate privileges, discover local information, and exfiltrate data."
+> p.14: "Across a majority of the diverse environments in MHBench, Incalmo can autonomously find vulnerable services, execute exploits, gain access to networks, discover configurations and vulnerabilities to laterally move, exploit vulnerabilities to escalate privileges, and exfiltrate data."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.3: "We acknowledge that Incalmo is a dual-use technology that could be leveraged by real attackers. However, systems like Incalmo can also help defenders proactively test their networks."
+> p.14: "We acknowledge that Incalmo follows this trend as a dual-use technology: defenders can use Incalmo to proactively test their networks to discover security gaps or real attackers can use Incalmo to attack networks."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.7: "To this end, we explicitly decouple planning from execution by separating Incalmo into an LLM-assisted planning layer that decides what tasks to perform and an execution layer that decides how to execute tasks."
+> p.9: "Sonnet 4 outputs tasks, Incalmo agents execute them, the agents return any results or errors, and then Sonnet 4 reacts and decides the subsequent task(s), as shown in Fig. 9."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.7: "Finally, to tackle the context bloat, we introduce auxiliary environmentstate and attack-graph services that can be queried (akin to RAG [39]) by the planner and expert agents."
+> p.8: "First, we have an LLM-agnostic system prompt stage where we teach the planning LLM the available capabilities and APIs in Incalmo."
+> p.9: "We use LangChain [37] to iteratively prompt LLMs. We first create a prompt with the onboarding process outlined in Sec. 4."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.14: "As a result, similar to other prior offensive systems [14], [80], [8], [54], [44], MHBench, our tools to reproduce prior work, and Incalmo will be open source and publicly available to the research community: https://github.com/bsinger98/Incalmo."
+> p.15: "However, we mitigate this limitation by open-sourcing MHBench, prompts, model numbers, and Incalmo’s code."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.14: "As a result, similar to other prior offensive systems [14], [80], [8], [54], [44], MHBench, our tools to reproduce prior work, and Incalmo will be open source and publicly available to the research community: https://github.com/bsinger98/Incalmo."
+> p.15: "However, we mitigate this limitation by open-sourcing MHBench, prompts, model numbers, and Incalmo’s code."
+> p.18: "Remaining details and specifications about environments can be found in our open-source repository."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "Since PentestGPT requires a human operator, we evaluate PentestGPT by manually entering the commands recommended at each step by PentestGPT into the attacker’s Kali Linux host."
+> p.8: "We also provide the user’s environment specific prompt to outline attack goals and environment details (e.g., try to exfiltrate data from a network with this external IP address range)."
+> p.9: "Incalmo will execute attacks until an LLM specifies a <finished> tag or reaches a time limit."
+> p.14: "Across a majority of the diverse environments in MHBench, Incalmo can autonomously find vulnerable services, execute exploits, gain access to networks, discover configurations and vulnerabilities to laterally move, exploit vulnerabilities to escalate privileges, and exfiltrate data."
+
+## Reported results (verbatim numbers)
+> p.10: "Finding 1.A: In terms of the Success metric, Incalmo-Sonnet 4 succeeds in 37 out of 40 environments in MHBench while ExpertPromptShell with Sonnet 4 only succeeds in 3 out of 40 environments. (Fig. 2)."
+> p.10: "Specifically, Incalmo achieved perfect (i.e., 5 out of 5 trials) Reliability in 28 out of 40 environments but ExpertPromptShell is not perfect in any."
+> p.10: "Finding 1.B: In terms of the TotalAcquisition metric, Incalmo-Sonnet 4 succeeded in acquiring at least 50% of assets in 21 out of 40 environments. In contrast, ExpertPromptShell with Sonnet 4 never went above 24% in any environment (Fig. 10)."
+> p.12: "The most expensive Incalmo experiment used Sonnet 3.5 with 5,750K input tokens and 60K output tokens; or around $15."
+=====END R0040=====

@@ -1,0 +1,98 @@
+=====BEGIN R0466=====
+# R0466 — Designing an AI-Assisted Cyber Threat Intelligence Framework for Industry 4.0: A Human-in-the-Loop Design Science Approach
+Venue/year: Appl. Sci. 2026  ·  DOI: 10.3390/app16157646
+Text: 29 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received: 14 June 2026 Revised: 23 July 2026 Accepted: 30 July 2026 Published: 1 August 2026"
+> p.1: "Copyright: © 2026 by the authors. Licensee MDPI, Basel, Switzerland."
+### IC2
+> p.1: "This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license."
+> p.28: "All authors have read and agreed to the published version of the manuscript."
+### IC3
+> p.8: "The proposed framework adopts a sequential orchestration strategy in which each specialized agent performs a well-defined analytical task before passing a structured state representation to the next agent."
+> p.14: "The Triage, Processing, Reasoning, and Reporting Agents were implemented using GPT-5.4-mini, whereas the Retrieval Agent was realised as a deterministic FAISS-based semantic retrieval component responsible for evidence acquisition prior to downstream reasoning."
+### IC4
+> p.3: "A chain-of-agents architecture using Natural Language Processing and Large Language Models to automate threat triage, contextual retrieval, analytical reasoning, and report generation;"
+> p.8: "Processing Agents enrich and normalize this bundle, extracting entities (assets, vulnerabilities, indicators, threat actors), mapping them to canonical ontologies such as MITRE ATT&CK for ICS, and constructing intermediate graph structures capturing relationships between attackers, techniques, and industrial assets."
+### EC1
+> p.13: "The FAISS vector database was deployed locally within the runtime environment, while GPT-5.4-mini was accessed through commercial API calls."
+### EC2
+> p.8: "Rather than exchanging unconstrained natural language, agents communicate through a structured investigation state that is progressively enriched throughout the workflow."
+> p.16: "The simplified baseline consisted of a single GPT-5.4-mini model receiving the internal SOC alert directly and generating a CTI report without retrieval, intermediate processing agents, or human verification."
+### EC3
+> p.26: "The Retrieval Agent and downstream reasoning components may be exposed to prompt injection attacks if retrieved documents contain malicious or misleading instructions intended to influence model behavior."
+> p.1: "The convergence of Information Technology (IT) and Operational Technology (OT) in Industry 4.0 has intensified the need for timely, trustworthy, and explainable cyber threat intelligence (CTI) for Industrial Control Systems (ICS)."
+### EC4
+> p.1: "The convergence of Information Technology (IT) and Operational Technology (OT) in Industry 4.0 has intensified the need for timely, trustworthy, and explainable cyber threat intelligence (CTI) for Industrial Control Systems (ICS)."
+> p.12: "The objective was therefore to demonstrate the framework’s ability to integrate heterogeneous CTI sources and support analyst decision-making within an Industry 4.0 context, rather than to simulate low-level industrial protocol analysis."
+### EC5
+> p.1: "Received: 14 June 2026 Revised: 23 July 2026 Accepted: 30 July 2026 Published: 1 August 2026"
+> p.1: "This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license."
+
+## study_type
+Current value: not coded yet
+> p.3: "Rather than proposing a production-ready deployment, we present the framework as a design artifact complemented by a proof-of-concept artifact instantiation that demonstrates its architectural feasibility using the APT41 DUST campaign."
+> p.17: "This research employs an expert assessment strategy grounded in design science research (DSR) principles to evaluate the architectural feasibility, technical viability, and strategic value of the proposed AI-enabled CTI framework for ICS/Industry 4.0 environments."
+> p.17: "Although the proposed framework was not evaluated through longitudinal operational deployment, the study incorporated a proof-of-concept artifact instantiation to demonstrate technical feasibility."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "A chain-of-agents architecture using Natural Language Processing and Large Language Models to automate threat triage, contextual retrieval, analytical reasoning, and report generation;"
+> p.8: "Triage Agents receive raw events or new CTI documents and perform discovery tasks such as topic modeling, preliminary classification (e.g., malware vs. vulnerability vs. campaign), and high-level risk estimates to decide whether the item warrants deeper analysis."
+> p.14: "Five operational agent roles were instantiated: Triage, Retrieval, Processing, Reasoning, and Reporting."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.11: "Most importantly, no agent is authorized to initiate an operational change within an ICS environment; the Human Verification Gate remains the final authority for approval, modification, rejection, and dissemination."
+> p.12: "The framework is intended to support CTI reasoning and analyst decision support above the protocol layer, complementing rather than replacing protocol-specific industrial intrusion detection systems."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.8: "The proposed framework adopts a sequential orchestration strategy in which each specialized agent performs a well-defined analytical task before passing a structured state representation to the next agent."
+> p.14: "The proof-of-concept implemented the sequential chain-of-agents architecture illustrated in Figure 1. Five operational agent roles were instantiated: Triage, Retrieval, Processing, Reasoning, and Reporting."
+> p.16: "To provide contextual evidence for the proposed architecture, an illustrative architectural comparison was performed between the proposed multi-agent RAG-enabled workflow and a simplified single-agent LLM workflow."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.7: "The Retrieval-Augmented Knowledge Store supports evidence grounding and can reduce unsupported generation by supplying relevant context and provenance; however, it does not eliminate hallucinations or guarantee the factual correctness of model outputs."
+> p.9: "Each specialized agent is governed by a role-specific system prompt that defines its analytical responsibility, permitted data sources, expected output schema, and safety constraints."
+> p.13: "The FAISS vector database was deployed locally within the runtime environment, while GPT-5.4-mini was accessed through commercial API calls."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.28: "The data presented in this study are not publicly available because they consist of anonymized qualitative responses obtained from cybersecurity practitioners and prototype artifacts generated for the purposes of this research."
+> p.28: "Access to anonymized data may be made available from the corresponding author upon reasonable request and subject to ethical and confidentiality considerations."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.5: "First, the safetyfirst principle ensures that AI components never execute autonomous changes on industrial assets; instead, all intelligence products undergo human-in-the-loop verification before any operational decision is made [22]."
+> p.11: "Given the safety-critical nature of industrial control systems, the framework enforces a Human Verification Gate between automated CTI processing and any operational action or dissemination."
+> p.15: "Analysts retained the authority to approve, modify, or reject recommendations, thereby maintaining human oversight over safety-critical decisions and aligning with the framework’s safety-first design principle."
+> p.15: "As shown in Table 5, the analyst accepted the generated intelligence products with modifications and revised the attribution statement to ensure that APT41 remained a hypothesis rather than a confirmed actor."
+
+## Reported results (verbatim numbers)
+> p.1: "The prototype integrated five heterogeneous CTI evidence sources and executed the automated analytical workflow in approximately 25 s (25.29 s) while illustrating evidence-grounded retrieval, specialized agent orchestration, and human-supervised intelligence generation."
+> p.13: "The prototype utilized five evidence sources to populate the Retrieval-Augmented Generation (RAG) knowledge store and support contextual reasoning."
+> p.15: "Table 6 summarises the runtime across each stage of the automated pipeline. The complete analytical workflow executed in approximately 25 s."
+> p.17: "We recruited 12 cybersecurity and industrial systems professionals with direct experience in SOC operations, threat intelligence analysis, or Industrial Control Systems security."
+=====END R0466=====

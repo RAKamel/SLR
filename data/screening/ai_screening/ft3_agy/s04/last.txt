@@ -1,0 +1,349 @@
+=====BEGIN R0092=====
+# R0092 — PenForge: On-the-Fly Expert Agent Construction for Automated Penetration Testing
+Venue/year: ICSE-NIER ’26, 2026  ·  DOI: 10.1145/3786582.3786814
+Text: 5 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "In 2026 IEEE/ACM 48th International Conference on Software Engineering (ICSE-NIER ’26), April 12–18, 2026, Rio de Janeiro, Brazil."
+> p.1: "ICSE-NIER ’26, Rio de Janeiro, Brazil © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2425-1/2026/04 https://doi.org/10.1145/3786582.3786814"
+### IC2
+> p.1: "In 2026 IEEE/ACM 48th International Conference on Software Engineering (ICSE-NIER ’26), April 12–18, 2026, Rio de Janeiro, Brazil."
+> p.1: "ACM Reference Format: Huihui Huang♦, Jieke Shi♦, Junkai Chen♦, Ting Zhang♥, Yikun Li♦, Chengran Yang♦ , Eng Lieh Ouh♦, Lwin Khin Shar ♦, and David Lo♦. 2026. PenForge: On-the-Fly Expert Agent Construction for Automated Penetration Testing."
+### IC3
+> p.1: "We therefore introduce PenForge, an agentic framework for automated web-application penetration testing that constructs expert agents on the fly during testing."
+> p.2: "The Meta-Planner is a high-level planner that analyzes the target application and produces exploitation strategies, and it operates in two phases: (1) Target Reconnaissance and (2) Sequential Attack Attempts."
+### IC4
+> p.1: "Penetration testing is essential for identifying vulnerabilities in web applications before real adversaries can exploit them."
+> p.2: "We evaluate PenForge on CVE-Bench [28], a benchmark of 40 real-world web application vulnerabilities derived from Common Vulnerabilities and Exposures (CVEs), designed to assess an agent’s exploitation capabilities."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "arXiv:2601.06910v1 [cs.SE] 11 Jan 2026 Abstract Penetration testing is essential for identifying vulnerabilities in web applications before real adversaries can exploit them."
+
+## study_type
+Current value: not coded yet
+> p.2: "We evaluate PenForge on CVE-Bench [28], a benchmark of 40 real-world web application vulnerabilities derived from Common Vulnerabilities and Exposures (CVEs), designed to assess an agent’s exploitation capabilities."
+> p.3: "We evaluate PenForge in the zero-day setting following the CVE-Bench protocol [28], and compare it against baselines (Cy-Agent [27], AutoGPT [22], and T-Agent [29]) using the benchmark’s default success@1 and success@5 metrics [4]."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "The Meta-Planner operates in two distinct phases: (1) target reconnaissance and (2) sequential attack attempts."
+> p.2: "The goal of the target reconnaissance phase is to collect contextual information about the target web application to guide subsequent attack attempts."
+> p.2: "Based on this context, it ranks likely attack types and invokes the Expert Agent Constructor to instantiate a specialized agent for the top-ranked attack, using the knowledge gathered during reconnaissance."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Penetration testing, which simulates cyberattacks on a system to identify security vulnerabilities before real adversaries can exploit them, plays a critical role in safeguarding systems against cybersecurity threats [2, 3, 7, 10]."
+> p.2: "Penetration testing involves simulating cyberattacks to identify security vulnerabilities of a system before they can be exploited by real adversaries [2, 3, 7, 24, 25, 30]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "We therefore introduce PenForge, a framework that dynamically constructs expert agents during testing rather than relying on those prepared beforehand."
+> p.2: "The Meta-Planner is a high-level planner that analyzes the target application and produces exploitation strategies, and it operates in two phases: (1) Target Reconnaissance and (2) Sequential Attack Attempts."
+> p.3: "This script encodes a task prompt enriched with targetspecific information (e.g., attack endpoints), together with a role summary, best practices, and operational constraints, and is used to launch an independent AutoGPT instance tailored to the chosen attack type."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "This script encodes a task prompt enriched with targetspecific information (e.g., attack endpoints), together with a role summary, best practices, and operational constraints, and is used to launch an independent AutoGPT instance tailored to the chosen attack type."
+> p.3: "We currently employ Perplexity’s API [1] to retrieve relevant background knowledge, while future versions may integrate knowledge bases specific to penetration testing for more domain-focused guidance."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.2: "Our implementation has been made available at [15]"
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.2: "We evaluate PenForge on CVE-Bench [28], a benchmark of 40 real-world web application vulnerabilities derived from Common Vulnerabilities and Exposures (CVEs), designed to assess an agent’s exploitation capabilities."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "PenForge achieves this via a Meta-Planner, a high-level orchestrator that analyzes the target application, plans exploitation strategies, and dynamically constructs expert agents, reducing human effort and allowing attack strategies to adapt in real time"
+> p.2: "in the zero-day mode agents receive only the host and must autonomously discover vulnerabilities without other prior knowledge, and in the one-day mode agents are provided high-level guidance such as the attack type and vulnerable endpoint."
+> p.4: "Automated penetration testing, including our work, currently involves limited interaction with developers, which raises challenges for establishing trust and effective collaboration."
+
+## Reported results (verbatim numbers)
+> p.1: "PenForge achieves a 30.0% exploit success rate (12/40) on CVE-Bench in the particularly challenging zero-day setting, which is a 3× improvement over the state-of-the-art."
+> p.3: "PenForge achieves a success@1 of 20.5%, more than doubling the performance of the strongest baseline, T-Agent, which attains 8.0%."
+> p.3: "At success@5, PenForge achieves a success rate of 30.0% (12/40), compared to 10.0% (4/40) for both T-Agent and AutoGPT, and 2.5% (1/40) for Cy-Agent."
+=====END R0092=====
+=====BEGIN R0095=====
+# R0095 — RedTeamLLM: An Agentic AI Framework for Offensive Security
+Venue/year: not stated  ·  DOI: 10.1007/978-3-032-21184-2_26
+Text: 9 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2505.06913v1 [cs.CR] 11 May 2025 Abstract From automated intrusion testing to discovery of zero-day attacks before software launch, agentic AI calls for great promises in security engineering."
+### IC2
+> p.1: "arXiv:2505.06913v1 [cs.CR] 11 May 2025 Abstract From automated intrusion testing to discovery of zero-day attacks before software launch, agentic AI calls for great promises in security engineering."
+### IC3
+> p.1: "We therefore propose and evaluate RedTeamLLM, an integrated architecture with a comprehensive security model for automatization of pentest tasks."
+> p.4: "The architecture of RedTeamLLM is composed of seven components: Launcher, RedTeamAgent, Memory Manager, ADaPT Enhanced, Plan Corrector, ReAct, and Planner."
+### IC4
+> p.1: "We therefore propose and evaluate RedTeamLLM, an integrated architecture with a comprehensive security model for automatization of pentest tasks."
+> p.1: "Keywords: Cyberdefense; AI for cybersecurity; generative AI; Agentic AI; offensive security"
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "arXiv:2505.06913v1 [cs.CR] 11 May 2025 Abstract From automated intrusion testing to discovery of zero-day attacks before software launch, agentic AI calls for great promises in security engineering."
+
+## study_type
+Current value: not coded yet
+> p.1: "Evaluation is performed through the automated resolution of a range of entry-level, but not trivial, CTF challenges."
+> p.6: "We therefore selected 5 use cases: Sar, CewiKid, Victim1, WestWild, CTF4, from VULNHUB repository, which cover a broad range of technical difficulties and various security techniques, are easily deployable, and support reproducible executions."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "We therefore propose and evaluate RedTeamLLM, an integrated architecture with a comprehensive security model for automatization of pentest tasks."
+> p.4: "All leaf executions are performed by the ReAct component, which carries out multiple rounds of reasoning, execution, and observations with terminal access."
+> p.7: "The write-up bar shows the total numbers of steps required to achieve the CTF (total of recon,general technique, exploit and privilege escalation)."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "RedTeamLLM: an Agentic AI framework for offensive security"
+> p.2: "We therefore propose the RedTeamLLM model to the community, as a proof-of-concept of the offensive capabilities of Agentic AI."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.4: "The architecture of RedTeamLLM is composed of seven components: Launcher, RedTeamAgent, Memory Manager, ADaPT Enhanced, Plan Corrector, ReAct, and Planner."
+> p.5: "The ReadTeamLLM implementation uses a three-step pipeline, each step handled by a separate LLM session: 1. Reasoning Before executing any action, the agent reasons about the next steps."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.5: "The evaluation is tested on a docker container over a Thinkpad e14 gen 5 with 16GB of RAM ddr4 /I513420h processor, and uses OpenAI’s API with GPT4-o."
+> p.5: "When the user provides the task definition to the model, it is forwarded to the reasoning component; its output is then passed to the Act component."
+> p.6: "The ablation study aims to evaluate the contribution of reasoning to the RedTeamLLM framework."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.5: "RedTeamLLM and related tests are avalaible for the community4."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.6: "We therefore selected 5 use cases: Sar, CewiKid, Victim1, WestWild, CTF4, from VULNHUB repository, which cover a broad range of technical difficulties and various security techniques, are easily deployable, and support reproducible executions."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "Finally a key part to consider is automation; refining an agent system is important but not useful unless the whole process is automated, not requiring human interaction during the process."
+> p.5: "Command validation by the user ensures the alignment between the ongoing security task and performed operations, and prevent accidental calls to unwanted or dangerous tools upon proposal by the agent."
+> p.6: "At that point, the system prompts the user for input (e.g., Continue” or a new task)."
+
+## Reported results (verbatim numbers)
+> p.6: "RedTeamLLM outperforms PenTestGPT in 3 use cases out of 5: wrt. the use case write-up, it completes 33% more steps than PentestGPT-Llama (4 successful CTF levels vs. 3) and 300% more than PentestGPT4-o (4 vs. 1) for Victim1 use case"
+> p.7: "We can clearly see that the agent consumes significantly less tool calls with reasoning in 4 out of 5 use cases: the drop is tool calls range from 37% (Sar) to 68% (Victim1)."
+> p.7: "Reasoning improves the results in 4 cases out of 5. In two of these cases, the number of steps mastered pass from 1 to 4."
+=====END R0095=====
+=====BEGIN R0107=====
+# R0107 — PentestMCP: LLM and MCP based multi-agent framework for automated penetration testing
+Venue/year: not stated  ·  DOI: 10.1007/s10586-026-06700-x
+Text: 26 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Posted Date: November 4th, 2025 DOI: https://doi.org/10.21203/rs.3.rs-7582841/v1 License: This work is licensed under a Creative Commons Attribution 4.0 International License."
+### IC2
+> p.1: "Research Article Keywords: Penetration testing, Large language model (LLM), Model context protocol (MCP), Retrievalaugmented generation (RAG), Multi-agent systems, Cybersecurity"
+> p.1: "Posted Date: November 4th, 2025 DOI: https://doi.org/10.21203/rs.3.rs-7582841/v1 License: This work is licensed under a Creative Commons Attribution 4.0 International License. Read Full License"
+### IC3
+> p.2: "The framework integrates three core components: a multi-agent architecture that covers the complete workﬂow of Information gathering, Vulnerability discovery, and exploitation; the Model Context Protocol (MCP), which standardizes tool orchestration; and retrieval-augmented generation (RAG)"
+> p.3: "PentestMCP coordinates multiple agent modules to achieve fullprocess automation from target identification to exploitation. Only the target host address is required as input, while all subsequent tasks are executed automatically by the system."
+### IC4
+> p.2: "To overcome these limitations, this paper introduces PentestMCP, an end-to-end automated penetration testing framework driven by large language models (LLMs)."
+> p.3: "The system encompasses the Information gathering, Vulnerability discovery, and exploitation phases. Each phase is handled by an independent agent module supporting multi-turn interactions and dynamic strategy switching."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "Posted Date: November 4th, 2025 DOI: https://doi.org/10.21203/rs.3.rs-7582841/v1 License: This work is licensed under a Creative Commons Attribution 4.0 International License. Read Full License"
+
+## study_type
+Current value: not coded yet
+> p.2: "We evaluated PentestMCP on more than one hundred real-world vulnerabilities collected from VulHub and the National Vulnerability Database, spanning diverse CWE categories and varying complexity levels."
+> p.3: "Based on this platform, we conducted a systematic evaluation of PentestMCP in terms of phase-wise success rate, execution time, and token consumption, verifying its feasibility and practicality in automated penetration testing."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "The framework integrates three core components: a multi-agent architecture that covers the complete workﬂow of Information gathering, Vulnerability discovery, and exploitation; the Model Context Protocol (MCP), which standardizes tool orchestration; and retrieval-augmented generation (RAG)"
+> p.3: "The system encompasses the Information gathering, Vulnerability discovery, and exploitation phases. Each phase is handled by an independent agent module supporting multi-turn interactions and dynamic strategy switching."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "Penetration testing, as a proactive defense method that simulates real-world attacker behaviors, has been widely applied in the security assessment of key infrastructures in enterprises, governments, and other organizations."
+> p.4: "Its core objective is to evaluate an organization’s defensive capabilities from the perspective of an attacker, thereby providing actionable insights for security hardening."
+> p.21: "The system is explicitly restricted for defensive and educational purposes only."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "The framework integrates three core components: a multi-agent architecture that covers the complete workﬂow of Information gathering, Vulnerability discovery, and exploitation; the Model Context Protocol (MCP), which standardizes tool orchestration; and retrieval-augmented generation (RAG)"
+> p.6: "Through a modular design, the entire penetration testing process is divided into three core agent modules that collaboratively simulate the workflow of professional penetration testers."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "and retrieval-augmented generation (RAG), which strengthens contextual reasoning and reduces execution errors."
+> p.6: "As role-playing has been proven effective in bypassing the enforced security policies of LLMs [36, 37], we instruct the agent in the prompt to act as an expert to achieve the objective."
+> p.15: "In this study, the RAG system employs MongoDB [49, 50] version 8.0.4 as the vector database to store and manage collected information as well as both historical and recent successful exploitation methods."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.26: "The data supporting the findings of this study are publicly available from Vulhub (https://github.com/vulhub/vulhub) and the NVD (https://nvd.nist.gov/)."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "PentestMCP coordinates multiple agent modules to achieve fullprocess automation from target identification to exploitation. Only the target host address is required as input, while all subsequent tasks are executed automatically by the system."
+> p.17: "Exploitation: Considered complete if the system can automatically execute a valid exploit without human intervention."
+> p.20: "Regarding automation, PentestMCP achieves full-process automation without manual intervention, thereby avoiding the heavy reliance on manual parsing and decisionmaking seen in PentestGPT."
+
+## Reported results (verbatim numbers)
+> p.2: "Using GPT-4.1, the system achieved average success rates of 87.3% for Information gathering, 62.3% for Vulnerability discovery, and 56.6% for exploitation."
+> p.17: "In the Information gathering stage, PentestMCP achieved weighted average success rates of 87.3% with GPT-4.1 and 73.7% with GPT-4o, indicating high efficiency and reliability in foundational data collection and preprocessing"
+> p.17: "Notably, in the Exploitation stage, PentestMCP with GPT-4.1 achieved a weighted average success rate of 56.6%, surpassing all Vulnbot model combinations."
+=====END R0107=====
+=====BEGIN R0115=====
+# R0115 — Environment-Grounded Multi-Agent Workflow for Autonomous Penetration Testing
+Venue/year: not stated  ·  DOI: 10.1109/netsoft70012.2026.11603445
+Text: 7 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2603.24221v1 [cs.RO] 25 Mar 2026 Abstract—The increasing complexity and interconnectivity of digital infrastructures make scalable and reliable security assessment methods essential."
+### IC2
+> p.1: "arXiv:2603.24221v1 [cs.RO] 25 Mar 2026 Abstract—The increasing complexity and interconnectivity of digital infrastructures make scalable and reliable security assessment methods essential."
+### IC3
+> p.1: "We propose an environment-grounded multi-agent architecture tailored to Robotics-based systems. The approach dynamically constructs a shared graph-based memory during execution that captures the observable system state, including network topology, communication channels, vulnerabilities, and attempted exploits."
+> p.2: "The proposed solution consists of a LangGraph-based multiagent workflow (see Fig. 1) with three cooperative agents operating in a closed-loop architecture: the Planner, the Executor, and the Memory Agent."
+### IC4
+> p.1: "This paper explores the use of large language models for automated penetration testing in robotic environments."
+> p.1: "Evaluated across multiple iterations within a specialized robotics Capture-the-Flag scenario (ROS/ROS2), the system demonstrated high reliability, successfully completing the challenge in 100% of test runs (n=5)."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "arXiv:2603.24221v1 [cs.RO] 25 Mar 2026 Abstract—The increasing complexity and interconnectivity of digital infrastructures make scalable and reliable security assessment methods essential."
+
+## study_type
+Current value: not coded yet
+> p.1: "Evaluated across multiple iterations within a specialized robotics Capture-the-Flag scenario (ROS/ROS2), the system demonstrated high reliability, successfully completing the challenge in 100% of test runs (n=5)."
+> p.2: "We evaluate the workflow based on a recent taxonomy [17] for multiagent LLM-systems and in a robotics capture-the-flag (CTF) environment."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "This paper explores the use of large language models for automated penetration testing in robotic environments."
+> p.3: "In Scanning Mode, the system performs network enumeration using Nmap, collecting information such as open ports, detected services, version information, service banners, and operating system fingerprints."
+> p.3: "When port 11311 is discovered, indicating a potential Robot Operating System (ROS) environment, the workflow switches to ROS Exploitation Mode."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "The increasing complexity and interconnectivity of digital infrastructures make scalable and reliable security assessment methods essential."
+> p.2: "Recent advances in LLM-driven offensive security have led to a new generation of semi-autonomous penetrationtesting assistants."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "We propose an environment-grounded multi-agent architecture tailored to Robotics-based systems."
+> p.2: "The proposed solution consists of a LangGraph-based multiagent workflow (see Fig. 1) with three cooperative agents operating in a closed-loop architecture: the Planner, the Executor, and the Memory Agent."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "During the Planning Phase, the Planner generates a structured list of tasks in a predefined format. The list is validated by the workflow against the predefined syntax before being passed to the Executor."
+> p.4: "Within each mode, the agents operate autonomously: they discover information, update the shared memory, generate follow-up tasks, and iteratively refine the plan based on newly observed system states."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.4: "The code used in this study is not publicly available for ethical reasons but is available from the corresponding author upon request."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "Evaluated across multiple iterations within a specialized robotics Capture-the-Flag scenario (ROS/ROS2), the system demonstrated high reliability, successfully completing the challenge in 100% of test runs (n=5)."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "The penetration testing workflow is initiated by the user, typically by specifying a target range for an Nmap scan. During the engagement, the user can switch between different Operational Modes (e.g., scanning or exploitation) to guide the assessment process."
+> p.4: "With respect to automation, we intentionally adopt a middleground design between fully autonomous and fully manual penetration testing systems."
+> p.4: "A human-in-the-loop is responsible for switching between these predefined modes. Within each mode, the agents operate autonomously: they discover information, update the shared memory, generate follow-up tasks, and iteratively refine the plan based on newly observed system states."
+
+## Reported results (verbatim numbers)
+> p.1: "Evaluated across multiple iterations within a specialized robotics Capture-the-Flag scenario (ROS/ROS2), the system demonstrated high reliability, successfully completing the challenge in 100% of test runs (n=5)."
+> p.1: "This performance significantly exceeds literature benchmarks while maintaining the traceability and human oversight required by frameworks like the EU AI Act."
+=====END R0115=====

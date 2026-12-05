@@ -1,0 +1,86 @@
+=====BEGIN R0057=====
+# R0057 — AutoPentester: An LLM Agent-based Framework for Automated Pentesting
+Venue/year: IEEE TrustCom 2025  ·  DOI: 10.1109/trustcom66490.2025.00026
+Text: 12 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "This paper is submitted to the IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom) 2025 and may be revised following the review process."
+### IC2
+> p.1: "This paper is submitted to the IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom) 2025 and may be revised following the review process."
+### IC3
+> p.1: "Given a target IP, AutoPentester automatically conducts pentesting steps using common security tools in an iterative process. It can dynamically generate attack strategies based on the tool outputs from the previous iteration, mimicking the human pentester approach."
+> p.3: "In AutoPentester, this target behavior is implemented using five LLM-based agents: Summarizer, Strategy Analyzer, Generator, Results Verifier, and Report Generator as illustrated in Figure 1."
+### IC4
+> p.2: "Given a target IP address, AutoPentester performs reconnaissance, scanning, vulnerability assessment, and exploitation using multiple cybersecurity tools, and then generates a comprehensive report."
+> p.2: "We propose AutoPentester, a novel LLM-agent framework for automated penetration testing, software vulnerability assessment, and threat analysis."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "This paper is submitted to the IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom) 2025 and may be revised following the review process."
+
+## study_type
+Current value: not coded yet
+> p.1: "We evaluate AutoPentester using Hack The Box and custom-made VMs, comparing the results with the state-of-the-art PentestGPT."
+> p.2: "We evaluate AutoPentester’s strategic penetration testing abilities using Hack-The-Box (HTB) machines and assess its threat analysis capabilities with custom-built vulnerable virtual machines."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "Given a target IP address, AutoPentester performs reconnaissance, scanning, vulnerability assessment, and exploitation using multiple cybersecurity tools, and then generates a comprehensive report."
+> p.5: "When the pentesting process is complete (Exit), the Report Generator goes through the log file and creates a .csv file summarising the findings, which is a widely used practice in the industry for pentesting reports."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "To this end, we propose a novel LLM agent-based framework, AutoPentester, which automates the pentesting process."
+> p.10: "AutoPentester was widely praised for its structured, logical workflow and clear remediation steps, making it ideal for enterprise assessments and red team drills."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "In AutoPentester, this target behavior is implemented using five LLM-based agents: Summarizer, Strategy Analyzer, Generator, Results Verifier, and Report Generator as illustrated in Figure 1."
+> p.3: "The Summarizer interprets the tool outputs to a human-readable format, the Strategy Analyzer observes the attack environment and plans the attack path, and the Generator generates suitable commands to execute a selected step."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "Secondly, it analyzes the gathered information in the PTT with its previous strategy and, through chain-of-thought reasoning, formulates an updated strategy."
+> p.4: "To solve this, we use a RAG (Retrieval-Augmented Generation) architecture, which retrieves the relevant knowledge for the selected step from a knowledge base as illustrated in Figure 3."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "On average, AutoPentester received a score of 3.93 out of 5 based on user reviews, which was 19.8% higher than PentestGPT. Code: https://github.com/YasodGinige/AutoPentester"
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.7: "We have uploaded the experiment log files, questionnaire, and responses to our GitHub repository."
+> p.1: "On average, AutoPentester received a score of 3.93 out of 5 based on user reviews, which was 19.8% higher than PentestGPT. Code: https://github.com/YasodGinige/AutoPentester"
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "This enables the Generator to generate complete and executable commands for various tools without any human input, making a major advancement in automation."
+> p.4: "3) Interactive Mode: The framework provides an interactive mode for GUI tools such as Burp Suite [26], i.e., the operator manually executes commands based on the generator’s instructions and provides text feedback to AutoPentester."
+> p.8: "Also, we highlight the automation advantage of Autopentester, which has a significantly lower number of human interactions on average (1.13) compared to PentestGPT’s 15.36, which was one of our major design goals."
+
+## Reported results (verbatim numbers)
+> p.8: "For instance, AutoPentester has a 27.0% better average subtask completion rate (59.92%) compared to PentestGPT (47.18%)."
+> p.8: "As shown in Table V, AutoPentester consistently covers a higher fraction of vulnerabilities, achieving 98.14% on average across all the VMs, while the PetestGPT achieves only 70.37%."
+> p.11: "Specifically, it achieves a 27.0% higher subtask completion rate and 39.5% greater vulnerability coverage while requiring 18.7% fewer steps and 92.6% less human intervention."
+=====END R0057=====

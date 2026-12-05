@@ -1,0 +1,100 @@
+=====BEGIN R0543=====
+# R0543 — Large Language Models in Cybersecurity: A PRISMA-ScR-Guided Scoping Review of Threats, Defenses, and Emerging Applications
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3719163
+Text: 33 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Jangirala, S, Gupta, V & Mandal, A 2026, 'Large Language Models in Cybersecurity: A PRISMA-ScR Guided Scoping Review of Threats, Defenses, and Emerging Applications', IEEE Access."
+> p.2: "This article has been accepted for publication in IEEE Access. This is the author's version which has not been fully edited and content may change prior to final publication."
+### IC2
+> p.2: "This article has been accepted for publication in IEEE Access."
+> p.4: "This survey adopts a scoping review methodology following the framework of Arksey and O’Malley [47], refined by Levac et al. [48], and reported in accordance with the PRISMA extension for Scoping Reviews (PRISMA-ScR) [49]."
+### IC3
+> p.8: "Coupled with tool-use capabilities, LLMs operating as autonomous agents can interact with SIEM platforms, vulnerability scanners, and ticketing systems [13, 39]."
+> p.16: "AutoAttacker, evaluated by Xu et al. [43], employs a GPT4-based agent that can plan and execute multi-stage attack chains against network targets with access to a curated toolkit of offensive security utilities [43]."
+### IC4
+> p.13: "LLMs excel at multi-document synthesis, entity extraction, and natural language summarization, enabling automated processing of large volumes of threat intelligence text extracting key indicators of compromise (IOCs), threat actor attributions, affected systems, and recommended mitigations [70]."
+> p.16: "PentestGPT, introduced by Deng et al. [42], represents the most extensively documented LLM-based penetration testing framework in the academic literature."
+### EC1
+> p.5: "Studies of classical ML or rule-based AI without explicit LLM connection"
+### EC2
+> p.10: "While recent research has shown that LLMs can help in creating parts of malware, exploit scripts or obfuscation, these capabilities do not imply that current models can independently run complete operational attack pipelines."
+> p.14: "The appropriate deployment model for LLM-based patch generation is therefore as a first-pass suggestion tool for human developers [32], rather than as an autonomous remediation system [22]."
+### EC3
+> p.11: "As LLMs are increasingly integrated into security-critical workflows as shown in Table 4, they themselves become targets of adversarial manipulation [30, 31]."
+> p.11: "The OWASP Top 10 for Large Language Model Applications [67] identifies prompt injection as the primary security risk for LLM deployments."
+### EC4
+> p.3: "The nature of cybersecurity is unlike most other areas of application since it is adversarial."
+> p.5: "Directly addresses LLMs (Transformer-based, ≥1B parameters) in an offensive, defensive, governance, or evaluative cybersecurity context"
+### EC5
+> p.5: "Opinion pieces, editorials, and blog posts without empirical or analytical content"
+> p.27: "Lastly, the focus is on English-language publications and literature that are available in the public domain and may not adequately reflect developments that are reported in other languages or in limited security communities."
+
+## study_type
+Current value: not coded yet
+> p.2: "This study presents a PRISMA-ScR-guided scoping review to systematically map the current landscape of LLM applications in cybersecurity, addressing their roles as both threat enablers and defensive tools while identifying key governance challenges and future research directions."
+> p.4: "This survey adopts a scoping review methodology following the framework of Arksey and O’Malley [47], refined by Levac et al. [48], and reported in accordance with the PRISMA extension for Scoping Reviews (PRISMA-ScR) [49]."
+> p.6: "A total of 153 studies satisfied the eligibility criteria and informed the overall synthesis of this scoping review."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.14: "Rather than generating malicious code as discussed in the offensive context, LLMs can also generate candidate remediation patches for identified vulnerabilities, thereby assisting developers in secure software maintenance and vulnerability mitigation [19]."
+> p.16: "AutoAttacker, evaluated by Xu et al. [43], employs a GPT4-based agent that can plan and execute multi-stage attack chains against network targets with access to a curated toolkit of offensive security utilities [43]."
+> p.18: "Maturity is uneven across application domains: LLM integration is most mature in alert triage [45], threat intelligence summarization [70], and report generation [20, 41], while autonomous offensive operations [43] and fully autonomous incident response [39] remain experimental."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "However, their dual-use nature introduces both significant defensive opportunities and emerging offensive threats."
+> p.3: "The paper is informed by three main questions which demonstrate the dual-use nature of LLMs in cybersecurity [17, 25]:"
+> p.4: "The current survey aims to fill these gaps by offering a holistic insight into the dual nature of LLM as a threat enabler and defense tool."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.8: "Coupled with tool-use capabilities, LLMs operating as autonomous agents can interact with SIEM platforms, vulnerability scanners, and ticketing systems [13, 39]."
+> p.22: "Agentic LLM systems have demonstrated preliminary capability in offensive contexts (autonomous attack chain execution [43], CTF solving [44]) and defensive contexts (autonomous SOC operations [41], autonomous vulnerability discovery [86])."
+> p.32: "Methodological approach adopted in the study, such as prompt engineering, Retrieval-Augmented Generation (RAG), domain-specific fine-tuning, agentic AI framework, benchmark evaluation, comparative analysis, experimental validation, or hybrid methodologies."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.8: "Through instruction tuning and chain-of-thought prompting [60], modern LLMs can decompose complex problems into sequential reasoning steps."
+> p.8: "RAG extends LLM capabilities by enabling models to query external knowledge bases at inference time [61]."
+> p.14: "Retrieval-Augmented Generation (RAG) and domain-specific fine-tuning work differently to enhance cybersecurity performance, catering to distinct challenges."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "The completed PRISMA-ScR checklist is provided as Supplementary Material (Supplementary File S1)."
+> p.5: "The complete data extraction framework employed in this review is provided in Appendix A."
+> p.5: "Data were extracted from the included studies using a structured data extraction table developed by the authors."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.15: "The prevailing consensus across research and practitioner communities is that LLMs should augment rather than replace human judgment in security-critical decision-making [22, 32]:"
+> p.15: "The human-in-the-loop (HWL) model is considered the best practice for deploying LLM-enabled cybersecurity solutions, but its success relies on the accurate alignment of humans and AI."
+> p.16: "Combining manual reviews, cross validation with traditional detection methods and always having to approve high impact actions will help eliminate over-reliance on AI suggested actions."
+> p.19: "Human-in-the-loop remains the operational norm [41, 45, 46]: no production deployment reviewed in this paper operates in a fully autonomous mode for consequential security decisions [22]."
+
+## Reported results (verbatim numbers)
+> p.2: "Literature published between January 2017 and December 2024 was identified through structured searches of IEEE Xplore, ACM Digital Library, Scopus, Web of Science, and arXiv, supplemented by grey literature and citation snowballing."
+> p.6: "After deduplication (n=1,489), two-stage screening, and full-text eligibility assessment, A total of 153 studies satisfied the eligibility criteria and informed the overall synthesis of this scoping review."
+> p.17: "In a published pilot study, Microsoft reported that analysts using Copilot for Security completed incident investigation tasks 44% faster than control groups, with particularly pronounced gains for analysts with less than two years of experience [41]."
+> p.18: "GPT-4 achieved a solve rate of approximately 15% overall, with substantially higher rates on web and cryptography categories and near-zero performance on binary exploitation challenges requiring advanced memory corruption techniques [44]."
+=====END R0543=====

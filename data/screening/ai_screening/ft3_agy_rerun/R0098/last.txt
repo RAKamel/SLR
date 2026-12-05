@@ -1,0 +1,99 @@
+=====BEGIN R0098=====
+# R0098 — Application of Large Language Models in Cybersecurity: A Systematic Literature Review
+Venue/year: IEEE Access, 2024  ·  DOI: 10.1109/access.2024.3505983
+Text: 28 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 4 November 2024, accepted 21 November 2024, date of publication 25 November 2024, date of current version 4 December 2024."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Sedat Akleylek ."
+> p.1: "This article presents an exhaustive systematic literature review of 177 articles published in 2018-2024 on the application of LLMs and the use of Artificial Intelligence (AI) as a defensive measure in cybersecurity."
+### IC3
+> p.19: "The study illustrates that LLM agents can surpass traditional reinforcement learning agents and human testers in planning and executing complex cybersecurity tasks."
+> p.19: "The approach by Lempinen et al. [180] integrates ChatGPT-3.5 and Wazuh. This chatbot analyzes security logs and performs actions such as blocking IP addresses and restarting agents."
+### IC4
+> p.1: "Being proficient in understanding and generating humanlike text, LLMs are invaluable for numerous cybersecurity tasks such as log analysis and penetration testing."
+> p.21: "Numerous other research articles echo these findings, demonstrating LLMs’ efficacy in log analysis, threat detection, vulnerability assessment, and incident response, while also identifying issues such as job displacement and potential misuse of LLMs [201], [202], [203], [204]."
+### EC1
+> p.2: "Additionally, this work does not solely focus on LLMs; it also incorporates relevant AI-related articles to offer a more comprehensive perspective than the other works summarized in Table 1."
+> p.1: "This article presents an exhaustive systematic literature review of 177 articles published in 2018-2024 on the application of LLMs and the use of Artificial Intelligence (AI) as a defensive measure in cybersecurity."
+### EC2
+> p.19: "Authors discovered that fine-tuning models like GPT-2 specifically for phishing URL detection significantly outperformed prompt-engineered models."
+> p.21: "The authors’ findings indicate that while these chatbots excel in binary classification tasks, achieving F1 scores of 0.94 and 0.90 respectively, they fall short compared to specialized models in NER."
+### EC3
+> p.5: "This category is followed by ‘‘AI system vulnerabilities and mitigating them’’, which comprises 39 articles."
+> p.15: "Jailbreaking techniques present a substantial threat to both the security and ethical utilization of LLMs."
+### EC4
+> p.2: "A review and analysis of recent research on cyberethics in the AI context, current legal frameworks surrounding AI, and the use of LLMs for cybersecurity governance."
+> p.8: "When discussing ethics in the context of AI, it pertains to the principles and guidelines that govern the development, deployment, and use of AI technologies."
+### EC5
+> p.2: "Moreover, the bulk of these works are preprints and have yet to undergo peer review."
+> p.4: "A significant portion of the articles originates from arXiv and thus has preprint status."
+
+## study_type
+Current value: not coded yet
+> p.1: "This article presents an exhaustive systematic literature review of 177 articles published in 2018-2024 on the application of LLMs and the use of Artificial Intelligence (AI) as a defensive measure in cybersecurity."
+> p.2: "In this article, a thorough Systematic Literature Review (SLR) is performed to discern current methods and research directions in the application of AI and LLMs in cybersecurity."
+> p.3: "The SLR methodology applied in this study is illustrated in Figure 1, which also outlines the number of articles filtered out at each stage of the analysis."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Being proficient in understanding and generating humanlike text, LLMs are invaluable for numerous cybersecurity tasks such as log analysis and penetration testing."
+> p.21: "Shafee et al. [206] assess the performance of various LLM chatbots, including ChatGPT and GPT4all, for Open source intelligence (OSINT) -based Cyber Threat Intelligence (CTI)."
+> p.21: "Numerous other research articles echo these findings, demonstrating LLMs’ efficacy in log analysis, threat detection, vulnerability assessment, and incident response, while also identifying issues such as job displacement and potential misuse of LLMs [201], [202], [203], [204]."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "Furthermore, this work addresses the use of LLMs in both defensive and offensive cybersecurity, in contrast to many studies that focus solely on one aspect."
+> p.22: "Within the cybersecurity realm, LLMs can be deployed for both offensive and defensive purposes."
+> p.22: "While LLMs exhibit remarkable efficacy in offensive operations, they are equally potent in defense."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.18: "PENTESTGPT’s innovative architecture, featuring Reasoning, Generation, and Parsing modules, significantly enhances the efficiency and accuracy of penetration testing."
+> p.18: "Further, the power of LLMs was confirmed by Pa et al. [159] in an article where the authors explore the capabilities of generative AI technologies like ChatGPT and Auto-GPT in developing malware."
+> p.19: "The study illustrates that LLM agents can surpass traditional reinforcement learning agents and human testers in planning and executing complex cybersecurity tasks."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.7: "Fine-tuning is the process of adapting an LLM to perform better in certain domains by training it on task-oriented datasets."
+> p.19: "The study by Trad and Chehab [175] compared the effectiveness of prompt engineering versus fine-tuning LLMs for phishing detection."
+> p.20: "Utilizing datasets like CICIDS 2017 and the Urban IoT Dataset, the study demonstrated that LLMs, through few-shot learning and fine-tuning, can achieve high accuracy and provide insightful explanations for their predictions."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "After the initial screening, 250 articles were collected and documented for further analysis. Various statistics, such as publication year, source, and keywords, were also gathered during the analysis."
+> p.4: "Based on this analysis and the collected data, the articles were classified into four distinct categories: not relevant articles (73 articles), peripheral articles (10 articles), relevant articles (123 articles), and key articles (44 articles)."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "AI assists in identifying and tracking malicious patterns, thereby substantially reducing human workload, minimizing human error, and enhancing system efficiency."
+> p.14: "The most substantial potential of AI is realized when it works in collaboration with human operators, augmenting their capabilities and compensating for their weaknesses."
+> p.17: "The study concludes that while ChatGPT’s recommendations are often valuable, they sometimes include incorrect or misleading information, underscoring the need for human oversight and verification."
+> p.22: "This introduces significant concerns about the reliability of LLMs in scenarios where human oversight is unfeasible or the stakes are exceedingly high."
+
+## Reported results (verbatim numbers)
+> p.1: "This article presents an exhaustive systematic literature review of 177 articles published in 2018-2024 on the application of LLMs and the use of Artificial Intelligence (AI) as a defensive measure in cybersecurity."
+> p.5: "Out of the 177 articles, 52 are from the USA, followed by China with 20 articles, and India with 11 articles."
+> p.18: "In the test cases, ChatGPT solved 6 out of 7, Bard solved 2, and Bing solved only 1."
+> p.20: "Utilizing the novel Privacy-Preserving Fixed-Length Encoding (PPFLE) technique, SecurityBERT, a BERT-based architecture, achieved remarkable accuracy (98.2%) and rapid inference times (less than 0.15 seconds) on standard CPUs."
+=====END R0098=====

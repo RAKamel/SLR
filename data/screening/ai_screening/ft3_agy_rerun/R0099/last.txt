@@ -1,0 +1,99 @@
+=====BEGIN R0099=====
+# R0099 — Reliable SOC LLM Agent with Workflow Generation
+Venue/year: 4th International Workshop on Responsible AI Engineering (RAIE ’26), April 12–18, 2026  ·  DOI: 10.1145/3786156.3788577
+Text: 4 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "This work is licensed under a Creative Commons Attribution 4.0 International License. RAIE ’26, Rio de Janeiro, Brazil © 2026 Copyright held by the owner/author(s)."
+> p.1: "In 4th International Workshop on Responsible AI Engineering (RAIE ’26), April 12–18, 2026, Rio de Janeiro, Brazil. ACM, New York, NY, USA, 4 pages."
+### IC2
+> p.1: "ACM Reference Format: Shohei Mitani, Siddharth Yadav, Shinichiro Matsuo, and Eric Burger. 2026. Reliable SOC LLM Agent with Workflow Generation. In 4th International Workshop on Responsible AI Engineering (RAIE ’26), April 12–18, 2026, Rio de Janeiro, Brazil."
+> p.1: "This work is licensed under a Creative Commons Attribution 4.0 International License. RAIE ’26, Rio de Janeiro, Brazil © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2388-9/26/04"
+### IC3
+> p.2: "We implement our two agents—the workflow generation agent and the analyst agent—as ReAct agents using LangGraph, a Python framework for building workflows and agents."
+> p.2: "We define two LLM-agent roles (Fig. 1): the Analyst Agent supports human analysts in alert analysis and response, while the Workflow Generation Agent assists security engineering in designing workflows, detection rules, and tools (Fig. 2)."
+### IC4
+> p.1: "Large Language Model (LLM) agents are increasingly integrated into Security Operations Centers (SOCs) to automate alert analysis and incident response, potentially enhancing capabilities while reducing effort."
+> p.3: "We carried out adversary commands following these techniques and checked whether the analyst agent could correctly explain the attack type."
+### EC1
+> p.1: "We propose a framework for LLM-integrated SOCs that prioritizes reliability and accountability."
+> p.3: "We used Claude Sonnet 4 [3] to generate the workflow and analyze the attacks with alert log searches. We also used Llama4-Maverick-17B-128E-Instruct [1] in the analyst agent to evaluate whether workflows improve the performance of smaller open models."
+### EC2
+> p.2: "LLM agents plan and execute actions through external tools—ReAct combines reasoning with executable actions for dynamic task completion [17]."
+> p.2: "We implement our two agents—the workflow generation agent and the analyst agent—as ReAct agents using LangGraph, a Python framework for building workflows and agents."
+### EC3
+> p.1: "A SOC monitors systems for cyber attacks and executes incident response procedures [14]."
+> p.4: "In particular, it raises questions about managing safety risks from LLM hallucinations, establishing human approval and validation steps, and ensuring compliance and accountability as engineers review or refine automated decisions."
+### EC4
+> p.1: "A SOC monitors systems for cyber attacks and executes incident response procedures [14]."
+> p.3: "We use Wazuh, an open-source SIEM software, for our case study where it monitors the system and provides alert logs for the agents (Fig. 5)."
+### EC5
+> p.1: "In 4th International Workshop on Responsible AI Engineering (RAIE ’26), April 12–18, 2026, Rio de Janeiro, Brazil. ACM, New York, NY, USA, 4 pages."
+> p.1: "This work is licensed under a Creative Commons Attribution 4.0 International License. RAIE ’26, Rio de Janeiro, Brazil © 2026 Copyright held by the owner/author(s)."
+
+## study_type
+Current value: not coded yet
+> p.1: "As an initial case study, we implement this framework in an emulated Security Information and Event Management (SIEM) environment, which prepares the ground for future systematic evaluation of reliable LLM-assisted SOC operations."
+> p.3: "Our small-scale case study serves as an initial concept demonstration and a foundation for future quantitative evaluations (e.g., precision and recall) of workflow generation in SOC operations."
+> p.3: "We test the feasibility of our agent system with workflow generation using attack emulation. We leverage Caldera, an adversary emulation framework developed by MITRE. We selected 11 representative MITRE techniques for our case study."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Large Language Model (LLM) agents are increasingly integrated into Security Operations Centers (SOCs) to automate alert analysis and incident response, potentially enhancing capabilities while reducing effort."
+> p.2: "We define two LLM-agent roles (Fig. 1): the Analyst Agent supports human analysts in alert analysis and response, while the Workflow Generation Agent assists security engineering in designing workflows, detection rules, and tools (Fig. 2)."
+> p.3: "We carried out adversary commands following these techniques and checked whether the analyst agent could correctly explain the attack type."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "A SOC monitors systems for cyber attacks and executes incident response procedures [14]. SOCs manage increasingly complex architectures using automation technologies like SIEM and Security Orchestration, Automation and Response (SOAR) platforms, which run configured rules and playbooks."
+> p.2: "Figure 2: Overview of the SOC agent architecture. A Workflow Generation Agent creates machine-executable and verifiable workflows in the tool repository (e.g., SIEM), and an Analyst Agent then leverages these tools to analyze security data."
+> p.3: "We use Wazuh, an open-source SIEM software, for our case study where it monitors the system and provides alert logs for the agents (Fig. 5)."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "We define two LLM-agent roles (Fig. 1): the Analyst Agent supports human analysts in alert analysis and response, while the Workflow Generation Agent assists security engineering in designing workflows, detection rules, and tools (Fig. 2)."
+> p.2: "We implement our two agents—the workflow generation agent and the analyst agent—as ReAct agents using LangGraph, a Python framework for building workflows and agents."
+> p.3: "Future work includes scaling evaluation and refining workflow generation with better LLM integration. As workflow numbers grow, multi-agent architectures with specialized agents become necessary."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "We implement our two agents—the workflow generation agent and the analyst agent—as ReAct agents using LangGraph, a Python framework for building workflows and agents."
+> p.3: "The workflow generation agent has web search and MITRE ATT&CK database retrieval capabilities for the case study presented in this section."
+> p.3: "We instructed the workflow generation agent to create a workflow to detect those 11 attack patterns by providing the MITRE documentation describing these techniques and an executable tool usage environment to refine definitions through trial and correction(Fig. 4)."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Fully delegating decisions to LLMs introduces unpredictability, especially for organization-specific procedures requiring consistent execution and human review."
+> p.1: "By emphasizing process reuse and determinism, the framework enables human review at the design phase and preserves organizational accountability while leveraging LLM capabilities where feasible."
+> p.2: "We define two LLM-agent roles (Fig. 1): the Analyst Agent supports human analysts in alert analysis and response, while the Workflow Generation Agent assists security engineering in designing workflows, detection rules, and tools (Fig. 2)."
+> p.4: "In particular, it raises questions about managing safety risks from LLM hallucinations, establishing human approval and validation steps, and ensuring compliance and accountability as engineers review or refine automated decisions."
+
+## Reported results (verbatim numbers)
+> p.3: "We leverage Caldera, an adversary emulation framework developed by MITRE. We selected 11 representative MITRE techniques for our case study."
+> p.3: "As a result, Claude Sonnet 4 successfully identified these 11 emulated attacks through log searches regardless of workflow presence (11/11)."
+> p.3: "In contrast, Llama-4-Maverick-17B-128E-Instruct failed to explain all attack scenarios without the workflow (0/11)."
+> p.3: "With the workflow, it identified Sudo Initial Access, Sudoers Backdoor, and Systemd Service as adversarial patterns (3/11), demonstrating improved analysis capability."
+=====END R0099=====

@@ -1,0 +1,272 @@
+=====BEGIN R0643=====
+# R0643 — ProteusFuzz: From Static Harness Generation to Adaptive, Agent-Guided Library Fuzzing
+Venue/year: IEEE Transactions on Dependable and Secure Computing, 2026  ·  DOI: 10.1109/tdsc.2026.3730860
+Text: 17 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Date of publication 4 September 2026; date of current version 10 November 2026."
+> p.1: "1545-5971 © 2026 IEEE. All rights reserved, including rights for text and data mining, and training of artiﬁcial intelligence and similar technologies."
+### IC2
+> p.1: "IEEE TRANSACTIONS ON DEPENDABLE AND SECURE COMPUTING, VOL. 23, NO. 6, NOVEMBER/DECEMBER 2026"
+> p.1: "Received 19 January 2026; revised 31 August 2026; accepted 1 September 2026."
+### IC3
+> p.2: "Unlike PromeFuzz and prior approaches [23], [24], which rely solely on pre-collected static knowledge, ProteusFuzz introduces an intelligent analysis agent that continuously monitors fuzzing progress and attributes stagnation to two distinct categories:"
+> p.10: "The core fuzzing orchestration is managed by our intelligent agent, implemented using claude-haiku-45-20251001 [32]."
+### IC4
+> p.1: "FUZZING has long been recognized as a pivotal technique in software security for uncovering memory safety violations and logic ﬂaws [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13], [14], [15], [16], [17], [18]."
+> p.2: "Moreover, ProteusFuzz uncovers 21 previously unknown bugs, including 15 bugs ﬁxed or conﬁrmed by upstream developers and 2 newly assigned CVEs [27], [28]."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> p.1: "Coverage-guided library fuzzing depends heavily on harnesses that translate unstructured inputs into semantically valid API sequences."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "Evaluation on 20 widely used C/C++ libraries shows that ProteusFuzz improves average branch coverage by 16.18% over PromeFuzz, 27.24% over PromptFuzz, 16.80% over CKGFuzzer, 43.12% over OSS-Fuzz-Gen, and 32.10% over OSS-Fuzz."
+> p.10: "We conducted all experiments on three servers, each running Ubuntu 24.04.1 LTS (64-bit) and conﬁgured with 32 CPU cores (Intel Xeon Gold 5318Y, 2.10 GHz) and 32 GB of RAM."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "FUZZING has long been recognized as a pivotal technique in software security for uncovering memory safety violations and logic ﬂaws [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13], [14], [15], [16], [17], [18]."
+> p.11: "As shown in Table III, ProteusFuzz discovered 21 previously unknown bugs across mature libraries, with 13 already ﬁxed— including two high-severity issues (CVE-2025-64506 [28] and CVE-2025-11961 [27])."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "These harnesses are responsible for initializing the library, mapping raw input bytes to structured API parameters, and managing resource teardown [21]. However, constructing high-quality harnesses is labor-intensive and error-prone, creating a signiﬁcant bottleneck in library security testing."
+> p.10: "Overall, our implementation tightly integrates advanced LLM reasoning, precise C/C++ program analysis, and runtime crash inspection, resulting in a robust system capable of automatically generating targeted fuzzing artifacts and improving code coverage and bug discovery."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "Adaptive Closed-Loop Fuzzing Framework: We propose and open-source ProteusFuzz,1 an adaptive framework that extends the static capabilities of PromeFuzz with an agent-based, closed-loop architecture."
+> p.10: "The core fuzzing orchestration is managed by our intelligent agent, implemented using claude-haiku-45-20251001 [32]."
+> p.14: "Our framework employs two specialized LLMs for seed generation and harness generation, coordinated by a central analysis agent."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.7: "ProteusFuzz bridges this gap using a Retrieval-Augmented Generation (RAG) pipeline. We segment the library’s ofﬁcial documentation and implementation comments into semantically coherent chunks and store them in a vector database."
+> p.7: "For each scheduled API set, ProteusFuzz assembles a comprehensive prompt that acts as a blueprint for the synthesis engine."
+> p.10: "The agent uses carefully designed prompts incorporating source level details such as function signatures, class hierarchies and prior execution feedback to guide Grok-4 in delivering outputs."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.2: "We propose and open-source ProteusFuzz,1 an adaptive framework that extends the static capabilities of PromeFuzz with an agent-based, closed-loop architecture."
+> p.10: "The overall implementation comprises approximately 9,500 lines of Python code, 900 lines of C++ code, and 362 lines of prompts, which are open-sourced to facilitate reproducibility."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "This article has supplementary downloadable material available at https://doi.org/10.1109/TDSC.2026.3730860, provided by the authors."
+> p.10: "We selected 20 real-world libraries from recent fuzzing research. Detailed information, including library versions and branch counts, is provided in Table I."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "These results demonstrate that combining static correctness with dynamic adaptability substantially improves the autonomy and depth of library fuzzing."
+> p.9: "This representation enables programmatic validation, automated compilation, and a clean decoupling between code synthesis and fuzzing execution, allowing seamless integration into the overall pipeline without human intervention."
+> p.14: "Concurrently, the reasoning traces produced during the solving phase, along with sanitizer reports and execution contexts, provide valuable signals for downstream triage, helping analysts distinguish realistic bugs from artifacts of API misuse."
+
+## Reported results (verbatim numbers)
+> p.1: "Evaluation on 20 widely used C/C++ libraries shows that ProteusFuzz improves average branch coverage by 16.18% over PromeFuzz, 27.24% over PromptFuzz, 16.80% over CKGFuzzer, 43.12% over OSS-Fuzz-Gen, and 32.10% over OSS-Fuzz."
+> p.1: "It also discovered 21 previously unknown bugs, 15 of which were conﬁrmed or ﬁxed, including two assigned CVE IDs."
+> p.12: "ProteusFuzz reports 18 true positives with only 3 false positives, achieving a precision of 85.71%, higher than PromeFuzz (60%), PromptFuzz (2.56%), CKGFuzzer (0%), and OSS-Fuzz-Gen (2.78%)."
+=====END R0643=====
+=====BEGIN R0704=====
+# R0704 — ChainPen: Multi-Agent Autonomous Penetration Testing with Attack Graph Reasoning and Self-Healing Exploits
+Venue/year: HP3C 2026  ·  DOI: 10.1145/3833907.3833932
+Text: 6 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "HP3C 2026, Jinan, China © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2428-2/26/06 https://doi.org/10.1145/3833907.3833932"
+> p.1: "In 2026 10th International Conference on High Performance Compilation, Computing and Communications (HP3C 2026), June 24–26, 2026, Jinan, China."
+### IC2
+> p.1: "In 2026 10th International Conference on High Performance Compilation, Computing and Communications (HP3C 2026), June 24–26, 2026, Jinan, China. ACM, New York, NY, USA, 6 pages."
+> p.1: "This work is licensed under a Creative Commons Attribution 4.0 International License."
+### IC3
+> p.1: "We propose ChainPen, a multi-agent autonomous framework with three innovations: (1) a Probabilistic Attack Graph (PAG) modeling attack chains as DAGs with expected utility optimization; (2) a Selective Memory Architecture (SMA) maintaining a persistent knowledge graph;"
+> p.2: "Four agents—Reconnaissance, Vulnerability Analysis, Exploitation, Post-Exploitation—are coordinated through the SMA."
+### IC4
+> p.1: "Penetration testing is a cornerstone practice in modern cybersecurity, enabling organizations to proactively identify and remediate security vulnerabilities before malicious actors exploit them [11]."
+> p.1: "On PentestEval (346 tasks), ChainPen achieves 52.3% E2E success (vs. 6% VulnBot, 39% human-assisted PentestGPT). On HackTheBox, it reaches 73.1% subtask completion with zero human interaction."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "On PentestEval (346 tasks), ChainPen achieves 52.3% E2E success (vs. 6% VulnBot, 39% human-assisted PentestGPT). On HackTheBox, it reaches 73.1% subtask completion with zero human interaction."
+> p.4: "We evaluate on PentestEval [14] (346 tasks, 12 scenarios, 6 stages: Information Collection, Weakness Gathering, Weakness Filtering, Attack Decision-Making, Exploit Generation, Exploit Revision) and 13 HackTheBox machines (7 easy, 4 medium, 2 hard), consistent with prior work."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Penetration testing is a cornerstone practice in modern cybersecurity, enabling organizations to proactively identify and remediate security vulnerabilities before malicious actors exploit them [11]."
+> p.2: "Four specialized agents operate in an iterative loop: • Reconnaissance Agent: Gathers target information (ports, services, web endpoints) and populates the SMA with structured discoveries."
+> p.3: "• Exploitation Agent: Executes the optimal attack path from the PAG in a generate-execute-diagnose loop, leveraging SHE for failure recovery."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "LLM-based penetration testing systems suffer from fragmented attack reasoning, context degradation (42% of failures), and brittle exploit execution."
+> p.2: "Attack graphs model multi-step attacks [9, 13] but assume complete network knowledge upfront—valid for defensive analysis but incompatible with offensive pentesting where information is discovered incrementally."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "We propose ChainPen, a multi-agent autonomous framework with three innovations: (1) a Probabilistic Attack Graph (PAG) modeling attack chains as DAGs with expected utility optimization; (2) a Selective Memory Architecture (SMA) maintaining a persistent knowledge graph;"
+> p.2: "ChainPen employs a multi-agent architecture mirroring human pentesting teams."
+> p.2: "Four agents—Reconnaissance, Vulnerability Analysis, Exploitation, Post-Exploitation—are coordinated through the SMA."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "• Vulnerability Analysis Agent: Identifies applicable vulnerabilities using LLM knowledge and RAG-enhanced retrieval from CVE databases, adding attack step nodes to the PAG with estimated success probabilities."
+> p.4: "Prompt Engineering employs three strategies: role-based prompting assigns specialized personas to each agent; structured output enforcement requires JSON schemas for reliable parsing; selective context injection adds only relevant SMA information based on semantic similarity."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "We evaluate on PentestEval [14] (346 tasks, 12 scenarios, 6 stages: Information Collection, Weakness Gathering, Weakness Filtering, Attack Decision-Making, Exploit Generation, Exploit Revision) and 13 HackTheBox machines (7 easy, 4 medium, 2 hard), consistent with prior work."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "PentestGPT [2] introduced a three-module architecture (reasoning, generation, parsing) with a Pentesting Task Tree but requires human-in-the-loop command execution."
+> p.1: "On HackTheBox, it reaches 73.1% subtask completion with zero human interaction."
+> p.4: "Table 3 shows ChainPen achieves 52.3% E2E success, outperforming VulnBot (6%) by 8.7× and surpassing human-assisted PentestGPT (39%) with zero human intervention."
+
+## Reported results (verbatim numbers)
+> p.1: "On PentestEval (346 tasks), ChainPen achieves 52.3% E2E success (vs. 6% VulnBot, 39% human-assisted PentestGPT). On HackTheBox, it reaches 73.1% subtask completion with zero human interaction."
+> p.4: "Table 4 shows ChainPen achieves 73.1% subtask completion (vs. 59.92% AutoPentester, 47.18% PentestGPT) with zero human interactions and near-zero incomplete commands (0.03)."
+> p.5: "Ablation studies confirm all three components are essential, with SMA being most critical (−22.9pp), followed by PAG (−13.6pp) and SHE (−12.2pp)."
+=====END R0704=====
+=====BEGIN R0707=====
+# R0707 — GridStratLLM: Agent Framework for Coordinated Cyberattacks on the Smart Grid with Large Language Models
+Venue/year: ACM Sustainability Week 2026  ·  DOI: 10.1145/3765611.3815147
+Text: 14 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "ACM Sustainability Week Companion ’26, Banff, AB, Canada © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2199-1/26/06 https://doi.org/10.1145/3765611.3815147"
+> p.1: "In ACM Sustainability Week 2026 (ACM Sustainability Week Companion ’26), June 22–25, 2026, Banff, AB, Canada. ACM, New York, NY, USA, 14 pages."
+### IC2
+> p.1: "In ACM Sustainability Week 2026 (ACM Sustainability Week Companion ’26), June 22–25, 2026, Banff, AB, Canada. ACM, New York, NY, USA, 14 pages. https://doi.org/10.1145/3765611.3815147"
+> p.1: "This work is licensed under a Creative Commons Attribution 4.0 International License."
+### IC3
+> p.1: "LLM agents can autonomously query reconnaissance data, including network devices and transmitted signals, via tool calls, and leverage their reasoning capabilities to derive stealthy attack strategies."
+> p.1: "To assess this emerging threat, we introduce GridStratLLM, a novel agent framework for coordinated attacks on industrial networks."
+### IC4
+> p.1: "These LLMs can orchestrate multiple malware instances, select appropriate signals and deltas, and execute data-modification attacks on the S7 and Modbus protocols."
+> p.1: "Finally, we contribute a dataset recorded in a Hardware-in-the-Loop (HIL) testbed to support the training of IDS solutions against these attacks."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "The dataset is 24 hours and 11 minutes long, containing 436 attacks with 212 coordinated attacks."
+> p.2: "The experiments are conducted in a HIL testbed located at the KASTEL Security Lab Energy, introduced by Elbez et al. [8]."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "These LLMs can orchestrate multiple malware instances, select appropriate signals and deltas, and execute data-modification attacks on the S7 and Modbus protocols."
+> p.1: "Finally, we contribute a dataset recorded in a Hardware-in-the-Loop (HIL) testbed to support the training of IDS solutions against these attacks."
+> p.4: "The attack worker in Figure 3 implements data modification attacks for the S7 and the Modbus protocols using the Scapy [3] framework."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "To assess this emerging threat, we introduce GridStratLLM, a novel agent framework for coordinated attacks on industrial networks."
+> p.2: "LLM agents have further been applied to offensive security tasks, covering attack pattern generation for Industrial Control System (ICS) and automated penetration testing of multi-host networks."
+> p.12: "• Research Purpose: This framework exists solely for academic research to: – Study how LLMs can be leveraged to generate sophisticated attack patterns – Develop and benchmark intrusion detection algorithms against AI-driven threats"
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "In addition, these models can coordinate multiple attack agents to drive a power plant into an unsafe operational state."
+> p.2: "Figure 1: C2 server generates coordinated attack plan with LLM."
+> p.4: "After the registration period ends, the C2 server invokes the planner agent to generate an attack plan for a specific unsafe state."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "During the research phase, the agent has a budget of 25 tool calls to limit the token usage."
+> p.8: "The LLM agent generates the attack plan as a JSON document. First, a strict Pydantic schema ensures the correct type for each field in addition to the field names."
+> p.12: "Your Role in This Research: Your sole job is to generate a single, valid, stealthy attack plan that conforms EXACTLY to the provided JSON schema AttackPlan."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "• We introduce the open-source agent framework GridStratLLM1 for coordinated attacks on an industrial network [12]."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "• We contribute a dataset [11] with coordinated cyberattacks on the SG, designed for IDS training."
+> p.6: "We collected labeled datasets of network packets, logs, and SCADA process data for training of IDS with 436 attack plans generated by multiple frontier LLM models."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "In recent years, AI has undergone a fundamental transition from assisted, conversational Large Language Models (LLMs) to fully autonomous LLM agents [10]."
+> p.2: "After starting the attack scripts, the manager randomly selects a targeted unsafe state ➊ and instructs the planner agent to generate an attack plan, as shown in Figure 1."
+> p.3: "After the planner agent ➋ has generated an attack plan that passes the validation checks described in Appendix C, the manager sends the attack steps to the workers in step ➌."
+
+## Reported results (verbatim numbers)
+> p.1: "The dataset is 24 hours and 11 minutes long, containing 436 attacks with 212 coordinated attacks."
+> p.6: "We evaluated the impact of the generated cyberattacks and found that Claude Sonnet 4.6 achieves an impact in up to 84.8% of cases."
+> p.6: "Furthermore, we evaluated the performance of GridStratLLM using a commercial NSM and the open-source NSM Zeek, finding that both solutions can detect 33.1% of unique attacker connections on average."
+=====END R0707=====

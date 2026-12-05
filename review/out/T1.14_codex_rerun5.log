@@ -1,0 +1,518 @@
+2026-12-05T03:28:29.553817Z ERROR codex_models_manager::manager: failed to refresh available models: request timed out
+
+relay: completed (exit 0)  ·  codex codex-cli 0.169.0
+thread id (resume with: --session 01a24436-a954-7e50-add5-a46c827dcd32): 01a24436-a954-7e50-add5-a46c827dcd32
+touched files: 40
+   M data/extraction/ft_round3_decisions.xlsx
+   M review/ai_log.csv
+   M scripts/run_agy_packs.ps1
+  ?? SLR_Review_Rami_Elsayed.docx
+  ?? data/screening/ai_screening/ft3_agy/
+  ?? data/screening/ai_screening/ft3_agy_b2/
+  ?? data/screening/ai_screening/ft3_agy_r3/
+  ?? data/screening/ai_screening/ft3_agy_rerun/
+  ?? data/screening/ai_screening/ft3_agy_stale_s17/
+  ?? data/screening/ai_screening/ft3_rate_agy/
+  ?? data/screening/ai_screening/packs_round1_backup/
+  ?? data/screening/ai_screening/packs_round3_backup/
+  ?? review/author_steps_2026-12-04.md
+  ?? review/briefs/T1.14_codex_part1.md
+  ?? review/briefs/T1.14_codex_part2.md
+  ?? review/briefs/T1.14_codex_part3.md
+  ?? review/briefs/T1.14_codex_part4.md
+  ?? review/out/T1.14_codex_part1.md
+  ?? review/out/T1.14_codex_part2.md
+  ?? review/out/T1.14_codex_part3.md
+  ?? review/out/T1.14_codex_part4.md
+  ?? review/out/T1.14_codex_rerun1.log
+  ?? review/out/T1.14_codex_rerun1/
+  ?? review/out/T1.14_codex_rerun2.log
+  ?? review/out/T1.14_codex_rerun2/
+  ?? review/out/T1.14_codex_rerun3.log
+  ?? review/out/T1.14_codex_rerun3/
+  ?? review/out/T1.14_codex_rerun4.log
+  ?? review/out/T1.14_codex_rerun4/
+  ?? review/out/T1.14_codex_rerun5.log
+  ?? review/out/T1.14_codex_rerun5/
+  ?? review/out/T1.14_codex_run1.log
+  ?? review/out/T1.14_codex_run1/
+  ?? review/out/T1.14_codex_run2.log
+  ?? review/out/T1.14_codex_run2/
+  ?? review/out/T1.14_codex_run3.log
+  ?? review/out/T1.14_codex_run3/
+  ?? review/out/T1.14_codex_run4.log
+  ?? review/out/T1.14_codex_run4/
+  ?? scripts/ft3_ai_rating.py
+
+--- codex final report ---
+=====BEGIN R0572=====
+decision: include
+ec: -
+study_type: conceptual
+task_stage: detection; threat hunting/investigation; remediation
+orientation: defensive
+architecture: multi-agent
+adaptation: RAG
+code_available: not stated
+data_available: not stated
+QA1: Y
+QA2: P
+QA3: P
+QA4: Y
+primary_secondary: primary
+reason: IC3–IC4 satisfied: conceptual LLM agents reason, coordinate, investigate anomalies, and execute mitigation through external tools (p.2–3).
+=====END R0572=====
+
+=====BEGIN R0576=====
+decision: include
+ec: -
+study_type: benchmark
+task_stage: offensive/pentest
+orientation: offensive
+architecture: single-agent
+adaptation: prompting
+code_available: yes (https://anonymous.4open.science/r/AEG LLM-EAE8/)
+data_available: yes (https://anonymous.4open.science/r/AEG LLM-EAE8/)
+QA1: Y
+QA2: Y
+QA3: Y
+QA4: Y
+primary_secondary: primary
+reason: IC3–IC4 satisfied: an attacker LLM iteratively revises prompts using earlier exploit-generation responses for software exploitation tasks (p.1–2).
+=====END R0576=====
+
+=====BEGIN R0580=====
+decision: exclude
+ec: EC2
+study_type: empirical
+task_stage: offensive/pentest; IR planning/playbooks
+orientation: defensive
+architecture: not applicable
+adaptation: prompting; RAG
+code_available: not stated
+data_available: yes (https://github.com/Threekiii/Awesome-POC)
+QA1: Y
+QA2: P
+QA3: P
+QA4: Y
+primary_secondary: primary
+reason: EC2: fingerprint scanning feeds retrieval and response generation; the described LLM pipeline produces recommendations without an agentic feedback or action-selection loop (p.4, p.6–7).
+=====END R0580=====
+
+=====BEGIN R0581=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: threat hunting/investigation; CTI; alert triage; offensive/pentest; forensics/reporting
+orientation: defensive
+architecture: single-agent
+adaptation: prompting
+code_available: yes (https://github.com/ahmdngi/shipCrawler)
+data_available: yes (no URL)
+QA1: Y
+QA2: Y
+QA3: Y
+QA4: Y
+primary_secondary: primary
+reason: IC3–IC4 satisfied: an autonomous OODA-loop agent selects tools and investigation steps from intermediate findings to produce maritime cybersecurity intelligence (p.4, p.8–10).
+=====END R0581=====
+
+=====BEGIN R0582=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: alert triage; threat hunting/investigation
+orientation: defensive
+architecture: multi-agent
+adaptation: prompting
+code_available: yes (https://github.com/Rub3cula/CyberHunt2025/)
+data_available: yes (https://zenodo.org/records/4264796)
+QA1: Y
+QA2: Y
+QA3: P
+QA4: Y
+primary_secondary: primary
+reason: IC3 satisfied despite constrained autonomy: coordinated LLM components select queries, interpret results, and repeat investigation before issuing security-alert verdicts (p.1–3).
+=====END R0582=====
+
+=====BEGIN R0594=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: offensive/pentest; forensics/reporting
+orientation: defensive
+architecture: single-agent
+adaptation: prompting
+code_available: not stated
+data_available: not stated
+QA1: Y
+QA2: Y
+QA3: Y
+QA4: Y
+primary_secondary: primary
+reason: IC3–IC4 satisfied: an LLM agent selects and executes shell commands over SSH to test honeypots and support security feedback reports (p.5–6, p.9).
+=====END R0594=====
+
+=====BEGIN R0600=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: detection; IR planning/playbooks; remediation
+orientation: defensive
+architecture: multi-agent
+adaptation: prompting; RAG
+code_available: yes (https://github.com/sharif2008/Trustworthy-Agentic-VFL)
+data_available: yes (https://github.com/sharif2008/Trustworthy-Agentic-VFL)
+QA1: Y
+QA2: Y
+QA3: P
+QA4: Y
+primary_secondary: primary
+reason: IC3–IC4 satisfied: distributed detection feeds RAG-grounded LLM planning and network mitigation actions within a closed-loop defense framework (p.1, p.4–5).
+=====END R0600=====
+
+=====BEGIN R0621=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: IR planning/playbooks
+orientation: defensive
+architecture: single-agent
+adaptation: prompting; fine-tuning
+code_available: yes (https://github.com/Kim-Hammar/csle)
+data_available: yes (https://huggingface.co/datasets/kimhammar/CSLE-IncidentResponse-V1)
+QA1: Y
+QA2: Y
+QA3: Y
+QA4: Y
+primary_secondary: primary
+reason: IC3 satisfied under the advisory-workflow rule: candidate incident-response actions are iteratively checked and revised using external feedback (p.1, p.3, p.10).
+=====END R0621=====
+
+=====BEGIN R0643=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: offensive/pentest
+orientation: defensive
+architecture: multi-agent
+adaptation: prompting; RAG
+code_available: yes (https://github.com/ProteusFuzz/ProteusFuzz_Code)
+data_available: yes (https://doi.org/10.1109/TDSC.2026.3730860)
+QA1: Y
+QA2: Y
+QA3: Y
+QA4: Y
+primary_secondary: primary
+reason: IC3–IC4 satisfied: an LLM diagnostic agent uses fuzzing execution feedback to coordinate targeted harness and seed refinement for vulnerability discovery (p.8, p.10–11).
+=====END R0643=====
+
+=====BEGIN R0670=====
+decision: include
+ec: -
+study_type: conceptual
+task_stage: detection; alert triage; threat hunting/investigation; offensive/pentest
+orientation: dual
+architecture: not applicable
+adaptation: prompting
+code_available: not stated
+data_available: not stated
+QA1: Y
+QA2: P
+QA3: P
+QA4: Y
+primary_secondary: secondary
+reason: IC3–IC4 satisfied through substantive analysis of existing LLM tool-using malware-analysis and autonomous penetration-testing systems, alongside a conceptual cybersecurity research agenda (p.1, p.3–4).
+=====END R0670=====
+
+=====BEGIN R0691=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: IR planning/playbooks; remediation
+orientation: defensive
+architecture: multi-agent
+adaptation: prompting; RAG; RL
+code_available: not stated
+data_available: yes (https://registry.opendata.aws/cse-cic-ids2018)
+QA1: Y
+QA2: P
+QA3: Y
+QA4: Y
+primary_secondary: primary
+reason: IC3–IC4 satisfied: a ReAct LLM planner dispatches specialized RL agents for patching, isolation, threat removal, and service recovery (p.3, p.7, p.10).
+=====END R0691=====
+
+=====BEGIN R0699=====
+decision: include
+ec: -
+study_type: review
+task_stage: detection; CTI; IR planning/playbooks; remediation; forensics/reporting; offensive/pentest
+orientation: dual
+architecture: mixed
+adaptation: prompting; RAG; fine-tuning; RL
+code_available: not stated
+data_available: yes (no URL)
+QA1: Y
+QA2: P
+QA3: Y
+QA4: Y
+primary_secondary: secondary
+reason: IC3–IC4 satisfied: the systematic review explicitly analyzes autonomous LLM agents with planning, memory, tools, and multi-agent workflows across cybersecurity tasks (p.19–21).
+=====END R0699=====
+
+=====BEGIN R0702=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: offensive/pentest
+orientation: offensive
+architecture: single-agent
+adaptation: prompting
+code_available: yes (https://doi.org/10.6084/m9.figshare.32841767)
+data_available: yes (https://doi.org/10.6084/m9.figshare.32841767)
+QA1: Y
+QA2: Y
+QA3: Y
+QA4: Y
+primary_secondary: primary
+reason: IC3–IC4 satisfied: evaluates penetration-testing agent trajectories and transfers learned strategies into iterative LLM execution with planning and dead-end detection (p.2, p.4–5).
+=====END R0702=====
+
+=====BEGIN R0704=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: offensive/pentest
+orientation: offensive
+architecture: multi-agent
+adaptation: prompting; RAG
+code_available: not stated
+data_available: yes (no URL)
+QA1: Y
+QA2: P
+QA3: Y
+QA4: Y
+primary_secondary: primary
+reason: IC3–IC4 satisfied: four coordinated LLM agents use attack graphs, persistent memory, and generate-execute-diagnose loops for autonomous penetration testing (p.1–4).
+=====END R0704=====
+
+=====BEGIN R0707=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: offensive/pentest; detection
+orientation: offensive
+architecture: multi-agent
+adaptation: prompting
+code_available: yes (https://github.com/nbke/GridStratLLM)
+data_available: yes (https://doi.org/10.35097/bx5337kcykte438h)
+QA1: Y
+QA2: Y
+QA3: Y
+QA4: Y
+primary_secondary: primary
+reason: IC3–IC4 satisfied: LLM agents query reconnaissance tools, plan coordinated industrial-network attacks, and submit executable plans for attack workers (p.1, p.3–4).
+=====END R0707=====
+
+=====BEGIN R0713=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: offensive/pentest; detection
+orientation: dual
+architecture: multi-agent
+adaptation: prompting
+code_available: not stated
+data_available: not stated
+QA1: Y
+QA2: P
+QA3: P
+QA4: Y
+primary_secondary: primary
+reason: IC3–IC4 satisfied: LLM strategic planners drive adaptive attack agents through cybersecurity kill-chain scenarios, adjusting attacks using defensive responses and trainee performance (p.1–3).
+=====END R0713=====
+
+=====BEGIN R0717=====
+decision: include
+ec: -
+study_type: review
+task_stage: detection; CTI; offensive/pentest
+orientation: dual
+architecture: mixed
+adaptation: prompting; fine-tuning; RL
+code_available: not stated
+data_available: no
+QA1: Y
+QA2: P
+QA3: P
+QA4: Y
+primary_secondary: secondary
+reason: IC3 satisfied for surveyed systems: PentestGPT uses interacting reasoning, generation, and parsing modules; tool-using IDS agents are also discussed (p.20, p.30).
+=====END R0717=====
+
+=====BEGIN R0739=====
+decision: exclude
+ec: EC4
+study_type: empirical
+task_stage: detection
+orientation: defensive
+architecture: multi-agent
+adaptation: prompting; RAG
+code_available: not stated
+data_available: not stated
+QA1: Y
+QA2: P
+QA3: Y
+QA4: P
+primary_secondary: primary
+reason: IC4 fails: the evaluated task is source-code vulnerable-line localization from reproduced crashes, without an in-scope intrusion, incident-investigation, or penetration-testing workflow (p.1–2).
+=====END R0739=====
+
+=====BEGIN R0744=====
+decision: include
+ec: -
+study_type: review
+task_stage: detection; CTI; IR planning/playbooks; remediation; forensics/reporting; offensive/pentest
+orientation: dual
+architecture: mixed
+adaptation: prompting; RAG; fine-tuning
+code_available: not stated
+data_available: not stated
+QA1: Y
+QA2: P
+QA3: P
+QA4: Y
+primary_secondary: secondary
+reason: IC3–IC4 satisfied: reviews PentestGPT tool use and next-action selection, plus multi-agent penetration testing coordinated through MITRE ATT&CK (p.23–24).
+=====END R0744=====
+
+=====BEGIN R0746=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: offensive/pentest; forensics/reporting
+orientation: offensive
+architecture: multi-agent
+adaptation: prompting
+code_available: no
+data_available: yes (no URL)
+QA1: Y
+QA2: P
+QA3: P
+QA4: Y
+primary_secondary: primary
+reason: IC3 satisfied under human oversight: specialized ReAct agents test payloads, inspect outcomes, and re-query fuzzing agents after failures (p.11, p.13).
+=====END R0746=====
+
+=====BEGIN R0749=====
+decision: include
+ec: -
+study_type: review
+task_stage: detection; CTI; IR planning/playbooks; remediation; forensics/reporting; offensive/pentest
+orientation: dual
+architecture: mixed
+adaptation: prompting; RAG; fine-tuning
+code_available: not stated
+data_available: not stated
+QA1: Y
+QA2: P
+QA3: P
+QA4: Y
+primary_secondary: secondary
+reason: IC3–IC4 satisfied: surveys autonomous penetration-testing and remediation systems, including planning agents that launch subagents to exploit vulnerabilities (p.22, p.31).
+=====END R0749=====
+
+=====BEGIN R0756=====
+decision: exclude
+ec: EC2
+study_type: benchmark
+task_stage: detection; forensics/reporting
+orientation: defensive
+architecture: not applicable
+adaptation: fine-tuning
+code_available: not stated
+data_available: yes (no URL)
+QA1: Y
+QA2: Y
+QA3: Y
+QA4: P
+primary_secondary: primary
+reason: EC2: LLMs provide embeddings and fine-tuned sequence classification for log anomaly detection; no agentic planning, tool-selection, or action loop is described (p.2, p.14).
+=====END R0756=====
+
+=====BEGIN R0757=====
+decision: include
+ec: -
+study_type: review
+task_stage: detection; alert triage; threat hunting/investigation; CTI; IR planning/playbooks; offensive/pentest
+orientation: dual
+architecture: mixed
+adaptation: prompting; RAG; fine-tuning
+code_available: not stated
+data_available: yes (no URL)
+QA1: Y
+QA2: P
+QA3: P
+QA4: Y
+primary_secondary: secondary
+reason: IC3–IC4 satisfied: reviews dynamic information-fetching phishing agents, multi-agent insider-threat detection, and automated threat hunting alongside other security applications (p.13, p.24, p.30).
+=====END R0757=====
+
+=====BEGIN R0765=====
+decision: include
+ec: -
+study_type: review
+task_stage: threat hunting/investigation; IR planning/playbooks; offensive/pentest
+orientation: dual
+architecture: single-agent
+adaptation: prompting; RAG; fine-tuning
+code_available: not stated
+data_available: not stated
+QA1: Y
+QA2: P
+QA3: P
+QA4: Y
+primary_secondary: secondary
+reason: IC3–IC4 satisfied: the survey includes autonomous information-gathering agents and ChatAFL’s feedback-driven protocol fuzzing for security vulnerability discovery (p.5–6).
+=====END R0765=====
+
+=====BEGIN R0772=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: offensive/pentest
+orientation: defensive
+architecture: single-agent
+adaptation: prompting; RAG
+code_available: yes (https://github.com/EmilMarian/Karate-BOLA-Guard-Framework)
+data_available: yes (https://github.com/EmilMarian/Karate-BOLA-Guard-Framework)
+QA1: Y
+QA2: Y
+QA3: P
+QA4: Y
+primary_secondary: primary
+reason: IC3–IC4 satisfied: API security-test generation incorporates execution/error feedback, repeated LLM refinement, and updated retrieval context rather than single-pass generation (p.7–9, p.12).
+=====END R0772=====
+
+=====BEGIN R0780=====
+decision: exclude
+ec: EC2
+study_type: empirical
+task_stage: detection; CTI; threat hunting/investigation
+orientation: defensive
+architecture: not applicable
+adaptation: prompting
+code_available: not stated
+data_available: yes (no URL)
+QA1: Y
+QA2: P
+QA3: Y
+QA4: Y
+primary_secondary: primary
+reason: EC2: LLMs generate templated ATT&CK TTP rules and combine outputs through majority voting; continuous rule updating does not establish agentic behavior (p.10–11).
+=====END R0780=====
+--- end report ---
+
+result: C:\Users\Ramy85\OneDrive - Ajman University\Courses\DAI701 – Research Methodologies in AI\SLR\review\out\T1.14_codex_rerun5\result.json
+relay does not commit. Review the diff, re-run the project gates yourself, then commit from the orchestrator.

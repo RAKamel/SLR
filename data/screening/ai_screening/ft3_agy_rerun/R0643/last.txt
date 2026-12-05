@@ -1,0 +1,101 @@
+=====BEGIN R0643=====
+# R0643 — ProteusFuzz: From Static Harness Generation to Adaptive, Agent-Guided Library Fuzzing
+Venue/year: IEEE TRANSACTIONS ON DEPENDABLE AND SECURE COMPUTING, 2026  ·  DOI: 10.1109/tdsc.2026.3730860
+Text: 17 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 19 January 2026; revised 31 August 2026; accepted 1 September 2026. Date of publication 4 September 2026; date of current version 10 November 2026."
+> p.1: "IEEE TRANSACTIONS ON DEPENDABLE AND SECURE COMPUTING, VOL. 23, NO. 6, NOVEMBER/DECEMBER 2026"
+### IC2
+> p.1: "Received 19 January 2026; revised 31 August 2026; accepted 1 September 2026."
+> p.1: "IEEE TRANSACTIONS ON DEPENDABLE AND SECURE COMPUTING, VOL. 23, NO. 6, NOVEMBER/DECEMBER 2026"
+### IC3
+> p.8: "The central innovation of ProteusFuzz lies in its transition from static synthesis to dynamic diagnosis. The Diagnostic Agent functions as the system’s reasoning core, responsible for interpreting coverage stagnation and orchestrating targeted remediation actions."
+> p.15: "ProteusFuzz addresses this gap by introducing an executiongrounded closed-loop diagnostic agent that analyzes fuzzing traces, identiﬁes coverage blockers, and coordinates seed and harness reﬁnement to overcome coverage plateaus."
+### IC4
+> p.1: "Coverage-guided library fuzzing depends heavily on harnesses that translate unstructured inputs into semantically valid API sequences."
+> p.11: "Notably, ProteusFuzz uniquely uncovered 12 0-day bugs missed by all baselines. This capability stems from our Coverage-Aware Diagnostic Agent, which dynamically synthesizes targeted harnesses and seeds to bypass execution blockers."
+### EC1
+> p.10: "The core fuzzing orchestration is managed by our intelligent agent, implemented using claude-haiku-45-20251001 [32]."
+> p.10: "Grok-4 [34] is employed in two distinct roles: as a seed creator and as a harness creator."
+### EC2
+> p.6: "Unlike traditional fuzzers that rely on blind mutation or heuristic retries, the agent explicitly reasons about why progress has stalled."
+> p.8: "The core of the algorithm is the LLM_Analyze function, which performs semantic diagnosis rather than simple classiﬁcation."
+### EC3
+> none found
+### EC4
+> p.1: "FUZZING has long been recognized as a pivotal technique in software security for uncovering memory safety violations and logic ﬂaws [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13], [14], [15], [16], [17], [18]."
+> p.1: "Coverage-guided library fuzzing depends heavily on harnesses that translate unstructured inputs into semantically valid API sequences."
+### EC5
+> p.1: "Received 19 January 2026; revised 31 August 2026; accepted 1 September 2026. Date of publication 4 September 2026; date of current version 10 November 2026."
+> p.1: "IEEE TRANSACTIONS ON DEPENDABLE AND SECURE COMPUTING, VOL. 23, NO. 6, NOVEMBER/DECEMBER 2026"
+
+## study_type
+Current value: not coded yet
+> p.2: "We evaluate ProteusFuzz on 20 widely used C/C++ libraries. Experimental results show that ProteusFuzz improves branch coverage over PromeFuzz by 16.18% and also outperforms state-of-the-art baselines [21], [22], [23], [24]."
+> p.10: "We evaluated our methods on real-world libraries and structured our study around the following research questions (RQs):"
+> p.10: "We conducted all experiments on three servers, each running Ubuntu 24.04.1 LTS (64-bit) and conﬁgured with 32 CPU cores (Intel Xeon Gold 5318Y, 2.10 GHz) and 32 GB of RAM."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Coverage-guided library fuzzing depends heavily on harnesses that translate unstructured inputs into semantically valid API sequences."
+> p.2: "Moreover, ProteusFuzz uncovers 21 previously unknown bugs, including 15 bugs ﬁxed or conﬁrmed by upstream developers and 2 newly assigned CVEs [27], [28]."
+> p.11: "Notably, ProteusFuzz uniquely uncovered 12 0-day bugs missed by all baselines. This capability stems from our Coverage-Aware Diagnostic Agent, which dynamically synthesizes targeted harnesses and seeds to bypass execution blockers."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "FUZZING has long been recognized as a pivotal technique in software security for uncovering memory safety violations and logic ﬂaws [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13], [14], [15], [16], [17], [18]."
+> p.11: "As shown in Table III, ProteusFuzz discovered 21 previously unknown bugs across mature libraries, with 13 already ﬁxed— including two high-severity issues (CVE-2025-64506 [28] and CVE-2025-11961 [27])."
+> p.11: "Notably, ProteusFuzz uniquely uncovered 12 0-day bugs missed by all baselines. This capability stems from our Coverage-Aware Diagnostic Agent, which dynamically synthesizes targeted harnesses and seeds to bypass execution blockers."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.10: "The core fuzzing orchestration is managed by our intelligent agent, implemented using claude-haiku-45-20251001 [32]."
+> p.10: "Grok-4 [34] is employed in two distinct roles: as a seed creator and as a harness creator."
+> p.14: "Our framework employs two specialized LLMs for seed generation and harness generation, coordinated by a central analysis agent."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.7: "ProteusFuzz bridges this gap using a Retrieval-Augmented Generation (RAG) pipeline. We segment the library’s ofﬁcial documentation and implementation comments into semantically coherent chunks and store them in a vector database."
+> p.7: "For each scheduled API set, ProteusFuzz assembles a comprehensive prompt that acts as a blueprint for the synthesis engine."
+> p.10: "The agent uses carefully designed prompts incorporating source level details such as function signatures, class hierarchies and prior execution feedback to guide Grok-4 in delivering outputs."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.2: "Adaptive Closed-Loop Fuzzing Framework: We propose and open-source ProteusFuzz,1 an adaptive framework that extends the static capabilities of PromeFuzz with an agent-based, closed-loop architecture."
+> p.10: "The overall implementation comprises approximately 9,500 lines of Python code, 900 lines of C++ code, and 362 lines of prompts, which are open-sourced to facilitate reproducibility."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "This article has supplementary downloadable material available at https://doi.org/10.1109/TDSC.2026.3730860, provided by the authors."
+> p.10: "Dataset: We selected 20 real-world libraries from recent fuzzing research. Detailed information, including library versions and branch counts, is provided in Table I."
+> p.10: "Since CKGFuzzer was unable to generate valid harnesses for a substantial portion of the dataset, we followed prior work and used the pre-generated harnesses released by its authors."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "That work successfully demonstrated that injecting static knowledge into LLMs can solve the “cold start” problem, allowing automated tools to produce executable harnesses for a wide range of libraries without human intervention."
+> p.8: "To maintain correctness and auditability, the agent performs only blocker identiﬁcation and high-level remediation decisions. It does not directly generate seeds or drivers."
+> p.10: "During runtime, the agent monitors coverage information and crash reports produced by PromeFuzz, identiﬁes uncovered lines, and formulates targeted actions to overcome execution blockers."
+> p.14: "Concurrently, the reasoning traces produced during the solving phase, along with sanitizer reports and execution contexts, provide valuable signals for downstream triage, helping analysts distinguish realistic bugs from artifacts of API misuse."
+
+## Reported results (verbatim numbers)
+> p.1: "Evaluation on 20 widely used C/C++ libraries shows that ProteusFuzz improves average branch coverage by 16.18% over PromeFuzz, 27.24% over PromptFuzz, 16.80% over CKGFuzzer, 43.12% over OSS-Fuzz-Gen, and 32.10% over OSS-Fuzz."
+> p.1: "It also discovered 21 previously unknown bugs, 15 of which were conﬁrmed or ﬁxed, including two assigned CVE IDs."
+> p.12: "ProteusFuzz reports 18 true positives with only 3 false positives, achieving a precision of 85.71%, higher than PromeFuzz (60%), PromptFuzz (2.56%), CKGFuzzer (0%), and OSS-Fuzz-Gen (2.78%)."
+> p.13: "Across 20 libraries, AT discovered 18 0-day bugs. After deduplicating reported bugs by root cause, the entire experiment yielded 21 distinct 0-day bugs."
+=====END R0643=====

@@ -1,0 +1,99 @@
+=====BEGIN R0580=====
+# R0580 — LLM-Assisted Security Vulnerability Analysis for Educational Websites: Risk Identification via LLM-EduAttackGraph
+Venue/year: IEEE Internet of Things Journal, 2026  ·  DOI: 10.1109/jiot.2025.3631562
+Text: 17 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Date of publication 19 November 2025; date of current version 8 January 2026."
+> p.1: "IEEE INTERNET OF THINGS JOURNAL, VOL. 13, NO. 2, 15 JANUARY 2026"
+### IC2
+> p.1: "Received 15 August 2025; revised 14 October 2025; accepted 7 November 2025."
+> p.1: "IEEE INTERNET OF THINGS JOURNAL, VOL. 13, NO. 2, 15 JANUARY 2026"
+### IC3
+> p.1: "Rather than serving as a fully automated monitoring system, LLM-EduAttackGraph operates as a human-in-the-loop assistant, combining expert knowledge with the analytical capabilities of LLMs to help identify potential penetration paths based on network ﬁngerprint information."
+> p.2: "Rather than performing full automation, LLMEduAttackGraph operates in a human-in-the-loop manner to support expert analysis."
+### IC4
+> p.1: "To address this gap, we introduce LLM-EduAttackGraph, a specialized tool designed to assist in vulnerability detection by leveraging large language models (LLMs)."
+> p.2: "We adopted a coordinated vulnerability disclosure approach to conduct penetration testing on university websites, including those of ﬁrst- and second-level colleges within universities, as well as websites of education bureaus in selected regions of mainland China."
+### EC1
+> p.6: "This prompt is passed to an LLM—speciﬁcally, DeepSeek—to generate a comprehensive and informed response."
+> p.7: "The generated prompt is input into the LLM (primarily DeepSeek)."
+### EC2
+> p.3: "LLM-EduAttackGraph workﬂow terminates at the generation of vulnerability analysis and remediation recommendations and does not involve the execution of actual exploit payloads."
+> p.3: "In contrast, LLM-EduAttackGraph does not pursue fully automated attacks; instead, it is positioned as an intelligent auxiliary analysis system, which maintains high targeting while achieving low resource consumption, inherent defense orientation, and a clear, traceable decision-making process."
+### EC3
+> p.1: "The digital transformation of educational systems has signiﬁcantly optimized administrative workﬂows and enhanced the user experience for educators and learners. However, the accumulation of sensitive personal data on educational websites has made them prime targets for cyber threats."
+> p.2: "Therefore, the data information security of educational websites, especially universities, has become an issue that requires in-depth research."
+### EC4
+> p.1: "Using LLM-EduAttackGraph, we have so far identiﬁed 961 penetration vulnerabilities across educational websites in mainland China—a number that continues to grow as analysis progresses."
+> p.3: "Designed Speciﬁcally for Web Penetration: LLM-EduAttackGraph employs a Web application-oriented security analysis paradigm."
+### EC5
+> p.1: "Received 15 August 2025; revised 14 October 2025; accepted 7 November 2025."
+> p.1: "IEEE INTERNET OF THINGS JOURNAL, VOL. 13, NO. 2, 15 JANUARY 2026"
+
+## study_type
+Current value: not coded yet
+> p.1: "Using LLM-EduAttackGraph, we have so far identiﬁed 961 penetration vulnerabilities across educational websites in mainland China—a number that continues to grow as analysis progresses."
+> p.7: "To evaluate the vulnerability identiﬁcation performance of LLM-EduAttackGraph, this study constructed a dataset containing 90 test samples, including 50 vulnerability data (25 Chinese and 25 English samples each) and 40 nonvulnerability data (15 Chinese and 25 English samples)."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "To address this gap, we introduce LLM-EduAttackGraph, a specialized tool designed to assist in vulnerability detection by leveraging large language models (LLMs)."
+> p.2: "We adopted a coordinated vulnerability disclosure approach to conduct penetration testing on university websites, including those of ﬁrst- and second-level colleges within universities, as well as websites of education bureaus in selected regions of mainland China."
+> p.3: "LLM-EduAttackGraph workﬂow terminates at the generation of vulnerability analysis and remediation recommendations and does not involve the execution of actual exploit payloads."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.3: "Such a purely defensive positioning eliminates the possibility of the tool being abused."
+> p.3: "In contrast, LLM-EduAttackGraph does not pursue fully automated attacks; instead, it is positioned as an intelligent auxiliary analysis system, which maintains high targeting while achieving low resource consumption, inherent defense orientation, and a clear, traceable decision-making process."
+> p.16: "The system is exclusively designed to assist educational organizations in enhancing their network security capabilities; any unauthorized penetration testing or malicious exploitation is strictly prohibited."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "Third, the internal state transitions and decision-making processes of multiagent systems are akin to a black box, resulting in poor interpretability and hindering administrators from conducting audits, reviews, and trust analysis of results."
+> p.4: "LLM-EduAttackGraph operates in two main stages. First, we perform comprehensive website ﬁngerprinting using our custom-designed Website Fingerprinting module, which scans the target website and collects key structural and component-level information."
+> p.6: "This prompt is passed to an LLM—speciﬁcally, DeepSeek—to generate a comprehensive and informed response."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.6: "The vulnerability reasoning process in LLM-EduAttackGraph follows a structured pipeline that integrates historical vulnerability data, vector-based retrieval, and LLM generation."
+> p.7: "This process culminates in the formation of an input text with explicit contextual orientation, which serves to guide the LLM in conducting reasoning grounded in precise domain knowledge of vulnerabilities."
+> p.15: "By adopting the RAG framework, LLM-EduAttackGraph enables precise matching and in-depth semantic reasoning between this globally standardized vulnerability knowledge and the real-time ﬁngerprint features of any target website."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.7: "https://github.com/Threekiii/Awesome-POC, as an important historical vulnerability information repository, provides abundant vulnerability example data."
+> p.7: "To evaluate the vulnerability identiﬁcation performance of LLM-EduAttackGraph, this study constructed a dataset containing 90 test samples, including 50 vulnerability data (25 Chinese and 25 English samples each) and 40 nonvulnerability data (15 Chinese and 25 English samples)."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Rather than serving as a fully automated monitoring system, LLM-EduAttackGraph operates as a human-in-the-loop assistant, combining expert knowledge with the analytical capabilities of LLMs to help identify potential penetration paths based on network ﬁngerprint information."
+> p.2: "Rather than performing full automation, LLMEduAttackGraph operates in a human-in-the-loop manner to support expert analysis."
+> p.3: "In contrast, LLM-EduAttackGraph does not pursue fully automated attacks; instead, it is positioned as an intelligent auxiliary analysis system, which maintains high targeting while achieving low resource consumption, inherent defense orientation, and a clear, traceable decision-making process."
+> p.14: "Currently, the ability of automated tools to detect logical ﬂaws is generally not as eﬀective as manual detection. LLM-EduAttackGraph does not yet support the detection of logical ﬂaws."
+
+## Reported results (verbatim numbers)
+> p.1: "Using LLM-EduAttackGraph, we have so far identiﬁed 961 penetration vulnerabilities across educational websites in mainland China—a number that continues to grow as analysis progresses."
+> p.7: "Experimental results show that the model demonstrated exceptional accuracy in the binary classiﬁcation task, achieving an overall identiﬁcation accuracy of 98.89%."
+> p.8: "The search function was only invoked when vulnerability data were successfully identiﬁed, with an average processing time of 79.04 s; processing nonvulnerability data required only 9.29 s, reﬂecting the capability to dynamically optimize resource allocation according to task complexity."
+> p.10: "In this experiment, 535 security vulnerabilities related to weak passwords and default passwords were identiﬁed, accounting for 55.61% of the total identiﬁed vulnerabilities."
+=====END R0580=====

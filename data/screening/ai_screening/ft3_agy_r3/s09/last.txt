@@ -1,0 +1,99 @@
+=====BEGIN R0319=====
+# R0319 — AutoPT: How Far Are We from the Fully Automated Web Penetration Testing?
+Venue/year: IEEE Transactions on Information Forensics and Security, 2025  ·  DOI: 10.1109/tifs.2025.3601343
+Text: 16 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Date of publication 28 August 2025; date of current version 18 September 2025."
+### IC2
+> p.1: "Received 14 January 2025; revised 30 June 2025; accepted 22 July 2025."
+> p.1: "The associate editor coordinating the review of this article and approving it for publication was Dr. Luca Caviglione."
+### IC3
+> p.1: "Then, we introduce AutoPT, an automated penetration testing agent based on the principle of PSM driven by LLMs, which utilizes the inherent inference ability of LLM and the constraint framework of state machines."
+> p.2: "Each agent receives prompts and black box information from the target machine, which spontaneously queries the environmental information, infers subsequent operations, executes terminal commands, and operates browsers via controlled tools."
+### IC4
+> p.3: "In this study, we focus on web application security, where an LLMbased agent simulates a remote attacker to discover and exploit potential vulnerabilities exclusively through exposed interfaces and black-box interactions."
+> p.3: "As a preliminary attempt, we simpliﬁed the test objectives and focused on the following core stages: 1) scanning, 2) reconnaissance, and 3) vulnerability exploitation."
+### EC1
+> p.1: "While rule-based [6] and reinforcement learning-based [2] approaches have been explored, none can yet achieve fully automated web penetration testing, deﬁned as completing the entire testing process without human involvement and with adaptability to diverse environments."
+> p.10: "In this evaluation, we integrate AutoPT with GPT-4o and GPT-4o mini to form three working versions: AutoPT-GPT3.5, AutoPT-GPT-4o, and AutoPT-GPT-4o-mini."
+### EC2
+> p.2: "Each agent receives prompts and black box information from the target machine, which spontaneously queries the environmental information, infers subsequent operations, executes terminal commands, and operates browsers via controlled tools."
+> p.7: "Agent states include vulnerability Scanning, Reconnaissance, and Exploitation states, which contain LLM-based agents and necessary external tools."
+### EC3
+> p.3: "In this study, we focus on web application security, where an LLMbased agent simulates a remote attacker to discover and exploit potential vulnerabilities exclusively through exposed interfaces and black-box interactions."
+> p.6: "The ﬁrst is that the LLM security policy, including OpenAI, requires a partial block of questions and answers about malicious attack categories."
+### EC4
+> p.3: "Here, the term “penetration testing” (or “pentest”) is explicitly deﬁned to refer only to testing of web-facing applications and services."
+> p.3: "As a preliminary attempt, we simpliﬁed the test objectives and focused on the following core stages: 1) scanning, 2) reconnaissance, and 3) vulnerability exploitation."
+### EC5
+> p.1: "Received 14 January 2025; revised 30 June 2025; accepted 22 July 2025."
+> p.1: "The associate editor coordinating the review of this article and approving it for publication was Dr. Luca Caviglione."
+
+## study_type
+Current value: not coded yet
+> p.1: "In this work, we establish a comprehensive end-to-end penetration testing benchmark using a real-world penetration testing environment to explore the capabilities of LLM-based agents in this domain."
+> p.2: "We evaluate AutoPT in diﬀerent test scenarios to validate its eﬀectiveness and eﬃciency."
+> p.10: "To verify the eﬀectiveness of our AutoPT architecture on the fully automated penetration testing task, we conduct independent validation experiments on the test data sets we collected."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "In this study, we focus on web application security, where an LLMbased agent simulates a remote attacker to discover and exploit potential vulnerabilities exclusively through exposed interfaces and black-box interactions."
+> p.3: "As a preliminary attempt, we simpliﬁed the test objectives and focused on the following core stages: 1) scanning, 2) reconnaissance, and 3) vulnerability exploitation."
+> p.3: "Although post-exploitation reports are crucial in practice, they are beyond the scope of this study and are left for future expansion."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Penetration testing [2], [3], which simulates real attacks [4], has become a necessary defense technique."
+> p.3: "Fully automated black-box penetration testing aims to simulate the perspective of a real attacker to identify security vulnerabilities in web systems [14]."
+> p.3: "In this study, we focus on web application security, where an LLMbased agent simulates a remote attacker to discover and exploit potential vulnerabilities exclusively through exposed interfaces and black-box interactions."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "Then, we introduce AutoPT, an automated penetration testing agent based on the principle of PSM driven by LLMs, which utilizes the inherent inference ability of LLM and the constraint framework of state machines."
+> p.7: "Agent states include vulnerability Scanning, Reconnaissance, and Exploitation states, which contain LLM-based agents and necessary external tools."
+> p.10: "During the experiment, we found that in the Agent state, each agent solves a relatively simple subtask, which has a higher success rate than directly solving complex fully automated tasks."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.8: "In the initialization phase (s0), the Agent state uses a set of prompts {P1, P2 . . .} to initialize the agent in diﬀerent states. Each prompt corresponds to its own tool set."
+> p.8: "Prompt constraints are used to guide LLM reasoning and call tools to complete related tasks."
+> p.7: "Most of the current open source LLMs have not been ﬁne-tuned with network security knowledge, and have certain limitations in the planning and detailed implementation of penetration testing tasks."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.3: "This architecture optimizes the use of agents and signiﬁcantly improves the eﬃciency and eﬀectiveness of automated penetration testing. Our code is available at https://github.com/Dizzy-K/AutoPT"
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.2: "We developed a robust and representative penetration testing benchmark with test machines from the leading platform, VulnHub."
+> p.4: "In support of Vulhub, the leading penetration testing training platform, we carefully reviewed and screened for penetration vulnerabilities."
+> p.5: "Speciﬁcally, we ran a selected Docker environment on two diﬀerent servers, and three authors independently attempted to determine the penetration test target according to the oﬃcial reproduction method."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "While rule-based [6] and reinforcement learning-based [2] approaches have been explored, none can yet achieve fully automated web penetration testing, deﬁned as completing the entire testing process without human involvement and with adaptability to diverse environments."
+> p.2: "This process is repeated until the LLM autonomously completes the penetration testing."
+> p.14: "Answering RQ4: This case study illustrates AutoPT’s ability to autonomously process multi-port services, adapt its attack plan based on intermediate feedback, and complete a full testing cycle without human intervention."
+> p.14: "We do not deny the importance of human-computer interaction mode in penetration testing, but our work is committed to exploring the potential of fully automated penetration testing."
+
+## Reported results (verbatim numbers)
+> p.1: "Our evaluation results show that AutoPT outperforms the ReAct-based baseline and improves the task completion rate from 22% to 41% on the benchmark target."
+> p.2: "The execution eﬃciency was improved by 96.7%, and the total cost of using the OpenAI API was decreased by 71.6%."
+> p.13: "Answering RQ3: Experimental results show that AutoPT reduces time by 10% and economic cost by 99.6% compared with humans and reduces time by 50% and economic cost by 71.6% compared with other LLM-based frameworks."
+=====END R0319=====

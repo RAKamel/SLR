@@ -1,0 +1,190 @@
+=====BEGIN R0439=====
+# R0439 — KGAgent4CTI: unlocking the power of LLM in threat intelligence
+Venue/year: Cybersecurity, 2026  ·  DOI: 10.1186/s42400-025-00458-2
+Text: 23 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.2: "Yang et al. Cybersecurity (2026) 9:76 Page 2 of 23"
+> p.21: "Received: 19 November 2024 Accepted: 21 July 2025"
+### IC2
+> p.21: "Received: 19 November 2024 Accepted: 21 July 2025"
+> p.23: "Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+### IC3
+> p.3: "At the knowledge representation level, each agent is endowed with independent memory spaces and dedicated toolchains, thereby mitigating semantic interference stemming from task coupling."
+> p.5: "In this paper, we designed and implemented an LLM-based multiagent framework composed of multiple interacting intelligent agents that work together to automate the abstraction of unstructured threat intelligence text into a knowledge graph."
+### IC4
+> p.1: "Constructing attack knowledge graphs from CTI provides critical support for attack chain reconstruction and defensive decision-making."
+> p.6: "The system automatically parses threat intelligence from various sources, extracts entity-relationship triples, and identifies corresponding attack patterns according to the MITRE ATT&CK framework."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.3: "We implemented KGAgent4CTI and evaluated it using 358 techniques and 481 sub-techniques extracted from the official MITRE ATT&CK website, alongside over 500 threat intelligence reports gathered from various sources."
+> p.13: "In this section, we evaluate the accuracy of KGAgent4CTI as a CTI report parser in extracting attack knowledge graphs and identifying attack techniques."
+> p.17: "We designed a question-based user study to assess how much KGAgent4CTI helps threat intelligence analysts."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Cyber threat intelligence (CTI) serves as the cognitive hub for cybersecurity defense, deeply integrating the domain knowledge of security experts with the characteristics of attack behaviors."
+> p.6: "The system automatically parses threat intelligence from various sources, extracts entity-relationship triples, and identifies corresponding attack patterns according to the MITRE ATT&CK framework."
+> p.19: "By accurately extracting attack chains and techniques from unstructured CTI reports, KGAgent4CTI facilitates threat detection and enables attack attribution through cross-report correlation analysis."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "By systematically collecting, analyzing, and applying comprehensive information on cyber threats, CTI can facilitate a strategic shift of security teams from passive defense to proactive defense, mitigating the information asymmetry in cyber warfare"
+> p.19: "When a new attack group or malware emerges, previously identified threat entities with similar characteristics can be analyzed to assist in attack attribution and to develop targeted defense strategies."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "Functionally, this architecture comprises five types of specialized agents: pre-processing, entity recognition, relation inference, technique identification, and knowledge graph fusion."
+> p.6: "To improve the accuracy and efficiency of the threat intelligence knowledge graph construction process, we propose a multi-agent architecture that decomposes complex tasks into granular ones."
+> p.16: "To maximize the potential of the LLM, we designed a multi-agent structure that breaks down complex tasks into smaller, more specific tasks handled by agents with different skills and expertise."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "Moreover, we have designed an intelligent iterative Retrieval-Augmented Generation (RAG) engine. This engine, through a four-layer progressive optimization process, transcends the limitations of traditional static knowledge integration (for C2)."
+> p.8: "We included a few carefully selected examples in the template, providing direct guidelines for the entity extraction task, which can significantly improve the performance."
+> p.8: "It constructs a three-step reasoning process based on the Chain of Thought (CoT) method (Ma et al. 2023; Wei et al. 2022), using the entity list JSON file output by A_entity and the corresponding threat intelligence chunks."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.10: "Therefore, we scraped the MITRE ATT&CK website for the IDs, names, and descriptions of 358 techniques and 481 sub-techniques."
+> p.13: "To this end, we scraped 525 real-world CTI reports from open-source intelligence websites such as Symantec Enterprise Blogs, Cisco Talos Intelligence Group, etc."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "This system supports unattended operation from multi-source heterogeneous intelligence parsing to knowledge graph generation and has been successfully applied in practical scenarios such as Advanced Persistent Threat (APT) attack chain reconstruction."
+> p.5: "LLMs provide robust natural language understanding and generation capabilities, enabling agents to perform complex thinking, planning, and decision-making processes without direct human intervention."
+> p.8: "The predefined entity types were initially configured by cybersecurity experts to align with domain-specific requirements. This process is a one-time setup and does not require repeated human involvement."
+> p.17: "Participants assessed pre-generated knowledge graphs without intervening in the KG construction process, demonstrating the system’s autonomy in production environments."
+
+## Reported results (verbatim numbers)
+> p.1: "Our experimental results indicate that, compared with state-of-the-art methods, KGAgent4CTI demonstrates significant improvements, achieving an attack technique identification precision of 92.3% while also reducing the need for manual intervention and computational resources."
+> p.15: "KGAgent4CTI successfully identified 9 out of these 11 previously unseen techniques, achieving a precision of 92.3%, a recall of 81.2%, and an F1-score of 86.4%."
+> p.17: "KGAgent4CTI successfully identified 18,069 entity instances, 9,023 relationship instances, and 4,095 attack technique instances. Overall, the attack process description in each report typically contains 7.8 techniques and 8.2 unique IOCs (e.g., URLs, IP addresses, MD5 hashes)."
+> p.18: "The average processing time per CTI report is 82.7 ± 11.7 s, and the system achieves a parallel throughput of 3.7 reports per minute, making it well-suited for highfrequency threat intelligence analysis scenarios."
+=====END R0439=====
+=====BEGIN R0480=====
+# R0480 — FORGE: Self-Evolving Agent Memory with No Weight Updates via Population Broadcast
+Venue/year: ACM CAIS ’26, 2026  ·  DOI: 10.1145/3786335.3813155
+Text: 19 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "ACM CAIS ’26, San Jose, CA, USA © 2026 Copyright held by the owner/author(s)."
+> p.1: "In ACM Conference on AI and Agentic Systems (ACM CAIS ’26), May 26–29, 2026, San Jose, CA, USA."
+### IC2
+> p.1: "In ACM Conference on AI and Agentic Systems (ACM CAIS ’26), May 26–29, 2026, San Jose, CA, USA. ACM, New York, NY, USA, 19 pages. https://doi.org/10.1145/3786335.3813155"
+### IC3
+> p.1: "We propose FORGE (FailureOptimized Reflective Graduation and Evolution), a staged, population-based protocol that evolves prompt-injected natural-language memory for hierarchical ReAct agents."
+> p.3: "At each environment step, a top-level Planner selects the final defense action while delegating two sub-tasks to on-demand (implemented as tools) ReAct sub-agents: Analyst (interprets host-level observations) and ActionChooser (ranks valid actions with justification)."
+### IC4
+> p.1: "We evaluate on CybORG CAGE-2, a stochastic network-defense POMDP at a 30-step horizon against the B_line attacker, where all four tested LLM families (Gemini2.5-Flash-Lite, Grok-4-Fast, Llama-4-Maverick, Qwen3-235B) exhibit strongly negative, heavy-tailed zero-shot rewards."
+> p.11: "We evaluate the protocol on the CAGE-2 autonomous cyber-defense challenge [1, 16], a partially observable Markov decision process (POMDP) where a blue defender protects an enterprise network against an automated red attacker."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "We evaluate on CybORG CAGE-2, a stochastic network-defense POMDP at a 30-step horizon against the B_line attacker, where all four tested LLM families (Gemini2.5-Flash-Lite, Grok-4-Fast, Llama-4-Maverick, Qwen3-235B) exhibit strongly negative, heavy-tailed zero-shot rewards."
+> p.5: "We evaluate FORGE on CybORG CAGE-2 [8, 16], a cybersecurity gym environment modelled as POMDP where a blue defender protects a 13-host enterprise network against an automated red attacker over a 30-step horizon"
+> p.6: "We compare four conditions (zero-shot, Reflexion, FORGE, and FORGE without graduation) across four model families and three memory representations (Table 3)."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "At each environment step, a top-level Planner selects the final defense action while delegating two sub-tasks to on-demand (implemented as tools) ReAct sub-agents: Analyst (interprets host-level observations) and ActionChooser (ranks valid actions with justification)."
+> p.11: "The defender can push the attacker back to earlier states via remediation actions, creating a dynamic tug-of-war."
+> p.11: "Restore ℎ: Reimage ℎ to a clean state (high cost, guarantees remediation)."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.10: "We frame FORGE strictly for defensive decision-making but recognize the dual-use potential of cybersecurity automation."
+> p.11: "We evaluate the protocol on the CAGE-2 autonomous cyber-defense challenge [1, 16], a partially observable Markov decision process (POMDP) where a blue defender protects an enterprise network against an automated red attacker."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "At each environment step, a top-level Planner selects the final defense action while delegating two sub-tasks to on-demand (implemented as tools) ReAct sub-agents: Analyst (interprets host-level observations) and ActionChooser (ranks valid actions with justification)."
+> p.3: "Sub-agents are instantiated on-demand within the Planner’s reasoning loop with their own prompts and memory."
+> p.4: "A dedicated learning agent using the same underlying LLM, Reflector (for Rules) or Exemplifier (for Examples), analyzes the trajectory up to the failure point together with the environment state and synthesizes a knowledge artifact"
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "We propose FORGE (FailureOptimized Reflective Graduation and Evolution), a staged, population-based protocol that evolves prompt-injected natural-language memory for hierarchical ReAct agents."
+> p.3: "Memory is stored on disk and re-injected into each agent’s system prompt at every attempt, with a fixed capacity to prevent unbounded context growth."
+> p.9: "Within this benchmark, these results suggest that evolving interpretable natural-language memory provides a viable adaptation path for prompt-only learning in stochastic POMDPs where weight updates are infeasible, and encourage further research into alternative strategies."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.9: "The archived artifact is available at https://doi.org/10.5281/zenodo.19907612; the development repository is available at https://github.com/isbogdanov/forge-protocol."
+> p.10: "The artifact supporting this paper is archived on Zenodo at https: //doi.org/10.5281/zenodo.19907612. The development repository is available at https://github.com/isbogdanov/forge-protocol."
+> p.10: "The archived artifact contains the implementation of the FORGE protocol, the experiment runner, container specification, API-key template, and configuration files for running the population-broadcast and Reflexion-style baselines."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.10: "No human-subject data, personally identifiable information, or user-generated content is collected; all results are based on simulator-generated traces."
+> p.11: "Full raw LLM-provider transcripts and evolved memory artifacts from the original study are not bundled in the public artifact because of storage size and API cost."
+> p.11: "The paper itself reports the per-instance evaluation scores used for the aggregate statistics; the artifact is intended to let readers inspect the implementation, verify the protocol configuration, and rerun selected FORGE or Reflexion conditions under the documented setup."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "A critical design constraint is that no external oracle or stronger model is used: the same LLM generates actions and synthesizes memory."
+> p.3: "Dynamic memory is initially empty and accumulates knowledge artifacts generated by the learning agents during training."
+> p.4: "The instance with the highest checkpoint return among active (non-graduated) instances is designated the champion, and its complete memory state replaces the memory of every other active instance."
+> p.10: "A run creates an experiment directory containing the copied configuration, stage-level summaries, workspaces with the learned memory snapshots, final evaluation reports, aggregate summaries, runtime logs, and connector token-usage logs for that run."
+
+## Reported results (verbatim numbers)
+> p.2: "Champion broadcast improves performance by 29–72% over the Reflexion baseline in all 12 model-representation conditions and reduces catastrophic-failure rates to as low as ∼1%;"
+> p.6: "The peak observed checkpoint return reaches −3.60 (Gemini Rules), approaching the DRL top score of −3.47, although post-session evaluation means remain lower due to sampling variance."
+> p.6: "In the replicated Gemini study (7 sessions per condition), all three representations yield large improvements over the zeroshot baseline (−189.6): Examples −24.5 ± 21.1, Rules −30.6 ± 37.0, and Mixed −32.2 ± 28.1."
+> p.7: "In the replicated Gemini study (Figure 4, Panel B), Rules consumes ∼106M total tokens compared to ∼177M for Examples and ∼188M for Mixed, a ∼40% cost reduction."
+=====END R0480=====

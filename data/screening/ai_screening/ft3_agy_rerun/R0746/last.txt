@@ -1,0 +1,95 @@
+=====BEGIN R0746=====
+# R0746 — Enabling Multi-Agent Penetration Testing Environments for Software Vulnerability Detection
+Venue/year: Journal of Information Security, 2026  ·  DOI: 10.4236/jis.2026.174023
+Text: 26 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received: September 29, 2026 Accepted: October 24, 2026 Published: October 27, 2026"
+> p.1: "How to cite this paper: Madisetti, R.K., Chawla, S. and Madisetti, V.K. (2026) Enabling Multi-Agent Penetration Testing Environments for Software Vulnerability Detection. Journal of Information Security, 17, 514-539."
+### IC2
+> p.1: "How to cite this paper: Madisetti, R.K., Chawla, S. and Madisetti, V.K. (2026) Enabling Multi-Agent Penetration Testing Environments for Software Vulnerability Detection. Journal of Information Security, 17, 514-539."
+> p.1: "Received: September 29, 2026 Accepted: October 24, 2026 Published: October 27, 2026"
+### IC3
+> p.1: "To contend with this issue, we propose an innovative penetration testing framework that incorporates natural language processing, utilizing large language model (LLM) driven multi-agent systems to automate and expedite vulnerability detection."
+> p.13: "The architecture utilizes LangGraph’s multi-agent design patterns, where each agent uses ReAct style agent templates."
+### IC4
+> p.1: "The framework demonstrates versatility in detecting multiple vulnerability classes, including SQL injection, Cross-Site Scripting (XSS), Cross-Site Request Forgery (CSRF), file upload vulnerabilities, and other different types, all while maintaining efficiency and cost-effectiveness throughout the testing process."
+> p.8: "We adopt a proactive approach designed to identify vulnerabilities that may be exploited in real-world contexts."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "Extensive evaluations on more than 20 CVE test cases reveal that the framework substantially enhances detection capabilities, reduces the overall burden of testing, and offers a practical pathway towards more secure software ecosystems."
+> p.13: "In this investigation, we conduct an evaluation of the proposed framework for identifying vulnerabilities by implementing an optimized workflow."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "By integrating insights from established exploit signatures and AIdriven fuzzing techniques, our framework, LLMAZD, preemptively examines target software within a controlled setting, effectively identifying both zeroday and one-day exploits, as well as system vulnerabilities, in a cost-effective manner."
+> p.9: "The agent’s primary function is to systematically explore all potential pathways within a specific application and identify elements that could be vulnerable to exploitation."
+> p.11: "Figure 4 illustrates a summarized workflow, outlining the process from the initial execution (Step 1) to the generation of the final vulnerability report."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.10: "We have developed three task-specific cybersecurity agents capable of producing outputs consistent with their attack signatures."
+> p.21: "Given the prevailing trends in exploitation, frameworks such as LLMAZD provide a viable solution for organizations to conduct internal assessments and continuously fortify their security defenses."
+> p.22: "Given the dual-use nature and the potential for misuse inherent in this work, we recognize the necessity of a cautious approach."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "To contend with this issue, we propose an innovative penetration testing framework that incorporates natural language processing, utilizing large language model (LLM) driven multi-agent systems to automate and expedite vulnerability detection."
+> p.3: "We expound upon and illustrate a proactive LLM-based agent system distinguished by a hierarchical design pattern, which integrates multiple sub-teams, alongside an array of tools and databases, to efficiently detect zero-day vulnerabilities."
+> p.13: "The architecture utilizes LangGraph’s multi-agent design patterns, where each agent uses ReAct style agent templates."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.8: "In lieu of employing an extensive document-based knowledge base with Retrieval-Augmented Generation (RAG), we implement a more streamlined strategy by pre-loading context, akin to Cache-Augmented Generation [12]."
+> p.8: "Each agent is furnished with a customized prompt, an output schema for generation, and a selective assortment of documents that provide illustrative data on various types of attacks."
+> p.10: "Through these prompts, an agent can be aligned and adapted to assume a role necessary for the completion of a realworld task."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.22: "Consequently, while we have endeavored to maintain as much transparency as possible in the implementation of the framework, we have elected to withhold certain elements, including the specifically crafted prompts and resource documents utilized within it, excluding those from CWE."
+> p.22: "Nonetheless, the prompts shall be made available upon special request, contingent on appropriate verification processes."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.13: "The procedure commences with the manual selection of a web-based CVE entry, which comprises both a hyperlink to the affected software and a comprehensive description of the identified bug."
+> p.14: "We conduct tests on a series of vulnerabilities cataloged in the CVE database."
+> p.22: "Furthermore, all testing conducted on third-party vulnerable software, as cataloged in the CVE, was performed within a sandbox environment to mitigate any potential risks to actual users."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.8: "Building on the idea that LLM agents are powerful but not yet perfect, we incorporated a human feedback module to monitor the agent’s interaction with its environment."
+> p.11: "Each newly generated payload is guaranteed to be unique due to human oversight; additionally, the agent monitors previous queries and verifies whether the execution against a test field was successful."
+> p.11: "Upon a failed payload execution or unsuccessful attempt to classify a vulnerability, the agent re-queries the Fuzzing agent (under human supervision) with sufficient context until an execution is successful."
+
+## Reported results (verbatim numbers)
+> p.14: "At the testing phase, the gpt-4o-mini incurs a cost of $0.15 per million input tokens and $0.60 per million output tokens."
+> p.16: "The framework demonstrated efficiency in detecting these vulnerabilities, with exploitation requiring between 5 to 10 steps."
+> p.17: "Although full screening may increase runtime and cost, tables in Section 5 show that the additional expense is negligible, even a 100 exploration steps incur only about $0.12."
+> p.24: "In contrast, HPTSA [2], a fully autonomous framework, was able to exploit the tested vulnerability, but only after multiple runs with specialized prompts and carefully designed initial instructions, achieving a success rate of just 18%."
+=====END R0746=====

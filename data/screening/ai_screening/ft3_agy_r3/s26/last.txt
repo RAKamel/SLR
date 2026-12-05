@@ -1,0 +1,203 @@
+=====BEGIN R0713=====
+# R0713 — Cyber Digital Twin-Enabled Security Attack-Defense Target Range for Vocational Training: Integrating RTK with Lightweight Federated Learning
+Venue/year: CNSSE 2026  ·  DOI: 10.1145/3803633.3803641
+Text: 6 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "In 2026 6th International Conference on Computer Network Security and Software Engineering (CNSSE 2026), February 06–08, 2026, Qingdao, China. ACM, New York, NY, USA, 6 pages."
+> p.1: "CNSSE 2026, Qingdao, China © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2195-3/2026/02 https://doi.org/10.1145/3803633.3803641"
+### IC2
+> p.1: "In 2026 6th International Conference on Computer Network Security and Software Engineering (CNSSE 2026), February 06–08, 2026, Qingdao, China. ACM, New York, NY, USA, 6 pages."
+> p.1: "This work is licensed under a Creative Commons Attribution-NonCommercialNoDerivatives 4.0 International License. CNSSE 2026, Qingdao, China © 2026 Copyright held by the owner/author(s)."
+### IC3
+> p.1: "(2) the Red Team Knife (RTK) toolchain augmented with Large Language Model (LLM)-driven adaptive attack agents for dynamic Cyber Kill Chain simulation;"
+> p.3: "The LLM-based Attack Path Planner operates on a domain-specific knowledge graph G=(N,E) where nodes N represent system vulnerabilities, misconfigurations, and trust relationships, while edges E denote exploitation prerequisites such as network connectivity and authentication bypass requirements."
+### IC4
+> p.2: "AI-Driven Adversarial Engine: We develop an LLM-enhanced Red Team Knife framework implementing curriculum learningbased adaptive difficulty adjustment, achieving 18% higher exploit success rates than static approaches."
+> p.3: "The Red Team Knife serves as the primary offensive execution engine within our architecture, systematically mapping the seven phases of the Cyber Kill Chain to modular, instrumentable attack vectors."
+### EC1
+> p.1: "(2) the Red Team Knife (RTK) toolchain augmented with Large Language Model (LLM)-driven adaptive attack agents for dynamic Cyber Kill Chain simulation;"
+> p.4: "The intrusion detection subsystem implements a CNN-LSTMAttention hybrid architecture optimized for resource-constrained edge deployments."
+### EC2
+> p.3: "The LLM-based Attack Path Planner operates on a domain-specific knowledge graph G=(N,E) where nodes N represent system vulnerabilities, misconfigurations, and trust relationships, while edges E denote exploitation prerequisites such as network connectivity and authentication bypass requirements."
+> p.3: "Given initial access point n0 and target state nt, the planner executes Breadth-First Search with heuristics to generate candidate attack paths."
+### EC3
+> p.1: "This paper proposes a Cyber Digital Twin (CDT)-enabled attack-defense target range that integrates three synergistic innovations: (1) a hybrid twin architecture synchronizing containerized IT/OT assets with physical IoT devices;"
+> p.6: "Sandbox-enforced ZTA boundaries ensure AI-generated attacks remain strictly pedagogical, with automatic interception of outbound exfiltration attempts and comprehensive audit trails for institutional compliance."
+### EC4
+> p.1: "The digitalization of vocational education has exposed e-commerce simulation platforms to sophisticated cyber threats, while conventional cybersecurity training suffers from static scenarios and absence of intelligent adversaries."
+> p.2: "Architecture Innovation: We propose the first Cyber Digital Twin-enabled attack-defense target range specifically designed for vocational education, integrating hybrid IT/OT asset modeling with zero-trust security boundaries."
+### EC5
+> p.1: "In 2026 6th International Conference on Computer Network Security and Software Engineering (CNSSE 2026), February 06–08, 2026, Qingdao, China. ACM, New York, NY, USA, 6 pages."
+> p.1: "This work is licensed under a Creative Commons Attribution-NonCommercialNoDerivatives 4.0 International License. CNSSE 2026, Qingdao, China © 2026 Copyright held by the owner/author(s)."
+
+## study_type
+Current value: not coded yet
+> p.1: "Experimental validation on Raspberry Pi 4B hardware demonstrates 99.2% detection accuracy with 128ms inference latency, while pedagogical trials show 57% improvement in real-time response capabilities compared to conventional CTF training."
+> p.4: "Validation was conducted at Wuhan City Vocational College using commodity hardware: 20 Raspberry Pi 4B nodes for edge processing, Dell PowerEdge R740 for CDT core and federated aggregation, and 60 student terminals."
+> p.4: "A 16-week pedagogical experiment with 120 students randomly assigned to Experimental Group (EG, n=60 using our CDT platform) and Control Group (CG, n=60 using traditional CTF challenges) assessed learning outcomes following ABET (Accreditation Board for Engineering and Technology) criteria."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "(2) the Red Team Knife (RTK) toolchain augmented with Large Language Model (LLM)-driven adaptive attack agents for dynamic Cyber Kill Chain simulation; and (3) a Lightweight Federated Learning framework (Lightweight-Fed-NIDS) employing structured pruning for real-time edge inference."
+> p.2: "AI-Driven Adversarial Engine: We develop an LLM-enhanced Red Team Knife framework implementing curriculum learningbased adaptive difficulty adjustment, achieving 18% higher exploit success rates than static approaches."
+> p.3: "The Red Team Knife serves as the primary offensive execution engine within our architecture, systematically mapping the seven phases of the Cyber Kill Chain to modular, instrumentable attack vectors."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "This paper proposes a Cyber Digital Twin (CDT)-enabled attack-defense target range that integrates three synergistic innovations: (1) a hybrid twin architecture synchronizing containerized IT/OT assets with physical IoT devices;"
+> p.2: "Architecture Innovation: We propose the first Cyber Digital Twin-enabled attack-defense target range specifically designed for vocational education, integrating hybrid IT/OT asset modeling with zero-trust security boundaries."
+> p.3: "The Red Team Knife serves as the primary offensive execution engine within our architecture, systematically mapping the seven phases of the Cyber Kill Chain to modular, instrumentable attack vectors."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "(2) the Red Team Knife (RTK) toolchain augmented with Large Language Model (LLM)-driven adaptive attack agents for dynamic Cyber Kill Chain simulation;"
+> p.3: "The LLM-based Attack Path Planner operates on a domain-specific knowledge graph G=(N,E) where nodes N represent system vulnerabilities, misconfigurations, and trust relationships, while edges E denote exploitation prerequisites such as network connectivity and authentication bypass requirements."
+> p.5: "Collaboration scores increased 48% (4.3 vs 3.1) due to multi-agent architecture necessitating coordinated defensive strategies."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "AI-Driven Adversarial Engine: We develop an LLM-enhanced Red Team Knife framework implementing curriculum learningbased adaptive difficulty adjustment, achieving 18% higher exploit success rates than static approaches."
+> p.3: "The LLM-based Attack Path Planner operates on a domain-specific knowledge graph G=(N,E) where nodes N represent system vulnerabilities, misconfigurations, and trust relationships, while edges E denote exploitation prerequisites such as network connectivity and authentication bypass requirements."
+> p.3: "Given initial access point n0 and target state nt, the planner executes Breadth-First Search with heuristics to generate candidate attack paths."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "Validation was conducted at Wuhan City Vocational College using commodity hardware: 20 Raspberry Pi 4B nodes for edge processing, Dell PowerEdge R740 for CDT core and federated aggregation, and 60 student terminals."
+> p.6: "The DFF-enabled federated architecture allows cross-institutional knowledge sharing without raw data transmission, addressing legal constraints on student data privacy (China’s Personal Information Protection Law) while benefiting from collective intelligence."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "Second, existing platforms lack adaptive adversarial mechanisms, rendering trainees unprepared for autonomous AI-driven penetration agents that dynamically adjust attack vectors based on defensive responses."
+> p.2: "The EU AI Act classifies autonomous penetration systems as high-risk, mandating human-in-the-loop oversight [12]."
+> p.3: "When trainee performance exceeds Ptarget consistently across three consecutive sessions, the system automatically escalates to sophisticated multi-vector campaigns involving lateral movement and privilege escalation."
+> p.6: "Sandbox-enforced ZTA boundaries ensure AI-generated attacks remain strictly pedagogical, with automatic interception of outbound exfiltration attempts and comprehensive audit trails for institutional compliance."
+
+## Reported results (verbatim numbers)
+> p.1: "Experimental validation on Raspberry Pi 4B hardware demonstrates 99.2% detection accuracy with 128ms inference latency, while pedagogical trials show 57% improvement in real-time response capabilities compared to conventional CTF training."
+> p.4: "Our system achieves F1-score of 99.2% with false positive rate of 0.08%, outperforming centralized approaches while eliminating singlepoint-of-failure vulnerabilities."
+> p.5: "Notably, realtime response scores improved by 57% (4.4 vs 2.8), attributable to immersive time-pressure scenarios generated by LLM-driven adaptive adversaries."
+> p.5: "Post-intervention analysis reveals EG students required 3.2 minutes average time-to-detection for APT simulations, compared to 8.7 minutes for CG, with 94% of EG participants successfully identifying kill-chain stage transitions versus 61% in CG."
+=====END R0713=====
+=====BEGIN R0739=====
+# R0739 — From Trace to Line: An Empirical Study of What Drives LLM-Based OSS Vulnerability Localization
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3721377
+Text: 14 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 20 July 2026, accepted 29 July 2026, date of publication 6 August 2026, date of current version 18 August 2026."
+> p.1: "date of publication 6 August 2026, date of current version 18 August 2026. Digital Object Identifier 10.1109/ACCESS.2026.3721377"
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Qiang Li ."
+> p.1: "Received 20 July 2026, accepted 29 July 2026, date of publication 6 August 2026, date of current version 18 August 2026. Digital Object Identifier 10.1109/ACCESS.2026.3721377"
+### IC3
+> p.1: "This paper presents a controlled empirical study of what factors help LLM agents perform project-level, line-level vulnerability localization from runtime failure evidence."
+> p.3: "The workflow follows a planner-executor design [22] because trace-to-line localization involves two different types of operations: global orchestration and local evidence inspection."
+### IC4
+> p.2: "The task begins with a vulnerable repository and reproduced failure evidence, and requires the agent to produce ranked file:line predictions for vulnerable locations."
+> p.2: "At the coarse level, the agent must connect runtime failure evidence to relevant source regions in a large codebase, reducing a repository-scale search space to a manageable set of suspicious chunks."
+### EC1
+> p.1: "This paper presents a controlled empirical study of what factors help LLM agents perform project-level, line-level vulnerability localization from runtime failure evidence."
+> p.1: "Large language models (LLMs) show promise for vulnerability discovery, yet prevailing methods often inspect code in isolation, struggle with long project contexts, and produce coarse functionor file-level predictions that offer limited guidance for targeted patches."
+### EC2
+> p.3: "The workflow follows a planner-executor design [22] because trace-to-line localization involves two different types of operations: global orchestration and local evidence inspection."
+> p.4: "The workflow proceeds through four steps: source chunking, evidence collection, hypothesis generation, and iterative feedback control."
+### EC3
+> p.1: "Large language models (LLMs) show promise for vulnerability discovery, yet prevailing methods often inspect code in isolation, struggle with long project contexts, and produce coarse functionor file-level predictions that offer limited guidance for targeted patches."
+> p.7: "Building on ARVO, we construct T2L-ARVO, a 50-case benchmark for evaluating LLM agents on evidence-guided vulnerable-line localization. Each case provides a vulnerable repository, reproduced failure evidence, patch-based ground truth, and expert-verified vulnerable lines."
+### EC4
+> p.1: "This paper presents a controlled empirical study of what factors help LLM agents perform project-level, line-level vulnerability localization from runtime failure evidence."
+> p.2: "The task begins with a vulnerable repository and reproduced failure evidence, and requires the agent to produce ranked file:line predictions for vulnerable locations."
+### EC5
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Qiang Li ."
+> p.1: "Received 20 July 2026, accepted 29 July 2026, date of publication 6 August 2026, date of current version 18 August 2026. Digital Object Identifier 10.1109/ACCESS.2026.3721377"
+
+## study_type
+Current value: not coded yet
+> p.1: "This paper presents a controlled empirical study of what factors help LLM agents perform project-level, line-level vulnerability localization from runtime failure evidence."
+> p.1: "To support systematic evaluation, we build T2L-ARVO, an expert-verified 50-case benchmark spanning five crash families in real-world open-source projects, and T2L-Agent, a modular reference agent for studying localization workflows under equal per-case budgets."
+> p.7: "Building on ARVO, we construct T2L-ARVO, a 50-case benchmark for evaluating LLM agents on evidence-guided vulnerable-line localization. Each case provides a vulnerable repository, reproduced failure evidence, patch-based ground truth, and expert-verified vulnerable lines."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "This paper presents a controlled empirical study of what factors help LLM agents perform project-level, line-level vulnerability localization from runtime failure evidence."
+> p.2: "The task begins with a vulnerable repository and reproduced failure evidence, and requires the agent to produce ranked file:line predictions for vulnerable locations."
+> p.8: "Coarse-grained detection measures whether the agent identifies a suspicious source chunk that overlaps the ground-truth vulnerable region, reflecting its ability to reduce the repository-scale search space."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Large language models (LLMs) show promise for vulnerability discovery, yet prevailing methods often inspect code in isolation, struggle with long project contexts, and produce coarse functionor file-level predictions that offer limited guidance for targeted patches."
+> p.2: "In real vulnerability triage, engineers rarely start from an isolated function; they start from observable failure evidence, such as crash inputs, sanitizer reports, stack traces, and patched revisions, and then work backward from the symptom to the root-cause statement."
+> p.12: "Third, T2L focuses on localization rather than repair. This paper does not evaluate whether the localized file:line hypotheses can lead to correct or minimal patches."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "The workflow follows a planner-executor design [22] because trace-to-line localization involves two different types of operations: global orchestration and local evidence inspection."
+> p.4: "The Planner handles repository-level tasks, including source chunking, patch indexing for evaluation, failure reproduction, and diagnostic evidence collection. The Executor then focuses on source-level reasoning, inspecting selected code context and producing ranked file:line hypotheses."
+> p.5: "Feedback control governs the iterative loop between the Planner and Executor."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "Directly prompting an LLM with an entire project is infeasible due to context-window limits and irrelevant code noise."
+> p.6: "T2L first uses runtime evidence to narrow the repository-scale search space to suspicious chunks, and then retrieves local source context to refine these coarse candidates into precise file:line hypotheses."
+> p.10: "As shown in Table 5, increasing the reasoning budget does not consistently improve localization performance."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "We introduce T2L (Trace-to-Line), a reproducible research framework that narrows repository-scale code into candidate vulnerable lines through AST-based chunking, structured diagnostic information collection, and evidence-guided refinement."
+> p.8: "We build T2L-Agent from scratch without LangChain, DSPy, or LlamaIndex to keep the core lightweight and retain fine-grained control."
+> p.8: "Our harness runs dockerized T2L-Agent instances via the Docker SDK for Python, orchestrating build–run–reproduce cycles and ensuring deterministic reproduction."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "To support systematic evaluation, we build T2L-ARVO, an expert-verified 50-case benchmark spanning five crash families in real-world open-source projects, and T2L-Agent, a modular reference agent for studying localization workflows under equal per-case budgets."
+> p.7: "Building on ARVO, we construct T2L-ARVO, a 50-case benchmark for evaluating LLM agents on evidence-guided vulnerable-line localization. Each case provides a vulnerable repository, reproduced failure evidence, patch-based ground truth, and expert-verified vulnerable lines."
+> p.7: "The final benchmark contains 50 vulnerability cases, with 10 cases from each of the five crash families summarized in Table 2."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "The Planner handles repository-level tasks, including source chunking, patch indexing for evaluation, failure reproduction, and diagnostic evidence collection. The Executor then focuses on source-level reasoning, inspecting selected code context and producing ranked file:line hypotheses."
+> p.5: "Feedback control is designed to prevent both premature stopping and uncontrolled over-analysis. Vulnerability localization often requires multiple rounds of source inspection because the first crash-related location may not be the true root cause."
+> p.7: "Its construction employs a dual validation pipeline combining manual expert review with LLM-assisted checks to ensure each case is reproducible and appropriately challenging for automated agents."
+> p.8: "Finally, expert review, supported by LLM-assisted secondary checks, verifies that each selected case is reproducible and suitable for line-level localization."
+
+## Reported results (verbatim numbers)
+> p.1: "Across these workflow-level configurations, the largest observed increase in line-level localization reaches 48.9 percentage points over the corresponding baseline, while increasing reasoning budget or adjusting sampling temperature yields limited and inconsistent benefits."
+> p.9: "Under this setting, GPT-5 leads localization at 41.7%, followed by GPT-4.1 at 38.5% and Claude 4 Sonnet at 30.5%; open-source models trail below 10%."
+> p.9: "For detection, GPT-4.1 is highest at 48.0%, with GPT-5 and Claude 4 Sonnet close behind; Gemini2.5 Pro shows limited effectiveness at 17.4%."
+> p.9: "Under this setting, GPT-5 achieves 20.0% detection and 19.0% localization, while Claude 4 Sonnet achieves 23.0% detection and 19.0% localization."
+=====END R0739=====

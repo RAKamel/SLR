@@ -1,0 +1,98 @@
+=====BEGIN R0421=====
+# R0421 — ELISAR: A Multi-Agent cybersecurity framework integrating retrieval-augmented generation for Blue, Red, and GRC operations
+Venue/year: World Wide Web (2026) 29:3  ·  DOI: 10.1007/s11280-025-01393-5
+Text: 22 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received: 10 March 2025 / Revised: 20 November 2025 / Accepted: 28 November 2025 / Published online: 9 December 2025 © The Author(s), under exclusive licence to Springer Science+Business Media, LLC, part of Springer Nature 2025"
+> p.2: "This article is an extended version of a prior publication presented at the International Conference on Management of Digital EcoSystems (MEDES 2025) [2]."
+### IC2
+> p.1: "Received: 10 March 2025 / Revised: 20 November 2025 / Accepted: 28 November 2025 / Published online: 9 December 2025 © The Author(s), under exclusive licence to Springer Science+Business Media, LLC, part of Springer Nature 2025"
+> p.2: "This article is an extended version of a prior publication presented at the International Conference on Management of Digital EcoSystems (MEDES 2025) [2]."
+### IC3
+> p.1: "Unlike conventional AI-driven models, ELISAR is designed as a collaborative multi-agent system, in which specialized agents are deployed to operate autonomously while interacting within a modular and scalable architecture."
+> p.2: "This framework leverages both Agentic AI and Retrieval-Augmented Generation (RAG) to enable intelligent collaboration between autonomous agents across cybersecurity domains."
+### IC4
+> p.1: "The defensive suite, Blue ELISAR, is composed of intelligent sub-agents, including ELISAR Honeypots for deception, ELISAR Next-Gen Firewall for real-time detection, and ELISAR Smart DLP for adaptive data protection."
+> p.1: "For penetration testing, a RAG enhanced knowledge base is utilized, curated from security assessment datasets to support proactive vulnerability exploration."
+### EC1
+> none found
+### EC2
+> p.1: "Through the integration of autonomous reasoning, contextual knowledge retrieval, and real-time adaptability, ELISAR is presented as an interpretable and domain-specialized cybersecurity assistant, in contrast to monolithic LLM-based solutions."
+> p.2: "Through its Agentic AI approach, ELISAR surpasses conventional generative AI models by integrating autonomous reasoning, knowledge retrieval, and real-time adaptability into cybersecurity operations."
+### EC3
+> p.15: "Inspired by the OWASP Top 10 for LLMs [18], Red ELISAR incorporates prompt-level defences and retrieval-augmented reasoning, enabling it to mitigate common LLM-specific failure modes such as injection attacks or hallucinated exploit steps."
+> p.21: "Future research will focus on reinforcing ELISAR’s defense mechanisms against adversarial attacks, such as backdoor attacks, memory poisoning, and prompt injection."
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "This extended version of the manuscript includes additional system design details, formal modeling, and an expanded experimental evaluation across defensive, offensive, and compliance cybersecurity domains."
+> p.13: "This section presents the empirical evaluation of ELISAR across multiple cybersecurity domains, leveraging new guidelines and datasets for robust scenario coverage."
+> p.13: "All experiments were run on a dedicated Linux server equipped with an Intel Xeon Gold 6326 24-core CPU, 256 GB of RAM, and a single NVIDIA A100 40 GB GPU."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "The defensive suite, Blue ELISAR, is composed of intelligent sub-agents, including ELISAR Honeypots for deception, ELISAR Next-Gen Firewall for real-time detection, and ELISAR Smart DLP for adaptive data protection."
+> p.1: "For penetration testing, a RAG enhanced knowledge base is utilized, curated from security assessment datasets to support proactive vulnerability exploration."
+> p.14: "Using CVE data [4] enriched with MITRE ATT&CK for AI [15], Blue ELISAR identifies threat vectors faster than the baseline models and provides more reliable defensive assessments."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "This extended version of the manuscript includes additional system design details, formal modeling, and an expanded experimental evaluation across defensive, offensive, and compliance cybersecurity domains."
+> p.2: "– Blue ELISAR: Defensive security intelligence, incorporating AI-driven honeypots, next-generation firewalls, and adaptive data loss prevention (DLP)."
+> p.2: "– Red ELISAR: Offensive security and penetration testing, leveraging RAG-enhanced pentest databases for proactive security assessments."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "Unlike conventional AI-driven models, ELISAR is designed as a collaborative multi-agent system, in which specialized agents are deployed to operate autonomously while interacting within a modular and scalable architecture."
+> p.10: "ELISAR is implemented as a Python-based microservice architecture in which the ELISAR Engine orchestrates the Blue, Red and GRC agents through asynchronous REST calls and a lightweight message-queue mechanism."
+> p.17: "We compared ELISAR against two baseline Large Language Models (LLMs): Mistral [14] and LLaMA 3 [17], both operating without multi-agent or RAG enhancements."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.10: "No gradient-based fine-tuning is performed in the current version; all improvements stem from the agentic orchestration, the retrieval configuration and the prompt-level optimisation applied to each agent."
+> p.10: "For each query, the top-5 most relevant passages are retrieved and injected into the model through a structured context-provision mechanism."
+> p.10: "Each agent runs its own model instance using taskspecific prompt templates and controlled decoding parameters."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.13: "To provide a realistic testbed for defensive, offensive, and compliance-oriented tasks, we prepared three primary datasets:"
+> p.14: "Where data was incomplete, we generated synthetic logs simulating normal user behavior interspersed with malicious actions."
+> p.21: "Data Availability No datasets were generated or analysed during the current study."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Unlike conventional AI-driven models, ELISAR is designed as a collaborative multi-agent system, in which specialized agents are deployed to operate autonomously while interacting within a modular and scalable architecture."
+> p.9: "1. Query Processing: A security analyst submits a request, initiating the risk assessment process."
+> p.10: "4. Decision-Making: The ELISAR Core Engine synthesizes final recommendations and delivers intelligent risk assessments."
+> p.11: "– Self-Supervised Feedback Loop: Risk assessment precision improves as agents incorporate historical data and analyst feedback."
+
+## Reported results (verbatim numbers)
+> p.13: "For the defensive dataset, the 3,000 CVE records are grouped into three severity classes (High: 1,240 instances, Medium: 1,105 instances, Low: 655 instances)."
+> p.13: "The offensive dataset contains 50 attack scenarios, divided into single-step attacks (18 cases) and multi-step exploits (32 cases)."
+> p.13: "For the compliance dataset, the 30 regulatory assessment cases are split into three classes: Fully Compliant (10), Partially Compliant (12), and Non-Compliant (8)."
+> p.17: "In Figure 7a, GRC ELISAR achieves a compliance accuracy rate of 93%, while Mistral and LLaMA 3 remain at 84% and 81% respectively."
+=====END R0421=====

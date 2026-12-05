@@ -1,0 +1,99 @@
+=====BEGIN R0749=====
+# R0749 — When LLMs meet cybersecurity: a systematic literature review
+Venue/year: Cybersecurity (2025)  ·  DOI: 10.1186/s42400-025-00361-w
+Text: 41 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.32: "Received: 29 November 2024 Accepted: 8 January 2025"
+> p.3: "In this review paper, we systematically investigate the progress of LLMs’ applications in cybersecurity, covering more than 300 academic papers since 2023."
+### IC2
+> p.1: "This paper addresses this gap by providing a systematic literature review, covering the analysis of over 300 works, encompassing 25 LLMs and more than 10 downstream scenarios."
+> p.32: "We would like to extend our heartfelt gratitude to the editor and the reviewers of this paper."
+### IC3
+> p.31: "Fang et al. (2024d) also shows that teams of LLM agents can exploit real-world, zero-day vulnerabilities by designing a system of agents with a planning agent that can launch subagents."
+> p.22: "AUTOATTACKER consists of multiple modules that interact iteratively with the LLM to construct complex attack sequences using functions such as summarization, planning, and action selection."
+### IC4
+> p.2: "We will delve into various cybersecurity tasks and applications to which LLMs are applicable, including vulnerability detection, secure code generation, program repair, binary, IT operations, threat intelligence, anomaly detection, and LLM-assisted attack, as shown in Table 1."
+> p.25: "Hays and White (2024) advocates for the application of ChatGPT to enhance incident response planning (IRP) in cybersecurity."
+### EC1
+> p.1: "Despite initial explorations into the application of LLMs in cybersecurity, there is a lack of a comprehensive overview of this research area."
+> p.2: "While traditional approaches (e.g., signature-based detection, and rulebased systems) often struggle to keep pace with the evolving threat landscape, advancements in AI, particularly LLMs have opened new avenues for enhancing cybersecurity (Ferrag et al. 2024a)."
+### EC2
+> p.8: "Shestov et al. (2024) fine-tunes WizardCoder (Luo et al. 2024) with LoRA specifically for vulnerability detection, focusing on the binary classification of whether Java functions contain vulnerabilities."
+> p.31: "With the continuous advancement of technology and in-depth research, LLM agents are expected to play a key role in defense strategy generation, threat detection, and security policy formulation, significantly improving the efficiency and intelligence level of cybersecurity defenses."
+### EC3
+> p.2: "The third question highlights the challenges that need to be overcome when applying LLMs in cybersecurity. LLMs’ inherent vulnerabilities and susceptibilities lead to these attack challenges, especially attacks against LLMs and LLM jailbreaking."
+> p.27: "In this part, we discuss attacks against LLMs and model risks separately, depending on whether the security challenges arise from intentional attackers or from risks inherent in the model itself (Fig. 5)."
+### EC4
+> p.4: "The field of cybersecurity encompasses a wide range of practices, technologies, and strategies aimed at protecting computer systems, networks, and data from unauthorized access, attacks, damage, or disruption (Li and Liu 2021; Aslan et al. 2023)."
+> p.4: "Anomaly Detection: It mainly refers to security anomalies such as malicious traffic in the flow, virus files in the system, anomalies in logs, etc."
+### EC5
+> p.32: "Acknowledgements We would like to extend our heartfelt gratitude to the editor and the reviewers of this paper. Their professional advice and valuable feedback significantly contributed to the quality of this research."
+> p.32: "Received: 29 November 2024 Accepted: 8 January 2025"
+
+## study_type
+Current value: not coded yet
+> p.1: "This paper addresses this gap by providing a systematic literature review, covering the analysis of over 300 works, encompassing 25 LLMs and more than 10 downstream scenarios."
+> p.2: "Therefore, this work aims to conduct an extensive review of domain-specific LLMs tailored for cybersecurity, explore the breadth of LLM applications in this area, and identify emerging challenges to lay the foundation for future studies."
+> p.3: "In this review paper, we systematically investigate the progress of LLMs’ applications in cybersecurity, covering more than 300 academic papers since 2023."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "We will delve into various cybersecurity tasks and applications to which LLMs are applicable, including vulnerability detection, secure code generation, program repair, binary, IT operations, threat intelligence, anomaly detection, and LLM-assisted attack, as shown in Table 1."
+> p.12: "Specifically for digital forensics, Michelet and Breitinger (2024) proposes a method to automate the generation of reports."
+> p.25: "Hays and White (2024) advocates for the application of ChatGPT to enhance incident response planning (IRP) in cybersecurity."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.22: "A report (Barrett et al. 2023) from the workshop organized by Google on January 1, 2024 highlight the dual-use issue of Generative Artificial Intelligence (GenAI). These techniques can be used for both positive purposes and potentially for malicious attacks."
+> p.31: "LLM agents can be employed to perform automated attacks."
+> p.31: "LLM agents can also be utilized to assist in cyber defense."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.31: "Xi et al. (2023) proposes an LLM Agent architecture that includes brain, perception, and action components to provide a wide range of applications in single-agent scenarios, multiagent environments, and human-agent collaboration."
+> p.31: "Fang et al. (2024d) also shows that teams of LLM agents can exploit real-world, zero-day vulnerabilities by designing a system of agents with a planning agent that can launch subagents."
+> p.31: "An et al. (2024) designs a multi-agent system (Nissist) to precisely understand user queries and provide effective mitigation plans."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "On the other hand, advanced LLMs such as ChatGPT solve complex tasks via prompt engineering, in-context learning, and chains-ofthought despite the lack of cybersecurity-specific training (Mohammed and Hossain 2024)."
+> p.7: "To apply general LLMs to cybersecurity, researchers mainly employ two approaches: continual pre-training (CPT) and supervised fine-tuning (SFT)."
+> p.14: "There are some studies that use retrieval-augmented generation (RAG) based on additional knowledge bases to facilitate LLM for vulnerability detection."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "We also maintain and regularly update a list of practical guides on LLMs for cybersecurity at https://github.com/t mylla/Awesom e- LLM4Cy bersecurity."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "We also maintain and regularly update a list of practical guides on LLMs for cybersecurity at https://github.com/t mylla/Awesom e- LLM4Cy bersecurity."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.10: "Automated program repair aims to automatically fix software bugs without human intervention."
+> p.22: "Huang and Zhu (2023) points out the importance of integrating penetration testing with vulnerability remediation into a cohesive system. They proposes PenHeal, a two-stage LLMbased framework designed to autonomously identify and mitigate security vulnerabilities."
+> p.25: "The paper highlights the potential of LLMs to streamline IRP processes, emphasizing the value of human oversight to ensure accuracy and relevance."
+> p.31: "Fang et al. (2024c) reveals the potential of LLM agents in cybersecurity attacks, particularly the capability of GPT-4 to autonomously conduct complex hacker attacks on websites without prior knowledge of vulnerabilities."
+
+## Reported results (verbatim numbers)
+> p.1: "This paper addresses this gap by providing a systematic literature review, covering the analysis of over 300 works, encompassing 25 LLMs and more than 10 downstream scenarios."
+> p.13: "LLift interacts with static analysis tools and LLMs, demonstrating 50% accuracy in real-world scenarios and identifying 13 previously unknown UBI bugs in the Linux kernel."
+> p.24: "The study found that at least 63.47% of the generated programs are vulnerable, highlighting the risks of using LLM-generated code."
+> p.31: "The study shows that LLM agents have a success rate of up to 73.3% in hacking attempts and can autonomously discover vulnerabilities in real-world websites."
+=====END R0749=====

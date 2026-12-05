@@ -1,0 +1,192 @@
+=====BEGIN R0538=====
+# R0538 — SoK: Honeypots & LLMs, More Than the Sum of Their Parts?
+Venue/year: arXiv, 2026  ·  DOI: 10.1109/eurosp68448.2026.00063
+Text: 19 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Since late 2022, a flurry of research has demonstrated steady progress from ideation to prototype implementation."
+> p.6: "We identified papers in this field using a Google Scholar search for "LLM" AND "Honeypot" through October 2025."
+### IC2
+> p.1: "The goal of this Systematization of Knowledge (SoK) paper is to provide the necessary foundational understanding of this burgeoning research area and to accelerate the development of effective LLM-powered defenses."
+> p.2: "By providing these frameworks, our SoK offers a structured, multi-faceted understanding of the challenges, architectures, and future trajectory of LLMpowered honeypots, a contribution distinct from both the broad cybersecurity surveys and the pre-LLM deception literature."
+### IC3
+> p.1: "Finally, we synthesize these findings into a forward-looking research roadmap, arguing that the true potential of this technology lies in creating autonomous, self-improving deception systems to counter the emerging threat of intelligent, automated attackers."
+> p.10: "This architecture typically includes a pre-LLM filter to block scanners and cache responses, a core LLM engine for generation, and a state manager to track context."
+### IC4
+> p.3: "Honeypots are decoy computing systems designed to enhance security by gathering threat intelligence and occupying attacker resources."
+> p.10: "A major turning point in log analysis was the shift from statistical classification to semantic understanding: translating raw commands into the standardized language of attacker behavior via MITRE ATT&CK TTPs."
+### EC1
+> p.1: "The advent of Large Language Models (LLMs) promised to resolve the long-standing paradox in honeypot design: achieving high-fidelity deception with low operational risk."
+> p.6: "This section surveys papers proposing methods to advance cybersecurity honeypot technologies using LLMs."
+### EC2
+> p.10: "Early systems that simply passed commands to a prompted LLM have evolved into more sophisticated designs that add layers for security, efficiency, and fidelity."
+> p.10: "With the advent of modern LLMs, researchers began using prompting for this labeling task."
+### EC3
+> p.5: "Furthermore, Ragsdale & Boppana, Wang et al., and Guan et al. [52] identify potential vulnerabilities for LLMbased honeypots, particularly denial-of-service via input flooding and prompt injection attacks."
+> p.13: "A driver for the more advanced honeypot architectures has been securing the honeypot itself against prompt injections, flooding attacks, or context overflow."
+### EC4
+> p.1: "Cybersecurity honeypots—decoy systems designed to lure and analyze attackers—have long grappled with a fundamental design paradox."
+> p.3: "Cybersecurity is commonly defined as ensuring the confidentiality, integrity, and availability of data and networked computing assets."
+### EC5
+> p.1: "The goal of this Systematization of Knowledge (SoK) paper is to provide the necessary foundational understanding of this burgeoning research area and to accelerate the development of effective LLM-powered defenses."
+
+## study_type
+Current value: not coded yet
+> p.1: "The goal of this Systematization of Knowledge (SoK) paper is to provide the necessary foundational understanding of this burgeoning research area and to accelerate the development of effective LLM-powered defenses."
+> p.1: "We provide the first systematic review of LLMpowered honeypots, uniquely situating it between surveys of two critical, flanking topics: honeypot fingerprinting, to understand the core problems of realism, and honeypot data analysis, to understand the ultimate goal of intelligence generation."
+> p.6: "This section surveys papers proposing methods to advance cybersecurity honeypot technologies using LLMs."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "Honeypots are decoy computing systems designed to enhance security by gathering threat intelligence and occupying attacker resources."
+> p.4: "Honeypots are designed to (1) occupy attacker resources and (2) accelerate threat intelligence (e.g., learn TTPs or reduce the time to detect a breach)."
+> p.10: "A major turning point in log analysis was the shift from statistical classification to semantic understanding: translating raw commands into the standardized language of attacker behavior via MITRE ATT&CK TTPs."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "The goal of this Systematization of Knowledge (SoK) paper is to provide the necessary foundational understanding of this burgeoning research area and to accelerate the development of effective LLM-powered defenses."
+> p.3: "By convincing unwitting attackers to interact with them, honeypot systems allow for the direct observation of attackers’ actions, which in turn informs defensive mechanisms."
+> p.4: "The ability of LLMs to rapidly generate content that deceives humans has ignited exploration of their use in cybersecurity, both for offensive purposes [16, 17, 28, 29, 41] and, as discussed in Section 3.2, for defensive ones."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.10: "Our survey indicates a clear convergence toward a multi-component canonical architecture."
+> p.10: "This architecture typically includes a pre-LLM filter to block scanners and cache responses, a core LLM engine for generation, and a state manager to track context."
+> p.13: "Asynchronous multi-agent frameworks, building on honeypot specific systems [109, 110], for parallel execution of duties such as state tracking and adaptive planning."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "Of particular use are retrievalaugmented generation (RAG) systems, in which an LLM queries a vector store database to gain extended context."
+> p.8: "Across the board, chain-of-thought prompting provides a large boost."
+> p.11: "Notably, fine-tuning with Low-Rank Adaptation (LoRA) methods [100] promises exciting possibilities for honeypot deployments requiring open-weight LLMs."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.2: "Architecturally, we identify an emerging canonical model for LLM-honeypots (Figure 1) that incorporates components for filtering, state management, and generation, but we note a significant gap in open-source tooling."
+> p.10: "Evidence of the need for these more complex architectures is established, yet no comprehensive, easily configurable architecture that implements all these features exists as open source."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.2: "Importantly, there persists an evaluation paradox: while methodologies exist, their utility is hampered by a real-world “data desert”."
+> p.7: "Notably, the authors also publicly released the Prague Dataset, a small dataset of real shell sessions."
+> p.12: "A clear need for real-world use is a sufficiently capable labeler, which depends on the creation of a larger and more attackrepresentative dataset."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.9: "The goal of this initial phase of research was not to fully understand attacks, but simply to reduce the noise and find interesting sessions worthy of a human analyst’s time."
+> p.10: "This phase moved beyond just flagging anomalies to trying to categorize and understand them. The focus shifted to building tools that could either label entire sessions or help a human explore the data more effectively."
+> p.14: "We now have the potential to create autonomous systems that learn from their interactions."
+
+## Reported results (verbatim numbers)
+> p.7: "Weber et al. [65] conducted an experiment where five Computer Science graduate students graded GPT-3.5’s responses for believability (binary) on over 1,400 unique requestresponse pairs, encompassing 230 different base commands."
+> p.8: "They concluded that only 52% of the generated responses were convincing."
+> p.10: "When evaluated against real-world attack data, this mapping extension achieved 75% precision and 68% recall."
+> p.12: "Similarly, Wang et al. [59] found that in two large datasets, only 0.58% and 0.048% of connections resulted in a valid post-login attack session."
+=====END R0538=====
+=====BEGIN R0541=====
+# R0541 — Towards Trustworthy Agentic IoEV: AI Agents for Explainable Cyberthreat Mitigation and State Analytics
+Venue/year: 50th Annual IEEE Conference on Local Computer Networks (LCN’25), 2025  ·  DOI: 10.1109/lcn65610.2025.11146357
+Text: 10 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Paper accepted at 50th Annual IEEE Conference on Local Computer Networks (LCN’25) IEEE, 2025."
+### IC2
+> p.1: "Paper accepted at 50th Annual IEEE Conference on Local Computer Networks (LCN’25) IEEE, 2025."
+### IC3
+> p.1: "Specifically, we design an AAI architecture comprising dedicated agents for cyber-threat detection and response at charging stations, real-time State of Charge (SoC) estimation, and State of Health (SoH) anomaly detection, all coordinated through a shared, explainable reasoning layer;"
+> p.1: "and implement a three-agent pipeline, where each agent uses LLM-driven reasoning and dynamic tool invocation to interpret intent, contextualize tasks, and execute formal optimizations for user-centric assistance."
+### IC4
+> p.2: "We develop explainable threat mitigation mechanisms to detect and respond to cyberattacks on charging stations, enhancing IoEV security."
+> p.6: "The second task focused on detecting cyberattacks using the CICEVSE2024 dataset [17], which captures network traffic from EVCS under benign conditions as well as during reconnaissance and denial-of-service attacks."
+### EC1
+> p.6: "The agents are implemented in Python using the LangChain library. For the base model, we use LLaMA2-7B, LLaMA2-13B, and LLaMA-8B, as they are open-source and can be run locally with relatively affordable computational resources."
+### EC2
+> p.5: "Upon identifying a safety or security-related request, the SSA acts as a reasoning layer that interprets intent, coordinates tools, and delivers clear, context-aware responses to end users in the following manner:"
+> p.6: "For each output—whether identifying operational factors leading to EV battery anomalies or detecting security intrusions in the EVCS network—an LLM, enriched with SHAP-derived information, was carefully prompted to generate role-specific explanations"
+### EC3
+> p.1: "To address these challenges, we introduce a novel Agentic Artificial Intelligence (AAI) framework tailored for IoEV, where specialized agents collaborate to deliver autonomous threat mitigation, robust analytics, and interpretable decision support."
+> p.8: "In addition, we plan to investigate the adversarial resilience of LLM-driven agents, focusing on their robustness against realistic threats such as prompt injection, jailbreaking, adversarial intent manipulation, and input poisoning."
+### EC4
+> p.2: "This work proposes a novel Agentic IoEV Intelligence framework that leverages Agentic AI with specialized agents and dynamic analytics tools to address cybersecurity and battery management challenges in the IoEV."
+> p.3: "The increasing connectivity of IoEV introduces significant cybersecurity risks (e.g., DDoS attacks on charging stations) and challenges in reliable battery management (e.g., accurate SoC estimation and SoH anomaly detection)."
+### EC5
+> p.1: "Paper accepted at 50th Annual IEEE Conference on Local Computer Networks (LCN’25) IEEE, 2025."
+
+## study_type
+Current value: not coded yet
+> p.1: "Finally, we validate our framework through comprehensive experiments across diverse IoEV scenarios, demonstrating significant improvements in security and prediction accuracy."
+> p.6: "We evaluated several ML/DL models on three distinct tasks using real-world datasets."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "We develop explainable threat mitigation mechanisms to detect and respond to cyberattacks on charging stations, enhancing IoEV security."
+> p.5: "Upon identifying a safety or security-related request, the SSA acts as a reasoning layer that interprets intent, coordinates tools, and delivers clear, context-aware responses to end users in the following manner:"
+> p.6: "The second task focused on detecting cyberattacks using the CICEVSE2024 dataset [17], which captures network traffic from EVCS under benign conditions as well as during reconnaissance and denial-of-service attacks."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Specifically, we design an AAI architecture comprising dedicated agents for cyber-threat detection and response at charging stations, real-time State of Charge (SoC) estimation, and State of Health (SoH) anomaly detection, all coordinated through a shared, explainable reasoning layer;"
+> p.8: "In this work, we presented a novel Agentic AI framework that empowers the Internet of Electric Vehicles with autonomous cyber-threat defense, robust battery-state analytics, and transparent decision support."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.4: "The Agentic AI Layer operates as a distributed, toolaugmented, and explainable multi-agent system."
+> p.5: "When a user issues a high-level, intent-rich request, the system initiates a three-agent pipeline designed to interpret, contextualize, and solve the task through a combination of LLM-driven reasoning and formal optimization methods."
+> p.5: "This route consists of the Personalized Support Agent (PSA), the Contextualizer Agent (CA), and the Solver Agent (SA)."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.5: "The SSA is a domainspecialized LLM augmented with Retrieval-Augmented Generation (RAG) [15], which contains relevant domainspecific documents, and integrated tools for real-time diagnostics, threat analysis, and explainability mechanisms."
+> p.6: "A lightweight, fine-tuned DistilBERT achieved performance comparable to larger models like DeBERTa and RoBERTa (as illustrated in the confusion matrices in Figure 2), excelling at text classification and offering faster inference with significantly lower computational overhead."
+> p.7: "These results highlight that effective prompt engineering, without the need for costly fine-tuning, can lead to high-quality results."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "All datasets, models, and code will be released publicly."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "All datasets, models, and code will be released publicly."
+> p.6: "We evaluated several ML/DL models on three distinct tasks using real-world datasets."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Furthermore, the increasing complexity of IoEV environments gives rise to human-in-the-loop concerns, where oversight is often reactive, opaque, or inadequately informed—partly due to the blackbox nature of many learning-based models."
+> p.3: "AAI refers to autonomous, goal-directed AI agents that can plan, adapt, and act with minimal human intervention."
+> p.7: "By reasoning through the SHAP outputs, the LLM provided human-understandable explanations tailored to the needs of different stakeholders, ensuring clarity and actionable insights while minimizing reliance on expert or domain-specific knowledge and intervention."
+
+## Reported results (verbatim numbers)
+> p.7: "Then these expert evaluations were compared with automated BARTScore evaluations, which resulted in a strong correlation of 0.91."
+> p.8: "Only those deemed accurate and suitable were retained as ground truths, resulting in an accuracy of 97.2% This process demonstrates that GPT-4 can effectively serve as a ground truth generator for this task."
+> p.8: "The resulting accuracies, reported in Table III, indicate that while LLaMA-13B outperformed LLaMA-7B, LLaMA 3 8B achieved the best performance with an accuracy of 0.91."
+=====END R0541=====

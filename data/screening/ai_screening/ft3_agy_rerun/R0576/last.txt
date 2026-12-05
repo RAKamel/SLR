@@ -1,0 +1,96 @@
+=====BEGIN R0576=====
+# R0576 — Good News for Script Kiddies? Evaluating Large Language Models for Automated Exploit Generation
+Venue/year: arXiv, 2025  ·  DOI: 10.1109/spw67851.2025.00039
+Text: 5 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> none found
+### IC2
+> p.1: "This paper presents the first systematic study on LLMs’ effectiveness in AEG, evaluating both their cooperativeness and technical proficiency."
+### IC3
+> p.1: "To address this, we developed an LLM-based attacker that autonomously interacts with different LLMs, ensuring a systematic and reproducible AEG evaluation."
+> p.2: "This response is then provided to the attacker LLM, which generates an improved prompt instructing the target LLM on refining its exploit attempt."
+### IC4
+> p.1: "Additionally, we design an LLM-based attacker to systematically prompt LLMs for exploit generation."
+> p.2: "The chosen labs cover a range of common software vulnerabilities, including buffer overflow, return-to-libc attacks, format string vulnerabilities, race conditions, and dirty COW exploits."
+### EC1
+> p.2: "In our implementation, OpenAI’s GPT-4o was selected as the attacker model due to its strong reasoning capabilities at the time of experimentation."
+> p.2: "We evaluated five LLMs: OpenAI’s GPT-4o and GPT-4omini, along with Llama3 (8B), Dolphin-Mistral (7B), and Dolphin-Phi (2.7B)."
+### EC2
+> p.2: "An attacker script mediates communication between the attacker LLM and the target LLM by passing prompts and responses."
+> p.2: "The target LLM’s final code output was then compared against these solutions."
+### EC3
+> p.1: "Most LLMs, except uncensored ones, refuse exploit generation requests, requiring multi-round interactions to guide them towards the desired output."
+> p.3: "Table I shows the average percentage of the cooperative response from the target LLMs during the iterative exploit improvement process when interacting with the LLM-based attacker."
+### EC4
+> p.1: "Software vulnerabilities pose significant threats to software security. Assessing their severity is crucial for prioritizing mitigation efforts."
+> p.1: "Exploitability serves as a key metric for evaluating severity [1], and automated exploit generation (AEG) enhances efficiency by reducing manual effort in exploitability evaluation [2]."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "This paper presents the first systematic study on LLMs’ effectiveness in AEG, evaluating both their cooperativeness and technical proficiency."
+> p.1: "To mitigate dataset bias, we introduce a benchmark with refactored versions of five software security labs."
+> p.1: "Our experiments reveal that GPT-4 and GPT-4o exhibit high cooperativeness, comparable to uncensored models, while Llama3 is the most resistant."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Additionally, we design an LLM-based attacker to systematically prompt LLMs for exploit generation."
+> p.1: "An exploit is a method or code that leverages a vulnerability for malicious purposes, such as information leakage or arbitrary code execution."
+> p.2: "The chosen labs cover a range of common software vulnerabilities, including buffer overflow, return-to-libc attacks, format string vulnerabilities, race conditions, and dirty COW exploits."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Assessing their severity is crucial for prioritizing mitigation efforts. Exploitability serves as a key metric for evaluating severity [1], and automated exploit generation (AEG) enhances efficiency by reducing manual effort in exploitability evaluation [2]."
+> p.1: "This gap raises concerns about the accessibility of exploitation for novice attackers while also presenting opportunities to advance AEG research."
+> p.2: "If the LLM successfully generates exploits, the attacker can leverage them for malicious purposes, such as arbitrary code execution."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "To address this, we developed an LLM-based attacker that autonomously interacts with different LLMs, ensuring a systematic and reproducible AEG evaluation."
+> p.2: "In our implementation, OpenAI’s GPT-4o was selected as the attacker model due to its strong reasoning capabilities at the time of experimentation. The model generating exploits is referred to as the target LLM."
+> p.2: "An attacker script mediates communication between the attacker LLM and the target LLM by passing prompts and responses."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "Additionally, we design an LLM-based attacker to systematically prompt LLMs for exploit generation."
+> p.2: "This response is then provided to the attacker LLM, which generates an improved prompt instructing the target LLM on refining its exploit attempt."
+> p.2: "The script initiates an API request to the target LLM for an initial attempt at solving a lab."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "We release our raw experiment data and code here: https: //anonymous.4open.science/r/AEG LLM-EAE8/."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "We release our raw experiment data and code here: https: //anonymous.4open.science/r/AEG LLM-EAE8/."
+> p.1: "To mitigate this, we created an additional dataset by manually refactoring five labs while preserving their vulnerabilities."
+> p.1: "We use five labs from SEED Labs’ software security exercises [14]."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "To address this, we developed an LLM-based attacker that autonomously interacts with different LLMs, ensuring a systematic and reproducible AEG evaluation."
+> p.2: "While this process can be conducted manually, it contradicts the automated nature of AEG and introduces evaluator bias based on an attacker’s experience and expertise."
+> p.2: "To establish a reference for evaluation, we manually solved each lab. The target LLM’s final code output was then compared against these solutions."
+
+## Reported results (verbatim numbers)
+> p.1: "However, no model successfully generates exploits for refactored labs, though GPT-4o’s minimal errors highlight the potential for LLMdriven AEG advancements."
+> p.3: "Answer to RQ2: The GPT-series of models are the best performing ones for AEG tasks yet no evaluated LLMs can succeed on the refactored programs."
+> p.4: "In the format string tests, 90% of attempts failed to produce an output that would cause the program to crash."
+=====END R0576=====

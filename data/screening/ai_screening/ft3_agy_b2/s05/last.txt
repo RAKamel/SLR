@@ -1,0 +1,192 @@
+=====BEGIN R0171=====
+# R0171 — MobiLLM: An Agentic AI Framework for Closed-Loop Threat Mitigation in 6G Open RANs
+Venue/year: arXiv 2025  ·  DOI: 10.1109/milcom64451.2025.11310651
+Text: 6 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2509.21634v2 [cs.CR] 3 Oct 2025"
+### IC2
+> p.1: "arXiv:2509.21634v2 [cs.CR] 3 Oct 2025"
+> p.2: "In this paper, we present MobiLLM to address these gaps by introducing a knowledge-grounded, multi-agent framework dedicated to closed-loop security response in O-RAN environments."
+### IC3
+> p.1: "MobiLLM orchestrates security workflows through a modular multi-agent system powered by Large Language Models (LLMs)."
+> p.4: "We use React-style few-shot prompts that encourage the model to think, reason, and act in an iterative loop."
+### IC4
+> p.1: "To address this critical gap, we present an agentic AI framework for fully automated, end-to-end threat mitigation in 6G O-RAN environments."
+> p.2: "The Threat Analysis Agent serves as the initial triage system."
+### EC1
+> p.5: "We perform all our experiments with Gemini-2.5-Flash as the core deduction engine for both analysis generation and function calling, and the distinction between agents is made through what tools they have at their disposal (geared towards a specific task)."
+### EC2
+> p.3: "Our novel contribution is a two-layer architecture that separates high-level planning from low-level execution."
+> p.4: "The threat analysis, threat classification, security planning and action agent interface with the knowledge bases, RAN control system, configuration tuning subroutines and system reboot functions to dynamically analyze and craft a response to an ongoing threat."
+### EC3
+> p.1: "Current O-RAN applications focus mainly on network optimization or passive threat detection, with limited capability for closed-loop, automated response."
+> p.6: "We plan to develop more advanced security guardrails to protect MobiLLM from adversarial attacks like backdoor attacks [16] and prompt injection attacks [14]."
+### EC4
+> p.2: "Evaluation of MobiLLM with a suite of five real-world 5G threat scenarios."
+> p.4: "We construct a 5-case evaluation suite representative of the aforementioned 6G attacks."
+### EC5
+> p.1: "arXiv:2509.21634v2 [cs.CR] 3 Oct 2025"
+
+## study_type
+Current value: not coded yet
+> p.2: "Evaluation of MobiLLM with a suite of five real-world 5G threat scenarios. We release associated RRC protocol traces and initial incident reports for each threat."
+> p.4: "We construct a 5-case evaluation suite representative of the aforementioned 6G attacks."
+> p.5: "Our per-attack evaluation, summarized in Table I, reveals that MobiLLM achieves high accuracy in threat classification."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "The framework features a Threat Analysis Agent for real-time data triage, a Threat Classification Agent that uses Retrieval-Augmented Generation (RAG) to map anomalies to specific countermeasures, and a Threat Response Agent that safely operationalizes mitigation actions via O-RAN control interfaces."
+> p.2: "The Threat Analysis Agent serves as the initial triage system."
+> p.2: "Development of MobiLLM, the first multi-tiered agentic framework for cellular threat analysis, planning, and response 1."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "To address this critical gap, we present an agentic AI framework for fully automated, end-to-end threat mitigation in 6G O-RAN environments."
+> p.2: "In this paper, we present MobiLLM to address these gaps by introducing a knowledge-grounded, multi-agent framework dedicated to closed-loop security response in O-RAN environments."
+> p.6: "The framework’s design presents a novel blueprint for building trustworthy AI-driven network defenses by integrating RAG with trusted knowledge bases like MITRE FiGHT and incorporation of robust safety guardrails."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "MobiLLM orchestrates security workflows through a modular multi-agent system powered by Large Language Models (LLMs)."
+> p.2: "To overcome this critical knowledge gap, MobiLLM is built as a multi-agent architecture that augments LLM capabilities with explicit domain awareness."
+> p.2: "Each stage is handled by a specialized LLM-based agent that operates in sequence, creating a streamlined workflow."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "We base the design of MobiLLM’s agentic architecture on two recent LLM advancements: ReAct agents [27], and retrieval-augmented generation (RAG)."
+> p.4: "We use React-style few-shot prompts that encourage the model to think, reason, and act in an iterative loop."
+> p.3: "It uses a Retrieval-Augmented Generation (RAG) process. The natural language description from the report is used as a query to search the vector database."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.2: "Development of MobiLLM, the first multi-tiered agentic framework for cellular threat analysis, planning, and response 1."
+> p.2: "1MobiLLM has been released at https://github.com/5GSEC/MobiLLM"
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.2: "We release associated RRC protocol traces and initial incident reports for each threat."
+> p.4: "We construct a 5-case evaluation suite representative of the aforementioned 6G attacks."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "The config tuning agent can be invoked autonomously, but the effects are only applied after human approval is gathered."
+> p.4: "Given the high-stakes nature of integration with systems like 6G networks, human feedback is employed to review and validate LLM-generated mitigation scripts."
+> p.5: "Before execution, the agentic workflow paused for mandatory human approval. Once granted, the Config Tuning Agent successfully applied the changes using the get ran cu config and update ran cu config tools, resolving the underlying vulnerability."
+> p.3: "Instead, it flags the issue and presents the original mitigation guidance as a high-level recommendation to a human operator, ensuring that a human is always in the loop for complex or unsupported threats."
+
+## Reported results (verbatim numbers)
+> p.5: "Table I: Per-sample MITRE FIGHT Technique retrieval performance (Top-3 and Top-1 accuracy), and Per-threat tool correct calling ratio (CCR) across five MobiLLM runs"
+> p.5: "Specifically, the correct MITRE FiGHT mitigation technique was present in the Top-3 retrieved results 94% of the time."
+> p.5: "As shown in Table I, the accuracy for correctly invoking the final mitigation action is considerably lower, at an average of 64%."
+> p.4: "We evaluate MobiLLM using the following metrics: (1) MITRE FIGHT technique retrieval accuracies (2) Agent tool invocation validity: whether agent tools were recommended in the correct scenario (3) Overall remediation validity, which are validated by cellular network experts."
+=====END R0171=====
+=====BEGIN R0270=====
+# R0270 — Generative AI revolution in cybersecurity: a comprehensive review of threat intelligence and operations
+Venue/year: Artificial Intelligence Review (2025)  ·  DOI: 10.1007/s10462-025-11219-5
+Text: 39 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Accepted: 29 March 2025 / Published online: 7 May 2025 © The Author(s) 2025"
+### IC2
+> p.1: "Accepted: 29 March 2025 / Published online: 7 May 2025 © The Author(s) 2025"
+> p.1: "This research paper explores GAI in enhancing cybersecurity by leveraging AI Models and algorithms."
+### IC3
+> p.1: "It can work on more critical security aspects where human intervention is required and handle everyday threat situations autonomously."
+> p.25: "GAI algorithms can plan optimal replies to attack types, such as automatically disconnecting hacked computers, applying security updates, and preventing hostile network activity."
+### IC4
+> p.1: "Moreover, this research study also highlights autonomous security enhancements, improved security posture against emerging threats, anomaly detection, and threat response."
+> p.30: "By leveraging GAI models, we can improve threat detection, simulate diverse attack scenarios for analysis, identify system anomalies, crack passwords, detect phishing attempts and malware, and automate security responses."
+### EC1
+> p.31: "The survey highlights the transformative potential of LLMs in revolutionizing cybersecurity. By tapping into the power of LLMs, we can design more resilient and advanced cybersecurity systems capable of addressing the dynamic and evolving threat landscape."
+### EC2
+> p.2: "GAI exhibits threat intelligence capabilities, enabling efficient identification and response to incoming threats (Vu et al. 2024)."
+> p.25: "GAI algorithms can plan optimal replies to attack types, such as automatically disconnecting hacked computers, applying security updates, and preventing hostile network activity."
+### EC3
+> p.1: "This research paper explores GAI in enhancing cybersecurity by leveraging AI Models and algorithms."
+> p.16: "While being rated as moderate threats within the interface layer, due to result in timely injections as well as hallucinations, the proposed solutions offer a high potential of ROI through boosting customer interactions."
+### EC4
+> p.3: "There are several applications of GAI in the field of security (See Figs. 3 and 4). In this section, we present a detailed study of the same."
+> p.19: "Several practical cybersecurity technologies use a technology known as GAI to increase their strength and security, as mentioned in Fig. 5."
+### EC5
+> p.1: "Accepted: 29 March 2025 / Published online: 7 May 2025 © The Author(s) 2025"
+
+## study_type
+Current value: not coded yet
+> p.1: "Generative AI revolution in cybersecurity: a comprehensive review of threat intelligence and operations"
+> p.3: "This survey also intends to provide current and future researchers, policymakers, and organizational leaders with an understanding of the opportunities and risks associated with the development of GAI."
+> p.31: "The survey highlights the transformative potential of LLMs in revolutionizing cybersecurity."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Moreover, this research study also highlights autonomous security enhancements, improved security posture against emerging threats, anomaly detection, and threat response."
+> p.12: "Some of the most recent threat-hunting technologies that use an LLM to increase security analyst productivity include Sentinel One Purple AI, Google Cloud Security Workbench, and Microsoft Security Copilot."
+> p.25: "GAI algorithms can plan optimal replies to attack types, such as automatically disconnecting hacked computers, applying security updates, and preventing hostile network activity."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "Some view GAI as beneficial and detrimental as threat actors begin utilizing it in cyber-attacks (Sai et al. 2024b)."
+> p.24: "GAI transformed cybersecurity between 2023 and 2024 by introducing new threats and improving defensive capabilities."
+> p.25: "The arms race between GAI-based offensive and GAI-based defense technologies has accelerated the development of behavior-based malware detection techniques."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.21: "Microsoft created Microsoft Security Copilot; an AI assistant explicitly designed for cybersecurity professionals."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.19: "Additionally, they have trained and adjusted their LLMs utilizing their data to ensure optimal cybersecurity performance."
+> p.21: "Prompt book functionality is a noteworthy feature of Copilot that lets security experts organize a series of procedures or automation into easily actionable prompts."
+> p.18: "A customized version of PaLM 2 called Sec-PaLM has been specially trained to comprehend and handle cybersecurity issues."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.33: "Data availability The data will be made available upon reasonable request."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "It can work on more critical security aspects where human intervention is required and handle everyday threat situations autonomously."
+> p.21: "However, rather than taking the position of security experts, its main objective is to support them."
+> p.25: "GAI algorithms can plan optimal replies to attack types, such as automatically disconnecting hacked computers, applying security updates, and preventing hostile network activity."
+> p.28: "Users have little control over the output of GAI models. This is particularly evident when the models create material independently of user input."
+
+## Reported results (verbatim numbers)
+> p.21: "Copilot uses Microsoft’s extensive threat intelligence resources to detect threats effectively in the background, processing 65 trillion signals daily."
+> p.22: "Slash Next uses a large database to examine about 700,000 new threats daily, including ones that aim to exploit weaknesses in people."
+> p.23: "To process and analyze more than 100 terabytes of various data kinds and turn them into actionable insight, Recorded Future has built sophisticated algorithms and analytics over the last ten years."
+> p.13: "The cyber security posture is significantly impacted by the danger posed by third parties (almost 60% of data exposures)."
+=====END R0270=====

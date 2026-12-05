@@ -1,0 +1,96 @@
+=====BEGIN R0540=====
+# R0540 — LLM-Driven Security and Resilience in 6G Mission-Critical Communication Networks
+Venue/year: IEEE OJCOMS, 2026  ·  DOI: 10.1109/ojcoms.2026.3717648
+Text: 22 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 9 July 2026; accepted 24 July 2026. Date of publication 28 July 2026; date of current version 4 August 2026."
+> p.1: "© 2026 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License."
+### IC2
+> p.1: "Received 9 July 2026; accepted 24 July 2026. Date of publication 28 July 2026; date of current version 4 August 2026."
+> p.2: "This survey addresses the above-mentioned need. We examine the LLM-based security across 6G architecture, including terrestrial core networks, NTN nodes, and edge deployments."
+### IC3
+> p.7: "LLMs use the plan-act-report loop, and thus adjust their next move based on the output of each previous action. This closely mimics human-like attack behavior."
+> p.15: "A rapidly emerging direction extends single-model LLM deployments toward agentic systems equipped with tool use, planning loops, and multi-agent coordination."
+### IC4
+> p.1: "The large language models (LLMs) are beginning to provide tangible changes to the practice of network security: better threat detection; tighter enforcement of policy; and faster incident response."
+> p.2: "We survey the existing research regarding the inﬂuence of LLMs in the domain of network security - areas such as anomaly detection [10], incident response, access control, vulnerability management, and security awareness."
+### EC1
+> p.1: "The large language models (LLMs) are beginning to provide tangible changes to the practice of network security: better threat detection; tighter enforcement of policy; and faster incident response."
+> p.3: "Therefore, LLMs are becoming widely recognized as foundational components in the next generation of architectures for cybersecurity. Table 1 summarizes the key 6G security challenges and how LLMs address each of them."
+### EC2
+> p.4: "Phase 2 uses a base LLM (such as GPT-2, Llama) to create a domain-speciﬁc classiﬁer on structured representations produced in Phase 1."
+> p.15: "A comprehensive treatment of agentic, tool-using, and autonomous-SOC architectures warrants a dedicated survey; we scope the present work to the security capabilities and risks of LLMs themselves and identify agentic extension as a primary direction for future work."
+### EC3
+> p.2: "Section VII presents threats against LLM-based security systems themselves."
+> p.18: "The preceding sections treat LLMs as defensive instruments. To complete the picture it requires to discuss the converse as well: LLM-based security systems are themselves attackable, and in mission-critical 6G deployments the consequences of a compromised defender are severe."
+### EC4
+> p.1: "The large language models (LLMs) are beginning to provide tangible changes to the practice of network security: better threat detection; tighter enforcement of policy; and faster incident response."
+> p.2: "We survey the existing research regarding the inﬂuence of LLMs in the domain of network security - areas such as anomaly detection [10], incident response, access control, vulnerability management, and security awareness."
+### EC5
+> p.1: "Received 9 July 2026; accepted 24 July 2026. Date of publication 28 July 2026; date of current version 4 August 2026."
+
+## study_type
+Current value: not coded yet
+> p.2: "This survey addresses the above-mentioned need. We examine the LLM-based security across 6G architecture, including terrestrial core networks, NTN nodes, and edge deployments."
+> p.2: "We survey the existing research regarding the inﬂuence of LLMs in the domain of network security - areas such as anomaly detection [10], incident response, access control, vulnerability management, and security awareness."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "Section IV explores into the major network security domains where LLMs are being used - traﬃc classiﬁcation, anomaly detection, incident response, threat intelligence, network security systems, policy and compliance, access control, network performance monitoring, vulnerability management, and security training."
+> p.7: "Recent experiments [8] showed that models like ChatGPT could autonomously carry out multi-step attack campaigns, which included scanning networks using tools like nmap, exploiting known vulnerabilities such as vsftpd backdoors, and even attempting to exﬁltrate data."
+> p.13: "The authors demonstrate how LLMs like ChatGPT can create, review, and reﬁne, IRPs in real-time relative to speciﬁc types of attack scenarios; e.g., account takeover or device theft."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.7: "On the one hand, this is a powerful tool for red teams to test their own defenses, but on the other hand, it also empowers less skilled attackers to launch sophisticated, automated attacks that previously required expert-level knowledge."
+> p.18: "The preceding sections treat LLMs as defensive instruments. To complete the picture it requires to discuss the converse as well: LLM-based security systems are themselves attackable, and in mission-critical 6G deployments the consequences of a compromised defender are severe."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.15: "A rapidly emerging direction extends single-model LLM deployments toward agentic systems equipped with tool use, planning loops, and multi-agent coordination."
+> p.18: "Tool-using and multi-agent LLMs expand the attack surface: prompt-infection attacks propagate from one agent to another [51], and agent tool-call authority converts a successful injection into real-world action."
+> p.19: "Moskal et al. demonstrated that a series of chained GPT-based agents can take the output of nmap and turn it into a full exploit workﬂow."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "We show how the combination of prompt engineering, multimodal embeddings, federated learning, and retrieval-augmented generation (RAG) can be used to expand the capabilities of the Security Operations Center (SOC), and automated defense."
+> p.6: "They demonstrated that LLMs can produce test benches, ﬁnd security weaknesses, and suggest ﬁxes based upon the speciﬁcs of an architecture through ﬁne-tuning prompting and strategically using learning paradigms (zero-shot, few-shot, and retrieval-augmented)."
+> p.12: "Verbal reinforcement learning and LLM-aided reward function generation are some techniques that push optimization to be adaptive and less brittle."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.6: "The studies surveyed draw on a recurring set of benchmarks, summarized in Table 2, spanning emulated ﬂow-statistics datasets (NSL-KDD, CICIDS2017, CSE-CICIDS2018), real IoT traﬃc (IoT-23), and log-based (HDFS) and provenance-based (DARPA TC) corpora."
+> p.20: "Network-security-focused LLM research has no standardized benchmark, and therefore lacks a common reference point like that of ImageNet or GLUE."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.7: "Recent experiments [8] showed that models like ChatGPT could autonomously carry out multi-step attack campaigns, which included scanning networks using tools like nmap, exploiting known vulnerabilities such as vsftpd backdoors, and even attempting to exﬁltrate data."
+> p.17: "The LLM identiﬁes a cluster of messages whose patterns are consistent with adversarial prompt injection targeting the AI-assisted dispatch system, ﬂags them for human review [53], and simultaneously reroutes authenticated high-priority sessions to protected low-latency channels."
+> p.18: "In cases like that, an LLM can pull together the relevant evidence for and against compromise, estimate what isolation would actually cost operationally, and recommend a prioritized course of action in a format which the operator can use quickly."
+
+## Reported results (verbatim numbers)
+> p.5: "Results indicated that the use of feature extraction using GPT-2 improved the classiﬁcation performance by 13.7% compared to a deep convolutional network, and by 12.7% compared to encoder models."
+> p.5: "Overall, this allowed the model to achieve an F1 score of 98% on an 80/20 training/testing split and 99.8% on a 99/1 training/testing split using the HDFS dataset, outperforming many deep learning-based benchmark results."
+> p.8: "The experiments conducted on a 10TB dataset revealed that their framework achieved a detection accuracy of 96.4%, more than four times higher than traditional baselines."
+> p.12: "Benchmarking showed that Mobile-LLaMA scored 247 out of 300, placing it ahead of GPT 3.5 on network-speciﬁc tasks."
+=====END R0540=====

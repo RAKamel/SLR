@@ -1,0 +1,192 @@
+=====BEGIN R0594=====
+# R0594 — Beekeeper: Accelerating Honeypot Analysis With LLM-Driven Feedback
+Venue/year: IEEE Access, 2025  ·  DOI: 10.1109/access.2025.3613118
+Text: 21 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 4 September 2025, accepted 15 September 2025, date of publication 22 September 2025, date of current version 30 September 2025."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Cong Pu ."
+### IC3
+> p.2: "We utilize the capabilities of Large Language Models (LLMs) to interact with the honeypot’s system shell and evaluate the honeypot’s ability to react to different sets of commands."
+> p.5: "Initially, an LLM agent accesses the system’s shell via SSH. Afterward, it queries shell commands to test various areas of the honeypot."
+### IC4
+> p.1: "Therefore, we propose Beekeeper: a modular framework that combines static tests, known attack sequences, and automated, large language model based querying to investigate medium to high interaction honeypots."
+> p.2: "With increasing capabilities of contemporary LLMs, researchers are investing more effort in automating vulnerability detection and penetration testing; two essential components of testing a honeypot."
+### EC1
+> p.1: "Therefore, we propose Beekeeper: a modular framework that combines static tests, known attack sequences, and automated, large language model based querying to investigate medium to high interaction honeypots."
+### EC2
+> p.5: "Initially, an LLM agent accesses the system’s shell via SSH. Afterward, it queries shell commands to test various areas of the honeypot."
+> p.9: "A separate LLM is used to create the feedback section of the report. Primarily, this contains textual descriptions of how well the honeypot responds to the commands in each tested category."
+### EC3
+> p.1: "Analyzing and evaluating a honeypot’s depth and quality is an elaborate process that requires in-depth knowledge of the intended target [3]."
+> p.6: "As shown in the upcoming prompts, each LLM is told initially that it is querying a honeypot; otherwise many models refuse to assist with hacking."
+### EC4
+> p.1: "Honeypots are decoy resources intended to entice adversaries and collect threat intelligence in the process."
+> p.2: "Thus, in this work, we propose Beekeeper: a framework to provide rapid feedback on medium to high interaction honeypot systems—so, honeypots that provide a system shell to the adversary."
+### EC5
+> p.1: "Received 4 September 2025, accepted 15 September 2025, date of publication 22 September 2025, date of current version 30 September 2025."
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Cong Pu ."
+
+## study_type
+Current value: not coded yet
+> p.1: "To demonstrate the framework’s functionalities, we deploy Beekeeper with two medium and one high interaction systems and highlight how feedback and recommendations change after an initial set of improvements is implemented for each honeypot."
+> p.2: "• Analysis of three medium to high interaction systems to assess the proposed framework. The analysis includes re-evaluations after suggested improvements are implemented."
+> p.10: "To evaluate our approach, we tested different medium to high interaction honeypots with Beekeeper. Each of which was deployed on a virtual machine in the local network and accessed via SSH."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Honeypots are decoy resources intended to entice adversaries and collect threat intelligence in the process."
+> p.2: "With increasing capabilities of contemporary LLMs, researchers are investing more effort in automating vulnerability detection and penetration testing; two essential components of testing a honeypot."
+> p.20: "LLMs drive the automation of cyber attacks and penetration testing. These capabilities can also contribute to the automated analysis of defense solutions such as honeypots."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.16: "From the beginning, we were aware that a tool for automated testing of honeypot systems could also be used by adversaries."
+> p.20: "These capabilities can also contribute to the automated analysis of defense solutions such as honeypots."
+> p.20: "The aim is to eliminate bugs or errors that could identify or damage a honeypot during deployment, and improve the honeypot’s credibility to the adversary."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.5: "Note that the querying LLM and the model creating large parts of the feedback report are different models that can be chosen independently."
+> p.9: "A separate LLM is used to create the feedback section of the report."
+> p.19: "Thus, we thought of implementing a second LLM agent for quality control."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.6: "An LLM first is prompted with basic information about the honeypot."
+> p.6: "After the initial prompt (see Listing 1), the model selects a shell command that is sent to the honeypot’s system shell."
+> p.7: "Llama3.1-8b (version ID: 42182419e950, release date July 23, 2024) was configured with a fixed temperature of 0.3 and a context window size to 32k."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "Thus, we propose a framework that automates testing during the development process and is highly customizable to the honeypot’s intended use case."
+> p.6: "Communication between the LLM and the honeypot is implemented using the Paramiko SSH library for Python [32]. While the model is free in which command to test next, we intended a modular structure."
+> p.19: "In order to detect such inaccuracies we rely on the human in the loop who is implementing the suggested changes."
+> p.19: "Lastly, it is to mention that Beekeeper should not replace extensive testing by security experts or in live deployments. Rather, the framework helps to better prepare the honeypot for these advanced tests."
+
+## Reported results (verbatim numbers)
+> p.7: "Table 3 compiles a list of the 6 most promising models from initial testing. All models were deployed locally through Ollama [34] and used for 10 runs of querying a Cowrie honeypot (50 commands each)."
+> p.7: "The table shows that especially Llama3.1 and Gemma3 provided high amounts of unique commands each run. Additionally these models also achieved the best low-values."
+> p.19: "TABLE 8. Comparison of human efforts versus Beekeeper. Note that unique commands in our case includes identical commands with different options or parameters, as each command could reveal a finding."
+=====END R0594=====
+=====BEGIN R0600=====
+# R0600 — Agentic Vertical Federated Learning for Trustworthy Network Security
+Venue/year: IEEE Network, 2026  ·  DOI: 10.1109/mnet.2026.3738305
+Text: 8 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "0890-8044 © 2026 IEEE. All rights reserved, including rights for text and data mining,"
+> p.1: "Authorized licensed use limited to: Ajman University. Downloaded on November 23,2026 at 22:06:57 UTC from IEEE Xplore. Restrictions apply."
+### IC2
+> p.1: "This article has been accepted for inclusion in a future issue of this journal. Content is final as presented, with the exception of pagination."
+### IC3
+> p.1: "This article proposes a unified framework that bridges this gap by integrating Agentic AI, VFL, and Explainable AI (XAI)."
+> p.1: "Our approach deploys autonomous agents across the RAN, Edge, and Core to form a multi-agent VFL system that detects Distributed Denial-of-Service (DDoS) attacks without ever exposing raw telemetry."
+### IC4
+> p.1: "We introduce a distributed architecture where agents detect attacks using privacy-preserving VFL, but crucially, leverage a Retrieval-Augmented Generation (RAG) engine to reason before acting."
+> p.1: "We demonstrate that this approach eliminates AI hallucinations and enables “surgical” responses—such as rate-limiting at the RAN or flow filtering at the Edge—that are fully traceable, policy-compliant, and trustworthy."
+### EC1
+> p.1: "Crucially, we move beyond simple detection by incorporating a Retrieval-Augmented Generation (RAG) [9] engine and an LLM-based Analyzer."
+> p.4: "The LLM leverages OpenAI gpt-4o-mini for efficient, low-latency, and constraint-compliant structured reasoning."
+### EC2
+> p.1: "Simultaneously, the concept of Agentic AI is transforming network management from passive monitoring to autonomous action [4]. Unlike static detection systems, Agentic AI operates in a closed-loop cycle of detect, decide, and act, promising massive scalability and adaptive security."
+> p.8: "Experimental results demonstrate that the framework delivers policy-compliant, hallucination-resistant, and context-aware multi-layer mitigations—deploying precise actions such as rate limiting at the RAN and flow filtering at the Edge—thereby supporting trustworthy human-out-of-the-loop defense."
+### EC3
+> p.1: "The transition to disaggregated 5G and 6G architectures has rendered centralized security models obsolete, necessitating a shift toward decentralized, autonomous defense."
+> p.8: "Simultaneously, the SFA’s robustness against embedding-space poisoning, backdoor injection via a compromised local encoder, and gradient leakage during training remains unquantified."
+### EC4
+> p.1: "Our approach deploys autonomous agents across the RAN, Edge, and Core to form a multi-agent VFL system that detects Distributed Denial-of-Service (DDoS) attacks without ever exposing raw telemetry."
+> p.6: "The evaluation was conducted using the standardized CICIDS-2017 intrusion detection dataset [8], a comprehensive benchmark for network security research."
+### EC5
+> p.1: "This article has been accepted for inclusion in a future issue of this journal. Content is final as presented, with the exception of pagination."
+> p.1: "0890-8044 © 2026 IEEE. All rights reserved, including rights for text and data mining,"
+
+## study_type
+Current value: not coded yet
+> p.5: "Experimental Evaluation This section evaluates the effectiveness of the proposed Agentic VFL framework from three complementary perspectives: detection performance, reasoning quality, and operational impact."
+> p.6: "The evaluation was conducted using the standardized CICIDS-2017 intrusion detection dataset [8], a comprehensive benchmark for network security research."
+> p.6: "Both VFL and centralized models achieved over 96% test accuracy (VFL: 0.9617; Centralized: 0.9643), with SHAP-based explainability applied at the aggregation layer to generate tier-level attribution scores used in agentic reasoning."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "We introduce a distributed architecture where agents detect attacks using privacy-preserving VFL, but crucially, leverage a Retrieval-Augmented Generation (RAG) engine to reason before acting."
+> p.1: "We demonstrate that this approach eliminates AI hallucinations and enables “surgical” responses—such as rate-limiting at the RAN or flow filtering at the Edge—that are fully traceable, policy-compliant, and trustworthy."
+> p.5: "In Phase 4, the mitigation plan is translated into concrete network actions and fed back into the 5G communication plane."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "The transition to disaggregated 5G and 6G architectures has rendered centralized security models obsolete, necessitating a shift toward decentralized, autonomous defense."
+> p.6: "Our framework orchestrates synchronized multi-layer responses rather than relying on single-point defenses. By activating multiple complementary actions per threat, it achieves a Defense-in-Depth posture, reducing the risk of bypass and improving resilience."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "Our approach deploys autonomous agents across the RAN, Edge, and Core to form a multi-agent VFL system that detects Distributed Denial-of-Service (DDoS) attacks without ever exposing raw telemetry."
+> p.3: "In Phase 2, the system performs joint intrusion detection using a multi-agent VFL model that operates on the vertical partitioning of features across RAN (p = 1), edge (p = 2), and core (p = 3)."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "Crucially, we move beyond simple detection by incorporating a Retrieval-Augmented Generation (RAG) [9] engine and an LLM-based Analyzer."
+> p.4: "Building upon this document corpus, we designed a FAISS (Facebook AI Similarity Search)based RAG pipeline using LangChain and SentenceTransformers to enable policy-aware reasoning."
+> p.4: "These retrieved artifacts are injected into the large language model (LLM) prompt alongside outputs from the Explanation Engine."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.4: "Artifacts Repository: https://github.com/sharif2008/Trustworthy-Agentic-VFL TABLE 1. Feature Partitioning and RAG System Configuration."
+> p.5: "The implementation and experimental artifacts are available online at the project repository."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.5: "The implementation and experimental artifacts are available online at the project repository."
+> p.6: "The evaluation was conducted using the standardized CICIDS-2017 intrusion detection dataset [8], a comprehensive benchmark for network security research."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Network operators remain hesitant to authorize autonomous mitigation actions driven by “black box” neural networks that lack transparency and accountability."
+> p.5: "Observed post-mitigation performance, operator feedback, and evolving threat behavior can be used to refine the knowledge base, adjust decision thresholds, and recalibrate the XAI–RAG–LLM pipeline."
+> p.8: "Experimental results demonstrate that the framework delivers policy-compliant, hallucination-resistant, and context-aware multi-layer mitigations—deploying precise actions such as rate limiting at the RAN and flow filtering at the Edge—thereby supporting trustworthy human-out-of-the-loop defense."
+
+## Reported results (verbatim numbers)
+> p.6: "Both VFL and centralized models achieved over 96% test accuracy (VFL: 0.9617; Centralized: 0.9643), with SHAP-based explainability applied at the aggregation layer to generate tier-level attribution scores used in agentic reasoning."
+> p.6: "Mean end-to-end latency was 16.06 s (median 17.41 s, range 10.58–21.81 s, σ = 3.46 s)."
+> p.7: "The BERTScore F1 increases slightly from 0.83 to 0.84, indicating a modest but meaningful improvement in the depth of reasoning, with the agent more consistently linking evidence to appropriate mitigation actions."
+> p.7: "The proposed framework triggers an average of 2.4 actions per scenario, compared to only 0.8 for the baseline, representing a three-fold increase in proactive mitigation responses."
+=====END R0600=====

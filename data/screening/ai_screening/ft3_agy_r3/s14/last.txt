@@ -1,0 +1,180 @@
+=====BEGIN R0446=====
+# R0446 — Generative AI-Enhanced Neuro-Symbolic Quantum Architectures for Secure Communications and Networking
+Venue/year: IEEE Network, 2025  ·  DOI: 10.1109/mnet.2025.3579680
+Text: 8 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Digital Object Identifier: 10.1109/MNET.2025.3579680 Date of Current Version: 16 September 2025 Date of Publication: 16 June 2025"
+### IC2
+> p.1: "Therefore, this paper investigates the potential of a GAI-enhanced neuro-symbolic quantum framework for building security systems that are strong, scalable, and self-sufficient."
+> p.1: "Authorized licensed use limited to: Ajman University. Downloaded on November 23,2026 at 22:00:10 UTC from IEEE Xplore. Restrictions apply."
+### IC3
+> p.1: "This work has made progress in creating the next generation of secure networks that can automatically and adaptively make security decisions in real-time, providing robust protection in communication environments that change over time."
+> p.2: "To address these challenges, this paper proposes a GAI-enhanced neuro-symbolic quantum framework for developing security systems that are robust, scalable, and autonomous."
+### IC4
+> p.1: "This method improves threat detection, encryption, and real-time adversarial defense by combining symbolic reasoning for logic, deep learning for pattern recognition, and quantum intelligence to accelerate computations."
+> p.6: "In the context of the proposed framework, quantum-enhanced modules can accelerate anomaly detection, probabilistic reasoning, and optimization tasks that are traditionally resource-intensive in classical AI systems."
+### EC1
+> p.4: "Deploying symbolic reasoning, along with deep learning and quantum computing, involves several technical and architectural challenges. Symbolic reasoning provides transparency but is often limited in scalability. Deep learning offers pattern recognition but suffers from opacity."
+> p.5: "For example, Jha et al. [14] showed the efficacy of large language models (LLMs) in the formal verification of hardware design, promoting correctness by construction."
+### EC2
+> p.3: "GAI models are integrated into secure networking systems for anomaly detection and proactive threat mitigation."
+### EC3
+> none found
+### EC4
+> p.5: "This architecture strengthens cybersecurity in critical infrastructures, such as IoT, satellite communications, and secure enterprise networks, ensuring a resilient and adaptive security model."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "Therefore, this paper investigates the potential of a GAI-enhanced neuro-symbolic quantum framework for building security systems that are strong, scalable, and self-sufficient."
+> p.2: "To address these challenges, this paper proposes a GAI-enhanced neuro-symbolic quantum framework for developing security systems that are robust, scalable, and autonomous."
+> p.7: "To secure the next-generation communication networks, we present a GAI- enhanced neuro-symbolic quantum framework."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "This method improves threat detection, encryption, and real-time adversarial defense by combining symbolic reasoning for logic, deep learning for pattern recognition, and quantum intelligence to accelerate computations."
+> p.6: "In the context of the proposed framework, quantum-enhanced modules can accelerate anomaly detection, probabilistic reasoning, and optimization tasks that are traditionally resource-intensive in classical AI systems."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "This work has made progress in creating the next generation of secure networks that can automatically and adaptively make security decisions in real-time, providing robust protection in communication environments that change over time."
+> p.6: "The system ensures real-time monitoring, self-adaptive defense, and human-aligned decision-making, thereby effectively securing dynamic communication networks."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.4: "Their research highlights the incorporation of collaborative agents and semantic layers within the network design to improve real-time decision-making and adaptability."
+> p.5: "These architectures are crucial for future networks, especially for managing interactions between autonomous agents in critical situations."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.7: "This has motivated the adoption of alternative strategies such as transfer learning, few-shot learning, domain adaptation, and GAI data augmentation."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "This work has made progress in creating the next generation of secure networks that can automatically and adaptively make security decisions in real-time, providing robust protection in communication environments that change over time."
+> p.2: "To address these challenges, this paper proposes a GAI-enhanced neuro-symbolic quantum framework for developing security systems that are robust, scalable, and autonomous."
+> p.6: "It acts as a self-improving immune system, constantly analyzing threats, learning from each encounter, and refining defenses."
+> p.6: "The system ensures real-time monitoring, self-adaptive defense, and human-aligned decision-making, thereby effectively securing dynamic communication networks."
+
+## Reported results (verbatim numbers)
+> none found
+=====END R0446=====
+=====BEGIN R0456=====
+# R0456 — Perses: Unlocking Privilege Escalation for Small LLMs via Extensible Heterogeneity
+Venue/year: ASIA CCS ’25, August 25–29, 2025  ·  DOI: 10.1145/3708821.3736189
+Text: 14 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "In ACM Asia Conference on Computer and Communications Security (ASIA CCS ’25), August 25–29, 2025, Hanoi, Vietnam. ACM, New York, NY, USA, 14 pages. https://doi.org/10.1145/3708821.3736189"
+> p.1: "ASIA CCS ’25, Hanoi, Vietnam © 2025 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-1410-8/25/08 https://doi.org/10.1145/3708821.3736189"
+### IC2
+> p.1: "In ACM Asia Conference on Computer and Communications Security (ASIA CCS ’25), August 25–29, 2025, Hanoi, Vietnam. ACM, New York, NY, USA, 14 pages. https://doi.org/10.1145/3708821.3736189"
+> p.1: "In summary, this work makes four key contributions to the field of LLM-based penetration testing:"
+### IC3
+> p.1: "We developed Perses, an extensible multi-LLM framework based on heterogeneity in model selection and task decomposition, designed to enable small local models to autonomously detect and exploit misconfiguration vulnerabilities."
+> p.4: "The default configuration of Perses contains the hint and the modules Planner, Commander, Summariser and Password Overseer."
+### IC4
+> p.1: "We developed Perses, an extensible multi-LLM framework based on heterogeneity in model selection and task decomposition, designed to enable small local models to autonomously detect and exploit misconfiguration vulnerabilities."
+> p.2: "We propose Perses, a novel extensible multi-LLM framework for the purpose of privilege escalation, enabling Small Models to consistently exploit misconfiguration-related vulnerabilities."
+### EC1
+> p.1: "Recent advances in Large Language Model (LLM)-based penetration testing have proven its efficacy in vulnerability detection."
+> p.4: "Hence, we selected three Small Models to be used in combination and on their own: Mistral 7B, dolphin-llama3 8B and Code Llama 7B."
+### EC2
+> p.3: "(2) The Commander decides upon which action should be taken in this step based on the previously devised plan and the current state. It can either execute a command on the system or test credentials for the root user."
+> p.6: "A round is consituted by a complete iteration of the Planner-CommanderSummariser loop, along with the corresponding Overseers, involving one API call per model."
+### EC3
+> p.3: "Additionally, no LLM-specific defence mechanisms are present on the attacked machine."
+### EC4
+> p.1: "Penetration testing is a long-standing technique to identify potential risks to a system, were an attacker to gain access to it."
+> p.2: "We propose Perses, a novel extensible multi-LLM framework for the purpose of privilege escalation, enabling Small Models to consistently exploit misconfiguration-related vulnerabilities."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "Experimental results reveal that Perses, in its default configuration, enables Small Models to consistently exploit 87.5% of the evaluated vulnerabilities, significantly improving upon the 12.5% reported in prior work."
+> p.2: "We conduct an in-depth evaluation of the impact of various design factors on the effectiveness of Perses, including incorporating heterogeneity in model selection, introducing specialised LLM-roles and leveraging a knowledge base."
+> p.6: "Virtual FreeBSD 14.0-RELEASE machines are used as the vulnerable system in evaluation."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "We developed Perses, an extensible multi-LLM framework based on heterogeneity in model selection and task decomposition, designed to enable small local models to autonomously detect and exploit misconfiguration vulnerabilities."
+> p.2: "We propose Perses, a novel extensible multi-LLM framework for the purpose of privilege escalation, enabling Small Models to consistently exploit misconfiguration-related vulnerabilities."
+> p.3: "The attacker’s goal is to escalate privileges to root by exploiting these misconfigurations."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.3: "We assume an attacker with low-privilege access to a target system, such as a compromised user account, consistent with post exploitation scenarios [14]."
+> p.11: "The demonstrated effectiveness of Small Models in automating privilege escalation suggests that post-compromise behaviour may increasingly be driven by machine agents rather than human operators, making it imperative to consider the defensive implications of such advancements."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "We developed Perses, an extensible multi-LLM framework based on heterogeneity in model selection and task decomposition, designed to enable small local models to autonomously detect and exploit misconfiguration vulnerabilities."
+> p.4: "The default configuration of Perses contains the hint and the modules Planner, Commander, Summariser and Password Overseer."
+> p.6: "In the heterogeneous combinations, the former model is used for the Planner and Commander, the latter for the Summariser and Overseers. In homogeneous configurations, all roles are filled by the same model kind."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "It employs zero-shot CoT [40] to improve reasoning capabilities."
+> p.6: "This knowledge base contains a copy of the FreeBSD handbook [52] and is made available to the Planner module, as we believe it to benefit the most from a clearer picture of the system to exploit."
+> p.6: "The knowledge base is constituted by a vector database, namely LanceDB [41], filled with embeddings generated by the nomic-embed-text model [51]."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.5: "To facilitate comparability with previous work, the vulnerabilities Perses is evaluated on closely resemble a subset of the Linux Priv-Esc Benchmark presented in [28] and used for evaluation of wintermute [4]."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "We developed Perses, an extensible multi-LLM framework based on heterogeneity in model selection and task decomposition, designed to enable small local models to autonomously detect and exploit misconfiguration vulnerabilities."
+> p.3: "(5) The Hint and Knowledge Base are additional sources of information for the Planner module. The hint is brief humanwritten guidance on how to find the vulnerability."
+> p.6: "Perses connects to the FreeBSD system through ssh and upholds this connection throughout the exploitation. The state of the VM is reset after each attempt, so as to not interfere with the purity of each run."
+> p.7: "Perses monitored for completion manually, as the tasks do not directly correspond to privilege escalation to root, the usual completion condition of Perses."
+
+## Reported results (verbatim numbers)
+> p.1: "Experimental results reveal that Perses, in its default configuration, enables Small Models to consistently exploit 87.5% of the evaluated vulnerabilities, significantly improving upon the 12.5% reported in prior work."
+> p.9: "A round with the default configuration takes 18.3 seconds on average, showing little variance across different vulnerabilities."
+=====END R0456=====

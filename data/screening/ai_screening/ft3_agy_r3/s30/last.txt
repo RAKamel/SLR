@@ -1,0 +1,99 @@
+=====BEGIN R0772=====
+# R0772 — LLM-Driven, Self-Improving Framework for Security Test Automation: Leveraging Karate DSL for Augmented API Resilience
+Venue/year: IEEE Access, 2025  ·  DOI: 10.1109/access.2025.3554960
+Text: 26 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 18 February 2025, accepted 21 March 2025, date of publication 26 March 2025, date of current version 7 April 2025."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Tiago Cruz ."
+> p.1: "Received 18 February 2025, accepted 21 March 2025, date of publication 26 March 2025, date of current version 7 April 2025."
+### IC3
+> p.7: "The LLM Service interacts with our RAG System to generate contextually-aware test cases, which undergo syntax verification before execution. The Karate Test Runner executes these tests against containerized target applications, with results feeding into our analysis pipeline."
+> p.8: "The test iteration consists of several calls to LLM service, Vector DB, and reusing refinement functions to improve the generated test, however, the lifecycle as illustrated in Fig. 2, can be described in the following key stages:"
+### IC4
+> p.1: "This paper introduces Karate-BOLA-Guard, an innovative framework leveraging Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) techniques to automate security-focused test case generation for APIs."
+> p.24: "This paper introduced Karate-BOLA-Guard, a novel framework for automated API security testing that leverages LLMs and RAG techniques to detect BOLA vulnerabilities at the API Level."
+### EC1
+> p.7: "• LLM: Generates initial Karate test scripts based on the augmented context."
+> p.11: "We employed GPT4ALL as our LLM wrapper, enabling local execution of the models."
+### EC2
+> p.4: "1) Static Evaluation: All metrics can be assessed through static analysis of the generated test code, eliminating the need for execution;"
+> p.10: "Due to ethical considerations and potential security implications, we limited our evaluation to test case generation and structural analysis without executing the tests against production endpoints."
+### EC3
+> p.3: "However, the use of LLMs in software testing is not without challenges. Researchers have cautioned that LLMs should be used carefully, as guidelines for their secure adoption are still being developed [20]."
+### EC4
+> p.1: "Modern software architectures heavily rely on APIs, yet face significant security challenges, particularly with Broken Object Level Authorization (BOLA) vulnerabilities, which remain the most critical API security risk according to OWASP."
+### EC5
+> p.1: "Received 18 February 2025, accepted 21 March 2025, date of publication 26 March 2025, date of current version 7 April 2025."
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Tiago Cruz ."
+
+## study_type
+Current value: not coded yet
+> p.9: "Our study employed an experimental research design to evaluate the effectiveness of the Karate-BOLA-Guard framework in writing test cases towards BOLA vulnerabilities detection in APIs."
+> p.1: "Initial experiments were carried out on three deliberately vulnerable APIs (VAmPI, Crapi, and OWASP Juice Shop), with subsequent validation on fifteen additional production APIs spanning diverse domains including social media, version control systems, financial services, and transportation services."
+> p.24: "• Empirical evidence demonstrating the effectiveness of RAG techniques in improving BOLA vulnerability detection."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "This paper introduces Karate-BOLA-Guard, an innovative framework leveraging Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) techniques to automate security-focused test case generation for APIs."
+> p.7: "Karate-BOLA-Guard is designed as a modular, selfimproving framework that leverages LLMs and RAG techniques to automate the creation and refinement of API security tests. The framework specifically targets BOLA vulnerabilities, generating test cases in Karate DSL format."
+> p.24: "This paper introduced Karate-BOLA-Guard, a novel framework for automated API security testing that leverages LLMs and RAG techniques to detect BOLA vulnerabilities at the API Level."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "LLM-Driven, Self-Improving Framework for Security Test Automation: Leveraging Karate DSL for Augmented API Resilience"
+> p.2: "By combining LLMs with RAG techniques, our framework specifically targets the limitations identified in [2], offering: • Targeted security testing that goes beyond random exploration; • Continuous learning and refinement of test cases based on execution results;"
+> p.25: "Using the power of LLM and RAG techniques, our framework offers a more efficient, accurate, and adaptable approach to identifying and mitigating critical API security risks."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.7: "Figure 1 illustrates our framework’s architecture, where yellow components represent data storage and processing elements, while the blue-highlighted Karate Test Runner operates in an isolated container."
+> p.8: "The test iteration consists of several calls to LLM service, Vector DB, and reusing refinement functions to improve the generated test, however, the lifecycle as illustrated in Fig. 2, can be described in the following key stages:"
+> p.11: "The integration of these components involved several steps and presented unique challenges: 1) Prompt Engineering: The process involved multiple, carefully designed calls to the LLM Service."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "This paper introduces Karate-BOLA-Guard, an innovative framework leveraging Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) techniques to automate security-focused test case generation for APIs."
+> p.11: "• RAG Implementation: We utilized LangChain to implement the RAG-enhanced test generation process."
+> p.11: "Each prompt was meticulously crafted to include relevant context and precise instructions. Our aim was to elicit outputs that accurately incorporated Karate DSL Scenario elements, such as the ‘‘Given’’, ‘‘When’’, and ‘‘Then’’ keywords."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.25: "VII. IMPLEMENTATION AND AVAILABILITY The complete implementation of our framework is available as open-source software on GitHub.11 The repository includes all components described in this paper, along with documentation and example configurations."
+> p.23: "• Reproducibility Focus: We have made our implementation, including the complete dataset of generated tests and analysis results, publicly available in our project repository for transparency and reproducibility."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.10: "The complete dataset of generated tests and analysis results is available in our project repository for transparency and reproducibility."
+> p.12: "The foundation of our knowledge base rests on a carefully curated Karate-BOLA-DSL oriented dataset, specifically designed for BOLA-test-case context [26]."
+> p.16: "The complete test implementations, generation logs, token usage data, and related execution metrics are available in our public repository9 for further examination and reproducibility purposes."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.6: "However, the data handling component (i4 = 0.5) presents a notable limitation due to its reliance on undefined variables (otherId and userToken), which necessitates manual configuration prior to test execution."
+> p.9: "4) The refined test is passed to the ‘‘Test Runner’’ for execution. If interoperability issues arise (such as compilation errors), the test is redirected back to the analysis components;"
+> p.12: "5) Error Check Loop: To address interoperability issues, the system performs a predefined number of error check iterations (set to three in our experiments)."
+> p.22: "The high interoperability scores (4.61-4.75) suggest that our method significantly reduces the need for manual intervention, a crucial factor for practical adoption in real-world testing scenarios."
+
+## Reported results (verbatim numbers)
+> p.1: "Our evaluation metrics show Llama 3 8B achieving consistent performance (Accuracy: 3.1-3.4, Interoperability: 3.7-4.3) with an average processing time of 143.76 seconds on GPU."
+> p.1: "Smaller models demonstrated efficient processing, with Phi-3 Mini averaging 69.58 seconds and Mistral 72.14 seconds, while maintaining acceptable accuracy scores."
+> p.19: "• GPU Execution: Average processing times ranged from 69.58 seconds (Phi-3 Mini) to 143.76 seconds (Llama 3 8B); • CPU Execution: Average processing times ranged from 1,333.78 seconds (Phi-3 Mini) to 4,463.45 seconds (Wizard v1.2)."
+> p.21: "Our data demonstrates robust security coverage, with 83.3% of test cases showing effective authentication and authorization mechanisms."
+=====END R0772=====

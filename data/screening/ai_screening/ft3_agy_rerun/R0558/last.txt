@@ -1,0 +1,93 @@
+=====BEGIN R0558=====
+# R0558 — Intention Recognition for Digital Forensics: With Agentic AI
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3727721
+Text: 18 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 24 July 2026, accepted 21 August 2026, date of publication 27 August 2026, date of current version 11 September 2026."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Anandakumar Haldorai ."
+> p.1: "Received 24 July 2026, accepted 21 August 2026, date of publication 27 August 2026, date of current version 11 September 2026."
+### IC3
+> p.1: "To evaluate its feasibility under controlled experimental conditions, the framework is realized through an agentic AI implementation supported by a structured Criminal Knowledge Base (CKB)."
+> p.8: "The formal components of the IRDF framework are realized as specialized agents, namely the Planner, Critic, Identifier, Examiner, Analysis, and Recommendation agents."
+### IC4
+> p.1: "This study introduces the Intention Recognition for Digital Forensics (IRDF) framework, a legally grounded and implementation-independent model that integrates technical evidence interpretation with intent-based legal reasoning."
+> p.2: "To address this gap, this study proposes IR based framework for digital forensics investigation (DFI) that integrates technical forensic reasoning with legally grounded intent analysis."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.4: "This study adopts a Design Science Research (DSR) methodology, which is well suited for addressing practical problems through the design, development, and evaluation of innovative artifacts [66]."
+> p.10: "The complete experimental design comprised 216 runs and 432 agent calls, derived from 3 crime families, 4 intent scenarios per family, 3 LLMs, 2 execution conditions (with and without CKB), and 3 repeated iterations per configuration."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.7: "Based on this integrated reasoning pipeline, the model generates a DFI report, including intent-based interpretations and actionable recommendations to assist practitioners and legal experts in case resolution."
+> p.8: "The tasks of this sub component are mainly related to the reporting phase of the DFI, and this component emphasizes on the recommendations [15]."
+> p.10: "These evidence packages were processed by the analysis agent, which performed timeline reconstruction, evidence correlation, interpretation, hypothesis testing, and intent classification."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "The findings demonstrate the potential of knowledge-guided agentic AI to function as an intelligent forensic assistant capable of supporting increasingly complex investigations while maintaining necessary human oversight."
+> p.2: "DF provides crucial evidence in legal proceedings, enhances cybersecurity, aids in incident response, ensures accountability, helps prevent future attacks, recovers data, contributes to cybersecurity intelligence, and builds trust in digital systems."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.8: "The formal components of the IRDF framework are realized as specialized agents, namely the Planner, Critic, Identifier, Examiner, Analysis, and Recommendation agents."
+> p.9: "The proposed implementation adopts a goal-oriented modular agentic architecture because IR in DFI requires the coordination of multiple analytical activities, including evidence examination, interpretation, intent assessment, and recommendation generation."
+> p.9: "The Planner coordinates the investigation by assigning tasks to the relevant agents, while the Identifier and Examiner agents collect and process digital evidence."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.8: "Each agent is guided by task-specific prompts that define its responsibilities, objectives, expected outputs, and interaction patterns, enabling focused reasoning while maintaining consistency across the investigative process."
+> p.8: "The agents interact through a shared CKB, implemented in JSON format, which operationalizes the formal model by representing domain knowledge."
+> p.10: "Each scenario was executed under two conditions: (i) baseline execution without CKB grounding, and (ii) knowledge-guided execution with access to the CKB."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.8: "In this work, the framework is implemented using an agentic AI architecture in which the different sub-components are realized as specialized agents."
+> p.10: "To support transparency and reproducibility, the implementation artifacts, experimental scenarios, prompts, CKB, the configurations, and supporting resources developed for this study have been made publicly available.1"
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.10: "Standardized examiner-style forensic evidence packages were then prepared for each scenario as structured JSON inputs representing the outputs of DF examination."
+> p.10: "To support transparency and reproducibility, the implementation artifacts, experimental scenarios, prompts, CKB, the configurations, and supporting resources developed for this study have been made publicly available.1"
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "The findings demonstrate the potential of knowledge-guided agentic AI to function as an intelligent forensic assistant capable of supporting increasingly complex investigations while maintaining necessary human oversight."
+> p.9: "This combination supports explainable, adaptable, and knowledge-guided IR while maintaining the role of the investigator as the ultimate decision maker."
+> p.15: "The appropriate role of AI is therefore to augment investigators through scalable reasoning support, evidentiary organization, alternative hypothesis generation, and decision assistance, while preserving human oversight for accountability, contextual judgment, and final legal interpretation."
+> p.16: "Consequently, the proposed framework is intended to function as an intelligent investigative assistant rather than an autonomous decision-making system, with human experts retaining responsibility for evidentiary interpretation and legal judgment."
+
+## Reported results (verbatim numbers)
+> p.1: "The results indicate that structured knowledge guidance improved intent-classification accuracy across all evaluated models, increasing accuracy from 33.3% to 66.7%, and 44.4% to 75.0% and 47.2% to 69.4% for DeepSeek, Gemini, and OpenAI, respectively."
+> p.1: "At the same time, unsupported intent inflation was substantially reduced from 66.7% to 22.2%, and 55.6% to 11.1%, and 44.4% to 19.4%, respectively, resulting in more disciplined, explainable, and legally aligned reasoning behavior across models."
+> p.10: "The complete experimental design comprised 216 runs and 432 agent calls, derived from 3 crime families, 4 intent scenarios per family, 3 LLMs, 2 execution conditions (with and without CKB), and 3 repeated iterations per configuration."
+> p.11: "Gemini showed the strongest reduction in inflation (55.6% to 11.1%), followed by DeepSeek (66.7% to 22.2%) and OpenAI (44.4% to 19.4%)."
+=====END R0558=====

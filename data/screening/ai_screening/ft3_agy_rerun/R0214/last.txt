@@ -1,0 +1,97 @@
+=====BEGIN R0214=====
+# R0214 — CyberFluxAI: A GenAI-Powered System for Rapid and Explainable Cybersecurity Incident Response
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3688669
+Text: 29 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 7 April 2026, accepted 21 April 2026, date of publication 29 April 2026, date of current version 14 May 2026."
+> p.1: "2026 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see https://creativecommons.org/licenses/by/4.0/"
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Mueen Uddin ."
+> p.1: "Received 7 April 2026, accepted 21 April 2026, date of publication 29 April 2026, date of current version 14 May 2026. Digital Object Identifier 10.1109/ACCESS.2026.3688669"
+### IC3
+> p.2: "Upon detecting suspicious activity, CyberFluxAI uses a generative planner to fetch organizational context playbooks, segmentation rules, legal and regulatory policies, past cases, and MITRE ATT&CK mappings and suggests actionable containment steps."
+> p.10: "CyberFluxAI employs three cooperative agents: a data agent, a query agent, and a formatting agent."
+### IC4
+> p.1: "The design combines log normalization (ELK), a threat taxonomy aligned to MITRE ATT&CK, retrieval augmented reasoning over playbooks and policies, and a decision layer that enforces safety, approvals, and rollbacks."
+> p.2: "CyberFluxAI performs that reasoning automatically. It proposes to quarantine the endpoint for thirty minutes, revoke the suspicious token while leaving the underlying account intact, and block the destination domain at the egress filter."
+### EC1
+> p.7: "Supervised classification models including Decision Tree (baseline), Random Forest, SVM, KNN, and Logistic Regression were trained and evaluated using standard classification metrics."
+> p.10: "While the LLM produces natural-language narratives, the agentic framework performs structured querying, aggregation, and verification [17]."
+### EC2
+> p.10: "The generative stage focuses exclusively on converting validated data into human-readable incident narratives, while reasoning, verification, and data querying are handled by the agentic orchestration layer."
+> p.10: "Within CyberFluxAI, the agentic layer functions as an orchestration mechanism that coordinates detection, validation, and response workflows rather than serving as an independent contribution."
+### EC3
+> p.1: "We also discuss risks such as prompt injection and over-automation, along with safeguards including input sanitization, constrained tool usage, allow-listed actions, PII minimization, and audit logging."
+> p.2: "Logs and tickets are untrusted inputs that can be adversarial [21]; the system therefore sanitizes text, separates channels to avoid cross contamination of instructions, constrains tool use to allow listed schemas, and defaults to reversible, time bounded actions."
+### EC4
+> p.1: "This paper presents CyberFluxAI, an integrated incidentresponse architecture augmented with generative AI capabilities that monitors enterprise logs, reasons about suspicious activity with contextual knowledge, triggers guardrailed actions (e.g., account disablement, host isolation), and produces human-readable explanations and compliance-ready reports."
+> p.4: "The Coburg Intrusion Detection Data Sets (CIDDS) [34] were used for this study as the primary source of network flow data. The CIDDS collection is designed for benchmarking anomaly based intrusion detection systems and is publicly accessible."
+### EC5
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Mueen Uddin ."
+> p.1: "Received 7 April 2026, accepted 21 April 2026, date of publication 29 April 2026, date of current version 14 May 2026. Digital Object Identifier 10.1109/ACCESS.2026.3688669"
+
+## study_type
+Current value: not coded yet
+> p.20: "The evaluation of CyberFluxAI was conducted using two complementary data sources. First, experiments were performed on the CIDDS dataset [34], which contains real network traffic traces and represents the real-world evaluation component of this study."
+> p.28: "Experimental results on CIDDS and controlled synthetic scenarios show that CyberFluxAI achieves low detection and response latency, with an average Mean Time To Detect (MTTD) of 1.43 seconds and Mean Time To Response (MTTR) of 3.30 seconds."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "This paper presents CyberFluxAI, an integrated incidentresponse architecture augmented with generative AI capabilities that monitors enterprise logs, reasons about suspicious activity with contextual knowledge, triggers guardrailed actions (e.g., account disablement, host isolation), and produces human-readable explanations and compliance-ready reports."
+> p.2: "CyberFluxAI performs that reasoning automatically. It proposes to quarantine the endpoint for thirty minutes, revoke the suspicious token while leaving the underlying account intact, and block the destination domain at the egress filter."
+> p.14: "The chatbot supports analysts throughout the standard investigation workflow: • Initial Triage: Assesses severity and scope, e.g., ‘‘What’s the worst-case impact?’’ or ‘‘How many systems are affected?’’"
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "Not every decision should be automated, but some can be: time bounded network blocks on suspicious destinations, quarantines of lab or sandbox hosts, and revocation of clearly compromised tokens are good candidates."
+> p.20: "This allowed the evaluation to measure not only precision and recall but also decision latency, a critical factor for prototype evaluation under controlled conditions for defensive operations."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.10: "CyberFluxAI employs three cooperative agents: a data agent, a query agent, and a formatting agent."
+> p.10: "The query agent enforces execution safety by restricting callable libraries (e.g., pandas, matplotlib), ensuring reproducibility and preventing arbitrary code execution. The formatting agent converts validated metrics into structured outputs for reporting."
+> p.10: "While the LLM produces natural-language narratives, the agentic framework performs structured querying, aggregation, and verification [17]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.11: "Beyond numerical attribution, contextual grounding is strengthened through a Retrieval-Augmented Generation subsystem that indexes prior telemetry and incident reports using sentence-transformer embeddings and a FAISS vector database."
+> p.13: "The chatbot uses prompt engineering to ensure clarity, context-aware reasoning, and evidence-based answers: • Role Priming: The model is primed as an experienced security analyst who can direct investigations, clarify findings, and provide actionable recommendations."
+> p.13: "• Few-Shot Examples: Demonstrates desired response patterns such as evidence-grounded answers, explicit confidence levels, and structured investigative guidance."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "The Coburg Intrusion Detection Data Sets (CIDDS) [34] were used for this study as the primary source of network flow data. The CIDDS collection is designed for benchmarking anomaly based intrusion detection systems and is publicly accessible."
+> p.4: "The dataset version used in this study corresponds to the publicly released CIDDS benchmark [34], accessed via the Kaggle mirror repository for reproducibility."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "Not every decision should be automated, but some can be: time bounded network blocks on suspicious destinations, quarantines of lab or sandbox hosts, and revocation of clearly compromised tokens are good candidates."
+> p.2: "High impact steps service account disablement, subnet isolation in production, changes with legal implications remain human only [23]."
+> p.18: "For the intermediate value of risk, where blocking would clearly impact operational capacity, the detector will automatically formulate a formal request for approval, and append the request into a pending approval queue."
+
+## Reported results (verbatim numbers)
+> p.21: "The synthetic simulation environment produced an average MTTD of 1.43 seconds, while the CIDDS dataset showed a slightly increased latency of 1.92 seconds resulting from the presence of diverse traffic and event noise."
+> p.22: "Table 9 gives the main results, CyberFluxAI got an average faithfulness score of 0.97, with single values spanning from 0.93 to 1.00 over the simulation runs."
+> p.22: "Random Forest’s 96.02% test accuracy and 96.00% (± 0.0009%) CV score closely matched its superior performance. Excellent generalisation without overfitting is indicated by the small difference between test and CV scores."
+> p.28: "Experimental results on CIDDS and controlled synthetic scenarios show that CyberFluxAI achieves low detection and response latency, with an average Mean Time To Detect (MTTD) of 1.43 seconds and Mean Time To Response (MTTR) of 3.30 seconds."
+=====END R0214=====

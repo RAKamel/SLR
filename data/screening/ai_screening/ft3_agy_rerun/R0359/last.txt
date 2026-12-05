@@ -1,0 +1,94 @@
+=====BEGIN R0359=====
+# R0359 — Recent Advances in Generative Artificial Intelligence for Communication Networks
+Venue/year: IEEE OJCOMS, 2026  ·  DOI: 10.1109/ojcoms.2026.3734283
+Text: 26 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Received 13 August 2026; revised 11 September 2026; accepted 13 September 2026."
+> p.1: "Date of publication 16 September 2026; date of current version 6 October 2026."
+### IC2
+> p.1: "Received 13 August 2026; revised 11 September 2026; accepted 13 September 2026."
+> p.1: "This paper surveys recent advances in applying GenAI to networking, structured around unifying operational patterns (Intent→Plan→Act, Predict→Allocate→Adapt, Detect→Explain→Recover)."
+### IC3
+> p.13: "In the context of GenAI, LLMs act as reasoning agents that process telemetry data, develop plans and initiate appropriate network actions."
+> p.11: "GenAI keeps a memory of applied actions and correlates them with KPI deltas to avoid oscillations."
+### IC4
+> p.9: "A technique is assigned DER as its primary pattern when its dominant contribution is anomaly or attack detection, root-cause explanation, hypothesis generation, mitigation, or recovery."
+> p.16: "By analyzing historical trends and process knowledge, models can assign severity scores and suppress low-priority alarms, reducing operator overload while escalating critical events [39]."
+### EC1
+> p.4: "Traditional ML approaches for networking are predominantly discriminative: they model P(y|x) to classify, regress, or predict from observed inputs."
+> p.13: "In the context of GenAI, LLMs act as reasoning agents that process telemetry data, develop plans and initiate appropriate network actions."
+### EC2
+> p.6: "Through large-scale pretraining on diverse corpora, LLMs learn linguistic patterns, semantic relationships, reasoning capabilities, and code generation skills."
+> p.13: "In the context of GenAI, LLMs act as reasoning agents that process telemetry data, develop plans and initiate appropriate network actions."
+### EC3
+> p.18: "Adversaries can exploit vulnerabilities in GenAI pipelines by crafting adversarial inputs that evade detection, injecting poisoned updates into distributed training, or leveraging hallucinations to mislead operators and automation systems."
+> p.1: "This paper surveys recent advances in applying GenAI to networking, structured around unifying operational patterns (Intent→Plan→Act, Predict→Allocate→Adapt, Detect→Explain→Recover)."
+### EC4
+> p.10: "We scope orchestration strictly around intent realization and life-cycle control."
+> p.9: "A technique is assigned DER as its primary pattern when its dominant contribution is anomaly or attack detection, root-cause explanation, hypothesis generation, mitigation, or recovery."
+### EC5
+> p.1: "Received 13 August 2026; revised 11 September 2026; accepted 13 September 2026."
+> p.1: "Date of publication 16 September 2026; date of current version 6 October 2026."
+
+## study_type
+Current value: not coded yet
+> p.1: "This paper surveys recent advances in applying GenAI to networking, structured around unifying operational patterns (Intent→Plan→Act, Predict→Allocate→Adapt, Detect→Explain→Recover)."
+> p.2: "Several surveys have recently examined the role of GenAI in communication systems."
+> p.20: "Despite rapid progress, our survey shows that successfully integrating GenAI and networking remains an unsolved problem."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.9: "A technique is assigned DER as its primary pattern when its dominant contribution is anomaly or attack detection, root-cause explanation, hypothesis generation, mitigation, or recovery."
+> p.16: "By analyzing historical trends and process knowledge, models can assign severity scores and suppress low-priority alarms, reducing operator overload while escalating critical events [39]."
+> p.23: "In the longer term, research must move toward stronger threat intelligence generation, where GenAI can synthesize realistic and comprehensive attack scenarios tailored to emerging 6G and multi-domain environments."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.17: "For operational security, we use the DER pattern as the primary unifying framework because most of the reviewed methods detect anomalous or adversarial behaviour, explain or localize its likely cause, and initiate mitigation or recovery."
+> p.23: "In the longer term, research must move toward stronger threat intelligence generation, where GenAI can synthesize realistic and comprehensive attack scenarios tailored to emerging 6G and multi-domain environments."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.13: "In the context of GenAI, LLMs act as reasoning agents that process telemetry data, develop plans and initiate appropriate network actions."
+> p.11: "Techniques such as drift-aware monitoring and periodic retraining of planner agents can mitigate this risk."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.12: "LLMs can now parse natural language intents, convert them into structured policies or executable scripts and reason over ambiguous inputs using RAG or chain-of-thought prompting."
+> p.13: "The integration of Reinforcement Learning (RL) further supports adaptive correction of intent misalignment."
+> p.21: "Moreover, adapting models to new intent types without full retraining, through few-shot learning, retrieval augmentation, or zero-shot generalization, remains a promising but underexplored direction."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.21: "Despite increasing research on LLM-based intent parsing and orchestration, a major barrier to progress is the lack of standardized, openly available benchmark datasets for network intent translation, execution and validation."
+> p.24: "Shared benchmarks for telemetry and fault data will be essential for reproducibility."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.9: "If bt = 1 but ρD < ρmin, the event is routed for human-inthe-loop review instead of triggering automatic recovery."
+> p.10: "Outputs that fail validation are looped back to the intent or to human-in-the-loop review, as critical decisions in high-assurance environments should be reviewed by network operators [52]."
+
+## Reported results (verbatim numbers)
+> p.18: "Ferrag et al. [19] highlight how poisoning in 6G IoT digital twins can reduce anomaly detection accuracy by more than 60%."
+> p.19: "Ferrag et al. [19] demonstrate that poisoning attacks become substantially more eﬀective when malicious clients exploit distribution shift to avoid detection, reducing multi-class intrusion detection accuracy from 94.18% to 30.04% under non-iid conditions."
+=====END R0359=====

@@ -1,0 +1,100 @@
+=====BEGIN R0549=====
+# R0549 — Searching for Diamonds: Cross-Domain Opportunities in Cyber Threat Intelligence
+Venue/year: IEEE Access, 2025  ·  DOI: 10.1109/access.2025.3627126
+Text: 35 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 17 October 2025, accepted 24 October 2025, date of publication 30 October 2025, date of current version 10 November 2025."
+> p.1: "2025 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Jon Atli Benediktsson."
+> p.1: "This paper presents a cross-domain review that synthesizes the state-of-the-art literature and outlines strategic opportunities, risks, and open challenges related to the application of LLMs in CTI."
+### IC3
+> p.25: "At the heart of this shift is the role of LLM-driven agents as cognitive and procedural co-pilots in CTI workflows. These agents perform three main functions: triage, investigation, and mitigation."
+> p.25: "Finally, in mitigation, LLMs assist in containment and remediation actions, either by recommending standard operating procedures extracted from security playbooks or by autonomously triggering predefined workflows in SOAR platforms."
+### IC4
+> p.2: "Thus, this article proposes to categorize, analyze, and synthesize the current state-ofthe-art literature regarding the application of CTI, NLP, and LLMs as cyber defense resources."
+> p.25: "In triage, LLMs act as intermediaries between Security Information and Event Management (SIEM) systems and human analysts, performing semantic correlation, noise suppression, and prioritization of events."
+### EC1
+> p.2: "This work adopts a methodology supported by Large Language Models (LLMs), utilizing these tools to facilitate the systematic and scalable exploration of scientific literature."
+> p.20: "LLMs are well-suited for CTI due to their ability to capture contextual semantics, model dependencies in long documents, and generalize across diverse text formats."
+### EC2
+> p.14: "In our case, the binary classification (YES/NO) was performed by a general-purpose LLM via API, but still grounded in that same semantic context, especially concerning the domain of CTI and adjacent areas like NLP and AI."
+> p.25: "The analytical synthesis of this literature reveals a transition from a reactive and manually intensive paradigm to a proactive, automated, and cognitively augmented ecosystem, orchestrated by intelligent agents."
+### EC3
+> p.2: "Thus, this article proposes to categorize, analyze, and synthesize the current state-ofthe-art literature regarding the application of CTI, NLP, and LLMs as cyber defense resources."
+> p.9: "The security of LMs and ML systems is becoming increasingly essential in adversarial contexts, such as CTI, where proprietary models handle sensitive information and inform defensive strategies."
+### EC4
+> p.2: "In the dynamic domain of cybersecurity, the exponential proliferation of data—from incident reports, intelligence feeds, forum communications, and vulnerability documentation—burdens analysts and researchers in the critical task of generating CTI."
+> p.14: "In the evolving cybersecurity landscape, CTI has emerged as a critical discipline focused on collecting, analyzing, and operationalizing information about threats to anticipate, detect, and respond to malicious activities."
+### EC5
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Jon Atli Benediktsson."
+> p.1: "Received 17 October 2025, accepted 24 October 2025, date of publication 30 October 2025, date of current version 10 November 2025."
+
+## study_type
+Current value: not coded yet
+> p.1: "This paper presents a cross-domain review that synthesizes the state-of-the-art literature and outlines strategic opportunities, risks, and open challenges related to the application of LLMs in CTI."
+> p.12: "Traditional systematic review methods, while rigorous, can be cumbersome and even limited in their ability to process massive volumes of literature and efficiently reveal non-obvious connections."
+> p.27: "This article presented a survey across the domains of CTI, NLP, and LLMs, aiming to identify strategically relevant research as of six top-tier security conferences over a five-year horizon."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.25: "At the heart of this shift is the role of LLM-driven agents as cognitive and procedural co-pilots in CTI workflows. These agents perform three main functions: triage, investigation, and mitigation."
+> p.25: "In triage, LLMs act as intermediaries between Security Information and Event Management (SIEM) systems and human analysts, performing semantic correlation, noise suppression, and prioritization of events."
+> p.25: "Finally, in mitigation, LLMs assist in containment and remediation actions, either by recommending standard operating procedures extracted from security playbooks or by autonomously triggering predefined workflows in SOAR platforms."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "Thus, this article proposes to categorize, analyze, and synthesize the current state-ofthe-art literature regarding the application of CTI, NLP, and LLMs as cyber defense resources."
+> p.7: "In highly constrained settings, [35] presents RamBoAttack, a decisionbased closed box attack that integrates gradient estimation and localized perturbations to outperform prior methods in efficiency and success, particularly relevant to red-teaming and adversarial testing of externally deployed CTI classifiers."
+> p.15: "By enabling machines to understand the semantics and context of unstructured textual information, NLP and LLMs enhance CTI workflows with entity recognition, relationship mapping, and narrative reconstruction, thereby supporting faster decision-making and more resilient cyber defense strategies."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.24: "As a result, continuous supervision either by human analysts or by layered, specialized AI agents is indispensable, especially in high-stakes settings."
+> p.25: "The analytical synthesis of this literature reveals a transition from a reactive and manually intensive paradigm to a proactive, automated, and cognitively augmented ecosystem, orchestrated by intelligent agents."
+> p.26: "Additionally, the effectiveness of this ecosystem of agents depends on its ability to continuously learn from data from multiple sources, often distributed across different organizations."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.5: "In particular, they facilitate secure collaboration across organizational boundaries, encrypted inference over sensitive indicators, and private fine-tuning of LLMs with proprietary intelligence—all essential for integrating Artificial Intelligence (AI) within the trust and compliance frameworks required by modern cybersecurity ecosystems."
+> p.17: "In their study, the authors leveraged the few-shot learning and Chain-of-Code (CoC) capabilities of LLMs—prompting the model either to directly interpret logs in natural language or to generate executable Python code to automate the analysis."
+> p.26: "Recent work by Siino and Tinnirello [205] demonstrates that prompt engineering and few-shot learning can significantly mitigate such occurrences."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.27: "Future work includes operationalizing these findings in real-world CTI environments and releasing our annotated dataset and scripts for reproducibility."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.14: "The resulting dataset, derived from this process, is openly available for inspection and reuse at IEEE Dataport; see [71]."
+> p.27: "Future work includes operationalizing these findings in real-world CTI environments and releasing our annotated dataset and scripts for reproducibility."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "LLMs are used as computational tools capable of processing natural language, identifying patterns, and assisting in the preliminary organization of content without replacing the critical analysis performed by experts."
+> p.2: "Their application works with the review process. They provide suggestions and mappings that human researchers continually evaluate, adjust, and validate."
+> p.24: "As a result, continuous supervision either by human analysts or by layered, specialized AI agents is indispensable, especially in high-stakes settings."
+> p.25: "Finally, in mitigation, LLMs assist in containment and remediation actions, either by recommending standard operating procedures extracted from security playbooks or by autonomously triggering predefined workflows in SOAR platforms."
+
+## Reported results (verbatim numbers)
+> p.13: "A pre-processing step was then carried out to exclude non-scientific records (such as prefaces, discussion panels, or entries without a valid page range), stabilizing the dataset to 4.651 scientific papers that comprise our initial database."
+> p.14: "To guide the model, we provided a reference set of 422 manually labeled papers."
+> p.14: "The resulting accuracy rates were encouraging: the approach achieved an overall accuracy of 94.22% when benchmarked against manual labels."
+> p.14: "The outcome of this process was a vertical consolidation pipeline that transformed an initial collection of 287 annotated opportunities into a refined selection of 8 diamonds."
+=====END R0549=====

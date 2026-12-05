@@ -1,0 +1,99 @@
+=====BEGIN R0744=====
+# R0744 — LLMs in Cyber Security: Bridging Practice and Education
+Venue/year: Big Data Cogn. Comput. 2025, 9, 184  ·  DOI: 10.3390/bdcc9070184
+Text: 53 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received: 8 May 2025 Revised: 1 July 2025 Accepted: 5 July 2025 Published: 8 July 2025"
+> p.1: "Citation: Atlam, H.F. LLMs in Cyber Security: Bridging Practice and Education. Big Data Cogn. Comput. 2025, 9, 184. https://doi.org/ 10.3390/bdcc9070184"
+### IC2
+> p.1: "Received: 8 May 2025 Revised: 1 July 2025 Accepted: 5 July 2025 Published: 8 July 2025"
+> p.1: "Citation: Atlam, H.F. LLMs in Cyber Security: Bridging Practice and Education. Big Data Cogn. Comput. 2025, 9, 184. https://doi.org/ 10.3390/bdcc9070184"
+### IC3
+> p.23: "Deng et al. [128] introduced PentestGPT, an automated framework that utilizes LLMs to perform tasks such as tool usage, output interpretation, and suggesting subsequent actions."
+> p.24: "Bianou et al. [133] proposed PENTEST-AI, a multi-agent LLM-based framework that automates penetration testing by coordinating agents through the MITRE ATT&CK framework."
+### IC4
+> p.9: "This paper advances the existing literature by offering a holistic framework that categorizes LLM applications into six key cyber security domains, including vulnerability detection, anomaly detection, cyber threat intelligence, blockchain security, penetration testing, and digital forensics."
+> p.31: "In incident response, they generate adaptive playbooks, translate policy documents into workflows, and integrate with SOAR systems for real-time mitigation."
+### EC1
+> p.1: "Therefore, this paper provides a comprehensive and State-of-the-Art review of the significant role of LLMs in cyber security, addressing both operational and educational dimensions."
+> p.6: "Traditional cyber security systems have long relied on deterministic, rule-based mechanisms and statistical ML approaches to detect and mitigate cyber threats."
+### EC2
+> p.10: "Similarly, Mahyari [46] and Mao et al. [47] leveraged LLM models, like CodeBERT and GPT-3, for vulnerability classification tasks, showing that LLMs could generalize across different programming languages and vulnerability types with minimal retraining."
+> p.14: "The Improved Phishing and Spam Detection Model (IPSDM) [73] finetunes DistilBERT and RoBERTa for email filtering, showing LLMs’ promise in real-time protection against social engineering."
+### EC3
+> p.33: "Although providers have added safety filters, jailbreaks and prompt injections can often bypass these constraints."
+> p.34: "LLMs are prone to prompt leakage, where sensitive data embedded in queries can be inadvertently exposed in outputs or logs."
+### EC4
+> p.1: "The paper also uniquely addresses the underexamined area of LLMs in cyber security education by reviewing recent studies and illustrating how these models support personalized learning, hands-on training, and awareness initiatives."
+> p.15: "Gu et al. [79] introduced AnomalyGPT, leveraging vision–language models like MiniGPT-4 for industrial defect detection using synthetic image–text pairs, eliminating manual thresholding."
+### EC5
+> p.1: "Received: 8 May 2025 Revised: 1 July 2025 Accepted: 5 July 2025 Published: 8 July 2025"
+> p.1: "Citation: Atlam, H.F. LLMs in Cyber Security: Bridging Practice and Education. Big Data Cogn. Comput. 2025, 9, 184. https://doi.org/ 10.3390/bdcc9070184"
+
+## study_type
+Current value: not coded yet
+> p.1: "Therefore, this paper provides a comprehensive and State-of-the-Art review of the significant role of LLMs in cyber security, addressing both operational and educational dimensions."
+> p.2: "This paper provides a comprehensive and State-of-the-Art review of the evolving role of LLMs in cyber security, addressing both operational and educational dimensions."
+> p.46: "This paper presents a comprehensive review of the current and emerging applications of LLMs in cyber security, spanning both operational and educational contexts."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.9: "This paper advances the existing literature by offering a holistic framework that categorizes LLM applications into six key cyber security domains, including vulnerability detection, anomaly detection, cyber threat intelligence, blockchain security, penetration testing, and digital forensics."
+> p.31: "In incident response, they generate adaptive playbooks, translate policy documents into workflows, and integrate with SOAR systems for real-time mitigation."
+> p.31: "Beyond passive monitoring, LLMs can actively support cyber threat-hunting workflows by identifying disinformation campaigns, social engineering tactics, and recruitment efforts by malicious actors."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.14: "Heiding et al. [75] examined the dual-use nature of LLMs in both crafting and detecting phishing emails."
+> p.24: "Exploring the offensive capabilities of LLMs, Fang et al. [129] demonstrated that GPT-4 could autonomously exploit 87% of tested one-day vulnerabilities when provided with CVE descriptions, outperforming other models and traditional tools."
+> p.34: "A primary issue is the dual-use nature of these models; while they can be used defensively, they can also empower threat actors."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.18: "Similarly, Tseng et al. [108] proposed an LLM-powered agent to automate SOC tasks, such as extracting CTI from reports and generating regular expressions for detection rules."
+> p.22: "Also, Wei et al. [123] proposed LLMSmartAudit, a multi-agent conversational system that enhances auditing by outperforming traditional tools in identifying complex logical issues."
+> p.24: "Bianou et al. [133] proposed PENTEST-AI, a multi-agent LLM-based framework that automates penetration testing by coordinating agents through the MITRE ATT&CK framework."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.11: "Sheng et al. [52] also proposed LProtector, an LLM-driven vulnerability detection system that leverages GPT-4o and Retrieval-Augmented Generation (RAG) to identify vulnerabilities in C/C++ codebases, outperforming State-of-the-Art baselines in F1 score."
+> p.14: "Han et al. [72] improve GPT-2′s focus in log sequence analysis through a Top-K reward mechanism, which directs model attention to the most relevant tokens, thus enhancing detection precision."
+> p.15: "In the same way, Akhtar et al. [90] reviewed the LLM-log analysis landscape and identified major methodologies, like fine-tuning, RAG, and in-context learning, and outlined the trade-offs and practical challenges in real deployments."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.8: "Moreover, empirical evaluations by Isozaki et al. [40] and Happe et al. [41] found that while LLMs like GPT-4-turbo could automate penetration testing sub-tasks, they still struggled with multi-step reasoning and error recovery, especially without human intervention."
+> p.24: "Their findings indicate that while these models show promise, they currently fall short in executing end-toend penetration tests without human intervention, particularly in areas like enumeration, exploitation, and privilege escalation."
+> p.27: "Common themes include the need for human oversight due to LLM hallucinations and errors [1,138], limited generalizability to diverse datasets [141], and challenges in prompt engineering and model selection [142]."
+> p.29: "Therefore, despite their promising trajectory, LLMs must be deployed within hybrid architectures that retain deterministic safeguards and enable human-in-the-loop oversight."
+
+## Reported results (verbatim numbers)
+> p.8: "For instance, Noever [37] demonstrated that GPT-4 detected approximately four times more vulnerabilities than traditional static analysers, such as Fortify and Snyk, while also proposing viable remediations."
+> p.21: "In experiments, it successfully ranked 49 out of 124 attacks among the top three most abnormal transactions, showcasing its potential in real-time anomaly detection."
+> p.24: "Exploring the offensive capabilities of LLMs, Fang et al. [129] demonstrated that GPT-4 could autonomously exploit 87% of tested one-day vulnerabilities when provided with CVE descriptions, outperforming other models and traditional tools."
+> p.24: "Happe et al. [41] proposed a fully automated privilege escalation tool to evaluate LLMs in ethical hacking, revealing that GPT-4-turbo exploited 33–83% of tested vulnerabilities, outperforming GPT-3.5 and LLaMA3."
+=====END R0744=====

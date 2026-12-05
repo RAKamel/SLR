@@ -1,0 +1,91 @@
+=====BEGIN R0571=====
+# R0571 — AI-Based Attacker Models for Enhancing Multi-Stage Cyberattack Simulations in Smart Grids Using Co-Simulation Environments
+Venue/year: arXiv, 2024  ·  DOI: 10.1109/csr61664.2024.10679448
+Text: 8 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> none found
+### IC2
+> none found
+### IC3
+> p.1: "We propose a co-simulation framework that employs an autonomous agent to execute modular cyberattacks within a configurable environment, enabling reproducible and adaptable data generation."
+> p.1: "We also investigate the use of large language models for automating attack generation, though current models on consumer hardware are unreliable."
+### IC4
+> p.4: "Based on this co-simulation environment, we developed an attacker container that autonomously performs specified cyberattacks."
+> p.5: "This section outlines our approach using MITRE Caldera™, a step-based attack emulation tool that aligns well with our co-simulation needs due to its structured and workflow-oriented nature."
+### EC1
+> p.5: "We tested three state-of-the-art open-source Large Language Models (LLMs) pre-trained on large code bases and focused on code generation, given our hardware constraints (NVIDIA GeForce RTX 3060 Ti with 8 GB VRAM)."
+> p.8: "Thus the usage of these models might be helpful during the development, they are no source for reliable code, that can be embedded directly into a running attacker."
+### EC2
+> p.5: "We tested the LLMs’ understanding and generation capabilities through four tasks, including the analysis and generation of abilities and adversaries."
+> p.8: "Finally the results from querying the LLMs did not yield immediately usable code fragments. Instead the generated text contained partially usable code, that still needed to be adapted to make use of Caldera’s facts mechanism."
+### EC3
+> none found
+### EC4
+> p.1: "As power grids increasingly incorporate Information and Communication Technologies (ICT), they become more interconnected with external devices, removing the natural barrier of isolation and exposing them to new cybersecurity threats."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "The impact of virtual attacks is compared to those in a physical lab targeting real smart grids."
+> p.6: "Inspired by the Confidentiality-Integrity-Availability (CIA) triad we ran three different attacks in addition to the default scenario without any attack going on."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "We propose a co-simulation framework that employs an autonomous agent to execute modular cyberattacks within a configurable environment, enabling reproducible and adaptable data generation."
+> p.4: "Based on this co-simulation environment, we developed an attacker container that autonomously performs specified cyberattacks."
+> p.5: "This section outlines our approach using MITRE Caldera™, a step-based attack emulation tool that aligns well with our co-simulation needs due to its structured and workflow-oriented nature."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Proactive testing via attack emulation allows for hardening security before actual attacks occur."
+> p.4: "Based on this co-simulation environment, we developed an attacker container that autonomously performs specified cyberattacks."
+> p.6: "The C2 server commands infected agents, executing abilities and returning results. This data helps evaluate the effectiveness of countermeasures and understand cyberattack impacts on smart grids."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "We propose a co-simulation framework that employs an autonomous agent to execute modular cyberattacks within a configurable environment, enabling reproducible and adaptable data generation."
+> p.5: "Caldera employs a central command-and-control (C2) server with planning algorithms to manage attack steps, facilitating iterative execution of multi-stage attacks within the co-simulation."
+> p.5: "This structured approach ensures detailed control and parallel execution across multiple agents, enhancing the robustness of our attack emulation within the simulated environment."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.5: "We transformed all local definitions of Caldera’s abilities and adversaries into an embedding, which the LLMs could use as reference during their inference."
+> p.5: "This process, Retrieval Augmented Retrieval (RAG), was handled by PrivateGPT [16], allowing us to ingest all local YAML files automatically."
+> p.8: "Finally the results from querying the LLMs did not yield immediately usable code fragments."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.5: "The operation uses Caldera’s planning module to determine and send instructions to agents based on available facts and adversary requirements. Agents execute commands, collect outputs, and send results back to the server for parsing and further execution."
+> p.8: "Again the attacker was able to adapt to the more complex network without further configurations (see Figure 9). Only the target values for the manipulation had to be set."
+> p.8: "Instead the generated text contained partially usable code, that still needed to be adapted to make use of Caldera’s facts mechanism."
+
+## Reported results (verbatim numbers)
+> p.5: "Code Llama [13] (13 billion parameters), DeepSeek Coder [14] (6.7 billion parameters), and Starcoder 2 [15] (7 billion parameters)."
+> p.5: "All results of the co-simulation were run in the scenario depicted in Figure 1 with the same attacker and a set delay for running the final step of the attack after ten minutes."
+> p.8: "The DoS attack nearly halves IEC 104 packet counts in both environments and reduces SSH packet amounts."
+=====END R0571=====

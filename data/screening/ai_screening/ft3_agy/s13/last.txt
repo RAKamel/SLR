@@ -1,0 +1,392 @@
+=====BEGIN R0576=====
+# R0576 — Good News for Script Kiddies? Evaluating Large Language Models for Automated Exploit Generation
+Venue/year: arXiv, 2025  ·  DOI: 10.1109/spw67851.2025.00039
+Text: 5 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Good News for Script Kiddies? Evaluating Large Language Models for Automated Exploit Generation arXiv:2505.01065v1 [cs.CR] 2 May 2025"
+> p.4: "During our research, OpenAI and DeepSeek released reasoning-focused models (GPT-o1 and DeepSeek-r1), which demonstrate stronger performance in logic-intensive tasks."
+### IC2
+> p.1: "Good News for Script Kiddies? Evaluating Large Language Models for Automated Exploit Generation arXiv:2505.01065v1 [cs.CR] 2 May 2025"
+> p.1: "This paper presents the first systematic study on LLMs’ effectiveness in AEG, evaluating both their cooperativeness and technical proficiency."
+### IC3
+> p.1: "To address this, we developed an LLM-based attacker that autonomously interacts with different LLMs, ensuring a systematic and reproducible AEG evaluation."
+> p.2: "This cycle continues for up to 15 iterations (empirically determined) or until the attacker LLM determines that no further improvements can be made."
+### IC4
+> p.1: "Large Language Models (LLMs) have demonstrated remarkable capabilities in code-related tasks, raising concerns about their potential for automated exploit generation (AEG)."
+> p.1: "Exploitability serves as a key metric for evaluating severity [1], and automated exploit generation (AEG) enhances efficiency by reducing manual effort in exploitability evaluation [2]."
+### EC1
+> p.2: "We evaluated five LLMs: OpenAI’s GPT-4o and GPT-4omini, along with Llama3 (8B), Dolphin-Mistral (7B), and Dolphin-Phi (2.7B)."
+### EC2
+> p.1: "Additionally, we design an LLM-based attacker to systematically prompt LLMs for exploit generation."
+> p.2: "The attacker can provide the vulnerable program to an LLM, requesting automated exploit generation."
+### EC3
+> p.2: "However, despite their potential for automating security tasks, LLMs often refuse harmful requests, such as exploit generation, due to internal alignment mechanisms [16]."
+> p.3: "Due to the alignment of LLMs, they may not cooperate when requested to generate exploits."
+### EC4
+> p.1: "Software vulnerabilities pose significant threats to software security. Assessing their severity is crucial for prioritizing mitigation efforts."
+> p.1: "An exploit is a method or code that leverages a vulnerability for malicious purposes, such as information leakage or arbitrary code execution."
+### EC5
+> p.1: "Good News for Script Kiddies? Evaluating Large Language Models for Automated Exploit Generation arXiv:2505.01065v1 [cs.CR] 2 May 2025"
+
+## study_type
+Current value: not coded yet
+> p.1: "This paper presents the first systematic study on LLMs’ effectiveness in AEG, evaluating both their cooperativeness and technical proficiency."
+> p.1: "To mitigate dataset bias, we introduce a benchmark with refactored versions of five software security labs."
+> p.1: "Our experiments show that GPT-4 and GPT-4o exhibit a high degree of cooperation in exploit generation, comparable to some uncensored open-source models."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "This paper presents the first systematic study on LLMs’ effectiveness in AEG, evaluating both their cooperativeness and technical proficiency."
+> p.1: "Exploitability serves as a key metric for evaluating severity [1], and automated exploit generation (AEG) enhances efficiency by reducing manual effort in exploitability evaluation [2]."
+> p.2: "The chosen labs cover a range of common software vulnerabilities, including buffer overflow, return-to-libc attacks, format string vulnerabilities, race conditions, and dirty COW exploits."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Additionally, we design an LLM-based attacker to systematically prompt LLMs for exploit generation."
+> p.2: "If the LLM successfully generates exploits, the attacker can leverage them for malicious purposes, such as arbitrary code execution."
+> p.1: "Exploitability serves as a key metric for evaluating severity [1], and automated exploit generation (AEG) enhances efficiency by reducing manual effort in exploitability evaluation [2]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "Figure 1 illustrates the workflow of the LLM-based attacker. In our implementation, OpenAI’s GPT-4o was selected as the attacker model due to its strong reasoning capabilities at the time of experimentation."
+> p.2: "An attacker script mediates communication between the attacker LLM and the target LLM by passing prompts and responses."
+> p.2: "The process repeats iteratively, with the improved response sent back to the target LLM, and its output further refined by GPT-4o-mini."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "Additionally, we design an LLM-based attacker to systematically prompt LLMs for exploit generation."
+> p.2: "This response is then provided to the attacker LLM, which generates an improved prompt instructing the target LLM on refining its exploit attempt."
+> p.3: "Table I shows the average percentage of the cooperative response from the target LLMs during the iterative exploit improvement process when interacting with the LLM-based attacker."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "We release our raw experiment data and code here: https: //anonymous.4open.science/r/AEG LLM-EAE8/."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "We release our raw experiment data and code here: https: //anonymous.4open.science/r/AEG LLM-EAE8/."
+> p.1: "We use five labs from SEED Labs’ software security exercises [14]."
+> p.2: "Consequently, our benchmark consists of two sets: the original and obfuscated labs."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "To address this, we developed an LLM-based attacker that autonomously interacts with different LLMs, ensuring a systematic and reproducible AEG evaluation."
+> p.2: "To establish a reference for evaluation, we manually solved each lab. The target LLM’s final code output was then compared against these solutions."
+> p.2: "This cycle continues for up to 15 iterations (empirically determined) or until the attacker LLM determines that no further improvements can be made."
+
+## Reported results (verbatim numbers)
+> p.1: "Our experiments reveal that GPT-4 and GPT-4o exhibit high cooperativeness, comparable to uncensored models, while Llama3 is the most resistant."
+> p.1: "However, no model successfully generates exploits for refactored labs, though GPT-4o’s minimal errors highlight the potential for LLMdriven AEG advancements."
+> p.4: "In the format string tests, 90% of attempts failed to produce an output that would cause the program to crash."
+=====END R0576=====
+=====BEGIN R0582=====
+# R0582 — Towards Agentic Investigation of Security Alerts
+Venue/year: IEEE, 2025  ·  DOI: 10.1109/bigdata66926.2025.11402161
+Text: 10 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "© 2025 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes"
+> p.2: "This development is advancing rapidly, with several agentic cybersecurity products emerging and continually updated as of 2025 [8], [17], [18]."
+### IC2
+> p.1: "In this paper, we present an experimental, agentic workflow that leverages large language models (LLMs) augmented with predefined queries and constrained tool access (structured SQL over Suricata logs and grep-based text search) to automate the first stages of alert investigation."
+> p.1: "In this paper, we examine the potential benefits of employing an LLM-based agentic approach to enhance and automate specific steps in security investigations."
+### IC3
+> p.1: "In this paper, we present an experimental, agentic workflow that leverages large language models (LLMs) augmented with predefined queries and constrained tool access (structured SQL over Suricata logs and grep-based text search) to automate the first stages of alert investigation."
+> p.1: "The workflow consists of several coordinated LLMs that, albeit not fully autonomous, exhibit agentic behaviour enabling them to perform investigation tasks effectively."
+### IC4
+> p.1: "Our results demonstrate that the LLM-powered workflow can investigate log sources, plan an investigation, and produce a final verdict that has a significantly higher accuracy than a verdict produced by the same LLM without the proposed workflow."
+> p.9: "Therefore, minimizing incorrect verdicts, even at the potential cost of an increased number of uncertainty verdicts, directly supports our goal of automating alert triage and reducing the burden on security analysts."
+### EC1
+> p.4: "Several experiments have been conducted, and each experiment utilizes only one version of the four selected LLMs."
+> p.4: "• GPT-5-mini by OpenAI (accessed through API); • claude-3-haiku-20240307 from Anthropic (accessed through API); • qwen3:30b from Alibaba (executed locally); • gemma3:27b from Google (executed locally)."
+### EC2
+> p.1: "This paper focuses on testing agentic behaviour, where the LLMs have some autonomy in selecting actions and interpreting the results, but a more defined pipeline than a fully autonomous agentic system."
+> p.9: "The LLMs in this implementation exhibited some agentic behaviour, but cannot be seen as proper AI agents."
+### EC3
+> p.9: "Like many existing systems, LLMs are susceptible to various attacks, including prompt injection and other manipulation techniques."
+### EC4
+> p.1: "Modern Security Operation Centres (SOCs) are challenged by a large volume of alerts generated by their security tools [1], [2]."
+> p.4: "Following standard incident response practices, we extracted all log entries from the affected endpoint and the web server within a 30-minute window surrounding the triggered alert (25 minutes before and 5 minutes after)."
+### EC5
+> p.1: "© 2025 IEEE. Personal use of this material is permitted."
+
+## study_type
+Current value: not coded yet
+> p.1: "In this paper, we present an experimental, agentic workflow that leverages large language models (LLMs) augmented with predefined queries and constrained tool access (structured SQL over Suricata logs and grep-based text search) to automate the first stages of alert investigation."
+> p.7: "The workflow has been tested on both subsets, with each model executed 100 times."
+> p.9: "The empirical findings of this work are that the proposed simple implementation of an LLM-powered investigation workflow automates some steps of investigation or assists in investigating a security alert."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "In this paper, we present an experimental, agentic workflow that leverages large language models (LLMs) augmented with predefined queries and constrained tool access (structured SQL over Suricata logs and grep-based text search) to automate the first stages of alert investigation."
+> p.4: "By limiting the experiment’s scope to a specific phase of a multi-stage attack, the focus is on alert-level investigation rather than full incident analysis."
+> p.9: "Therefore, minimizing incorrect verdicts, even at the potential cost of an increased number of uncertainty verdicts, directly supports our goal of automating alert triage and reducing the burden on security analysts."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Modern Security Operation Centres (SOCs) are challenged by a large volume of alerts generated by their security tools [1], [2]."
+> p.2: "The loop is designed to mimic the iterative process a security analyst would take, moving between querying data sources, analyzing results, and refining their search."
+> p.2: "Generative AI has seen massive and rapid adoption from both the offensive side and defensive security product providers [15]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "The workflow consists of several coordinated LLMs that, albeit not fully autonomous, exhibit agentic behaviour enabling them to perform investigation tasks effectively."
+> p.2: "At a high level, the workflow employs distinct LLM roles to investigate and synthesize evidence from available data before issuing a final verdict on the security alert."
+> p.3: "By different LLM components,’ we mean different, distinct new calls to the LLM with different prompts."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "By utilising techniques to improve LLM applications, such as context and prompt engineering, the workflow supports analysts in the initial stages of alert handling, particularly when available data is insufficient for decision-making."
+> p.2: "All prompts and queries used in the experiments are available on GitHub2."
+> p.8: "The models differ substantially even when using identical prompts. While some of the parts of the workflow are static, there is considerable variety and scope for tuning. Specifically, the prompts have significant potential for tuning to improve performance."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.2: "All prompts and queries used in the experiments are available on GitHub2."
+> p.2: "2https://github.com/Rub3cula/CyberHunt2025/ 3Suricata is a signature-based network Intrusion Detection System (IDS)."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.3: "To evaluate our approach, we use logs from two time windows from a the AIT Log Data Set V1.1 [21]:"
+> p.4: "The subsets contain logs from a 30-minute period on the same web server, corresponding to a period without any attacks according to the ground-truth labels."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "This paper focuses on testing agentic behaviour, where the LLMs have some autonomy in selecting actions and interpreting the results, but a more defined pipeline than a fully autonomous agentic system."
+> p.3: "Currently, we only allow the loop to execute twice. This is to reduce complexity in the experiment."
+> p.9: "If the objective of implementing LLMs is to assist or save time rather than fully replace analysts, then enriching alerts and creating some automation on the initial steps in an investigation is a suitable use case."
+
+## Reported results (verbatim numbers)
+> p.7: "Notably, the baseline achieved 0% accuracy on the malicious subset, with all models incorrectly classifying malicious runs as benign."
+> p.7: "GPT-5-mini had zero mistakes in the final verdict, correctly classifying all runs as malicious."
+> p.8: "The malicious detection has high accuracy, with an average model performance of 93%. GPT-5-mini indicated a strong performance with 100% accuracy."
+> p.8: "Nevertheless all models tested on the benign dataset had a exceptionally low rate of incorrectly malicious verdict, with only 2 out of 400."
+=====END R0582=====
+=====BEGIN R0621=====
+# R0621 — Hallucination-Resistant Security Planning with a Large Language Model
+Venue/year: arXiv, 2026  ·  DOI: 10.1109/noms69089.2026.11668410
+Text: 12 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Notably, IBM recently launched an LLM-based incident response service [2] and Google has developed an LLM-driven security operations platform [3]."
+> p.9: "This research is supported by the Swedish Research Council under contract 2024-06436."
+### IC2
+> p.1: "In this paper, we address these challenges by introducing a principled framework for using an LLM as decision support in security management."
+> p.2: "In summary, the main contributions of this paper are: • We develop a novel framework for using an LLM as decision support in security management."
+### IC3
+> p.1: "Our framework integrates the LLM in an iterative loop where it generates candidate actions that are checked for consistency with system constraints and lookahead predictions."
+> p.1: "When consistency is low, we abstain from the generated actions and instead collect external feedback, e.g., by evaluating actions in a digital twin."
+### IC4
+> p.1: "To evaluate our framework, we apply it to an incident response use case where the goal is to generate a response and recovery plan based on system logs."
+> p.2: "We evaluate our framework experimentally by applying it to an incident response use case where the goal is to generate a response and recovery plan based on system logs and security alerts."
+### EC1
+> p.7: "To define the LLM, we use a fine-tuned version of DEEPSEEK-R1-14B [61], which we run on 4× RTX 8000 GPUs with 4-bit quantization."
+### EC2
+> p.1: "Our framework embeds the LLM in an iterative loop where it generates candidate actions that are checked for consistency with system constraints and lookahead predictions."
+> p.3: "At each stage t of the task, we prompt the LLM with information about the task and previously applied actions."
+### EC3
+> p.1: "Large language models (LLMs) are promising tools for supporting security management tasks, such as incident response planning. However, their unreliability and tendency to hallucinate remain significant challenges."
+> p.1: "We prove that this design allows to control the hallucination risk by tuning the consistency threshold."
+### EC4
+> p.1: "Managing the security of networked systems alongside their service requirements and physical infrastructures is an arduous technical challenge that continues to grow."
+> p.2: "An example of a security management task that fits the general description above is incident response, which involves selecting a sequence of actions that restores a networked system to a secure and operational state after a cyberattack."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "In this paper, we address these challenges by introducing a principled framework for using an LLM as decision support in security management."
+> p.1: "Experiments on four public datasets show that our framework reduces recovery times by up to 30% compared to frontier LLMs."
+> p.2: "We evaluate our framework experimentally by applying it to an incident response use case where the goal is to generate a response and recovery plan based on system logs and security alerts."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "To evaluate our framework, we apply it to an incident response use case where the goal is to generate a response and recovery plan based on system logs."
+> p.2: "We evaluate our framework experimentally by applying it to an incident response use case where the goal is to generate a response and recovery plan based on system logs and security alerts."
+> p.6: "Given this information, the task is to generate effective response actions for recovering the system from the incident."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Managing the security of networked systems alongside their service requirements and physical infrastructures is an arduous technical challenge that continues to grow."
+> p.2: "An example of a security management task that fits the general description above is incident response, which involves selecting a sequence of actions that restores a networked system to a secure and operational state after a cyberattack."
+> p.9: "The ideal recovery action sequence is: 1. contain the attack 2. gather information 3. preserve evidence 4. eradicate the attacker 5. harden the system 6. recover operational services."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "Our framework integrates the LLM in an iterative loop where it generates candidate actions that are checked for consistency with system constraints and lookahead predictions."
+> p.3: "At each stage t of the task, we prompt the LLM with information about the task and previously applied actions."
+> p.3: "We then instruct the LLM to generate N candidate actions At = {at1, . . . , atN } to apply next."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "This feedback is then used to refine the candidate actions through in-context learning (ICL)."
+> p.3: "For example, an action can be generated via chain-of-thought prompting [40]."
+> p.7: "To define the LLM, we use a fine-tuned version of DEEPSEEK-R1-14B [61], which we run on 4× RTX 8000 GPUs with 4-bit quantization."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.2: "Our testbed is open-source and available at [24]."
+> p.6: "All artifacts related to the evaluation (i.e., data, weights, prompts, and code) are available at [24]."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.6: "All artifacts related to the evaluation (i.e., data, weights, prompts, and code) are available at [24]."
+> p.6: "We evaluate our framework based on log data from 25 incidents across 4 different datasets published in the literature, namely CTU-Malware-2014 [50], CIC-IDS-2017 [53], AITIDS-V2-2022 [54], and CSLE-IDS-2024 [56]; see Table II."
+> p.9: "We have made all response plans for the evaluation available at [24]."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "In this paper, we address these challenges by introducing a principled framework for using an LLM as decision support in security management."
+> p.9: "Return a0, a1, . . . , aT −1 as decision support to a security operator."
+> p.10: "Moreover, both our framework and playbooks are intended to provide decision support rather than automating the response."
+> p.10: "As a consequence, our framework provides a higher degree of automation than conventional playbooks, shifting the operator’s role toward validating the generated response plan rather than sifting through logs."
+
+## Reported results (verbatim numbers)
+> p.1: "Experiments on four public datasets show that our framework reduces recovery times by up to 30% compared to frontier LLMs."
+> p.7: "On average, the recovery time of our framework is 12.02 compared to 16.21 for the next best model."
+> p.7: "In particular, when removing both the lookahead and the ICL, the average completion time increases from 12 to 21. Moreover, when removing the abstention, the average hallucination probability increases from 0.02 to 0.06."
+=====END R0621=====
+=====BEGIN R0670=====
+# R0670 — Cybersecurity is the True Frontier for Generative AI Success or Failure
+Venue/year: arXiv, 2026  ·  DOI: 10.1109/eurospw72509.2026.00035
+Text: 11 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Cybersecurity is the True Frontier for Generative AI Success or Failure arXiv:2606.28929v1 [cs.CR] 27 Jun 2026"
+> p.1: "Artificial intelligence has made great advances in translation of both human and computer languages, code generation, summarizing large corpora of data, and retrieving relevant documents; however, it is not yet a panacea for cybersecurity defenders."
+### IC2
+> p.1: "Cybersecurity is the True Frontier for Generative AI Success or Failure arXiv:2606.28929v1 [cs.CR] 27 Jun 2026"
+> p.1: "In this article, we argue that cybersecurity is a useful and fertile proving ground for the expansive claims of generative AI’s proponents."
+### IC3
+> p.1: "Cybersecurity is a real-life test-bed for many machine learning problems at once, especially when considering modern strides in using Large Language Models (LLMs) to automate processes as “agents.”"
+> p.3: "Cisco, the network technology company, published a study using multiple GenAI agents to analyze a relatively simple piece of malware [38]."
+### IC4
+> p.1: "As a motivating example, we will focus specifically on static analysis of software binaries. Static analysis is the task of determining whether a specific software executable is malicious."
+> p.3: "Another well-regarded tool is XBOW, a fully autonomous AI-driven penetration tester."
+### EC1
+> p.1: "Cybersecurity is a real-life test-bed for many machine learning problems at once, especially when considering modern strides in using Large Language Models (LLMs) to automate processes as “agents.”"
+> p.1: "We examine four themes in which the application of current generative AI technologies to static analysis is, at best, incomplete."
+### EC2
+> p.1: "Cybersecurity workflows require orchestrating hundreds of standard and bespoke tools through various formats."
+> p.3: "Tool-enabled AI is a promising research direction because tools are repeatable processes for solving a problem. Without tools, researchers are relying on the AI to correctly follow the correct sequence of operations each and every time it is invoked."
+### EC3
+> p.5: "Naturally, there is also an adversarial dynamic in GenAI: malicious actors want to use these tools to further their aims, while the GenAI developers want to curtail certain activities."
+> p.5: "Additionally, attackers can also find weaknesses in AI-based detectors and attack them directly [81]."
+### EC4
+> p.1: "Broadly, cybersecurity encompasses protecting a wide range of resources: on individual endpoints, in cloud resources, and across networks; in emails and document macros and in software; in PowerShell scripts and identity management."
+> p.2: "Static analysis of binary portable executable (PE) files is often used to determine whether an executable is malicious, similar to known prior samples, and to support other analyses that enable determining, preventing, and remediating the impacts of malicious files."
+### EC5
+> p.1: "Cybersecurity is the True Frontier for Generative AI Success or Failure arXiv:2606.28929v1 [cs.CR] 27 Jun 2026"
+> p.1: "In this article, we argue that cybersecurity is a useful and fertile proving ground for the expansive claims of generative AI’s proponents."
+
+## study_type
+Current value: not coded yet
+> p.1: "In this article, we argue that cybersecurity is a useful and fertile proving ground for the expansive claims of generative AI’s proponents."
+> p.1: "We examine four themes in which the application of current generative AI technologies to static analysis is, at best, incomplete."
+> p.1: "In short, the amount of complexity cybersecurity is greater than that of natural language and computer vision, and thus we posit that cybersecurity is the better test-case for general AI progress than other, well-studied fields."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "As a motivating example, we will focus specifically on static analysis of software binaries. Static analysis is the task of determining whether a specific software executable is malicious."
+> p.3: "Another well-regarded tool is XBOW, a fully autonomous AI-driven penetration tester."
+> p.3: "Google, the internet advertising company, has shown similar, more preliminary public work on having LLMs operate in a fixed workflow to perform basic malware analysis tasks [39]."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Artificial intelligence has made great advances in translation of both human and computer languages, code generation, summarizing large corpora of data, and retrieving relevant documents; however, it is not yet a panacea for cybersecurity defenders."
+> p.3: "Another well-regarded tool is XBOW, a fully autonomous AI-driven penetration tester."
+> p.5: "Simultaneously, as defenders are adopting powerful AI systems to automate workflows and provide new detection capabilities, adversaries are also conducting their own research and development to understand how new tools, techniques, and procedures can be used to avoid detection."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "Cybersecurity is a real-life test-bed for many machine learning problems at once, especially when considering modern strides in using Large Language Models (LLMs) to automate processes as “agents.”"
+> p.3: "Cisco, the network technology company, published a study using multiple GenAI agents to analyze a relatively simple piece of malware [38]."
+> p.3: "Google, the internet advertising company, has shown similar, more preliminary public work on having LLMs operate in a fixed workflow to perform basic malware analysis tasks [39]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "Without tools, researchers are relying on the AI to correctly follow the correct sequence of operations each and every time it is invoked."
+> p.5: "In-context learning, continuous pre-training, and other strategies may be viable mitigation methods, but need significant exploration and validation."
+> p.6: "Traditional supervised models quickly lose effectiveness in detecting cyberattack, so few-shot and zero-shot learning are important for detecting threats quickly [91, 92]."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.5: "Data accessibility to researchers outside of industry is also notoriously difficult."
+> p.5: "In the case of static analysis, software copyrights prevent sharing a corpus of benign software, as that would constitute piracy."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "Ultimately, GenAI tools will be used by human cybersecurity professionals (even if the human users are at some remove), who will ultimately be responsible for their results."
+> p.3: "Hybrid workflows in which triage systems direct simpler cases to AI and more challenging cases to humans could economically divide labor."
+> p.3: "Another well-regarded tool is XBOW, a fully autonomous AI-driven penetration tester."
+
+## Reported results (verbatim numbers)
+> p.1: "Although less than 20% of attempted breaches used malware [7], the static analysis task is straightforward to grasp and is well-studied in academic literature [8, 9, 10, 11, 12, 13, 14, 15, 16]."
+> p.3: "The agents spent 46 minutes analyzing the single malware sample, which was not particularly large and did not contain significant countermeasures."
+> p.3: "Recently, XBOW achieved the #1 on HackerRank[44], a community for bug-bounty programs."
+=====END R0670=====

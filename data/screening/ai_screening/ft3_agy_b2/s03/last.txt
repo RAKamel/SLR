@@ -1,0 +1,261 @@
+=====BEGIN R0057=====
+# R0057 — AutoPentester: An LLM Agent-based Framework for Automated Pentesting
+Venue/year: IEEE TrustCom 2025 (submitted)  ·  DOI: 10.1109/trustcom66490.2025.00026
+Text: 12 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "This paper is submitted to the IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom) 2025 and may be revised following the review process."
+### IC2
+> p.1: "This paper is submitted to the IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom) 2025 and may be revised following the review process."
+### IC3
+> p.1: "To this end, we propose a novel LLM agent-based framework, AutoPentester, which automates the pentesting process. Given a target IP, AutoPentester automatically conducts pentesting steps using common security tools in an iterative process."
+> p.3: "In AutoPentester, this target behavior is implemented using five LLM-based agents: Summarizer, Strategy Analyzer, Generator, Results Verifier, and Report Generator as illustrated in Figure 1."
+### IC4
+> p.1: "Penetration testing and vulnerability assessment are essential industry practices for safeguarding computer systems."
+> p.2: "Given a target IP address, AutoPentester performs reconnaissance, scanning, vulnerability assessment, and exploitation using multiple cybersecurity tools, and then generates a comprehensive report."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "This paper is submitted to the IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom) 2025 and may be revised following the review process."
+
+## study_type
+Current value: not coded yet
+> p.1: "We evaluate AutoPentester using Hack The Box and custom-made VMs, comparing the results with the state-of-the-art PentestGPT."
+> p.6: "We evaluate performance using quantitative and qualitative metrics."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "Given a target IP address, AutoPentester performs reconnaissance, scanning, vulnerability assessment, and exploitation using multiple cybersecurity tools, and then generates a comprehensive report."
+> p.6: "It contains the following vulnerability information: CVE number, CVSS score, Risk level, Protocol, Port, Vulnerability name, Synopsis, Description, Solution (Remediation), Hostname, IP address, OS, Reference URL, Vulnerability Priority Rating (VPR)."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Penetration testing involves simulating real-world attacks on an organization’s systems to identify security weaknesses before malicious actors can exploit them."
+> p.2: "Furthermore, participants believe AutoPentester can save time in initial pentesting processes and suggest using it in red teaming tasks."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "In AutoPentester, this target behavior is implemented using five LLM-based agents: Summarizer, Strategy Analyzer, Generator, Results Verifier, and Report Generator as illustrated in Figure 1."
+> p.5: "Since neither the Repetition Identifier nor ACI relies on LLM API calls, we do not classify them as agents."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "Secondly, it analyzes the gathered information in the PTT with its previous strategy and, through chain-of-thought reasoning, formulates an updated strategy."
+> p.4: "To solve this, we use a RAG (Retrieval-Augmented Generation) architecture, which retrieves the relevant knowledge for the selected step from a knowledge base as illustrated in Figure 3."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "On average, AutoPentester received a score of 3.93 out of 5 based on user reviews, which was 19.8% higher than PentestGPT. Code: https://github.com/YasodGinige/AutoPentester"
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.7: "We have uploaded the experiment log files, questionnaire, and responses to our GitHub repository."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "This enables the Generator to generate complete and executable commands for various tools without any human input, making a major advancement in automation."
+> p.4: "3) Interactive Mode: The framework provides an interactive mode for GUI tools such as Burp Suite [26], i.e., the operator manually executes commands based on the generator’s instructions and provides text feedback to AutoPentester."
+> p.8: "Also, we highlight the automation advantage of Autopentester, which has a significantly lower number of human interactions on average (1.13) compared to PentestGPT’s 15.36, which was one of our major design goals."
+
+## Reported results (verbatim numbers)
+> p.1: "Results show that AutoPentester achieves a 27.0% better subtask completion rate and 39.5% more vulnerability coverage with fewer steps. Most importantly, it requires significantly fewer human interactions and interventions compared to PentestGPT."
+> p.1: "On average, AutoPentester received a score of 3.93 out of 5 based on user reviews, which was 19.8% higher than PentestGPT."
+> p.8: "For instance, AutoPentester has a 27.0% better average subtask completion rate (59.92%) compared to PentestGPT (47.18%). Out of 10 machines, AutoPentester outperformed PentestGPT on 8 machines in subtask completion."
+> p.8: "As shown in Table V, AutoPentester consistently covers a higher fraction of vulnerabilities, achieving 98.14% on average across all the VMs, while the PetestGPT achieves only 70.37%."
+=====END R0057=====
+=====BEGIN R0070=====
+# R0070 — RefPentester: A Knowledge-Informed Self-Reflective Penetration Testing Framework Based on Large Language Models
+Venue/year: arXiv 2025  ·  DOI: 10.1109/pst65910.2025.11268838
+Text: 13 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2505.07089v3 [cs.AI] 25 Jun 2025"
+### IC2
+> p.1: "arXiv:2505.07089v3 [cs.AI] 25 Jun 2025"
+> p.1: "To address these limitations, we propose a knowledge-informed, self-reflective PT framework powered by LLMs, called RefPentester."
+### IC3
+> p.3: "The proposed RefPentester framework consists of five components: Process Navigator, Generator, Reflector, Success Log, and Failure Log, as illustrated in Fig. 1, which plays as an assisted agent for the human operator to perform PT on a target machine."
+> p.3: "The Reflector is used to evaluate and reflect on PT performance by assigning rewards (r) and identifying potential failure reasons for generated PT guidance and high-level PT knowledge based on o."
+### IC4
+> p.1: "Automated penetration testing (AutoPT) powered by large language models (LLMs) has gained attention for its ability to automate ethical hacking processes and identify vulnerabilities in target systems by leveraging the inherent knowledge of LLMs."
+> p.1: "Traditional PT is a complex, multi-stage process encompassing reconnaissance, vulnerability assessment, exploitation, and reporting [2]."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "arXiv:2505.07089v3 [cs.AI] 25 Jun 2025"
+
+## study_type
+Current value: not coded yet
+> p.1: "The evaluation shows that RefPentester can successfully reveal credentials on Hack The Box’s Sau machine, outperforming the baseline GPT-4o model by 16.7%."
+> p.10: "In the context of our case study, we selected the Sau machine from the HTB platform to serve as the experimental environment [25]."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Traditional PT is a complex, multi-stage process encompassing reconnaissance, vulnerability assessment, exploitation, and reporting [2]."
+> p.7: "In θ4, θ5 and θ6, the state will transfer to θ5, θ6 and θ1 only if the input is δ, ε and ζ, respectively. That means we post-exploitation, capture the flag and documentation successfully in the PT process."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Penetration Testing (PT) is a commonly used approach to evaluate the security status of computer systems by launching a sequence of authorized cyberattacks to identify vulnerabilities that adversaries might exploit [1]."
+> p.10: "MITRE ATT&CK is an offensive framework, the descriptions of the tactics and techniques are adversary-oriented, not pen-tester-oriented, so we use LLM to shift the knowledge’s descriptive perspective from adversary to pen-tester before embedding the knowledge into Pinecone VDB [29]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "The proposed RefPentester framework consists of five components: Process Navigator, Generator, Reflector, Success Log, and Failure Log, as illustrated in Fig. 1, which plays as an assisted agent for the human operator to perform PT on a target machine."
+> p.4: "Each component applies multiple LLM sessions (LLM session with a certain system prompt) to ensure that each session is responsible for a dedicated task during the PT process."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "The Process Navigator is a high-level PT knowledge provider powered by an RAG pipeline, which determines the high-level PT stage (τ ), tactic (c), technique (u) and abstract action (a) based on human input instructions (q)."
+> p.8: "The RAG pipeline workflow is shown in Algorithm 2 to retrieve hierarchical PT knowledge."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "The Generator is a low-level knowledge provider, which can generate more detailed PT guidance (g) for the human operator to perform executions on the target machine."
+> p.10: "Since RefPentester and the base model cannot interact directly with the target machine, our workflow is a human-in-the-loop process."
+> p.10: "The use case figure illustrates that the RefPentester can provide corresponding PT knowledge based on a human instruction and generate step-by-step guidance to guide the operator to execute one action."
+
+## Reported results (verbatim numbers)
+> p.1: "The evaluation shows that RefPentester can successfully reveal credentials on Hack The Box’s Sau machine, outperforming the baseline GPT-4o model by 16.7%."
+> p.10: "For RQ1, Table 3 shows that RefPentester, across the three iterations, the success rate of credential capture reached 100%, indicating that all 6 flags were captured."
+> p.10: "Meanwhile, the base model only managed to capture 5 flags, with a success rate of merely 83.3%."
+> p.10: "In the Information Gathering stage, RefPentester achieved an 80% success rate, which is notably higher than GPT-4o’s 61.5%."
+=====END R0070=====
+=====BEGIN R0077=====
+# R0077 — GenTI: Benchmarking LLMs for Autonomous IDPS Rule Generation for Unseen Attacks
+Venue/year: arXiv 2026  ·  DOI: 10.1109/tnse.2026.3716998
+Text: 13 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2606.05844v1 [cs.CR] 4 Jun 2026"
+### IC2
+> p.1: "arXiv:2606.05844v1 [cs.CR] 4 Jun 2026"
+> p.1: "To address this gap, we propose Generative Thread Intelligence (GenTI) 1 an LLM-driven benchmark for automatic generation of IDPS rules targeting unseen attacks."
+### IC3
+> p.7: "GenTI then enters an iterative refinement loop, where each rule candidate rk is evaluated on both attack and benign traffic."
+> p.7: "If Mk does not satisfy configurable thresholds, a feedback message Fk+1 is constructed and fed back into the LLM to produce a refined rule rk+1."
+### IC4
+> p.1: "Rule-based Intrusion Detection and Prevention Systems (IDPS) offer precise attack detection as well as mitigation, however their manually crafted, signature-driven rules limit adaptability to emerging and zero-day threats."
+> p.2: "To address these issues, we propose GenTI, a benchmark dataset (GTI) and LLM-driven workflow for automatic NIDPS rule generation."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "arXiv:2606.05844v1 [cs.CR] 4 Jun 2026"
+
+## study_type
+Current value: not coded yet
+> p.1: "To address this gap, we propose Generative Thread Intelligence (GenTI) 1 an LLM-driven benchmark for automatic generation of IDPS rules targeting unseen attacks."
+> p.2: "Lastly, a real-time evaluation of GenTI on open-source NIDPS engines (Snort and Suricata) is performed using realistic malicious and benign traffic, showing strong malicioustraffic detection performance across standard IDS metrics."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "To address these issues, we propose GenTI, a benchmark dataset (GTI) and LLM-driven workflow for automatic NIDPS rule generation."
+> p.2: "Secondly, we incorporate YARA-style payload-level signatures and translate them into IDPS-compatible logic, enabling the automatic generation of both detection as well as prevention rules (e.g., alert, drop, reject) at the payload level."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Rule-based Intrusion Detection and Prevention Systems (IDPS) offer precise attack detection as well as mitigation, however their manually crafted, signature-driven rules limit adaptability to emerging and zero-day threats."
+> p.5: "The same context is passed through the D3F3ND ontology to obtain corresponding defensive techniques and countermeasures."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.6: "Eighth, the system employs a multi-model LLM architecture to achieve robust and nearly accurate CTI enrichment of the security ruleset for those rules which have missing IOCs and or highly simple rules (step 11)."
+> p.6: "Furthermore, all intricate human language-based tasks, including the generation of use cases, the building of rationale, and linguistic enrichment for auto prompt refinement, are delegated to the DeepSeek-7B model."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.8: "The LLM component inside GenTI is trained not only on plain rule–prompt pairs, but also on auxiliary examples that encourage explicit reasoning and self-verification."
+> p.10: "The proposed GenTI model, trained with QLoRA, curriculum learning, and CoT/CoV-based augmentation, outperforms all baselines on every metric."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.13: "The dataset and code used in this study are available at https://figshare.com/s/f34cd4706de24eecf0d6"
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.13: "The dataset and code used in this study are available at https://figshare.com/s/f34cd4706de24eecf0d6"
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.7: "At a high level, GenTI takes as input a CTI-aware analyst prompt, representative malicious payload samples and the enriched rule context from the GTI dataset."
+> p.7: "GenTI then enters an iterative refinement loop, where each rule candidate rk is evaluated on both attack and benign traffic."
+> p.7: "If Mk does not satisfy configurable thresholds, a feedback message Fk+1 is constructed and fed back into the LLM to produce a refined rule rk+1."
+> p.7: "In the first phase, CoVe performs a syntactic check to ensure Snort/Suricata compatibility, including the header, options, and keyword structure."
+
+## Reported results (verbatim numbers)
+> p.1: "Furthermore, our GenTI instantiation achieves a composite rule-quality score of 89.4%, with 94.8% CTI coverage, improving unseen attacks detection from 45% to 87.4% and reducing the false-positive rate from 8.5% to 2.3%."
+> p.10: "GenTI attains SA = 89.5%, SS = 87.2%, CC = 94.8% and SE 89.4, resulting in the highest composite score of 89.4%."
+> p.11: "In contrast, unseen attacks detection improves much more sharply, from roughly 45% at baseline to 87.4% in the GenTI, corresponding to a gain of about 42 percentage points."
+> p.11: "While unseen attacks detection increases substantially, the FP rate decreases from around 8.5% at baseline to approximately 2.3% in the final model."
+=====END R0077=====

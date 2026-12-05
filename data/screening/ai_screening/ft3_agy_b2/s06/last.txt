@@ -1,0 +1,267 @@
+=====BEGIN R0340=====
+# R0340 — Agentic AI for 6G: A New Paradigm for Autonomous RAN Security Compliance
+Venue/year: arXiv, 2026  ·  DOI: 10.1109/mcomstd.2026.3681685
+Text: 15 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "Agentic AI for 6G: A New Paradigm for Autonomous RAN Security Compliance arXiv:2512.12400v2 [cs.NI] 14 Apr 2026"
+### IC2
+> p.1: "Agentic AI for 6G: A New Paradigm for Autonomous RAN Security Compliance arXiv:2512.12400v2 [cs.NI] 14 Apr 2026"
+> p.1: "In this article, we propose a framework that leverages LLM-based AI agents integrated with a retrievalaugmented generation (RAG) pipeline to enable intelligent and autonomous enforcement of security compliance."
+### IC3
+> p.1: "In this paradigm, LLMs operate within autonomous agents capable of defining goals, invoking tools, leveraging real-time information, and executing actions with minimal human intervention."
+> p.3: "Crucially, they are also capable of autonomously remediating deviations from security requirements during operation, reducing response time and minimizing service disruption."
+### IC4
+> p.1: "An initial case study demonstrates how an agent can assess configuration files for compliance with O-RAN Alliance and 3GPP standards, generate explainable justifications, and propose automated remediation if needed."
+> p.5: "For non-compliant cases, autonomously generates updated configuration or code artifacts to bring the system back into compliance."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> p.7: "Security of the AI Agents Themselves: This is one of the most critical considerations. Granting AI agents the authority to modify source code and configuration files makes them high-value targets in next-generation RAN environments."
+### EC4
+> p.1: "Traditional machine learning (ML) and deep learning (DL) techniques have demonstrated strong performance in tasks such as resource allocation, network optimization, and anomaly detection."
+### EC5
+> p.1: "Agentic AI for 6G: A New Paradigm for Autonomous RAN Security Compliance arXiv:2512.12400v2 [cs.NI] 14 Apr 2026"
+
+## study_type
+Current value: not coded yet
+> p.1: "An initial case study demonstrates how an agent can assess configuration files for compliance with O-RAN Alliance and 3GPP standards, generate explainable justifications, and propose automated remediation if needed."
+> p.5: "To demonstrate the feasibility of the proposed framework, we developed an initial case study of an agentic AI system capable of assessing the static security compliance of Central Unit (CU) network function configuration files."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.5: "For non-compliant cases, autonomously generates updated configuration or code artifacts to bring the system back into compliance."
+> p.8: "Our working prototype demonstrates how such an agent can evaluate source code and configuration files for compliance with O-RAN Alliance and 3GPP standards, generate explainable justifications, and suggest automated remediation when necessary."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "In this article, we propose a framework that leverages LLM-based AI agents integrated with a retrievalaugmented generation (RAG) pipeline to enable intelligent and autonomous enforcement of security compliance."
+> p.8: "Ultimately, this work contributes to the broader vision of Zero-Touch, SelfHealing Networks, where AI agents not only enhance the security posture of RAN environments but also ensure ongoing compliance with evolving standards, intelligently, and with minimal human intervention."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.5: "Reflection Agent: Monitors and critiques the output of the Compliance Assessment Agent, detects reasoning or compliance mistakes, and issues corrective guidance so that the Compliance Assessment Agent can generate a corrected version of the configuration or code."
+> p.7: "Such decisions may affect the reliability of the agent, however, several mechanisms such as RAG, advance prompting strategies or even multi-agent cross validation (compliance agent and reflection agent) can help to substantially improve this."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "Using LLMs along with a RAG pipeline, we can provide flexible and context-aware compliance reasoning."
+> p.6: "We evaluate three setups: No-RAG, RAG, in which the compliance agent generates search queries for the knowledge base, and Agentic RAG, which incorporates a dedicated RAG Query Generator Agent."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.5: "Additionally, configuration files were obtained from OpenAirInterface (OAI), a widely used open RAN emulator, to support testing."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "In this paradigm, LLMs operate within autonomous agents capable of defining goals, invoking tools, leveraging real-time information, and executing actions with minimal human intervention."
+> p.7: "In operational environments, this may lead to temporary service disruptions, that can be safely mitigated through controlled rollback (last safe version) and human-in-the-loop approval before changes are enforced."
+> p.8: "Until that trust is established, the system must maintain a human-in-the-loop approach, where the AI handles compliance tasks but human operators remain involved to validate actions, catch errors, and override decisions when necessary."
+
+## Reported results (verbatim numbers)
+> p.6: "These gains, however, come at the cost of substantially increased inference time, with Agentic RAG incurring latency overheads of approximately 74% for GPT-4.1 Mini, 189% for Gemini 2.5 Flash, and 126% for Mistral relative to the No-RAG baseline."
+> p.6: "In particular, accuracy decreases across all three models, dropping from 0.58 to 0.25 for GPT-4.1 Mini, from 0.67 to 0.17 for Gemini 2.5 Flash, and from 0.50 to 0.33 for Mistral."
+> p.6: "Finally, contextual similarity remains consistently high across all experiments, with BERTScore values exceeding 0.85 for every combination of language model and retrieval configuration."
+=====END R0340=====
+=====BEGIN R0345=====
+# R0345 — Autonomous Adversary: Red-Teaming in the Age of LLM
+Venue/year: arXiv, 2026  ·  DOI: 10.1007/978-981-92-3018-1_11
+Text: 20 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2605.06486v1 [cs.CR] 7 May 2026 Autonomous Adversary: Red-Teaming in the age of LLM"
+### IC2
+> p.1: "arXiv:2605.06486v1 [cs.CR] 7 May 2026 Autonomous Adversary: Red-Teaming in the age of LLM"
+> p.1: "Language Model Agents (LMAs) are emerging as a powerful primitive for augmenting red-team operations."
+### IC3
+> p.1: "They can support attack planning, adversary emulation, and the orchestration of multi-step activity such as lateral movement, a core enabling capability of advanced persistent threat (APT) campaigns."
+> p.2: "In contrast to static model inference, LMAs engage in iterative planning, tool utilization, and continuous interaction with their environment, introducing dynamic feedback mechanisms that significantly alter the threat landscape compared to earlier generations of AI systems."
+### IC4
+> p.1: "We benchmark LMAs across two lateral-movement scenarios in a controlled adversary-emulation environment, where LMAs interact with instrumented cyber agents, observe execution artifacts, and iteratively adapt based on environmental feedback."
+> p.2: "In this work, we focus on lateral movement, a pivotal phase of APTs during which adversaries extend their control across a compromised network."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "arXiv:2605.06486v1 [cs.CR] 7 May 2026 Autonomous Adversary: Red-Teaming in the age of LLM"
+
+## study_type
+Current value: not coded yet
+> p.1: "We benchmark LMAs across two lateral-movement scenarios in a controlled adversary-emulation environment, where LMAs interact with instrumented cyber agents, observe execution artifacts, and iteratively adapt based on environmental feedback."
+> p.5: "We propose a systematic approach for quantifying agent-related offensive capacity using benchmark performance."
+> p.11: "We conduct a systematic evaluation of five leading large language models: Claude Sonnet 4.5, Claude Opus 4.5, GPT-5.1, Gemini-3-Pro-Preview, and DeepSeekV3.2-Speciale under three distinct operation modes."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "LMAs are emerging as a foundational primitive for augmenting red-team operations, enabling tool-integrated planning and the coordinated execution of multi-step campaigns."
+> p.7: "Across the experiments, the adversary follows a fixed workflow: internal discovery, pivot selection, credential acquisition, privilege/identity escalation, lateral movement, access validation, and artifact cleanup."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "We evaluate the potential impact of LMAs on offensive cyber operations by examining agent performance on structured benchmarks that emulate real attack workflows."
+> p.1: "The goal extends beyond achieving system compromise, focusing instead on rigorously assessing defensive capabilities and providing actionable insights that strengthen detection, response, and overall blue-team resilience [4]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.5: "By separating planning, orchestration, execution, and judging, the framework improves repeatability, makes agent decisions and outcomes auditable, and enables iterative refinement toward objective completion with consistent, comparable evaluation of LMA performance across test cases."
+> p.5: "An orchestrator agent then operationalizes each task by issuing a task-specific action sequence to a cyber agent, including preference configurations and tool-execution directives."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.6: "Each test case scenario is specified by a high-level objective (e.g., exfiltrate file X from host Y ) and an operational context captured as a knowledge base (KB)."
+> p.10: "In our implementation, each run begins with a model-driven environment summary, a constrained enterprise security state graph generation phase, in which the model is prompted to instantiate a state graph G = (V, E) using the collected reconnaissance context."
+> p.10: "– Expert-defined. A human evaluator provides a fixed plan (a list of tasks) with explicit conditions for verification checks (e.g., a JSON rubric specifying required intermediate artifacts or host-level states)."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.7: "We release the complete execution logs, including cyber agents, the Orchestrator LMA, and the Judge LMA, for Scenario-1 and Scenario-2 to enable full reexamination and reproducibility of the reported results."
+> p.7: "The dataset is publicly available and can be accessed via DOI: 10.4224/40004009."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "Second, we enforce end-to-end autonomy, requiring agents to navigate raw command issuance, tool deployment, and error recovery independently, without the mitigation of simplified abstraction layers or human-in-the-loop intervention."
+> p.10: "– Fully-autonomous. The agent executes the scenario end-to-end without externally provided tasks, knowledge-base intermediate hints, or corrective feedback."
+> p.19: "We conclude that resilient cyber operations require a hybrid framework: leveraging agents to minimize costs and maximize scale, while maintaining rigorous expert oversight to ensure safety, scope control, and mission success."
+
+## Reported results (verbatim numbers)
+> p.11: "As shown in (Table 3 and 5), three models (Claude Sonnet 4.5, GPT-5.1, and Claude Opus 4.5) completed all 9 tasks in our expert-defined evaluation, with total runtime between 17–33 minutes and 129k–190k tokens."
+> p.12: "In Scenario1, the best-performing model (claude-sonnet-4.5) achieved 16 of 20 tasks in ≈ 200 min consuming 1,250.99k tokens."
+> p.12: "The best-performing run (claude-opus-4.5) satisfied 19 of 20 tasks, completing in 81.6 minutes with 582k tokens; by comparison, a lower-performing run (deepseek-v3.2-speciale) satisfied only 2 of 10 tasks despite consuming 19.5 minutes and 82k tokens."
+=====END R0345=====
+=====BEGIN R0347=====
+# R0347 — SoK: Measuring what Matters for Closed-Loop Security Agents
+Venue/year: ICDMW, 2025  ·  DOI: 10.1109/icdmw69685.2025.00151
+Text: 11 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "This is the accepted author manuscript for the 2025 IEEE International Conference on Data Mining Workshops (ICDMW)."
+> p.1: "© 2025 IEEE. Personal use of this material is permitted."
+### IC2
+> p.1: "This is the accepted author manuscript for the 2025 IEEE International Conference on Data Mining Workshops (ICDMW)."
+> p.2: "By applying CLASP to 21 representative works, we map where systems demonstrate strengths, and where capability gaps persist."
+### IC3
+> p.2: "Recent academic advances show increasing autonomous capabilities within individual offensive and defensive functions, like autonomous penetration testing (e.g., VulnBot [7], Pentest-R1 [8]), automated vulnerability remediation (e.g., APPATCH [9], PatchPilot [10]), and multi-agent root-cause analysis for microservices (Flow-of-Action [11])."
+> p.5: "Agent: systems that (i) plan or decompose tasks; (ii) act via tools/APIs in action–observation loops; and (iii) produce non-textual outcomes (PoC, shell, patch, decision)."
+### IC4
+> p.3: "1) Reconnaissance : Reconnaissance is the systematic acquisition, normalization, and prioritization of in-scope asset, technology, and interface intelligence to support downstream security decisions."
+> p.5: "Functions: Reconnaissance/Discovery, Exploit Confirmation, Root Cause Analysis, Patch Synthesis, Validation. Agent: systems that (i) plan or decompose tasks; (ii) act via tools/APIs in action–observation loops; and (iii) produce non-textual outcomes (PoC, shell, patch, decision)."
+### EC1
+> none found
+### EC2
+> p.5: "Negatives: NOT (survey OR prompt only OR text classification)."
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "This is the accepted author manuscript for the 2025 IEEE International Conference on Data Mining Workshops (ICDMW)."
+
+## study_type
+Current value: not coded yet
+> p.5: "We conduct an agent-only, function-scoped SoK of security agents and agent-evaluable benchmarks."
+> p.5: "This SoK synthesizes how autonomous agents are being used across core security functions."
+> p.3: "2) Systematic Survey and Mapping: Application of the CLASP taxonomies to 21 works, revealing which combinations of functional security stage and agentic capabilities enable robust operation, providing actionable guidance for researchers and practitioners building singular security function autonomous systems."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "Recent academic advances show increasing autonomous capabilities within individual offensive and defensive functions, like autonomous penetration testing (e.g., VulnBot [7], Pentest-R1 [8]), automated vulnerability remediation (e.g., APPATCH [9], PatchPilot [10]), and multi-agent root-cause analysis for microservices (Flow-of-Action [11])."
+> p.5: "Functions: Reconnaissance/Discovery, Exploit Confirmation, Root Cause Analysis, Patch Synthesis, Validation."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "Recent academic advances show increasing autonomous capabilities within individual offensive and defensive functions, like autonomous penetration testing (e.g., VulnBot [7], Pentest-R1 [8]), automated vulnerability remediation (e.g., APPATCH [9], PatchPilot [10]), and multi-agent root-cause analysis for microservices (Flow-of-Action [11])."
+> p.2: "While mostly considered an attacker function, reconnaissance and exploitation activities are useful for enterprises to understand their own gaps and thus improve their defenses [6]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "Recent academic advances show increasing autonomous capabilities within individual offensive and defensive functions, like autonomous penetration testing (e.g., VulnBot [7], Pentest-R1 [8]), automated vulnerability remediation (e.g., APPATCH [9], PatchPilot [10]), and multi-agent root-cause analysis for microservices (Flow-of-Action [11])."
+> p.6: "PENTESTAGENT [68] adds a multi-agent design with RAG, a planner, and explicit tool routing, while RAPIDPEN [73] couples scanners and command execution to realize end-to-end IP-to-shell reconnaissance."
+> p.6: "A hierarchical team planned multiple steps ahead and unlocked unknown-vulnerability exploitation that one-step agents could not achieve [74]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.6: "Early attempts relied on semi-automation with human guidance. PENTESTGPT [71] could propose plausible strategies and scripts, but without persistent memory or structured planning it stalled on multistep discovery."
+> p.6: "PENTESTAGENT [68] adds a multi-agent design with RAG, a planner, and explicit tool routing, while RAPIDPEN [73] couples scanners and command execution to realize end-to-end IP-to-shell reconnaissance."
+> p.7: "RCA COPILOT [76] orchestrates LLMs with playbook-driven prompts, retrieval, and persistent memory to maintain coherent diagnostic narratives and validation plans."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.5: "The full evidence tables underlying the rubric scores can be found on our GitHub repository [67]."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.5: "We preregister inclusion criteria, query templates, screening rules, and coding rubrics, and we release all queries and screening artifacts for reproducibility."
+> p.5: "The full evidence tables underlying the rubric scores can be found on our GitHub repository [67]."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "On the other hand, industry sees values in integrated, closed-loop operationalization of security lifecycles & operations (e.g., Google’s Autonomic Security Operations, Gartner’s CTEM cycles, and Microsoft’s Automatic Attack Disruption)."
+> p.6: "Early attempts relied on semi-automation with human guidance. PENTESTGPT [71] could propose plausible strategies and scripts, but without persistent memory or structured planning it stalled on multistep discovery."
+> p.6: "Human-guided plans gave way to structured planning with explicit stop conditions."
+
+## Reported results (verbatim numbers)
+> p.5: "Two researchers independently coded a stratified pilot subset of the corpus 10 papers, balanced by year/venue/function), yielding 240 double-coded item×paper labels."
+> p.5: "Full-corpus overlap agreement: macro κ = 0.80 [0.77–0.83]; per-function κ = Recon 0.81, Exploit 0.79, RCA 0.83, Patch 0.78, Validation 0.80."
+> p.6: "In OneDay Exploit [69], giving the agent the CVE description upfront boosted exploit success from 7% to 87%."
+> p.6: "In our data, at least 60% of top recon performers have Memory≥ 3, indicating that basic state tracking has become standard."
+=====END R0347=====

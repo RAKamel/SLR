@@ -1,0 +1,98 @@
+=====BEGIN R0581=====
+# R0581 — ShipCrawler: Agentic Open-Source Intelligence (OSINT) Platform for Maritime Cybersecurity - Implementation and Empirical Validation
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3744593
+Text: 25 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 23 September 2026, accepted 13 October 2026, date of publication 19 October 2026, date of current version 26 October 2026."
+> p.1: "2026 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Qiang Li ."
+> p.2: "This paper serves as the implementation and validation companion to the framework, making the following contributions:"
+### IC3
+> p.4: "ShipCrawler’s agentic architecture operationalises these principles through its AI agent, which embodies the OODA loop to conduct adaptive, multi-source OSINT investigations."
+> p.10: "The agent’s underlying model is GLM-5.2 [62], [63], an open-weight (MIT-licensed) mixture-of-experts model released by ZhipuAI with 753B total parameters (approximately 40B active) and a one-million-token context window."
+### IC4
+> p.1: "ShipCrawler integrates automatic identification system (AIS) feeds, internet scanning datasets (Shodan), shipping registries (Equasis), and web intelligence into an autonomous agent-driven investigation pipeline."
+> p.8: "indicators-and-detection.md — Machine-readable detection rules in Elastic SIEM Event Query Language (EQL)/Kibana Query Language (KQL) [59] format and M-SOC runbook triage steps."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> p.2: "Identifying which vessels present elevated operational or sanctions-related risk requires systematic cross-referencing of AIS behavior, ownership chains, flag-state histories, and port state control records – a task that is currently performed manually, if at all."
+> p.19: "ShipCrawler is designed for defensive cybersecurity— enabling port authorities to monitor shadow fleet activity and fleet operators to assess their own attack surface."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "ShipCrawler: Agentic Open-Source Intelligence (OSINT) Platform for Maritime Cybersecurity Implementation and Empirical Validation"
+> p.12: "ShipCrawler was validated on 63 crude oil tankers operating within shadow fleet networks [70] between June and August 2026 (see Table 2 in Appendix for the complete list)."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "ShipCrawler integrates automatic identification system (AIS) feeds, internet scanning datasets (Shodan), shipping registries (Equasis), and web intelligence into an autonomous agent-driven investigation pipeline."
+> p.8: "red-team-playbook.md — Attack vectors tailored to vessel profile, with step-by-step execution methodology, equipment and cost estimates, and M-SOC detection points."
+> p.8: "indicators-and-detection.md — Machine-readable detection rules in Elastic SIEM Event Query Language (EQL)/Kibana Query Language (KQL) [59] format and M-SOC runbook triage steps."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.19: "ShipCrawler is designed for defensive cybersecurity— enabling port authorities to monitor shadow fleet activity and fleet operators to assess their own attack surface."
+> p.19: "However, the same OSINT capabilities can be repurposed for offensive operations."
+> p.19: "The red-team playbooks are intended for defensive use only and include explicit warnings about legal and ethical boundaries."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.10: "No multiturn human-in-the-loop refinement was used; each vessel investigation ran as a single agent session."
+> p.11: "Each vessel investigation corresponds to one agent session with a fresh context window."
+> p.23: "Expanding the single-agent investigation model into a collaborative multi-agent swarm architecture, where specialized autonomous agents concurrently handle distinct intelligence pillars (e.g., dedicated registry analysis, behavioral pattern tracking, and vulnerability correlation) to dramatically accelerate deep-dive investigations."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.9: "ShipCrawler defines its own task lifecycle, tool access policy, prompt structure, and output pipeline, and binds them to a general-purpose large language model (LLM) through an OpenAI-compatible inference endpoint."
+> p.11: "Report skeletons (Jinja2 templates) are written to the output directory before the session starts, giving the agent a fixed report structure to fill."
+> p.11: "Second, the prompt mandates explicit reporting of absent evidence (‘‘report zero findings as a finding’’), reducing the incentive to invent results to fill a template."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "The platform is released as open-source software under the MIT license."
+> p.9: "The ShipCrawler implementation, including the worker pipeline, dashboard, report templates, and the agent methodology, is released as open-source software under the MIT license and is publicly available at https://github.com/ ahmdngi/shipCrawler."
+> p.9: "The investigation methodology (source chain, confidence protocol, report structure) is published in the same public repository under the skill/ directory."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.13: "The eligible pool, the selection script, and the resulting locked cohort list are provided as reproducibility artifacts with the review materials, so that running the selector on the provided pool with the fixed seed reproduces the exact 15-vessel control cohort."
+> p.13: "Control-vessel identities are anonymized in this publication; the full anonymization mapping is available from the corresponding author on request, and the complete per-vessel report packages are provided as review-only supplementary material."
+> p.15: "Full per-run data for all 25 runs are provided in the review materials accompanying this submission; Table 1 reports the five non-modal assignments, the signature vector each run recorded, and the tier the published table yields from it."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "Autonomy: The agent operates without continuous human guidance, making decisions about tool selection, search order, and information prioritization based on its own assessment of intermediate results."
+> p.10: "No multiturn human-in-the-loop refinement was used; each vessel investigation ran as a single agent session."
+> p.19: "The platform handles the mechanical tasks of data collection, normalization, and crossreferencing, while the human analyst retains responsibility for interpretation, decision-making, and action."
+> p.19: "The OODAloop architecture explicitly preserves a human-in-the-loop role at the ‘‘Act’’ phase: the platform produces intelligence products, but operational decisions based on those products remain with qualified personnel."
+
+## Reported results (verbatim numbers)
+> p.1: "A discrimination test on 15 non-sanctioned control tankers drawn by a fixed-seed random sample from a non-sanctioned eligible pool exhibited zero shadow-fleet signatures, confirming the specificity of the detected indicators."
+> p.14: "Missing or shell Protection and Indemnity (P&I) insurance was identified for 50 of 63 vessels (79%); insurance records were not accessible for the remaining 13."
+> p.14: "The risk tier reproduced the vessel’s modal tier in 20 of 25 runs (80%); in all 25 runs, no assignment differed from the modal tier by more than one adjacent tier."
+> p.15: "Durations were consistent (mean ≈269 s, range 155–742 s)."
+=====END R0581=====

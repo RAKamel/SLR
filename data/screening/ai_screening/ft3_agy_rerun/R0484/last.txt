@@ -1,0 +1,101 @@
+=====BEGIN R0484=====
+# R0484 — Context, Reasoning, and Hierarchy: A Cost-Performance Study of Compound LLM Agent Design in an Adversarial POMDP
+Venue/year: ACM Conference on AI and Agentic Systems (ACM CAIS ’26), 2026  ·  DOI: 10.1145/3786335.3813149
+Text: 29 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "ACM CAIS ’26, San Jose, CA, USA © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2415-2/26/05 https://doi.org/10.1145/3786335.3813149"
+> p.1: "In ACM Conference on AI and Agentic Systems (ACM CAIS ’26), May 26–29, 2026, San Jose, CA, USA. ACM, New York, NY, USA, 29 pages."
+### IC2
+> p.1: "In ACM Conference on AI and Agentic Systems (ACM CAIS ’26), May 26–29, 2026, San Jose, CA, USA. ACM, New York, NY, USA, 29 pages."
+> p.2: "This paper is a static architectural design-space study: it asks what compound-agent architecture to build at deployment time, before any runtime adaptation."
+### IC3
+> p.2: "Agents follow a ReAct [24] loop, iterating between deliberation and tool use until emitting an answer."
+> p.3: "The Planner retains sole authority over environment actions but may delegate to two subagents whose outputs are advisory."
+### IC4
+> p.1: "We present a controlled study of compound LLM agent design in CybORG CAGE-2, a cyber defense environment modeled as a Partially Observable Markov Decision Process (POMDP)."
+> p.2: "The defender chooses from five actions (Monitor, Analyse, Remove, Restore, Decoy) with asymmetric costs."
+### EC1
+> p.2: "Our system couples a deterministic backbone with an LLM decision engine and spans four layers (Table 1)."
+> p.10: "Autonomous Cyber Defense. CybORG CAGE-2 [8, 22] has been addressed with RL [1], model-based planning [4], and particle filtering [12]."
+### EC2
+> p.1: "We systematically vary context representation (raw observations vs. a deterministic, programmatic environment state-tracking layer with compressed history), deliberation (self-questioning, self-critique, and self-improvement tools, with optional chain-of-thought prompting), and hierarchical decomposition (monolithic ReAct vs. delegation to specialized sub-agents)."
+> p.3: "(1) The hierarchy layer allows a Planner to delegate tasks to Analyst and ActionChooser sub-agents via strict JSON contracts."
+### EC3
+> none found
+### EC4
+> p.1: "We present a controlled empirical study of these interactions within a compound LLM agent defending a network in the CybORG CAGE-2 POMDP."
+> p.2: "We evaluate on CybORG CAGE-2 [19, 22], an adversarial POMDP modelling network defense."
+### EC5
+> p.1: "In ACM Conference on AI and Agentic Systems (ACM CAIS ’26), May 26–29, 2026, San Jose, CA, USA. ACM, New York, NY, USA, 29 pages."
+> p.1: "ACM CAIS ’26, San Jose, CA, USA © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2415-2/26/05 https://doi.org/10.1145/3786335.3813149"
+
+## study_type
+Current value: not coded yet
+> p.1: "We present a controlled empirical study of these interactions within a compound LLM agent defending a network in the CybORG CAGE-2 POMDP."
+> p.1: "Our evaluation spans five model families, six models, and twelve configurations (3,475 episodes) with tokenlevel cost accounting."
+> p.2: "This paper is a static architectural design-space study: it asks what compound-agent architecture to build at deployment time, before any runtime adaptation."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "The defender chooses from five actions (Monitor, Analyse, Remove, Restore, Decoy) with asymmetric costs."
+> p.29: "Analyse hostname=X (free, diagnostic): Deeper inspection of a host. Returns process- and connection-level details that may reveal compromise indicators not visible in the standard observation."
+> p.29: "Restore hostname=X (guaranteed cleanup, high penalty): Reset the host to its known-good baseline."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "We present a controlled study of compound LLM agent design in CybORG CAGE-2, a cyber defense environment modeled as a Partially Observable Markov Decision Process (POMDP)."
+> p.10: "All experiments run within the simulated CybORG CAGE-2 environment [22]; no real networks, live attack infrastructure, or human-subject data are involved. The work is strictly defensive in scope."
+> p.11: "You are the strategic decision-maker for the Blue team's cybersecurity defense. Your role is to select ONE action per step that best defends the network."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "We systematically vary context representation (raw observations vs. a deterministic, programmatic environment state-tracking layer with compressed history), deliberation (self-questioning, self-critique, and self-improvement tools, with optional chain-of-thought prompting), and hierarchical decomposition (monolithic ReAct vs. delegation to specialized sub-agents)."
+> p.3: "The Planner retains sole authority over environment actions but may delegate to two subagents whose outputs are advisory."
+> p.5: "(3) Axis 3 (Hierarchy): 2 configs: hier-base (delegation to Analyst/ActionChooser, deliberation tools OFF) and hier-delib (delegation + deliberation tools ON on all agents, CoT inactive)."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "All LLMs receive an identical set of prompts and tools."
+> p.4: "All models receive identical prompt templates and tool definitions. No per-model tuning is performed."
+> p.14: "Instead, it sets include_COT_instruction=true, which injects the COT_instruction block from the agent’s core.yaml (shown in Appendix B) into the system prompt."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.10: "The development repository is available at https://github.com/isbogdanov/agent-design-study. Detailed build, configuration, and execution instructions are provided in the artifact README."
+> p.10: "We release the source code, exact YAML configuration snapshots, episode-allocation metadata, container specification, API-key template, and experiment runner needed to rerun the evaluated variants."
+> p.11: "The artifact contains the agent implementation, experiment runner, container specification, API-key template, and configuration snapshots needed to rerun evaluated variants."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.10: "The artifact supporting this paper is archived on Zenodo at https: //doi.org/10.5281/zenodo.19908100."
+> p.11: "A run creates an experiments/ directory with the copied configuration, per-instance reports, aggregate summaries, and token-usage logs."
+> p.11: "Full raw LLM-provider transcripts are not bundled due to storage size; original run seeds are also not included, so the artifact supports executable reruns rather than bit-for-bit log regeneration."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "It then starts a fresh step-level Planner instance, validates the emitted action, retries on invalid outputs, and submits the validated action to the environment (Figure 1)."
+> p.3: "The Planner retains sole authority over environment actions but may delegate to two subagents whose outputs are advisory."
+> p.10: "All experiments run within the simulated CybORG CAGE-2 environment [22]; no real networks, live attack infrastructure, or human-subject data are involved."
+
+## Reported results (verbatim numbers)
+> p.1: "(1) Programmatic state abstraction delivers the largest returns per token spent (RPTS), improving mean return by up to 76% over raw observations."
+> p.1: "(2) Distributing deliberation tools across a hierarchy degrades performance relative to hierarchy alone for all five model families, reaching up to 3.4× worse mean return while using 1.8-2.7× more tokens."
+> p.6: "The hier-base configuration (delegation only, no deliberation tools) achieves the best or near-best absolute performance for four of six models (G3FP at −16.1, Grok at −24.0, approaching the top published DRL result of −3.47 [2]; dark bars in Figure 3)."
+> p.9: "Across a three-axis ablation of context representation (6 configurations), deliberation depth (4 cumulative levels), and hierarchical decomposition (2 configurations), we evaluated 72 model-configuration pairs spanning five model families, totaling 3,475 episodes and 283.9M tokens."
+=====END R0484=====

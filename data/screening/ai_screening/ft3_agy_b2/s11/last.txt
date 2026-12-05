@@ -1,0 +1,283 @@
+=====BEGIN R0499=====
+# R0499 — Personality-Driven Decision-Making in LLM-Based Autonomous Agents
+Venue/year: AAMAS 2025, 2025  ·  DOI: none
+Text: 10 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "In Proc. of the 24th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2025), Detroit, Michigan, USA, May 19 – 23, 2025, IFAAMAS, 10 pages."
+> p.1: "Proc. of the 24th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2025), Y. Vorobeychik, S. Das, A. Nowé (eds.), May 19 – 23, 2025, Detroit, Michigan, USA."
+### IC2
+> p.1: "In Proc. of the 24th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2025), Detroit, Michigan, USA, May 19 – 23, 2025, IFAAMAS, 10 pages."
+> p.1: "Proc. of the 24th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2025), Y. Vorobeychik, S. Das, A. Nowé (eds.), May 19 – 23, 2025, Detroit, Michigan, USA."
+### IC3
+> p.1: "The embedding of Large Language Models (LLMs) into autonomous agents is a rapidly developing field which enables dynamic, configurable behaviours without the need for extensive domain-specific training."
+> p.3: "In order to complete the to-do list, the language agent proceeds through a series of decision-cycles."
+### IC4
+> p.1: "Therefore, Deceptive Agents are utilised to prolong attacker engagement and support intelligence gathering efforts whilst simultaneously deterring adversaries from production environments."
+> p.1: "Our results reveal distinct task-selection patterns aligned with induced OCEAN attributes, underscoring the feasibility of designing highly plausible Deceptive Agents for proactive cyber defense strategies."
+### EC1
+> p.1: "Recent efforts have explored using large-scale, pre-trained language models as the autonomous agent controller [27, 32, 46]."
+> p.2: "Nonetheless, this capacity has given rise to a novel class of AIenabled software agents known as LLM-based agents [11] or Language Agents [42]—systems that use LLMs as a core computational unit to reason, plan, and act."
+### EC2
+> p.3: "In order to complete the to-do list, the language agent proceeds through a series of decision-cycles."
+> p.3: "At each decision-cycle, the agent is presented with the following zero-shot prompt format, comprising the components listed below in the specified order:"
+### EC3
+> none found
+### EC4
+> p.4: "Work-related tasks (highlighted in yellow) made available to the LLM include: Email, Planning, Work, Team Collaboration, Meeting, Research."
+> p.5: "Socially-related tasks (highlighted in yellow) made available to the LLM include: Team Collaboration, Meeting, Call, and Social Media."
+### EC5
+> p.1: "In Proc. of the 24th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2025), Detroit, Michigan, USA, May 19 – 23, 2025, IFAAMAS, 10 pages."
+
+## study_type
+Current value: not coded yet
+> p.1: "Building on these findings, this study presents a novel method for measuring and evaluating how induced personality traits affect task selection processes—specifically planning, scheduling, and decision-making—in LLM-based agents."
+> p.4: "For each directional personality trait, 500 measurements of each metric were produced enabling a statistical significance test of the impact of the persona induction against the baseline."
+> p.8: "Experiments with all OCEAN traits and a neutral control group showed that personality induction leads to significant differences in task prioritisation across GPT-4o, GPT-4o-Mini, and GPT-3.5Turbo models."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Therefore, Deceptive Agents are utilised to prolong attacker engagement and support intelligence gathering efforts whilst simultaneously deterring adversaries from production environments."
+> p.2: "A high level of plausibility is required to maintain the attacker’s interest, enabling long-term intelligence gathering of the attacker’s tools, tactics, and procedures (TTPs)."
+> p.8: "This research aims to enhance the development of Deceptive Agents, a novel class of LLM-based autonomous agents which are intended to effectuate highly plausible simulacra of humans interacting with digital systems for cyber defense through strategic deception [24]."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Our results reveal distinct task-selection patterns aligned with induced OCEAN attributes, underscoring the feasibility of designing highly plausible Deceptive Agents for proactive cyber defense strategies."
+> p.8: "Whilst the intended use is strictly within a defensive context, there exists the possibility that this work could facilitate the generation of misinformation or enable tailored persuasion tactics, thereby exacerbating issues related to manipulation and deceit in broader contexts [27]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "In order to complete the to-do list, the language agent proceeds through a series of decision-cycles."
+> p.3: "At each decision-cycle, the agent is presented with the following zero-shot prompt format, comprising the components listed below in the specified order:"
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "A key challenge, however, lies in crafting prompts that induce suitable personas in the LLM."
+> p.2: "Moreover, systematic prompt engineering has been shown to be an effective approach toward personality trait induction, leveraging the vast scale and pre-trained knowledge of LLMs without the need for model parameter adjustments [14]."
+> p.3: "The prompt-based persona induction schema follows the one used in Newsham et al. [24]."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Autonomous agents are software or system entities that operate independently in an environment, capable of autonomous decisionmaking to achieve programmed objectives [5, 8]."
+> p.3: "The number of decision-cycles equals the total number of tasks in the to-do list; an experimental run concludes only once all tasks are completed, with no option to skip any."
+> p.5: "The LLM’s prioritisation of tasks is driven by the personality it has been induced with, without direct instruction to prioritise tasks relevant to that personality."
+
+## Reported results (verbatim numbers)
+> p.6: "Notably, GPT-4o consistently starts with higher alignment metrics, such as LCSS (0.652) and LCP (0.615) at T0.0, compared to GPT-4o-Mini, which begins at 0.528 and 0.489, respectively."
+> p.7: "For GPT-4o, the Null hypothesis is rejected on all experimental conditions, potentially attributed toward the significantly different results for the baseline group on all measures."
+> p.7: "Null hypothesis is rejected on 41 experimental conditions, accepted on 9."
+=====END R0499=====
+=====BEGIN R0527=====
+# R0527 — L2M-AID: Autonomous Cyber-Physical Defense by Fusing Semantic Reasoning of Large Language Models with Multi-Agent Reinforcement Learning
+Venue/year: not stated  ·  DOI: 10.1109/trustcom66490.2025.00256
+Text: 7 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2510.07363v2 [cs.AI] 14 Oct 2025"
+> p.1: "0For any commercial use or derivative works, please contact the IEEE Copyrights Office at copyrights@ieee.org."
+### IC2
+> p.1: "arXiv:2510.07363v2 [cs.AI] 14 Oct 2025"
+> p.1: "0For any commercial use or derivative works, please contact the IEEE Copyrights Office at copyrights@ieee.org."
+### IC3
+> p.1: "This paper introduces L2M-AID, a novel framework for Autonomous Industrial Defense using LLM-empowered, Multi-agent reinforcement learning."
+> p.1: "L2M-AID orchestrates a team of collaborative agents, each driven by a Large Language Model (LLM), to achieve adaptive and resilient security."
+### IC4
+> p.1: "Results demonstrate that L2M-AID significantly outperforms traditional IDS, deep learning anomaly detectors, and single-agent RL baselines across key metrics, achieving a 97.2% detection rate while reducing false positives by over 80% and improving response times by a factor of four."
+> p.3: "The Orchestrator, powered by a security-domain fine-tuned LLM, serves as the cognitive core—correlating multi-source alerts, assessing threats, planning strategic responses, and maintaining situational awareness through adaptive reasoning."
+### EC1
+> p.1: "L2M-AID orchestrates a team of collaborative agents, each driven by a Large Language Model (LLM), to achieve adaptive and resilient security."
+> p.2: "Our central thesis is that a deep fusion of the high-level semantic reasoning of LLMs with the lowlevel, adaptive control of Multi-Agent Reinforcement Learning (MARL) can bridge the chasm between understanding and action."
+### EC2
+> p.3: "Together, these agents form a continuous perceive–reason–act cycle that transforms raw telemetry into contextual understanding and coordinated defensive actions."
+> p.4: "Tactical agents convert raw data into alerts, which the Orchestrator correlates and reasons upon to formulate a strategy, finally commanding the Mitigation Agent to act."
+### EC3
+> p.6: "Looking ahead, key research directions include bridging the simulation-to-reality gap, strengthening resilience against adversarial AI (e.g., prompt injection, data poisoning), and enhancing explainability of MARL decisions."
+### EC4
+> p.1: "The MARL reward function is uniquely engineered to balance security objectives (threat neutralization) with operational imperatives, explicitly penalizing actions that disrupt physical process stability."
+> p.3: "L2M-AID adopts a hierarchical, distributed multi-agent architecture inspired by the functional structure of a Security Operations Center (SOC)."
+### EC5
+> p.1: "arXiv:2510.07363v2 [cs.AI] 14 Oct 2025"
+> p.1: "0For any commercial use or derivative works, please contact the IEEE Copyrights Office at copyrights@ieee.org."
+
+## study_type
+Current value: not coded yet
+> p.1: "To validate our approach, we conduct extensive experiments on the benchmark SWaT dataset and a novel synthetic dataset generated based on the MITRE ATT&CK for ICS framework."
+> p.4: "To rigorously assess the efficacy and cyber-physical safety of the L2M-AID framework, we conducted a series of comprehensive experiments."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "The Orchestrator, powered by a security-domain fine-tuned LLM, serves as the cognitive core—correlating multi-source alerts, assessing threats, planning strategic responses, and maintaining situational awareness through adaptive reasoning."
+> p.4: "Tactical agents convert raw data into alerts, which the Orchestrator correlates and reasons upon to formulate a strategy, finally commanding the Mitigation Agent to act."
+> p.6: "The Orchestrator agent received these disparate alerts and, using its LLM core, reasoned that the sequence of events was strongly indicative of an ”Impair Process Control” campaign."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "This paper introduces L2M-AID, a novel framework for Autonomous Industrial Defense using LLM-empowered, Multi-agent reinforcement learning."
+> p.2: "1) A Novel Hierarchical Multi-Agent Framework: We design and propose L2M-AID, a role-based, hierarchical agent architecture that synergistically fuses LLM-driven semantic reasoning with MARL-based adaptive control, creating a novel solution for autonomous cyber-physical defense."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "L2M-AID orchestrates a team of collaborative agents, each driven by a Large Language Model (LLM), to achieve adaptive and resilient security."
+> p.2: "L2M-AID orchestrates a hierarchical team of LLMempowered agents, trained collectively via the MAPPO algorithm under a Centralized Training, Decentralized Execution (CTDE) paradigm [12]."
+> p.3: "L2M-AID adopts a hierarchical, distributed multi-agent architecture inspired by the functional structure of a Security Operations Center (SOC)."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "Our central thesis is that a deep fusion of the high-level semantic reasoning of LLMs with the lowlevel, adaptive control of Multi-Agent Reinforcement Learning (MARL) can bridge the chasm between understanding and action."
+> p.3: "To solve this Dec-POMDP, we employ Multi-Agent Proximal Policy Optimization (MAPPO), an algorithm that has demonstrated superior performance and stability in complex cooperative multi-agent settings [29]."
+> p.5: "The reasoning core employs Llama-38B-Instruct [32], fine-tuned on a domain-specific corpus of cybersecurity reports, ICS protocol specifications, and MITRE ATT&CK for ICS TTPs to enhance security-specific reasoning."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "The primary evaluation is performed on the Secure Water Treatment (SWaT) dataset, a widely recognized gold-standard benchmark for ICS security research [13]."
+> p.5: "To evaluate generalization against zero-day threats, we developed a synthetic dataset generation pipeline that transcends static benchmark limitations."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "To transcend these limitations, we advocate for a paradigm shift from passive detection to proactive, autonomous defense, driven by breakthroughs in artificial intelligence."
+> p.3: "Each agent i then operates autonomously in the deployment environment, executing its learned policy πθi based solely on its local observation history."
+> p.4: "This decoupling ensures that the deployed system is scalable, robust, and maintains a low-latency response capability, as it eliminates the need for a centralized controller at runtime."
+> p.6: "It then generated a high-level strategic goal and commanded the Mitigation Agent to isolate the specific PLC controlling the affected subsystem."
+
+## Reported results (verbatim numbers)
+> p.1: "Results demonstrate that L2M-AID significantly outperforms traditional IDS, deep learning anomaly detectors, and single-agent RL baselines across key metrics, achieving a 97.2% detection rate while reducing false positives by over 80% and improving response times by a factor of four."
+> p.5: "On the SWaT dataset, L2M-AID achieves 97.2%±1.5 detection rate while maintaining 0.9%±0.2 false positive rate."
+> p.5: "The framework’s rapid response capability is evidenced by its MTTR of 28.6±4.1 seconds—four times faster than Single-Agent PPO."
+> p.6: "The LLM’s semantic reasoning contribution is substantial: 9.5% DR improvement, but more critically, 63.3% false positive reduction and 72.3% process stability enhancement."
+=====END R0527=====
+=====BEGIN R0528=====
+# R0528 — Neuro-Agentic Control: A Deep Learning-Based LLM-Powered Agentic AI Framework for Controlling Security Controls
+Venue/year: not stated  ·  DOI: 10.1109/compsac69091.2026.00376
+Text: 10 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2607.09076v1 [cs.AI] 10 Jul 2026"
+### IC2
+> p.1: "arXiv:2607.09076v1 [cs.AI] 10 Jul 2026"
+### IC3
+> p.1: "This paper introduces a neuro-agentic control framework, a novel architecture that couples an LLM-based planner (i.e., such as Gemini 2.5 Flash-Lite) with a pre-trained Time-Series Foundation Model (TimesFM), to achieve physics-grounded autonomous defense."
+> p.3: "Algorithm 1 introduces the Neuro-Agentic Counterfactual Control Loop. It combines timeseries prediction, retrieval-enhanced reasoning, and deterministic physics-based simulation to make safety-critical decisions."
+### IC4
+> p.1: "Cyberattacks on operational technology are increasingly causing costly downtime and physical damage, exposing the limitations of traditional rule-based monitoring in industrial IoT environments."
+> p.2: "The Neuro-Agentic Loop is designed to autonomously identify new risks, develop counterfactual control strategies, and reject risky or hallucinatory actions."
+### EC1
+> p.1: "This paper introduces a neuro-agentic control framework, a novel architecture that couples an LLM-based planner (i.e., such as Gemini 2.5 Flash-Lite) with a pre-trained Time-Series Foundation Model (TimesFM), to achieve physics-grounded autonomous defense."
+> p.4: "The Architect Gemini 2.5 Flash-Lite, upon triggers, receives a prompt containing the recent sensor trend and the predicted time-to-failure (TTF) or anomaly."
+### EC2
+> p.1: "This work introduces a Neuro-Agentic control framework that achieves physics-grounded, agentic control in industrial IoT settings by combining an LLM-based planner with a time-series foundation model."
+> p.3: "(3) Physics-Grounded Selection. The system simulates each counterfactual ci by applying interventions to the forecast and selects the optimal action a∗ with the objective function of minimizing the projected risk."
+### EC3
+> p.1: "While Large Language Models (LLMs) have strong semantic reasoning abilities to assist in decision support, their hallucinatory nature presents unacceptable safety liabilities for closedloop control."
+> p.9: "Additionally, further investigation is needed to analyze the system’s robustness against adversarial attacks specifically designed to manipulate the forecast horizon of the foundation model."
+### EC4
+> p.1: "Cyberattacks on operational technology are increasingly causing costly downtime and physical damage, exposing the limitations of traditional rule-based monitoring in industrial IoT environments."
+> p.5: "We utilized the SWaT dataset (July version 2, 2019 dataset) [12], which contains information of an experimental water treatment that cybersecurity researchers utilize to design safe Cyber Physical Systems."
+### EC5
+> p.1: "arXiv:2607.09076v1 [cs.AI] 10 Jul 2026"
+
+## study_type
+Current value: not coded yet
+> p.1: "Evaluated on an industrial dataset (e.g., the Secure Water Treatment (SWaT)) in the context of stochastic attack scenarios, the framework exhibited better performance compared to LSTM and TCN baselines."
+> p.6: "We evaluate the Neuro-Agentic Loop using the Stochastic Batch Testing method described in Section V-B."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "The Neuro-Agentic Loop is designed to autonomously identify new risks, develop counterfactual control strategies, and reject risky or hallucinatory actions."
+> p.3: "The workflow follows the following three stages: (1) Anomaly Detection. The Sentinel continuously forecasts the horizon H."
+> p.8: "The LLM-based model sometimes suggested positive-magnitude vectors in the draining strategy due to semantic misunderstanding."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "This paper introduces a neuro-agentic control framework, a novel architecture that couples an LLM-based planner (i.e., such as Gemini 2.5 Flash-Lite) with a pre-trained Time-Series Foundation Model (TimesFM), to achieve physics-grounded autonomous defense."
+> p.1: "These results demonstrate the efficacy of using foundation models as deterministic “Sentinels” to safeguard agentic AI in critical infrastructure."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "The proposed architecture Neuro-Agentic Loop Flow chart 1 operates as a two-stage control system. It integrates a semantic reasoner (i.e., The Architect) with a numerical physics engine (i.e., The Sentinel) to perform closed-loop controls on systems with multivariate time-series data."
+> p.8: "The proposed framework uses a Large Language Model (LLM) as a high-level reasoning agent to generate candidate control interventions in a water treatment environment that is critical to safety."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "Index Terms Agentic AI, Retrieval-Augmented Generation (RAG), Time series prediction, Foundation models, Gemini 2.5 Flash lite, LSTM, TCN."
+> p.3: "(2) Strategy Formulation. The Architect generates a set of k candidate counterfactuals C = {c1, ..., ck} using RAG-enhanced prompting. The RAG prompt includes system manuals, actuator restrictions, and safety thresholds."
+> p.8: "Further explainability is achieved through Retrieval-Augmented Generation (RAG) and attentive prompt design."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.2: "For the proposed work, we conducted experiments using the Secure Water Treatment (SWaT) [9], [19] data set."
+> p.5: "We utilized the SWaT dataset (July version 2, 2019 dataset) [12], which contains information of an experimental water treatment that cybersecurity researchers utilize to design safe Cyber Physical Systems."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "This paper introduces a neuro-agentic control framework, a novel architecture that couples an LLM-based planner (i.e., such as Gemini 2.5 Flash-Lite) with a pre-trained Time-Series Foundation Model (TimesFM), to achieve physics-grounded autonomous defense."
+> p.2: "3) We formulate a deterministic hallucination rejection strategy based on worst-case risk minimization, ensuring that unsafe or ineffective LLM-proposed actions are automatically rejected before execution."
+> p.8: "The LLM outputs are verifiable, auditable, and interpretable by a human because the decision space is limited to physically interpretable parameters."
+
+## Reported results (verbatim numbers)
+> p.1: "The Neuro-Agentic Loop prevented five breaches (33.3%) below the threshold versus LSTM (26.7%) and TCN (13.3%), with zero physically invalid (hallucinated) actions executed."
+> p.7: "Out of the 15 trials, eight exhibited non-zero risk reduction, with individual reductions ranging from 29.22 to 215.38."
+> p.8: "TimesFM emerged as the superior model across multiple key metrics, indicating the greatest power to reduce risk, an average of 48.51 units; whereas, LSTM and TCN based models achieved 16.77 units and 20.29 units, respectively."
+> p.9: "Crucially, the system exhibited zero control hallucinations, as the physics-aware Sentinel successfully filtered out unsafe commands."
+=====END R0528=====

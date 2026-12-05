@@ -1,0 +1,94 @@
+=====BEGIN R0028=====
+# R0028 — AutoBnB-RAG: Enhancing Multi-Agent Incident Response with Retrieval-Augmented Generation
+Venue/year: not stated  ·  DOI: 10.1109/icdmw69685.2025.00141
+Text: 10 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.6: "Specifically, we select three high-impact incidents from June 2025 [41], representing diverse compromise methods and attacker objectives."
+> p.6: "This simulation models the credential stuffing attack disclosed by The North Face in June 2025, in which customer accounts were accessed using previously breached credentials [42]."
+### IC2
+> p.1: "This paper introduces AutoBnB-RAG1, an extension of the AutoBnB framework [24], [25] that equips LLM agents with retrieval capabilities during simulated incident response."
+### IC3
+> p.1: "In this work, we present AutoBnB-RAG, an extension of the AutoBnB framework that incorporates retrieval-augmented generation (RAG) into multi-agent incident response simulations."
+> p.3: "Human players are replaced by large language model (LLM)-based agents that communicate, reason, and act within the bounds of the game’s rules."
+### IC4
+> p.1: "Built on the Backdoors & Breaches (B&B) tabletop game environment, AutoBnB-RAG enables agents to issue retrieval queries and incorporate external evidence during collaborative investigations."
+> p.2: "The game centers around a structured challenge in which a defending team must uncover a sequence of four hidden attack stages."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.4: "To evaluate the capabilities of AutoBnB-RAG, we design simulations that test its performance across varied team structures, retrieval settings, and attack scenarios."
+> p.4: "Each team structure is evaluated over 30 independent simulation runs to ensure consistency and statistical robustness."
+> p.6: "To assess AutoBnB-RAG’s performance in realistic threat scenarios, we simulate real-world cybersecurity incidents drawn from verified news sources."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Incident response (IR) requires fast, coordinated, and well-informed decision-making to contain and mitigate cyber threats."
+> p.2: "These stages include initial compromise, pivot and escalate, command and control (C2) with exfiltration, and persistence. These are complemented by 12 procedure cards that represent common detection or investigative techniques."
+> p.3: "This capability simulates the real-world practice of cybersecurity teams consulting documentation, threat intelligence reports, or knowledge bases when facing uncertainty or investigative dead ends."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "In cybersecurity, LLMs have been evaluated on benchmarks [13]–[16] and deployed in simulation environments to emulate defenders or analysts [17]–[20]."
+> p.3: "Each scenario consists of one incident captain and five defender agents whose roles, expertise, and communication strategies vary based on predefined team structures."
+> p.7: "These findings underscore the promise of combining structured multi-agent collaboration with targeted knowledge access to build more capable and resilient AI-driven cyber defense systems."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "We evaluate performance across eight team structures, including newly introduced argumentative configurations designed to promote critical reasoning."
+> p.3: "A dedicated retrieval agent is added to the agent environment. This agent does not participate in discussion or reasoning but is responsible for handling all retrieval function calls."
+> p.4: "Each team consists of five defender agents assigned roles based on one of eight predefined structures."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "AutoBnB-RAG builds on the concept of retrieval-augmented generation (RAG) [26], [27], allowing agents to issue queries and incorporate external knowledge dynamically throughout the simulation."
+> p.3: "To encourage its use, the detection-checking logic is also modified: on a failed procedure attempt, the system prompts the incident captain to issue a retrieval query using relevant scenario keywords."
+> p.4: "Retrieved passages are stored and indexed using Chroma [39] as the vector database backend with textembedding-3-small [40]."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "For the RAG-Wiki setting, we enhanced the AutoBnB framework with retrieval-augmented generation by integrating a curated set of 125 webpages containing relevant cybersecurity knowledge."
+> p.4: "For the RAG-News setting, we generated 100 synthetic news-style incident reports to serve as retrieval-augmented knowledge grounded in realistic narrative form."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Traditional approaches rely heavily on human teams, structured protocols, and expert judgment, which can be slow or inconsistent under operational stress."
+> p.3: "Human players are replaced by large language model (LLM)-based agents that communicate, reason, and act within the bounds of the game’s rules."
+> p.3: "The simulation environment automates the mechanics of card management, dice rolling, and game progression."
+> p.6: "Over the course of eight turns, agents engaged in natural language dialogue to collaboratively propose and refine investigative actions."
+
+## Reported results (verbatim numbers)
+> p.4: "Retrieval occurred in 6 out of 10 turns, typically following failed or inconclusive procedure attempts."
+> p.5: "Centralized teams benefit significantly from external information, with the homogeneous centralized team improving from 20.0% to 60.0% under RAG-News and 50.0% under RAG-Wiki."
+> p.5: "The impact of retrieval is especially strong for the heterogeneous hierarchical team, which reaches the highest overall performance at 70.0% with RAG-News, compared to just 30.0% in the base case."
+> p.5: "Argumentative teams demonstrate notable retrieval benefits despite their lack of centralized control, with the heterogeneous argumentative team improving from 30.0% to 53.3% under RAG-News and to 46.7% under RAG-Wiki."
+=====END R0028=====

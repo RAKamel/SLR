@@ -1,0 +1,3 @@
+gemini-3.8-flash-high ok=False len=302
+gemini-3.8-flash-high ok=False len=302
+gemini-3.8-flash-medium ok=True len=25428

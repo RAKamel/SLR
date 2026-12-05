@@ -1,0 +1,95 @@
+=====BEGIN R0289=====
+# R0289 — MAD-CTI: Cyber Threat Intelligence Analysis of the Dark Web Using a Multi-Agent Framework
+Venue/year: IEEE Access, 2025  ·  DOI: 10.1109/access.2025.3547172
+Text: 11 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 27 December 2024, accepted 16 February 2025, date of publication 3 March 2025, date of current version 10 March 2025."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Claudia Raibulet ."
+> p.1: "Received 27 December 2024, accepted 16 February 2025, date of publication 3 March 2025, date of current version 10 March 2025."
+### IC3
+> p.1: "This paper introduces MAD-CTI, a novel multi-agent framework based on Large Language Models (LLM) designed to extract insights from dark web sources."
+> p.1: "Our tool is developed using the state-of-the-art GPT-4o mini [3] model from OpenAI, coupled with the multi-agent system framework Microsoft AutoGen [4]."
+### IC4
+> p.1: "MAD-CTI is a novel multi-agent large language model (LLM) tool that scrapes dark web forums for insights on future attacks, vulnerabilities, and malware."
+> p.1: "It independently scrapes, analyzes, and classifies content related to vulnerabilities, malware, and hacking, by leveraging a multi-agent architecture to improve efficiency, scalability, and consistency."
+### EC1
+> none found
+### EC2
+> p.3: "This analysis is then passed on to the Relevancy Classifier agent that determines whether the text is ‘‘Relevant’’ or ‘‘Not Relevant’’ for gathering cyber threat intelligence."
+> p.5: "Its primary function is to classify the underlying text as a potential hack/attack, malware, or vulnerability since these are 3 of the most common types of cyber threats."
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.2: "We test agents against the CoDA [5] dataset consisting of dark web page extractions relating to the cybersecurity domain."
+> p.5: "Before running the workflow on live websites, we fed the workflow 650 pieces of cyber threat-related texts from the CoDA database."
+> p.7: "In order to demonstrate the efficacy of the multi-agent architecture, we conducted an experiment utilizing a singular agent to execute the identical tasks."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "MAD-CTI is a novel multi-agent large language model (LLM) tool that scrapes dark web forums for insights on future attacks, vulnerabilities, and malware."
+> p.2: "These agents work together sequentially to scrape dark web pages, decipher human conversations, classify data relevancy, and label the relevant data into the appropriate categories of interest: Hack, Malware, or Vulnerability."
+> p.3: "This analysis is then passed on to the Relevancy Classifier agent that determines whether the text is ‘‘Relevant’’ or ‘‘Not Relevant’’ for gathering cyber threat intelligence."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "The increasing incidence of security breaches underscores the necessity for advanced CTI solutions to defend against emerging threats."
+> p.1: "This novel intel supports proactive threat analysis and the creation of safeguards before attacks, as many vulnerabilities are discussed first on the dark web."
+> p.10: "Our approach prioritized research integrity and the responsible use of dark web intelligence, focusing solely on gathering insights to enhance cybersecurity defenses."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "As depicted in Fig. 1, the system includes a specialized agent for each task and communicates its results to the next agent in the sequence."
+> p.3: "We use Microsoft AutoGen with OpenAI's GPT-4o mini to enable the multi-agent collaboration."
+> p.7: "In order to demonstrate the efficacy of the multi-agent architecture, we conducted an experiment utilizing a singular agent to execute the identical tasks."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.5: "Then, through an iterative approach of testing and evaluating each individual agent, the prompts were fine-tuned to provide the agents with increasingly specific instructions on what to look for within the texts to perform their assigned task(s)."
+> p.5: "We refined the agent's prompts with more specific criteria and negative samples, repeating the process until achieving a harvest rate of 45.15%, aligning closer to the actual rate."
+> p.5: "Examples of hacks and malware were provided to aid differentiation, enhancing workflow performance."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.4: "A sample Dark Web Scraper Tool is included in this project's GitHub repository that may be easily integrated with an AutoGen agent."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "For ethical and accessibility reasons, this study uses the CoDA database, which compiles text from various forums, blogs, and articles that might be hard to access legally."
+> p.10: "In order to access this dataset, we had to apply for use and accept all terms of use associated with it."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "With the advancements in the artificial intelligence field, this concept can be applied to develop AI/LLM-based agents that can prompt and communicate with one another, with little-to-no human input."
+> p.4: "This approach allows for enhanced performance and efficiency as the agents prompt each other and conduct the appropriate knowledge transfers, requiring very little human intervention."
+> p.5: "A user starts the initial chat and sets termination instructions, initiating the workflow."
+> p.8: "Our research addresses critical gaps in existing cyber threat intelligence approaches by leveraging a sophisticated multi-agent architecture that can comprehensively analyze complex dark web conversations with little-to-no human intervention."
+
+## Reported results (verbatim numbers)
+> p.6: "The agents do a good job of balancing this tradeoff with a weighted average F1-score of 0.68 (calculated using Support values as weights) and total accuracy of 68.01%."
+> p.6: "When comparing our ‘‘Relevant’’ label F1-score with DarkBERT's raw ‘‘noteworthy thread detection’’ results, we observe an 18.90% increase in performance."
+> p.7: "The standard, single-agent approach yielded an overall accuracy for the relevancy label of 62.56% compared to 68.01% from the multi-agent approach, an 8.01% decrease."
+> p.8: "Our approach demonstrated effectiveness by achieving an overall accuracy of 68.01% for relevancy classification and 63.52% for threat categorization, along with average F1-scores of 0.6737 and 0.5052, respectively."
+=====END R0289=====

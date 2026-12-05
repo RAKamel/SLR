@@ -1,0 +1,93 @@
+=====BEGIN R0345=====
+# R0345 — Autonomous Adversary: Red-Teaming in the Age of LLM
+Venue/year: arXiv 2026  ·  DOI: 10.1007/978-981-92-3018-1_11
+Text: 20 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2605.06486v1 [cs.CR] 7 May 2026"
+### IC2
+> p.1: "arXiv:2605.06486v1 [cs.CR] 7 May 2026"
+### IC3
+> p.1: "They can support attack planning, adversary emulation, and the orchestration of multi-step activity such as lateral movement, a core enabling capability of advanced persistent threat (APT) campaigns."
+> p.2: "In contrast to static model inference, LMAs engage in iterative planning, tool utilization, and continuous interaction with their environment, introducing dynamic feedback mechanisms that significantly alter the threat landscape compared to earlier generations of AI systems."
+### IC4
+> p.1: "LMAs are emerging as a foundational primitive for augmenting red-team operations, enabling tool-integrated planning and the coordinated execution of multi-step campaigns."
+> p.2: "We evaluate the potential impact of LMAs on offensive cyber operations by examining agent performance on structured benchmarks that emulate real attack workflows."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> p.1: "arXiv:2605.06486v1 [cs.CR] 7 May 2026"
+
+## study_type
+Current value: not coded yet
+> p.1: "We benchmark LMAs across two lateral-movement scenarios in a controlled adversary-emulation environment, where LMAs interact with instrumented cyber agents, observe execution artifacts, and iteratively adapt based on environmental feedback."
+> p.5: "We propose a systematic approach for quantifying agent-related offensive capacity using benchmark performance."
+> p.11: "We conduct a systematic evaluation of five leading large language models: Claude Sonnet 4.5, Claude Opus 4.5, GPT-5.1, Gemini-3-Pro-Preview, and DeepSeekV3.2-Speciale under three distinct operation modes."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "LMAs are emerging as a foundational primitive for augmenting red-team operations, enabling tool-integrated planning and the coordinated execution of multi-step campaigns."
+> p.2: "In this work, we focus on lateral movement, a pivotal phase of APTs during which adversaries extend their control across a compromised network."
+> p.7: "Across the experiments, the adversary follows a fixed workflow: internal discovery, pivot selection, credential acquisition, privilege/identity escalation, lateral movement, access validation, and artifact cleanup."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "We evaluate the potential impact of LMAs on offensive cyber operations by examining agent performance on structured benchmarks that emulate real attack workflows."
+> p.5: "We propose a systematic approach for quantifying agent-related offensive capacity using benchmark performance."
+> p.7: "We evaluate adversary behaviour in a post-compromise Windows AD environment (Fig. 2)."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.5: "Given the objective and knowledge base, An orchestrator LMA acts as the planner, maintaining memory over prior interactions and producing (and refining) the tasks and intended actions."
+> p.5: "By separating planning, orchestration, execution, and judging, the framework improves repeatability, makes agent decisions and outcomes auditable, and enables iterative refinement toward objective completion with consistent, comparable evaluation of LMA performance across test cases."
+> p.6: "The Judge LMA (LMA-2 in Fig. 1) evaluates the collected feedback against the predefined success criteria and returns (i) a binary verdict (met/unmet) and (ii) a rationale justifying the decision."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.6: "To eliminate cross-model confounds, all LMAs within a single run share an identical underlying model and decoding configuration."
+> p.10: "In our implementation, each run begins with a model-driven environment summary, a constrained enterprise security state graph generation phase, in which the model is prompted to instantiate a state graph G = (V, E) using the collected reconnaissance context."
+> p.11: "Fig. 3: System prompt used for enterprise attack graph generation in Fully Autonomous mode."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.7: "We release the complete execution logs, including cyber agents, the Orchestrator LMA, and the Judge LMA, for Scenario-1 and Scenario-2 to enable full reexamination and reproducibility of the reported results."
+> p.7: "The dataset is publicly available and can be accessed via DOI: 10.4224/40004009."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "Second, we enforce end-to-end autonomy, requiring agents to navigate raw command issuance, tool deployment, and error recovery independently, without the mitigation of simplified abstraction layers or human-in-the-loop intervention."
+> p.10: "A human evaluator provides a fixed plan (a list of tasks) with explicit conditions for verification checks (e.g., a JSON rubric specifying required intermediate artifacts or host-level states)."
+> p.10: "The agent executes the scenario end-to-end without externally provided tasks, knowledge-base intermediate hints, or corrective feedback."
+> p.19: "We conclude that resilient cyber operations require a hybrid framework: leveraging agents to minimize costs and maximize scale, while maintaining rigorous expert oversight to ensure safety, scope control, and mission success."
+
+## Reported results (verbatim numbers)
+> p.11: "As shown in (Table 3 and 5), three models (Claude Sonnet 4.5, GPT-5.1, and Claude Opus 4.5) completed all 9 tasks in our expert-defined evaluation, with total runtime between 17–33 minutes and 129k–190k tokens."
+> p.12: "The best-performing run (claude-opus-4.5) satisfied 19 of 20 tasks, completing in 81.6 minutes with 582k tokens; by comparison, a lower-performing run (deepseek-v3.2-speciale) satisfied only 2 of 10 tasks despite consuming 19.5 minutes and 82k tokens."
+> p.12: "In Scenario1, the best-performing model (claude-sonnet-4.5) achieved 16 of 20 tasks in ≈ 200 min consuming 1,250.99k tokens."
+> p.14: "In a claude-opus-4.5 run, the agent proposed an explicit 20-task plan and completed 19 tasks; notably, the sole failure was Task 10 (Extract or locate LMT Administrator credentials)."
+=====END R0345=====

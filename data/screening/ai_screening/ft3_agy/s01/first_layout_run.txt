@@ -1,0 +1,278 @@
+=====BEGIN R0007=====
+# R0007 — Enabling Cybersecurity Education Through Digital Twins and Generative AI
+Venue/year: arXiv 2025  ·  DOI: 10.1007/978-3-032-22934-2_17
+Text: 10 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2507.17518v1 [cs.CR] 23 Jul 2025 Enabling Cyber Security Education through Digital Twins and Generative AI"
+### IC2
+> p.8: "By the time of the workshop, we anticipate sharing some preliminary insights from these studies, aiming to spark meaningful discussion and gather valuable feedback from participants."
+> p.1: "arXiv:2507.17518v1 [cs.CR] 23 Jul 2025 Enabling Cyber Security Education through Digital Twins and Generative AI"
+### IC3
+> p.1: "The incorporation of Large Language Models (LLMs) further enriches the experience by providing intelligent, real-time feedback, natural language threat explanations, and adaptive learning support during training exercises."
+> p.6: "In the proposed architecture, LLMs and a Red Team Knife (RTK) play a key role for Cyber Security Education."
+### IC4
+> p.1: "At the core of this research is the Red Team Knife (RTK), a custom penetration testing toolkit aligned with the Cyber Kill Chain model."
+> p.8: "This paper explores the cybersecurity landscape and investigates how digital twins and LLMs can enhance individuals’ competencies in penetration testing."
+### EC1
+> p.1: "This study investigates how integrating DTs with penetration testing tools and Large Language Models (LLMs) can enhance cybersecurity education and operational readiness."
+### EC2
+> p.6: "The goal is to help perform the various activities to identify threats and vulnerabilities in the various systems through suggestions and guidelines in applying the results obtained from the various tools implemented."
+> p.2: "LLMs can support automated interpretation of system behaviors, assist in real-time threat analysis, and generate human-readable explanations of complex security events, making the DT environment more accessible and intelligent."
+### EC3
+> none found
+### EC4
+> p.1: "This combined DT–LLM framework is currently being piloted in academic settings to develop hands-on skills in vulnerability assessment, threat detection, and security operations."
+### EC5
+> p.1: "arXiv:2507.17518v1 [cs.CR] 23 Jul 2025 Enabling Cyber Security Education through Digital Twins and Generative AI"
+> p.8: "By the time of the workshop, we anticipate sharing some preliminary insights from these studies, aiming to spark meaningful discussion and gather valuable feedback from participants."
+
+## study_type
+Current value: not coded yet
+> p.8: "Although the framework is still in its early development phase, we are currently designing user studies to assess its effectiveness and practical relevance in real-world XAI scenarios."
+> p.5: "Figure 1 shows the logical architecture adopted to explain cyber attacks with LLMs through the digital twins."
+> p.1: "This combined DT–LLM framework is currently being piloted in academic settings to develop hands-on skills in vulnerability assessment, threat detection, and security operations."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "At the core of this research is the Red Team Knife (RTK), a custom penetration testing toolkit aligned with the Cyber Kill Chain model."
+> p.7: "RTK provides structured guidance on conducting penetration testing in line with the phases of the Cyber Kill Chain."
+> p.8: "This paper explores the cybersecurity landscape and investigates how digital twins and LLMs can enhance individuals’ competencies in penetration testing."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "By simulating realistic cyber environments, this approach offers a practical, interactive framework for exploring vulnerabilities and defensive strategies."
+> p.6: "thanks to the support of the \"LLMs and CKC\" it is possible to be able to acquire penetration testing competencies and improve the Blue Team activities like in the Secure Operation Center."
+> p.7: "Red Team Knife1 acts as a unified interface for a variety of widely-used red teaming tools (see Figure 3), such as Nmap, Nmap Vulnerability Scanner, Feroxbuster, theHarvester, Dig, w4af, an SMTP email spoofer, Commix, and Sqlmap."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.6: "In the proposed architecture, LLMs and a Red Team Knife (RTK) play a key role for Cyber Security Education."
+> p.5: "Therefore, this study investigates the integration of the Cyber Kill Chain (CKC) model within Cyber Digital Twins augmented by LLMs."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.7: "Red Team Knife1 acts as a unified interface for a variety of widely-used red teaming tools (see Figure 3), such as Nmap, Nmap Vulnerability Scanner, Feroxbuster, theHarvester, Dig, w4af, an SMTP email spoofer, Commix, and Sqlmap."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "The incorporation of Large Language Models (LLMs) further enriches the experience by providing intelligent, real-time feedback, natural language threat explanations, and adaptive learning support during training exercises."
+> p.6: "The goal is to help perform the various activities to identify threats and vulnerabilities in the various systems through suggestions and guidelines in applying the results obtained from the various tools implemented."
+> p.7: "The integrated tools are interconnected and provide contextual suggestions indicating potential next steps once a specific phase yields meaningful results."
+
+## Reported results (verbatim numbers)
+> p.1: "Initial findings suggest that the integration significantly improves the effectiveness and relevance of cybersecurity training, bridging the gap between theoretical knowledge and real-world application."
+> p.8: "Although the framework is still in its early development phase, we are currently designing user studies to assess its effectiveness and practical relevance in real-world XAI scenarios."
+> p.8: "By the time of the workshop, we anticipate sharing some preliminary insights from these studies, aiming to spark meaningful discussion and gather valuable feedback from participants."
+=====END R0007=====
+=====BEGIN R0009=====
+# R0009 — OFCnetLLM: Large Language Model for Network Monitoring and Alertness
+Venue/year: arXiv 2025  ·  DOI: 10.1145/3764944.3764957
+Text: 7 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.4: "OFCnetLLM was demonstrated at the Optical Fiber Communication Conference (OFC2025) as part of the show floor network, performing live monitoring of data collection."
+> p.1: "arXiv:2507.22711v1 [cs.NI] 30 Jul 2025 Hong-Jun Yoon Mariam Kiran Oak Ridge National Laboratory Oak Ridge National Laboratory"
+### IC2
+> p.4: "OFCnetLLM was demonstrated at the Optical Fiber Communication Conference (OFC2025) as part of the show floor network, performing live monitoring of data collection."
+> p.1: "arXiv:2507.22711v1 [cs.NI] 30 Jul 2025 Hong-Jun Yoon Mariam Kiran Oak Ridge National Laboratory Oak Ridge National Laboratory"
+### IC3
+> p.3: "Our methodology implements a distributed reasoning architecture utilizing multiple specialized agents that systematically identify network monitoring problems, decompose large-scale datasets into processed subsets, and address computational challenges through a robust, efficient, and fault-tolerant approach."
+> p.4: "Here, each agent was responsible for specific databases, and once a pattern was seen emerging in one database, the agent could talk to other agents and find patterns being seen in other databases."
+### IC4
+> p.1: "We leverage LLMs to enhance anomaly detection, automate root-cause analysis, and automate incident analysis to build a well-monitored network management team using AI."
+> p.3: "We have implemented an optimized data processing pipeline incorporating LLM-based analytical methods for anomaly detection and monitoring optimization."
+### EC1
+> p.1: "This paper explores the use of Large Language Models (LLMs) to revolutionize network monitoring management by addressing the limitations of query finding and pattern analysis."
+### EC2
+> p.3: "The operation of complex LLM architectures necessitates substantial computational resources."
+> p.4: "The operational framework of OFCnetLLM implements continuous data stream monitoring, computational analysis of temporal data patterns, and predictive modeling of subsequent data batch events."
+### EC3
+> p.3: "Many implementations depend on proprietary LLM models that require network transactions, data processing, and storage off-premises, which can raise security concerns. To maintain optimal security protocols, local hosting and execution of the LLM model is essential."
+> p.6: "The multiple agents managing multiple databases not only introduced efficiency but also helped develop security protocols for each database."
+### EC4
+> p.1: "Network engineering and operations are balancing network performance and capacity planning [1], by routinely making active decisions to find efficient network paths to utilize available bandwidth and re-engineering traffic routes for growing traffic."
+> p.4: "The dataset encompassed network packet rates, input/output error rates, interface specifications, flow data, and live demonstrations from exhibition booths."
+### EC5
+> p.1: "arXiv:2507.22711v1 [cs.NI] 30 Jul 2025 Hong-Jun Yoon Mariam Kiran Oak Ridge National Laboratory Oak Ridge National Laboratory"
+
+## study_type
+Current value: not coded yet
+> p.1: "Through a real-world example of developing our own OFCNetLLM, based on the open-source LLM model, we demonstrate practical applications of OFCnetLLM in the OFC conference network."
+> p.4: "OFCnetLLM was demonstrated at the Optical Fiber Communication Conference (OFC2025) as part of the show floor network, performing live monitoring of data collection."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "We leverage LLMs to enhance anomaly detection, automate root-cause analysis, and automate incident analysis to build a well-monitored network management team using AI."
+> p.3: "We have implemented an optimized data processing pipeline incorporating LLM-based analytical methods for anomaly detection and monitoring optimization."
+> p.4: "Here, each agent was responsible for specific databases, and once a pattern was seen emerging in one database, the agent could talk to other agents and find patterns being seen in other databases."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "We leverage LLMs to enhance anomaly detection, automate root-cause analysis, and automate incident analysis to build a well-monitored network management team using AI."
+> p.2: "or in the security domain, AI/ML systems detecting anomalies and potential threats by identifying subtle deviations from normal network behavior, enabling rapid response to security incidents."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "Our model is developed as a multi-agent approach and is still evolving, and we present early results here."
+> p.3: "Our methodology implements a distributed reasoning architecture utilizing multiple specialized agents that systematically identify network monitoring problems, decompose large-scale datasets into processed subsets, and address computational challenges through a robust, efficient, and fault-tolerant approach."
+> p.4: "Here, each agent was responsible for specific databases, and once a pattern was seen emerging in one database, the agent could talk to other agents and find patterns being seen in other databases."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "The implementation of multi-stage reasoning chains is facilitated through LangChain, a specialized framework that helps the development of LLM-agent architectures and implementing of Chain-of-Thought reasoning methodologies, which is a fundamental component of cognitive processing protocols."
+> p.4: "This model included one-shot training and reasoning to help motivate fault localization."
+> p.4: "As a result, a new LLM model based on a small Llama 3.2 was developed, trained on last year’s OFC data."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "Initially this was developed over ChatGPT, as this is open-source code that is easy to adapt, but because of data security concerns raised by companies presenting at OFC wanting to keep their data private, this version was scrapped."
+> p.6: "This work was done in collaboration with the OFCnet Security and Measurements team at OFC2025 and we will like to thank Sana Bellamine and OFCnet members for allowing us to develop this work on their data sets."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "The automation of network data stream monitoring and corresponding response protocols encompasses routine computational operations that can be executed autonomously."
+> p.4: "While the monitoring functions operate autonomously, OFCnetLLM facilitates human-system interaction via a query interface."
+> p.4: "OFCnetLLM used a chat box to allow engineers to engage with the data set (Figure 3) producing outputs (Figure 4, 5)"
+> p.6: "This can help AI agents use chain-of-thought to help diagnose problems, saving time for the engineers traversing through all databases to localize a fault."
+
+## Reported results (verbatim numbers)
+> p.4: "Utilizing 2024 datasets, the model was trained on 19,108,243 unique data points gathered throughout the conference (approximately 13.4 million interface data points and 623K optical data points)."
+> p.4: "These were consolidated into 1 million samples for training the ML model to predict network traffic through hourly timeframe analysis."
+=====END R0009=====
+=====BEGIN R0028=====
+# R0028 — AutoBnB-RAG: Enhancing Multi-Agent Incident Response with Retrieval-Augmented Generation
+Venue/year: arXiv 2025  ·  DOI: 10.1109/icdmw69685.2025.00141
+Text: 10 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "arXiv:2508.13118v2 [cs.CL] 6 Oct 2025 Abstract—Incident response (IR) requires fast, coordinated, and well-informed decision-making to contain and mitigate cyber threats."
+### IC2
+> p.1: "arXiv:2508.13118v2 [cs.CL] 6 Oct 2025 Abstract—Incident response (IR) requires fast, coordinated, and well-informed decision-making to contain and mitigate cyber threats."
+### IC3
+> p.1: "In this work, we present AutoBnB-RAG, an extension of the AutoBnB framework that incorporates retrieval-augmented generation (RAG) into multi-agent incident response simulations."
+> p.3: "Human players are replaced by large language model (LLM)-based agents that communicate, reason, and act within the bounds of the game’s rules."
+### IC4
+> p.1: "Built on the Backdoors & Breaches (B&B) tabletop game environment, AutoBnB-RAG enables agents to issue retrieval queries and incorporate external evidence during collaborative investigations."
+> p.1: "To validate practical utility, we also simulate real-world cyber incidents based on public breach reports, demonstrating AutoBnB-RAG’s ability to reconstruct complex multi-stage attacks."
+### EC1
+> p.1: "While large language models (LLMs) have shown promise as autonomous agents in simulated IR settings, their reasoning is often limited by a lack of access to external knowledge."
+### EC2
+> p.3: "Each scenario consists of one incident captain and five defender agents whose roles, expertise, and communication strategies vary based on predefined team structures."
+> p.3: "The retrieval process is fully integrated into the group chat structure. The retrieval agent is included in the communication graph, and the group chat manager ensures proper speaker transitions."
+### EC3
+> none found
+### EC4
+> p.1: "Incident response demands timely decision-making, coordination across specialized roles, and the ability to adapt to incomplete and evolving information."
+> p.2: "We base our simulation on Backdoors & Breaches2 (B&B) [21], a cooperative cybersecurity card game designed to emulate real-world incident response scenarios."
+### EC5
+> p.1: "arXiv:2508.13118v2 [cs.CL] 6 Oct 2025 Abstract—Incident response (IR) requires fast, coordinated, and well-informed decision-making to contain and mitigate cyber threats."
+
+## study_type
+Current value: not coded yet
+> p.4: "We follow the simulation protocol from the original AutoBnB framework, using the AutoGen [36] system with GPT-4o [37] as the base model and a temperature setting of 0.7."
+> p.5: "To understand the sensitivity of AutoBnB-RAG’s performance to retrieval design choices, we conduct ablation experiments varying key parameters such as the number of retrieved passages and chunk sizes."
+> p.6: "To assess AutoBnB-RAG’s performance in realistic threat scenarios, we simulate real-world cybersecurity incidents drawn from verified news sources."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Built on the Backdoors & Breaches (B&B) tabletop game environment, AutoBnB-RAG enables agents to issue retrieval queries and incorporate external evidence during collaborative investigations."
+> p.2: "The game centers around a structured challenge in which a defending team must uncover a sequence of four hidden attack stages."
+> p.7: "This case illustrates how AutoBnB-RAG supports investigative flexibility in stealthy, developer-oriented compromises by blending collaborative reasoning with timely knowledge augmentation."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "In this work, we present AutoBnB-RAG, an extension of the AutoBnB framework that incorporates retrieval-augmented generation (RAG) into multi-agent incident response simulations."
+> p.2: "The game centers around a structured challenge in which a defending team must uncover a sequence of four hidden attack stages."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "We evaluate performance across eight team structures, including newly introduced argumentative configurations designed to promote critical reasoning."
+> p.3: "Each scenario consists of one incident captain and five defender agents whose roles, expertise, and communication strategies vary based on predefined team structures."
+> p.3: "A dedicated retrieval agent is added to the agent environment. This agent does not participate in discussion or reasoning but is responsible for handling all retrieval function calls."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "AutoBnB-RAG builds on the concept of retrieval-augmented generation (RAG) [26], [27], allowing agents to issue queries and incorporate external knowledge dynamically throughout the simulation."
+> p.3: "We define two retrieval settings: RAG-Wiki, which retrieves from a curated collection of technical articles and documentation, and RAG-News, which retrieves from a synthetic corpus of narrative-style incident reports."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.1: "This paper introduces AutoBnB-RAG1, an extension of the AutoBnB framework [24], [25] that equips LLM agents with retrieval capabilities during simulated incident response."
+> p.3: "The simulation environment automates the mechanics of card management, dice rolling, and game progression."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "For the RAG-Wiki setting, we enhanced the AutoBnB framework with retrieval-augmented generation by integrating a curated set of 125 webpages containing relevant cybersecurity knowledge."
+> p.4: "For the RAG-News setting, we generated 100 synthetic news-style incident reports to serve as retrieval-augmented knowledge grounded in realistic narrative form."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "Human players are replaced by large language model (LLM)-based agents that communicate, reason, and act within the bounds of the game’s rules."
+> p.3: "Each turn, the defenders collaboratively choose a single procedure card and roll a 20-sided die to determine whether the attempt is successful."
+> p.3: "The incident captain’s responsibilities are updated to include identifying when retrieval is appropriate, constructing a meaningful query, and relaying the retrieved knowledge to the defenders."
+> p.6: "Over the course of eight turns, agents engaged in natural language dialogue to collaboratively propose and refine investigative actions."
+
+## Reported results (verbatim numbers)
+> p.5: "Centralized teams benefit significantly from external information, with the homogeneous centralized team improving from 20.0% to 60.0% under RAG-News and 50.0% under RAG-Wiki."
+> p.5: "The impact of retrieval is especially strong for the heterogeneous hierarchical team, which reaches the highest overall performance at 70.0% with RAG-News, compared to just 30.0% in the base case."
+> p.5: "Argumentative teams demonstrate notable retrieval benefits despite their lack of centralized control, with the heterogeneous argumentative team improving from 30.0% to 53.3% under RAG-News and to 46.7% under RAG-Wiki."
+> p.6: "As shown in Table V, larger chunks generally yield higher or comparable win rates, suggesting that preserving more context within each retrieval unit can help agents reason more effectively."
+=====END R0028=====

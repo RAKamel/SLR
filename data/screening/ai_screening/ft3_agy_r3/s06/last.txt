@@ -1,0 +1,102 @@
+=====BEGIN R0212=====
+# R0212 — AutoCodeRover: Agentic Program Repair for SonarQube Issues
+Venue/year: FSE Companion ’26, 2026  ·  DOI: 10.1145/3803437.3805209
+Text: 11 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "In 34th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (FSE Companion ’26), July 5–9, 2026, Montreal, QC, Canada."
+> p.1: "FSE Companion ’26, Montreal, QC, Canada © 2026 Copyright held by the owner/author(s)."
+### IC2
+> p.1: "In 34th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (FSE Companion ’26), July 5–9, 2026, Montreal, QC, Canada."
+> p.1: "In this paper, we present our experience and lessons learned in adapting the AutoCodeRover program improvement agent to automatically propose patches for issues reported by SonarQube."
+### IC3
+> p.2: "The SonarQube Remediation Agent takes in a codebase and a collection of issues reported by SonarQube. It distributes the issues into separate tasks, each of which is addressed by an agent in an isolated environment."
+> p.4: "If the merged patch validation identifies a regression or unresolved issues, the agent will again partition the remaining issues and start new agent instances on them."
+### IC4
+> p.1: "With the advances in agentic AI, there is potential to automatically remediate these issues, thereby reducing developer effort."
+> p.10: "The SonarQube Remediation Agent reported in this paper is capable of resolving a wide variety of code quality and security issues, and yet engenders trust by enabling acceptance of the automatic patches by client organisations."
+### EC1
+> p.10: "The SonarQube Remediation Agent is a specialized agent that leverages LLM capabilities to repair SonarQube issues, which balances the need for both capability and trust in coding agents."
+> p.9: "Non-LLM-based Automated Program Repair techniques have previously been applied in the Continuous Integration pipeline, in the context of large companies such as Meta [13] and Bloomberg [22], demonstrating promise in automatically resolving issues identified by analysis tools."
+### EC2
+> p.2: "AutoCodeRover follows predefined workflow rather than relying on highly permissive terminal command execution, as seen in agents such as Claude Code [3] and Codex [16]."
+> p.2: "This process of invoking search APIs and enriching the code context occurs iteratively until the LLM deems the current context sufficient to understand the issue."
+### EC3
+> p.6: "During agent development, we implemented multiple security enforcement mechanisms within the agent. One notable measure is the prevention of prompt injection."
+> p.6: "To prevent comment-based injection, we hardened the prompts across the agents and applied comment obfuscation to protect them against such attacks."
+### EC4
+> p.1: "The development standard embodied by SonarQube captures rules for style consistency, maintainability, reliability, and security."
+> p.4: "In addition, security vulnerabilities such as taint-based security issues can include an auxiliary set of “flow” locations that are critical control-flow points: the source, call sites that propagate the taint, and the sink."
+### EC5
+> p.1: "In 34th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (FSE Companion ’26), July 5–9, 2026, Montreal, QC, Canada."
+> p.1: "In this paper, we present our experience and lessons learned in adapting the AutoCodeRover program improvement agent to automatically propose patches for issues reported by SonarQube."
+
+## study_type
+Current value: not coded yet
+> p.1: "In this paper, we present our experience and lessons learned in adapting the AutoCodeRover program improvement agent to automatically propose patches for issues reported by SonarQube."
+> p.10: "We launched an initial closed alpha with a small set of clients in July 2025 and expanded to a broader beta rollout in October 2025."
+> p.10: "Across these phases, we maintained communication with participating clients to provide support, gather feedback, and iterate."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "With the advances in agentic AI, there is potential to automatically remediate these issues, thereby reducing developer effort."
+> p.1: "We name this new agent SonarQube Remediation Agent, specialized for fixing SonarQube issues."
+> p.3: "In the event of a Quality Gate failure, the SonarQube Remediation Agent is triggered to resolve the issues (4)."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "One widely used tool for code security and quality validation is SonarQube."
+> p.1: "However, it is essential to address these issues during the development phase to prevent security vulnerabilities from reaching production and to avoid the accumulation of code quality-related technical debt."
+> p.10: "The SonarQube Remediation Agent reported in this paper is capable of resolving a wide variety of code quality and security issues, and yet engenders trust by enabling acceptance of the automatic patches by client organisations."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "The SonarQube Remediation Agent takes in a codebase and a collection of issues reported by SonarQube. It distributes the issues into separate tasks, each of which is addressed by an agent in an isolated environment."
+> p.4: "If the merged patch validation identifies a regression or unresolved issues, the agent will again partition the remaining issues and start new agent instances on them."
+> p.5: "At the end of agent execution, we employ a patchexplanation agent that provides an explanation for each hunk and how it helped resolve specific issues."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "AutoCodeRover performs context retrieval using a set of structure-aware search tools, enabling the LLM to search as a developer would."
+> p.6: "To prevent comment-based injection, we hardened the prompts across the agents and applied comment obfuscation to protect them against such attacks."
+> p.9: "To improve patch quality for complex issues, we employ a combination of (1) incorporating more specific requirements in the issue description, (2) invoking the validation to iteratively improve the patch, and (3) switching to different LLM backends."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.2: "SonarSource acquired the AutoCodeRover technology as a spinoff acquisition in early 2025, after which we evolved it into the SonarQube Remediation Agent, which has been in beta testing since October 2025."
+> p.10: "Following standard confidentiality practices, we do not refer to any specific client organizations or proprietary code."
+> p.10: "This work was achieved via a National University of Singapore (NUS) spinoff acquisition by Sonar, with AutoCodeRover IP currently being owned by Sonar."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.7: "We will use the open-source PDF.js 5 reader by the Mozilla Foundation to demonstrate the agent’s workflow."
+> p.10: "Following standard confidentiality practices, we do not refer to any specific client organizations or proprietary code."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "These patches, along with their explanations, are provided to developers for review before committing to the codebase."
+> p.3: "Upon completion of the agent, the resulting artifacts are submitted to GitHub (5), allowing the developer to review them and provide feedback (6)."
+> p.3: "If a developer accepts a patch, the agent infrastructure will commit the changes to the branch representing the Pull Request (7)."
+> p.8: "Furthermore, we have made the agent workflow so that the PR author is the only person who can commit the agent changes."
+
+## Reported results (verbatim numbers)
+> p.7: "We observe that the agent took 10 minutes to solve issues. According to SonarQube data, manual repair is expected to take 91 minutes of a developer’s time."
+> p.7: "The agent has saved an hour and a half of work by compressing it down to a quick, couple-minute-long review!"
+> p.5: "In Figure 5b, the developer is presented with a Pull Request in which SonarQube Remediation Agent has fixed 26 issues."
+> p.7: "The agent runs in this case with 15 partitions."
+=====END R0212=====

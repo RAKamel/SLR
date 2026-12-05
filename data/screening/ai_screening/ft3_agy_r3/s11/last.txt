@@ -1,0 +1,91 @@
+=====BEGIN R0369=====
+# R0369 — MaID-Agent: A Hybrid Masqueraded Intrusion Detection System Enhanced by Agent
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3705409
+Text: 21 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 4 June 2026, accepted 14 June 2026, date of publication 22 June 2026, date of current version 9 July 2026."
+> p.1: "2026 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Ayman El-Baz ."
+> p.1: "Received 4 June 2026, accepted 14 June 2026, date of publication 22 June 2026, date of current version 9 July 2026."
+### IC3
+> p.1: "In Tier-2, we call an agent on the thin slice where there is uncertainty, resulting in F/M disambiguation and per-sensor evidence and autonomous actions including {IGNORE, BLOCK_ALERT, UPDATE_DB}."
+> p.11: "If needs_more_info is true and ReAct step counter is less than 2, a single random sensor is verified against the packet, evidence is added to the prompt, and the query is retried."
+### IC4
+> p.2: "Here, we present MaID-Agent, a two-tier Intrusion Detection System (IDS) architecture, which combines the Fakeaware (F-aware) multimodal sensor fusion framework and LLM-based investigative agent."
+> p.2: "Second, the multimodal complementarity observed in MaID-Agent operates uniformly over both of the examined MQTT datasets, and the autonomous Tier-2 agent turns the system into an autonomous response IDS without affecting the fast-path latency."
+### EC1
+> none found
+### EC2
+> p.11: "Afterwards, Inference makes one structured_call to Phi-4-mini, generating a three-field JSON response with such information as analysis (summary, attack type, root cause, per-sensor evidence), response (action, description, confidence), and needs_more_info."
+> p.19: "In this research, instead of enforcing actions from the Tier-2 action set {IGNORE, BLOCK_ALERT, UPDATE_DB}, the latter is logged."
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "MaID-Agent is validated against seven single-modality IDSs across five seeds with respect to maliciousto-camouflage ratios ranging between 8:8 and 15:1 on MQTTSet and DDMI."
+> p.12: "Each detector is trained and tested with five different random seeds for each dataset, and all metrics listed in Sec. VIII are reported as the average ± standard deviation over the five seeds."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "In Tier-2, we call an agent on the thin slice where there is uncertainty, resulting in F/M disambiguation and per-sensor evidence and autonomous actions including {IGNORE, BLOCK_ALERT, UPDATE_DB}."
+> p.2: "Here, we present MaID-Agent, a two-tier Intrusion Detection System (IDS) architecture, which combines the Fakeaware (F-aware) multimodal sensor fusion framework and LLM-based investigative agent."
+> p.9: "Output produced by Tier-2 includes a structured verdict, a reasoning about the root cause, and an autonomous decision."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.2: "Second, the multimodal complementarity observed in MaID-Agent operates uniformly over both of the examined MQTT datasets, and the autonomous Tier-2 agent turns the system into an autonomous response IDS without affecting the fast-path latency."
+> p.9: "Three design decisions must be satisfied for a defense against masquerade attack to remain valid even in the face of the camouflage technique detailed in Sec. V."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.11: "For the agent, we use the Phi-4-mini-instruct model running in 4-bit quantization locally because of its good reasoning abilities as compared with the memory size."
+> p.11: "No API queries outside of the system are called; the model works on the same machine as Tier-1."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.11: "Secondly, the payload gets encoded with the help of the same Sentence-BERT algorithm as used by the FAISS sensor; cosine search is employed to find the top-k (k = 3) most related cases in a labelled incident store database."
+> p.11: "The incident vector database stores 1,500 samples for each class—legitimate, fake-normal, and malicious embedded via the same Sentence-BERT model used by the FAISS sensor and cosine-normalized for indexing purposes."
+> p.11: "If needs_more_info is true and ReAct step counter is less than 2, a single random sensor is verified against the packet, evidence is added to the prompt, and the query is retried."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.6: "In this research, two publicly available IoT datasets are used for this purpose, namely, MQTTSet [13] and DDMI [14]."
+> p.19: "In Stages 2 and 3, we make use of fake-normal pools, created using LLM under the prompts introduced in Sec. V, but not generated based on publicly documented masquerades."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "In other words, intrusion detection no longer relies on an analyst’s constant supervision but is instead an active and explainable response layer for IoT defense."
+> p.19: "Finally, F-aware fusion would result in inflated alert queues in a single stage system, as it involves expanding the boundary of flagging to beyond L; Tier-2 reduces the inflation through automatically downgrading F to camouflage category without analyst assistance."
+> p.19: "In this research, instead of enforcing actions from the Tier-2 action set {IGNORE, BLOCK_ALERT, UPDATE_DB}, the latter is logged."
+
+## Reported results (verbatim numbers)
+> p.1: "TranAD’s recall drops to 0.356 (MQTTSet) and 0.200 (DDMI) at ratio 15:1. MaID-Agent restores to 0.986 (MQTTSet) and 0.988 (DDMI)."
+> p.19: "Firstly, all single-modality detectors from the evaluated panel demonstrated uniform degradation as F increases, with a −0.64 (MQTTSet) and −0.79 (DDMI) loss in Recall for the best-performing baseline (TranAD) in comparison to no F."
+> p.19: "Finally, the agent provided accurate binary decisions with 98% and 94% accuracy on MQTTSet and DDMI respectively, at a cost of less than 100 ms per packet, bridging the gap between detection and decision-making."
+=====END R0369=====

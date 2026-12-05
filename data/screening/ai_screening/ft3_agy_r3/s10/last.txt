@@ -1,0 +1,90 @@
+=====BEGIN R0364=====
+# R0364 — Autosecagent: a semi-automated AI-driven penetration testing framework through recursive memory and real-time RAG
+Venue/year: The Journal of Supercomputing (2026)  ·  DOI: 10.1007/s11227-026-08439-z
+Text: 42 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received: 10 August 2025 / Accepted: 7 March 2026 © The Author(s) 2026"
+### IC2
+> p.1: "Received: 10 August 2025 / Accepted: 7 March 2026 © The Author(s) 2026"
+> p.37: "This manuscript presents AutoSecAgent as a research prototype for semi-automated penetration testing under explicit human oversight."
+### IC3
+> p.1: "Built on the adaptive Agent Zero orchestration framework and powered by the cybersecurity-focused DeepSeek LLM, AutoSecAgent supports semi-automated end-to-end penetration testing under human oversight, covering vulnerability discovery, exploitation, and reporting with remediation guidance for follow-up."
+> p.1: "It features recursive memory embedding to maintain context across complex multi-step attack chains, supporting strategic planning and situational awareness."
+### IC4
+> p.12: "Operational execution is organised into four phases (initialisation, reconnaissance, exploitation, and reporting)."
+> p.19: "AutoSecAgent is designed to support end-to-end penetration testing workﬂows, including vulnerability detection, exploitation, reporting, and remediation guidance."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.3: "Empirical evaluation and ablation are used to substantiate these two contributions and to characterise component-level effects, but they are not presented as separate innovations."
+> p.27: "Experimental evaluation of AutoSecAgent rigorously assessed performance across vulnerability detection, exploitation effectiveness, scalability, multi-step attack execution, and real-world applicability."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.12: "Operational execution is organised into four phases (initialisation, reconnaissance, exploitation, and reporting)."
+> p.19: "AutoSecAgent is designed to support end-to-end penetration testing workﬂows, including vulnerability detection, exploitation, reporting, and remediation guidance."
+> p.19: "AutoSecAgent generates remediation guidance for human review and follow-up; it does not autonomously execute remediation actions in the current prototype (Table 4)."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.36: "This represents a signiﬁcant gap between offensive testing capabilities and defensive monitoring infrastructure."
+> p.37: "AutoSecAgent is a dual-use capability. The present prototype does not include a fully integrated governance or misuse prevention layer beyond explicit human oversight and scope deﬁnition."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "Multi-agent decomposition and DeepSeek domain tuning are treated as supporting design choices that enable these two contributions rather than separate innovations."
+> p.19: "The framework emphasises contextual reasoning and scalability through a modular multi-agent architecture."
+> p.23: "The framework implements a distributed task-parallel execution model where Agent Zero functions as a master scheduler, distributing reconnaissance, exploitation, and post-exploitation tasks across worker agents."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.15: "Fourth, the top 3 memories are injected into the DeepSeek prompt as historical context."
+> p.18: "The DeepSeek r1 14B model was ﬁne-tuned using Low-Rank Adaptation (LoRA) on a curated dataset of cybersecurity instruction sets (e.g. speciﬁc Metasploit console outputs and CVE descriptions)."
+> p.19: "The RAG module acquires data from external sources, including NVD and CVE databases via APIs or web scraping mechanisms, continuously integrating real-time vulnerability data into the system."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.40: "Data Availability All data and original contributions presented in the study are included in the article; further inquiries can be directed to the corresponding authors."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.13: "Through integration of artiﬁcial intelligence, modular system design, and established cybersecurity methodologies, AutoSecAgent supports automated execution of selected tasks with human oversight."
+> p.17: "The choice of K = 3 therefore operationalises a conservative exploration policy consistent with the framework’s semi-automated, human-supervised objective: after a bounded number of automated reﬁnements, unresolved cases are escalated to the operator for expert intervention or alternative attack-path selection."
+> p.19: "AutoSecAgent generates remediation guidance for human review and follow-up; it does not autonomously execute remediation actions in the current prototype (Table 4)."
+
+## Reported results (verbatim numbers)
+> p.31: "AutoSecAgent achieved 61.3% Attack Success Rate (ASR), substantially outperforming VulnBot (40%) and AutoPenBench (33%)."
+> p.31: "RME reduces Context Loss Error (CLE) by 34% relative to the ablated AutoSecAgent conﬁguration without RME, computed using Eqs. (3) and (4)."
+> p.32: "AutoSecAgent completed the AD compromise 2.6× faster than VulnBot and 2.0× faster than human penetration testers under the stated evaluation conditions."
+> p.38: "AutoSecAgent achieved a Vulnerability Detection Rate of 92.4%, substantially exceeding VulnBot’s 85.2% and AutoPenBench’s 83.0%. Additionally, it attained an Exploitation Success Rate of 58.1%, compared to VulnBot’s 45% and AutoPenBench’s 40%."
+=====END R0364=====

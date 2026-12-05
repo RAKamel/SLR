@@ -1,0 +1,96 @@
+=====BEGIN R0480=====
+# R0480 — FORGE: Self-Evolving Agent Memory with No Weight Updates via Population Broadcast
+Venue/year: ACM Conference on AI and Agentic Systems (ACM CAIS ’26), 2026  ·  DOI: 10.1145/3786335.3813155
+Text: 19 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "ACM CAIS ’26, San Jose, CA, USA © 2026 Copyright held by the owner/author(s)."
+> p.1: "In ACM Conference on AI and Agentic Systems (ACM CAIS ’26), May 26–29, 2026, San Jose, CA, USA. ACM, New York, NY, USA, 19 pages."
+### IC2
+> p.1: "In ACM Conference on AI and Agentic Systems (ACM CAIS ’26), May 26–29, 2026, San Jose, CA, USA."
+> p.10: "As non-native English speakers, we used LLM-based tools for language polishing and assistance with data processing scripts."
+### IC3
+> p.1: "Can LLM agents improve decision-making through self-generated memory without gradient updates? We propose FORGE (FailureOptimized Reflective Graduation and Evolution), a staged, populationbased protocol that evolves prompt-injected natural-language memory for hierarchical ReAct agents."
+> p.3: "At each environment step, a top-level Planner selects the final defense action while delegating two sub-tasks to on-demand (implemented as tools) ReAct sub-agents: Analyst (interprets host-level observations) and ActionChooser (ranks valid actions with justification)."
+### IC4
+> p.5: "We evaluate FORGE on CybORG CAGE-2 [8, 16], a cybersecurity gym environment modelled as POMDP where a blue defender protects a 13-host enterprise network against an automated red attacker over a 30-step horizon"
+> p.11: "The defender can push the attacker back to earlier states via remediation actions, creating a dynamic tug-of-war."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "We evaluate on CybORG CAGE-2, a stochastic network-defense POMDP at a 30-step horizon against the B_line attacker, where all four tested LLM families (Gemini2.5-Flash-Lite, Grok-4-Fast, Llama-4-Maverick, Qwen3-235B) exhibit strongly negative, heavy-tailed zero-shot rewards."
+> p.6: "We compare four conditions (zero-shot, Reflexion, FORGE, and FORGE without graduation) across four model families and three memory representations (Table 3)."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "At each environment step, a top-level Planner selects the final defense action while delegating two sub-tasks to on-demand (implemented as tools) ReAct sub-agents: Analyst (interprets host-level observations) and ActionChooser (ranks valid actions with justification)."
+> p.11: "The defender can push the attacker back to earlier states via remediation actions, creating a dynamic tug-of-war."
+> p.11: "An effective defense minimizes this penalty (achieving returns closer to zero) by balancing timely detection with targeted, cost-efficient interventions and proactive defense."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.5: "We evaluate FORGE on CybORG CAGE-2 [8, 16], a cybersecurity gym environment modelled as POMDP where a blue defender protects a 13-host enterprise network against an automated red attacker over a 30-step horizon"
+> p.10: "We frame FORGE strictly for defensive decision-making but recognize the dual-use potential of cybersecurity automation."
+> p.11: "The defender’s goal is to maintain the availability and integrity of these assets, particularly the operational server."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "At each environment step, a top-level Planner selects the final defense action while delegating two sub-tasks to on-demand (implemented as tools) ReAct sub-agents: Analyst (interprets host-level observations) and ActionChooser (ranks valid actions with justification)."
+> p.3: "Sub-agents are instantiated on-demand within the Planner’s reasoning loop with their own prompts and memory."
+> p.10: "agent_base/ contains the main implementation, including the hierarchical Planner, Analyst, and ActionChooser agents, the Reflector and Exemplifier learning agents, the CybORG coordinator, the learning coordinator, provider configuration, and metric/logging utilities."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "We propose FORGE (FailureOptimized Reflective Graduation and Evolution), a staged, populationbased protocol that evolves prompt-injected natural-language memory for hierarchical ReAct agents."
+> p.3: "Memory is stored on disk and re-injected into each agent’s system prompt at every attempt, with a fixed capacity to prevent unbounded context growth."
+> p.9: "Within this benchmark, these results suggest that evolving interpretable natural-language memory provides a viable adaptation path for prompt-only learning in stochastic POMDPs where weight updates are infeasible, and encourage further research into alternative strategies."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.9: "The archived artifact is available at https://doi.org/10.5281/zenodo.19907612; the development repository is available at https://github.com/isbogdanov/forge-protocol."
+> p.10: "The archived artifact contains the implementation of the FORGE protocol, the experiment runner, container specification, API-key template, and configuration files for running the population-broadcast and Reflexion-style baselines."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.11: "Full raw LLM-provider transcripts and evolved memory artifacts from the original study are not bundled in the public artifact because of storage size and API cost."
+> p.11: "They may be available upon request from the authors, subject to transfer and storage constraints."
+> p.14: "This appendix provides complete per-instance, per-run evaluation scores for all 2,640 evaluated episodes across 116 experiments."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "Our work demonstrates that LLM agents can improve their defense policies online without gradient updates."
+> p.3: "Persistent memory is instructions and specific knowledge set by the user; in this setup, only the ActionChooser and the learning agents (Reflector, Exemplifier) receive the environment action reference table, while the Planner has no pre-supplied action knowledge"
+> p.3: "At each environment step, a top-level Planner selects the final defense action while delegating two sub-tasks to on-demand (implemented as tools) ReAct sub-agents: Analyst (interprets host-level observations) and ActionChooser (ranks valid actions with justification)."
+> p.10: "Experiments are confined to the CybORG CAGE-2 benchmark and do not interact with real systems."
+
+## Reported results (verbatim numbers)
+> p.1: "FORGE improves average evaluation return by 1.7-7.7× over zero-shot and by 29-72% over Reflexion in all 12 model-representation conditions, reducing major-failure rates (below −100) to as low as ∼1%."
+> p.6: "Gemini improves from −189.6 to −24.5 (Examples, 7.7×), Qwen from −103.3 to −24.3 (Examples, 4.3×), Llama from −113.1 to −28.3 (Examples, 4.0×), and Grok from −58.4 to −33.7 (Rules, 1.7×)."
+> p.6: "The peak observed checkpoint return reaches −3.60 (Gemini Rules), approaching the DRL top score of −3.47, although post-session evaluation means remain lower due to sampling variance."
+> p.7: "In the replicated Gemini study (Figure 4, Panel B), Rules consumes ∼106M total tokens compared to ∼177M for Examples and ∼188M for Mixed, a ∼40% cost reduction."
+=====END R0480=====

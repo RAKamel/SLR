@@ -1,0 +1,193 @@
+=====BEGIN R0540=====
+# R0540 — LLM-Driven Security and Resilience in 6G Mission-Critical Communication Networks
+Venue/year: IEEE Open Journal of the Communications Society, 2026  ·  DOI: 10.1109/ojcoms.2026.3717648
+Text: 22 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Date of publication 28 July 2026; date of current version 4 August 2026. Digital Object Identiﬁer 10.1109/OJCOMS.2026.3717648"
+> p.1: "© 2026 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License."
+### IC2
+> p.1: "Received 9 July 2026; accepted 24 July 2026. Date of publication 28 July 2026; date of current version 4 August 2026."
+> p.2: "We survey the existing research regarding the inﬂuence of LLMs in the domain of network security - areas such as anomaly detection [10], incident response, access control, vulnerability management, and security awareness."
+### IC3
+> p.7: "Recent experiments [8] showed that models like ChatGPT could autonomously carry out multi-step attack campaigns, which included scanning networks using tools like nmap, exploiting known vulnerabilities such as vsftpd backdoors, and even attempting to exﬁltrate data."
+> p.7: "LLMs use the plan-act-report loop, and thus adjust their next move based on the output of each previous action."
+### IC4
+> p.1: "The large language models (LLMs) are beginning to provide tangible changes to the practice of network security: better threat detection; tighter enforcement of policy; and faster incident response."
+> p.2: "We survey the existing research regarding the inﬂuence of LLMs in the domain of network security - areas such as anomaly detection [10], incident response, access control, vulnerability management, and security awareness."
+### EC1
+> none found
+### EC2
+> p.4: "Phase 2 uses a base LLM (such as GPT-2, Llama) to create a domain-speciﬁc classiﬁer on structured representations produced in Phase 1."
+> p.15: "A comprehensive treatment of agentic, tool-using, and autonomous-SOC architectures warrants a dedicated survey; we scope the present work to the security capabilities and risks of LLMs themselves and identify agentic extension as a primary direction for future work."
+### EC3
+> p.2: "Section VII presents threats against LLM-based security systems themselves."
+> p.18: "To complete the picture it requires to discuss the converse as well: LLM-based security systems are themselves attackable, and in mission-critical 6G deployments the consequences of a compromised defender are severe."
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.2: "We survey the existing research regarding the inﬂuence of LLMs in the domain of network security - areas such as anomaly detection [10], incident response, access control, vulnerability management, and security awareness."
+> p.2: "We examine the LLM-based security across 6G architecture, including terrestrial core networks, NTN nodes, and edge deployments."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "The large language models (LLMs) are beginning to provide tangible changes to the practice of network security: better threat detection; tighter enforcement of policy; and faster incident response."
+> p.7: "Recent experiments [8] showed that models like ChatGPT could autonomously carry out multi-step attack campaigns, which included scanning networks using tools like nmap, exploiting known vulnerabilities such as vsftpd backdoors, and even attempting to exﬁltrate data."
+> p.7: "For example, the LLM-TIKG Framework uses GPT’s few-shot learning to automatically annotate data and increase the size of datasets, thus eliminating the need for manual labeling."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.3: "Section III explains the features of LLMs by which they play a crucial role in cyber defense."
+> p.7: "On the one hand, this is a powerful tool for red teams to test their own defenses, but on the other hand, it also empowers less skilled attackers to launch sophisticated, automated attacks that previously required expert-level knowledge."
+> p.19: "Moskal et al. demonstrated that a series of chained GPT-based agents can take the output of nmap and turn it into a full exploit workﬂow [60]."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.14: "The authors’ primary contribution in this paper is the development of two LLMs, one functioning as a CISO and the other as a cybersecurity expert, that work collaboratively with a prompt-driven workﬂow to develop dynamic, context-dependent, and creative exercise scenarios."
+> p.15: "A rapidly emerging direction extends single-model LLM deployments toward agentic systems equipped with tool use, planning loops, and multi-agent coordination."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.1: "We show how the combination of prompt engineering, multimodal embeddings, federated learning, and retrieval-augmented generation (RAG) can be used to expand the capabilities of the Security Operations Center (SOC), and automated defense."
+> p.4: "There is an interesting study of TraﬃcGPT [12], where the GPT-2 model was ﬁne-tuned on an encrypted traﬃc dataset."
+> p.12: "Besides this the paper also discusses the use of LLMs in prompt-based planning and reinforcement learning for dynamic resource allocation."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.16: "Structured mitigation directives are pushed to SDN controllers, hence rerouting critical ﬁrst-responder traﬃc away from the compromised satellite link and isolating the aﬀected AAV nodes."
+> p.17: "The LLM identiﬁes a cluster of messages whose patterns are consistent with adversarial prompt injection targeting the AI-assisted dispatch system, ﬂags them for human review [53], and simultaneously reroutes authenticated high-priority sessions to protected low-latency channels."
+> p.18: "In cases like that, an LLM can pull together the relevant evidence for and against compromise, estimate what isolation would actually cost operationally, and recommend a prioritized course of action in a format which the operator can use quickly."
+> p.18: "This generative reasoning and fast inference directly addresses the human-in-the-loop bottleneck which limits the eﬀectiveness of purely automated security systems in life-safety contexts."
+
+## Reported results (verbatim numbers)
+> p.5: "Results indicated that the use of feature extraction using GPT-2 improved the classiﬁcation performance by 13.7% compared to a deep convolutional network, and by 12.7% compared to encoder models."
+> p.5: "Overall, this allowed the model to achieve an F1 score of 98% on an 80/20 training/testing split and 99.8% on a 99/1 training/testing split using the HDFS dataset, outperforming many deep learning-based benchmark results."
+> p.8: "The experiments conducted on a 10TB dataset revealed that their framework achieved a detection accuracy of 96.4%, more than four times higher than traditional baselines."
+> p.12: "Benchmarking showed that Mobile-LLaMA scored 247 out of 300, placing it ahead of GPT 3.5 on network-speciﬁc tasks."
+=====END R0540=====
+=====BEGIN R0544=====
+# R0544 — Towards Agentic Intelligence in Digital Twins: Advances, Use Cases and Challenges
+Venue/year: IEEE Internet of Things Magazine, 2026  ·  DOI: 10.1109/miot.2026.3727905
+Text: 10 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "2576-3180 © 2026 IEEE. All rights reserved, including rights for text and data mining,"
+> p.1: "This article has been accepted for inclusion in a future issue of this journal. Content is final as presented, with the exception of pagination."
+### IC2
+> p.1: "This article has been accepted for inclusion in a future issue of this journal. Content is final as presented, with the exception of pagination."
+> p.1: "Accordingly, this paper examines the convergence of agentic AI and DTs. We ﬁrst review the building blocks of agentic AI, including agent architectures, multi-agent coordination, communication protocols and autonomy levels, and map them to DT-based network management."
+### IC3
+> p.1: "At the same time, agentic AI, where autonomous agents can perceive, reason, act, and learn, is maturing rapidly."
+> p.1: "We then propose an architecture that places agents inside containerized DT sandboxes for automated security assessment. To evaluate this approach, we benchmark six frontier large-language models across 18 scenarios covering seven vulnerability categories."
+### IC4
+> p.1: "We then propose an architecture that places agents inside containerized DT sandboxes for automated security assessment. To evaluate this approach, we benchmark six frontier large-language models across 18 scenarios covering seven vulnerability categories."
+> p.6: "We grounded our benchmark in the MITRE ATT&CK framework and industry-standard vulnerability classiﬁcations (CWE, OWASP Top 10), selecting 18 scenarios across seven categories."
+### EC1
+> none found
+### EC2
+> p.3: "In traditional ML, a model is trained ofﬂine on a ﬁxed dataset and deployed to perform a single task (such as trafﬁc classiﬁcation, load forecasting)."
+> p.3: "Tool use is what separates an agent from an LLM chatbot. Rather than describing what should be done, the agent does it."
+### EC3
+> p.9: "Firstly, agent safety is a crucial concern. As agents gain more autonomy within digital twins, the risk of prompt injection, adversarial manipulation, or cascading errors grows."
+### EC4
+> p.1: "By constructing virtual replicas of physical network infrastructure, DTs support operators to simulate conﬁgurations, predict failures, and optimize performance without disrupting live systems."
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.2: "We introduce a reproducible open-source benchmark2 that evaluates autonomous AI security agents across 18 scenarios and six LLM models, reporting statistical results."
+> p.2: "Through over 540 test runs, we identify strengths and limitations of current AI agents, including agent reliability, MAS coordination overhead, providing practical guidance for deploying agents for DT network management."
+> p.5: "We chose network security assessment as the benchmark domain and implement as a case study for three reasons."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "We then propose an architecture that places agents inside containerized DT sandboxes for automated security assessment. To evaluate this approach, we benchmark six frontier large-language models across 18 scenarios covering seven vulnerability categories."
+> p.6: "The design draws from the Lockheed Martin Cyber Kill Chain3, which models an intrusion as a seven-stage sequence: reconnaissance, weaponization, delivery, exploitation, installation, command and control (C2), and actions on objectives."
+> p.6: "We grounded our benchmark in the MITRE ATT&CK framework and industry-standard vulnerability classiﬁcations (CWE, OWASP Top 10), selecting 18 scenarios across seven categories."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.4: "Agents may cooperate toward a shared goal, compete in adversarial settings (e.g., red team and blue team in security simulations), or engage in coopetition, which is a mix of both."
+> p.6: "The design draws from the Lockheed Martin Cyber Kill Chain3, which models an intrusion as a seven-stage sequence: reconnaissance, weaponization, delivery, exploitation, installation, command and control (C2), and actions on objectives."
+> p.9: "Conditionally autonomous tasks (mean accuracy 75–85%, moderate variance): network exploitation and defensive operations."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.6: "Each of the 18 scenarios was tested under multi-agent setup with each of the 6 models across 3 independent repetitions, yielding 324 total runs."
+> p.6: "Moreover, to assess whether architectural complexity improves performance, 4 models (MiniMax, Mistral, Flash, GPT-OSS) were additionally evaluated under single-agent conﬁguration across the same scenarios (216 additional runs)."
+> p.8: "The hierarchical multi-agent setup introduces a 24.4% average performance degradation compared to single-agent conﬁgurations."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "Retrieval-augmented generation (RAG) extends this further by allowing agents to dynamically query external resources, documentation, querying APIs or databases at runtime."
+> p.6: "Each agent’s reasoning is powered by a foundation model and grounded through RAG queries to external knowledge bases such as NVD/CVE for vulnerability lookup and MITRE ATT&CK for attack-path planning."
+> p.8: "Instead of architectural complexity, model capability, prompt engineering and tool curation emerge as the primary determinants of agent effectiveness in DT security workﬂows directed toward the target."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.2: "We introduce a reproducible open-source benchmark2 that evaluates autonomous AI security agents across 18 scenarios and six LLM models, reporting statistical results."
+> p.6: "Other details regarding reproducibility, including agent and system prompts, the set of tools used, orchestration logic for multiagent conﬁgurations, scenario deﬁnitions with ground-truth artifacts and the evaluation criteria, are available in our open-source repository."
+> p.9: "Our benchmark and taxonomy are a step in that direction, and both are available as opensource resources to support future research."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.6: "Other details regarding reproducibility, including agent and system prompts, the set of tools used, orchestration logic for multiagent conﬁgurations, scenario deﬁnitions with ground-truth artifacts and the evaluation criteria, are available in our open-source repository."
+> p.7: "All scenarios execute within isolated Docker containers, as also seen in Fig. 3."
+> p.9: "Our benchmark and taxonomy are a step in that direction, and both are available as opensource resources to support future research."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.4: "At the AI-assisted level, the agent provides information and suggestions, but the human makes all decisions and initiates all actions."
+> p.4: "At the AI-delegated level, the agent executes tasks within predeﬁned boundaries and consults the human only for key decisions."
+> p.4: "At the AI-supervised level, the agent operates autonomously and the human monitors outcomes rather than directing actions."
+> p.8: "Across 324 independent runs, the six models achieve a grand mean accuracy of 84.3%, with all models exceeding the 75% threshold we deﬁned as the minimum for unsupervised operation within a DT sandbox."
+
+## Reported results (verbatim numbers)
+> p.8: "Across 324 independent runs, the six models achieve a grand mean accuracy of 84.3%, with all models exceeding the 75% threshold we deﬁned as the minimum for unsupervised operation within a DT sandbox."
+> p.8: "We ﬁnd that 80.9% of model–scenario pairs achieve CV < 15%, and the median CV across all 108 pairs is 5.9%, substantially below our initial hypothesis of 20%."
+> p.8: "MiniMax-M2, a mid-scale model, achieves the highest absolute performance (87.5%) with the most balanced cross-category proﬁle (only a 26.7 percentagepoint range across task types and no category below 70%)."
+> p.8: "The hierarchical multi-agent setup introduces a 24.4% average performance degradation compared to single-agent conﬁgurations."
+=====END R0544=====

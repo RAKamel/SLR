@@ -1,0 +1,95 @@
+=====BEGIN R0479=====
+# R0479 — Leveraging Large Language Models for Autonomous Cyber Defense: Insights from CAGE-2 Simulations
+Venue/year: IEEE Intelligent Systems, 2025  ·  DOI: 10.1109/mis.2025.3568209
+Text: 8 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Date of publication 8 May 2025; date of current version 11 August 2025."
+> p.1: "1541-1672 © 2025 IEEE. All rights reserved, including rights for text and data mining, and training of artificial intelligence and similar technologies."
+### IC2
+> p.1: "1541-1672 © 2025 IEEE. All rights reserved, including rights for text and data mining, and training of artificial intelligence and similar technologies."
+> p.3: "This article focuses on defending the network against the b-line agent."
+### IC3
+> p.1: "We develop a novel LLM agent as an autonomous cyber defender and benchmark it using the CAGE-2 public challenge, which evaluates submitted agents in a simulated network."
+> p.1: "The agent uses a pretrained LLM to interpret a text description of the challenge and choose the best defensive action given a network observation."
+### IC4
+> p.3: "The first task was to detect the current state of red agent threats, and the second task was to decide the best blue agent course of action."
+> p.3: "Apart from the sleep action, blue actions can be segregated into three distinct classes: reconnaissance, deception, and restoration."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.4: "We evaluated the LLM agent in online and offline scenarios."
+> p.1: "Finally, we test the LLM agent experimentally to explore how LLM temperature and prompt complexity affect performance."
+> p.5: "We conducted an offline evaluation of the LLM by running tests using observations from the online evaluation."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "The first task was to detect the current state of red agent threats, and the second task was to decide the best blue agent course of action."
+> p.3: "Apart from the sleep action, blue actions can be segregated into three distinct classes: reconnaissance, deception, and restoration."
+> p.3: "Finally, the restoration actions revert the host or server to a red agent-free state."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "We develop a novel LLM agent as an autonomous cyber defender and benchmark it using the CAGE-2 public challenge, which evaluates submitted agents in a simulated network."
+> p.1: "However, there is a lack of research testing the suitability of LLM agents for defensive operations where the agent needs to balance the requirements of both stopping the red attacker and maintaining network functionality."
+> p.3: "The LLM agent was designed to defend a network within the CybORG environment by preventing a red agent from reaching its target, the operational server."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "It consists of an LLM along with a small library of helper classes, methods, and prompts."
+> p.3: "The blue agent’s library was designed to query the LLM in two separate tasks, each using a different prompt."
+> p.3: "The first prompt to the LLM returns potential threats in the environment, which are then included in the second prompt as context to help the LLM decide the next cyber defense action."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "Our autonomous LLM agent does not require training on episodic data per RL agents."
+> p.7: "We demonstrated the use of prompt engineering to successfully guide a pretrained LLM in the role of an autonomous blue agent in a cyber simulation challenge."
+> p.1: "Its performance is on par with the most successful reinforcement learning agent submitted to CAGE-2 with the advantages of explainability and avoiding training episodes, but with the cost of requiring LLM prompt engineering."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.1: "We develop a novel LLM agent as an autonomous cyber defender and benchmark it using the CAGE-2 public challenge, which evaluates submitted agents in a simulated network."
+> p.5: "We selected 50 unique observations from the logs of the online evaluation to test the LLM’s reasoning abilities to select the optimal action for a given observation."
+> p.8: "This article has supplementary downloadable material available at https://doi.org/10.1109/MIS.2025.3568209, provided by the authors."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Autonomous cyber defense systems, driven by AI, offer a potential solution of near real-time threat detection and response with minimal human oversight."
+> p.3: "Determining which action is the most effective to take at any given time step is entirely up to the autonomous agent."
+> p.6: "One advantage of using LLM agents over RL agents is their explainability. While the LLM model itself is a black box, it can provide a step-by-step explanation of how it generated an answer in response to a query."
+> p.7: "Finally, the prompt engineer requires a comprehensive understanding of the task to effectively instruct the LLMs."
+
+## Reported results (verbatim numbers)
+> p.5: "The blue LLM agent was evaluated against the red b-line agent across 30 trials, where each trial consisted of 30 time steps."
+> p.6: "The interval between lower and upper bound is 0.66 for the LLM agent and 0.21 for the RL agent."
+> p.6: "This is shown in Table 1, where only a 0.04 difference in the average reward exists between the two agents."
+=====END R0479=====

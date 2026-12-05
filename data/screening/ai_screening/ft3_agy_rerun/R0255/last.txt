@@ -1,0 +1,97 @@
+=====BEGIN R0255=====
+# R0255 — ARuleCon: Agentic Security Rule Conversion
+Venue/year: Proceedings of the ACM Web Conference 2026 (WWW ’26), 2026  ·  DOI: 10.1145/3774904.3792458
+Text: 12 pages
+
+## Eligibility (for the author's full-text decision)
+Version: preprint
+### IC1
+> p.1: "In Proceedings of the ACM Web Conference 2026 (WWW ’26), April 13–17, 2026, Dubai, United Arab Emirates."
+> p.1: "WWW ’26, Dubai, United Arab Emirates © 2026 Copyright held by the owner/author(s)."
+### IC2
+> p.1: "In Proceedings of the ACM Web Conference 2026 (WWW ’26), April 13–17, 2026, Dubai, United Arab Emirates."
+### IC3
+> p.2: "In this paper, we address the above problems by proposing ARuleCon, an agentic framework for autonomous rule conversion between heterogeneous SIEM vendors."
+> p.2: "Then, two autonomous reflection agents including Agentic-RAG pipeline and Python-based consistency check are introduced to dynamically correct the draft rules, ensuring faithful conversion between keyword remapping, logic preserving, and functional equivalence."
+### IC4
+> p.1: "Security Information and Event Management (SIEM) systems make it possible for detecting intrusion anomalies in real-time manner by their applied security rules."
+> p.1: "Prominent SIEM platforms including Splunk [32], Microsoft Sentinel [20], Google Chronicle [10], typically detect malicious activities (e.g., brute-force login) via the inherent SIEM-rules executed by their underlying analysis engines."
+### EC1
+> p.2: "ARuleCon distills the rule’s core logic into a vendor-agnostic layer of conversion intermediate representation (IR), which can be converted into the target rule draft by LLM’s reasoning capabilities."
+> p.6: "We build ARuleCon upon three stateof-the-art LLMs: GPT-5, DeepSeek-V3 (671B), and LLaMA-3 (405B)."
+### EC2
+> p.2: "All these cases demonstrate that general LLM workflows/executions are insufficient and must be paired with domain-specific agentic workflows that enable semantic decomposition, targeted corrections, and adaptive reflections [28]."
+> p.5: "Unlike standard RAG that performs a single retrieval and passively appends passages to the prompt, Agentic RAG adopts an iterative and adaptive process."
+### EC3
+> none found
+### EC4
+> p.1: "Every year, approximately trillions of web intrusion attempts are made globally [34], posing severe threats to web-facing and cloud infrastructures."
+> p.1: "Security Operation Centers (SOCs) serve as frontline defense, tasked with continuously monitoring and responding to these threats in real time."
+### EC5
+> p.1: "In Proceedings of the ACM Web Conference 2026 (WWW ’26), April 13–17, 2026, Dubai, United Arab Emirates."
+> p.1: "WWW ’26, Dubai, United Arab Emirates © 2026 Copyright held by the owner/author(s)."
+
+## study_type
+Current value: not coded yet
+> p.1: "We present a comprehensive evaluation of ARuleCon ranging from textual alignment and the execution success, showcasing ARuleCon can convert rules with higher fidelity, outperforming the baseline LLM models by 15% averagely."
+> p.2: "Running ARuleCon upon 1,492 pairs of rule conversion across five mainstream SIEM platforms, results show that ARuleCon consistently improves logic alignment, semantic validity, and execution success, outperforming general LLMs by around 15% in similarity alignment."
+> p.2: "We conduct a comprehensive evaluation of ARuleCon, using models of GPT-5, DeepSeek-V3, LLaMa-3."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Security Information and Event Management (SIEM) systems make it possible for detecting intrusion anomalies in real-time manner by their applied security rules."
+> p.3: "Patternmatching languages such as Google Chronicle’s YARA-L adopt a more declarative style, describing conditions and (optionally) ordered event sequences over a unified data model, which favors concise, reusable matching logic for threat hunting."
+> p.10: "System Role: You are a security analyst at a cybersecurity company, specializing in writing and optimizing <Target SIEM> rules for threat detection."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Security Operation Centers (SOCs) serve as frontline defense, tasked with continuously monitoring and responding to these threats in real time."
+> p.1: "Prominent SIEM platforms including Splunk [32], Microsoft Sentinel [20], Google Chronicle [10], typically detect malicious activities (e.g., brute-force login) via the inherent SIEM-rules executed by their underlying analysis engines."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "Then, two autonomous reflection agents including Agentic-RAG pipeline and Python-based consistency check are introduced to dynamically correct the draft rules, ensuring faithful conversion between keyword remapping, logic preserving, and functional equivalence."
+> p.4: "To handle the heterogeneous rule syntax, our source agent is tasked with parsing the core logic of source rules into a vendor-agnostic template of IR, enabling the model to prioritize semantic logic over syntactic details."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.5: "To ensure both semantic fidelity and structural correctness, we adopt a prompt-engineering strategy that combines chain-of-thought decomposition with vendor-specific instructions."
+> p.5: "The second stage undergoes an Agentic RAG reflection, which refines the draft rule through retrieval and reasoning over vendor documentation."
+> p.10: "The template specifies the SIEM context, (e.g., “You are a security analyst specializing in Microsoft Sentinel KQL”), enumerates a task list for reasoning (e.g., mapping log sources, applying filters, performing aggregations, validating syntax), and provides few-shot exemplars where available."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.2: "We release the source codes 1 for community development, while the prototype is being commercialized by our industry partners."
+> p.10: "The detailed tutorials and prompts are shown in our open-sourced code."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.6: "Toward evaluating the conversion quality across heterogeneous SIEM rules, we collect datasets from five widely-used platforms."
+> p.6: "All datasets are constructed from their official websites or open-sourced repositories, and each rule entry includes the rule body with a natural language description explaining its purpose and application context."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Rule conversion can be performed manually by security experts, which are slow and imposes a heavy workload."
+> p.1: "As a result, an autonomous and accurate rule conversion framework can significantly lead to effort savings, preserving the value of existing rules."
+> p.2: "Manually validating detection behavior against real logs is costly and slow, particularly when dealing with nested conditions, custom macros, or event aggregation."
+> p.2: "Finally, we perform case studies with our industry partners, and show that ARuleCon can greatly free SOC professionals from the burden of manually piecing together the cross-SIEM’s documentation, and logic equivalence re-mapping during our development in operational environments."
+
+## Reported results (verbatim numbers)
+> p.2: "Running ARuleCon upon 1,492 pairs of rule conversion across five mainstream SIEM platforms, results show that ARuleCon consistently improves logic alignment, semantic validity, and execution success, outperforming general LLMs by around 15% in similarity alignment."
+> p.7: "On aggregate, ARuleCon delivers consistent gains across all three metrics. For GPT, the average improvement over BL is +9.1% in CodeBLEU, +10.3% in embedding similarity, and +11.6% in logic slot consistency."
+> p.7: "DeepSeek shows gains of +8.4%, +11.1%, and +13.0% on the same metrics, while LLaMA improves by +9.7%, +10.8%, and +12.1% respectively."
+> p.7: "Overall, ARuleCon achieves high syntax validity rates, with most conversions reaching above 90%."
+=====END R0255=====

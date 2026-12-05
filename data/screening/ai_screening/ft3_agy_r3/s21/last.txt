@@ -1,0 +1,187 @@
+=====BEGIN R0565=====
+# R0565 — Large Language Models in the Crosshairs: A Systematic Review of Modern Cybersecurity Challenges and Applications
+Venue/year: IEEE Access, 2026  ·  DOI: 10.1109/access.2026.3718389
+Text: 30 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Received 12 July 2026, accepted 26 July 2026, date of publication 31 July 2026, date of current version 11 August 2026."
+### IC2
+> p.1: "The associate editor coordinating the review of this manuscript and approving it for publication was Shashikant Patil ."
+> p.1: "Consistent with the PRISMA 2020 protocols, the systematic review addressed academic articles published between January 2020 and January 2026."
+### IC3
+> p.23: "From a practical perspective, LLM-based solutions are often implemented using approaches such as multi-agent systems and Retrieval-Augmented Generation (RAG)."
+> p.23: "In practice, multi-agent designs are used to split tasks like detection, reasoning, and reporting across different components, while RAG-based approaches help models use external sources such as logs, threat intelligence, and historical data."
+### IC4
+> p.2: "Also, integrating LLMs with anomaly detection reveals promise in spotting unusual system behaviors and logs more effectively, reducing on false positives and helping with human decision making [2]."
+> p.23: "Open-source solutions such as HuntGPT, IRCopilot, SecurityBERT, Audit-LLM, Nissist, DepsRAG, and AutoBnB are strongly aligned with specific relationships, supporting tasks such as adverse event analysis, monitoring, reporting, and risk assessment."
+### EC1
+> none found
+### EC2
+> p.6: "In practice, these models perform well in classification tasks, for example, threat detection and log analysis, where understanding context from both directions can improve results."
+### EC3
+> p.8: "In addition, the reviewed studies point to emerging technical challenges specific to LLM based systems, which introduce new types of challenges that involve technical risks, such as prompt injection."
+> p.24: "Issues such as prompt injection, data leakage, and adversarial manipulation have not been extensively tested within real-world cybersecurity deployments [38]."
+### EC4
+> none found
+### EC5
+> p.4: "In addition to these primary databases, some relevant studies from the ACM Digital Library and selected preprints from arXiv were also included in the review."
+> p.4: "The inclusion of arXiv preprints was consistent with CI4, which allows grey literature when it is directly relevant to the research questions and passes the quality evaluation process."
+
+## study_type
+Current value: not coded yet
+> p.1: "Consistent with the PRISMA 2020 protocols, the systematic review addressed academic articles published between January 2020 and January 2026."
+> p.3: "Based on the systematic literature review method proposed by Kitchenham [15], we planned the research questions and the review methodology; next, we carried out an analysis of the studies and finally presented the findings derived from the research."
+> p.5: "In the last stage, a total of 78 studies were included in the Systematic Literature Review and used for the final analysis."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.2: "Also, integrating LLMs with anomaly detection reveals promise in spotting unusual system behaviors and logs more effectively, reducing on false positives and helping with human decision making [2]."
+> p.2: "Some applications, such as the RatGPT proofof-concept, demonstrate that online LLMs can be abused as proxies in malware attacks, enabling covert communication between a victim and a command-and-control server while evading intrusion detection systems [3]."
+> p.23: "Open-source solutions such as HuntGPT, IRCopilot, SecurityBERT, Audit-LLM, Nissist, DepsRAG, and AutoBnB are strongly aligned with specific relationships, supporting tasks such as adverse event analysis, monitoring, reporting, and risk assessment."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "On the other hand, the rapid growth of Large Language Models (LLMs) has opened up new opportunities to help defenders, while also providing fresh tools for attackers."
+> p.1: "Some recent studies suggest that Large Language Models can support defensive tasks."
+> p.2: "At the same time, attackers are beginning to exploit LLMs as malicious instruments."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.23: "From a practical perspective, LLM-based solutions are often implemented using approaches such as multi-agent systems and Retrieval-Augmented Generation (RAG)."
+> p.23: "In practice, multi-agent designs are used to split tasks like detection, reasoning, and reporting across different components, while RAG-based approaches help models use external sources such as logs, threat intelligence, and historical data."
+> p.24: "Approaches such as multi-agent systems and RetrievalAugmented Generation (RAG) are frequently discussed in the literature, but they are typically evaluated separately rather than under comparable conditions."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "Retrieval-Augmented Generation (RAG) is an architectural paradigm that combines a retriever module with a generative language model, allowing responses to be grounded in external and query-relevant knowledge sources rather than relying only on parametric memory [11]."
+> p.2: "From an operational perspective, RAG-based designs are increasingly used to support incident investigation, contextual summarization, and response reporting, especially when organizations need domain-specific answers anchored to verifiable evidence."
+> p.8: "The attack is contrasted with traditional systems, where input phrasing usually has little to no effect on the system, as the systems are usually fixed and have established rules."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.6: "The full script in python is available in the Appendix F."
+> p.27: "The full script in python is available in the following link: https://doi.org/10.5281/zenodo.20018043."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.26: "The complete checklist for application of PRISMA guidelines is provided in the link: https://doi.org/10.5281/zenodo. 19965831."
+> p.27: "A complete set of co-occurrence analysis tables is provided in the following link: https://doi.org/10.5281/zenodo.19966095."
+> p.27: "A complete set of correspondence analysis is provided in the following link: https://doi.org/10.5281/zenodo.19966226."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "In practice, these approaches indicate that Large Language Models help reduce the burden on human experts and make automated defense systems more effective."
+> p.23: "Rather than replacing analysts, these systems are used to help them manage large volumes of information and support tasks such as analysis, prioritization, and reporting."
+> p.25: "Mitigating these risks requires ongoing result verification and sustained human oversight of the system."
+> p.26: "The most useful applications are those embedded in real workflows, where analysts retain decision authority and models accelerate tasks such as log triage, threat interpretation, incident communication, and knowledge synthesis."
+
+## Reported results (verbatim numbers)
+> p.5: "In the last stage, a total of 78 studies were included in the Systematic Literature Review and used for the final analysis."
+> p.5: "Cohen’s kappa was calculated for each code category across the 12 documents, yielding k=1.000 for ‘‘Detect’’, ‘‘Govern’’, and ‘‘Protect’’, k=0.625 for ‘‘Identify’’, k=0.438 for ‘‘Recover’’ and k=0.571 for ‘‘Respond’’."
+> p.5: "The average kappa was 0.772 and the overall (global) kappa was 0.737, indicating substantial agreement."
+> p.17: "While most of the evidence concentrates on the Protect and Govern functions, the Recover function appears in only 2.6% of the coded references."
+=====END R0565=====
+=====BEGIN R0572=====
+# R0572 — Agentic AI: A New Paradigm for Cyber–Physical Systems Cybersecurity
+Venue/year: IEEE Computer, 2026  ·  DOI: 10.1109/mc.2025.3625738
+Text: 4 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Digital Object Identifier 10.1109/MC.2025.3625738 Date of current version: 22 December 2025"
+### IC2
+> p.2: "EDITOR DIMITRIOS SERPANOS CTI DIOPHANTUS and University of Patras; serpanos@computer.org"
+### IC3
+> p.1: "While traditional AI systems automate repetitive detection and classification tasks, agentic AI can plan, think and perform actions autonomously."
+> p.2: "Recent advances in large language models (LLMs), such as reasoning, extended context lengths, and tool-use have enabled the emergence of agentic AI."
+### IC4
+> p.1: "Agentic AI enables security architectures that are no longer reactive but act in a proactive manner, taking actions to correlate, isolate, and remediate cyberattacks."
+> p.2: "Agentic AI, on the other hand, can investigate the anomaly itself, correlate it with other events and external threat intelligence, and execute mitigation steps by interacting with other systems and even physical devices."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> p.3: "Additionally, agents that rely on LLMs must incorporate guardrails to avoid LLM hallucinations and enforce safety. A secure agent deployment lifecycle must also be established."
+### EC4
+> none found
+### EC5
+> p.2: "EDITOR DIMITRIOS SERPANOS CTI DIOPHANTUS and University of Patras; serpanos@computer.org"
+
+## study_type
+Current value: not coded yet
+> p.1: "Agentic artificial intelligence and advancements in large language models are transforming cyber–physical systems security into a proactive and adaptive paradigm, where intelligent agents autonomously detect, analyze and respond to cyber threats in real time."
+> p.2: "Developing effective agentic AI for CPS requires balancing autonomy, control and safety. Key architectural and functional design principles define agentic AI in CPS cybersecurity contexts."
+> p.4: "Agentic AI presents a paradigm shift for the security of CPS and the unique challenges involved. By combining reasoning and distributed multiagent architectures, it enables proactive responses to cybersecurity threats in real time."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Agentic AI enables security architectures that are no longer reactive but act in a proactive manner, taking actions to correlate, isolate, and remediate cyberattacks."
+> p.2: "Agentic AI, on the other hand, can investigate the anomaly itself, correlate it with other events and external threat intelligence, and execute mitigation steps by interacting with other systems and even physical devices."
+> p.3: "These tools can include vulnerability scanners, programmable logic controller (PLC) simulators, forensics tools, and malware analysis sandboxes."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "In cybersecurity, such capabilities redefine how defense is organized and conducted."
+> p.2: "This heterogeneity not only increases the attack surface but also complicates the development of uniform defense mechanisms that must handle a highly diverse set of inputs."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "As CPS are distributed and interconnected in nature, they benefit from a multiagent architecture that can solve the multiple interrelated cybersecurity challenges present in complex CPS, such as anomaly detection and malware detection."
+> p.3: "In such a setup, numerous specialized agents operate semi-independently but are also able to cooperate."
+> p.4: "By combining reasoning and distributed multiagent architectures, it enables proactive responses to cybersecurity threats in real time."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.2: "Importantly, LLMs can now invoke tools, such as application programming interface (API) endpoints, databases and control mechanisms, extending their capabilities."
+> p.3: "Additionally, each agent can be trained to operate in a different modality, such as text, signals, images and videos, allowing for example, the incorporation of raw logs with sensor inputs for anomaly detection."
+> p.3: "Furthermore, agents can employ tools to enhance their context by accessing external threat intelligence and knowledge bases, such as the MITRE ATT&CK framework2 to make more informed and explainable decisions."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.3: "In addition, privacy and intellectual property concerns severely limit data sharing among organizations, a timeless problem for security data, highlighting the need for open cybersecurity data sets."
+> p.4: "While evaluation frameworks of such agents must be developed, the absence of high-quality data sets hinders our ability to benchmark agentic AI for cybersecurity, emphasizing the increasing need for open data sets."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.2: "Unlike static models, agents can handle more complex open-ended tasks and perform decision-making to solve problems with limited or no human supervision."
+> p.3: "Human oversight continues to be an indispensable component in the deployment of agentic AI for CPS cybersecurity. Even with advanced autonomy, human cybersecurity experts have to stay in the loop for decision-making rather than becoming passive observers."
+> p.3: "Agents can coordinate with human operators to handle ambiguous detection cases and ask for permission when interacting with critical systems."
+> p.4: "Ultimately, human oversight remains an essential component in the deployment of agentic AI for CPS security, ensuring that decisions align with safety and operational constraints."
+
+## Reported results (verbatim numbers)
+> none found
+=====END R0572=====

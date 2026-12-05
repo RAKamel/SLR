@@ -1,0 +1,94 @@
+=====BEGIN R0704=====
+# R0704 — ChainPen: Multi-Agent Autonomous Penetration Testing with Attack Graph Reasoning and Self-Healing Exploits
+Venue/year: HP3C 2026  ·  DOI: 10.1145/3833907.3833932
+Text: 6 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "ACM Reference Format: Haiqing Wang, Siqi Han, Yili Chen, Shangren Song, and Fuqiang Yu. 2026. ChainPen: Multi-Agent Autonomous Penetration Testing with Attack Graph Reasoning and Self-Healing Exploits."
+> p.1: "This work is licensed under a Creative Commons Attribution 4.0 International License. HP3C 2026, Jinan, China © 2026 Copyright held by the owner/author(s)."
+### IC2
+> p.1: "This work is licensed under a Creative Commons Attribution 4.0 International License. HP3C 2026, Jinan, China © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2428-2/26/06 https://doi.org/10.1145/3833907.3833932"
+### IC3
+> p.2: "ChainPen employs a multi-agent architecture mirroring human pentesting teams."
+> p.4: "ChainPen uses Python 3.11 with LangChain [6], GPT-4o as primary LLM, and text-embedding-3-large for SMA semantic similarity."
+### IC4
+> p.1: "Penetration testing is a cornerstone practice in modern cybersecurity, enabling organizations to proactively identify and remediate security vulnerabilities before malicious actors exploit them [11]."
+> p.4: "The system integrates standard penetration testing tools (Nmap, sqlmap, Metasploit) through a unified tool interface that normalizes outputs into structured JSON for SMA ingestion."
+### EC1
+> p.3: "• Vulnerability Analysis Agent: Identifies applicable vulnerabilities using LLM knowledge and RAG-enhanced retrieval from CVE databases, adding attack step nodes to the PAG with estimated success probabilities."
+> p.4: "ChainPen uses Python 3.11 with LangChain [6], GPT-4o as primary LLM, and text-embedding-3-large for SMA semantic similarity."
+### EC2
+> p.1: "Four specialized agents—Reconnaissance, Vulnerability Analysis, Exploitation, Post-Exploitation—are coordinated through the SMA."
+> p.3: "• Exploitation Agent: Executes the optimal attack path from the PAG in a generate-execute-diagnose loop, leveraging SHE for failure recovery."
+### EC3
+> none found
+### EC4
+> p.1: "Penetration testing is a cornerstone practice in modern cybersecurity, enabling organizations to proactively identify and remediate security vulnerabilities before malicious actors exploit them [11]."
+> p.4: "The system integrates standard penetration testing tools (Nmap, sqlmap, Metasploit) through a unified tool interface that normalizes outputs into structured JSON for SMA ingestion."
+### EC5
+> p.1: "This work is licensed under a Creative Commons Attribution 4.0 International License. HP3C 2026, Jinan, China © 2026 Copyright held by the owner/author(s). ACM ISBN 979-8-4007-2428-2/26/06 https://doi.org/10.1145/3833907.3833932"
+
+## study_type
+Current value: not coded yet
+> p.1: "On PentestEval (346 tasks), ChainPen achieves 52.3% E2E success (vs. 6% VulnBot, 39% human-assisted PentestGPT). On HackTheBox, it reaches 73.1% subtask completion with zero human interaction."
+> p.4: "We evaluate on PentestEval [14] (346 tasks, 12 scenarios, 6 stages: Information Collection, Weakness Gathering, Weakness Filtering, Attack Decision-Making, Exploit Generation, Exploit Revision) and 13 HackTheBox machines (7 easy, 4 medium, 2 hard), consistent with prior work."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.3: "• Exploitation Agent: Executes the optimal attack path from the PAG in a generate-execute-diagnose loop, leveraging SHE for failure recovery."
+> p.3: "• Post-Exploitation Agent: Handles privilege escalation, lateral movement, and credential harvesting after successful initial access."
+> p.4: "The system integrates standard penetration testing tools (Nmap, sqlmap, Metasploit) through a unified tool interface that normalizes outputs into structured JSON for SMA ingestion."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Penetration testing is a cornerstone practice in modern cybersecurity, enabling organizations to proactively identify and remediate security vulnerabilities before malicious actors exploit them [11]."
+> p.2: "ChainPen adapts attack graphs to the attacker’s perspective, constructing them dynamically as reconnaissance reveals new services."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.2: "ChainPen employs a multi-agent architecture mirroring human pentesting teams."
+> p.2: "ChainPen comprises three components—PAG, SMA, and SHE— coordinated by a Multi-Agent Orchestrator."
+> p.3: "The Adaptive Agent Orchestrator coordinates agents through a shared state (PAG, SMA, task queue)."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "• Vulnerability Analysis Agent: Identifies applicable vulnerabilities using LLM knowledge and RAG-enhanced retrieval from CVE databases, adding attack step nodes to the PAG with estimated success probabilities."
+> p.4: "Prompt Engineering employs three strategies: role-based prompting assigns specialized personas to each agent; structured output enforcement requires JSON schemas for reliable parsing; selective context injection adds only relevant SMA information based on semantic similarity."
+> p.5: "Future work includes extending to internal network penetration testing, integrating reinforcement learning for adaptive PAG probability estimation, and exploring fine-tuned smaller models to reduce per-engagement cost while maintaining performance."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.4: "We evaluate on PentestEval [14] (346 tasks, 12 scenarios, 6 stages: Information Collection, Weakness Gathering, Weakness Filtering, Attack Decision-Making, Exploit Generation, Exploit Revision) and 13 HackTheBox machines (7 easy, 4 medium, 2 hard), consistent with prior work."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "PentestGPT [2] introduced a three-module architecture (reasoning, generation, parsing) with a Pentesting Task Tree but requires human-in-the-loop command execution."
+> p.1: "On HackTheBox, it reaches 73.1% subtask completion with zero human interaction."
+> p.4: "Table 3 shows ChainPen achieves 52.3% E2E success, outperforming VulnBot (6%) by 8.7× and surpassing human-assisted PentestGPT (39%) with zero human intervention."
+> p.4: "Table 4 shows ChainPen achieves 73.1% subtask completion (vs. 59.92% AutoPentester, 47.18% PentestGPT) with zero human interactions and near-zero incomplete commands (0.03)."
+
+## Reported results (verbatim numbers)
+> p.1: "On PentestEval (346 tasks), ChainPen achieves 52.3% E2E success (vs. 6% VulnBot, 39% human-assisted PentestGPT). On HackTheBox, it reaches 73.1% subtask completion with zero human interaction."
+> p.4: "Table 2 shows ChainPen outperforms all baselines across all five stages. The largest improvement is in Attack Decision-Making (48.2% vs. 28.7% for DeepSeek-R1, +19.5pp), confirming PAG’s formal attack chain reasoning addresses the key bottleneck."
+> p.5: "Ablation studies confirm all three components are essential, with SMA being most critical (−22.9pp), followed by PAG (−13.6pp) and SHE (−12.2pp)."
+> p.5: "We analyze 20 failed E2E tests and categorize root causes into five types: unexploitable targets (24%), novel vulnerabilities (20%), complex chains (16%), PAG estimation errors (14%), and SMA misses (8%)."
+=====END R0704=====

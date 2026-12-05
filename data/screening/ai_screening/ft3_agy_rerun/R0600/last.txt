@@ -1,0 +1,96 @@
+=====BEGIN R0600=====
+# R0600 — Agentic Vertical Federated Learning for Trustworthy Network Security
+Venue/year: IEEE Network, 2026  ·  DOI: 10.1109/mnet.2026.3738305
+Text: 8 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "0890-8044 © 2026 IEEE. All rights reserved, including rights for text and data mining,"
+> p.1: "This article has been accepted for inclusion in a future issue of this journal. Content is final as presented, with the exception of pagination."
+### IC2
+> p.1: "This article has been accepted for inclusion in a future issue of this journal. Content is final as presented, with the exception of pagination."
+> p.1: "This article proposes a unified framework that bridges this gap by integrating Agentic AI, VFL, and Explainable AI (XAI)."
+### IC3
+> p.1: "Unlike static detection systems, Agentic AI operates in a closed-loop cycle of detect, decide, and act, promising massive scalability and adaptive security."
+> p.1: "Crucially, we move beyond simple detection by incorporating a Retrieval-Augmented Generation (RAG) [9] engine and an LLM-based Analyzer."
+### IC4
+> p.1: "Our approach deploys autonomous agents across the RAN, Edge, and Core to form a multi-agent VFL system that detects Distributed Denial-of-Service (DDoS) attacks without ever exposing raw telemetry."
+> p.5: "In Phase 4, the mitigation plan is translated into concrete network actions and fed back into the 5G communication plane."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.5: "This section evaluates the effectiveness of the proposed Agentic VFL framework from three complementary perspectives: detection performance, reasoning quality, and operational impact."
+> p.6: "The evaluation was conducted using the standardized CICIDS-2017 intrusion detection dataset [8], a comprehensive benchmark for network security research."
+> p.6: "Both VFL and centralized models achieved over 96% test accuracy (VFL: 0.9617; Centralized: 0.9643), with SHAP-based explainability applied at the aggregation layer to generate tier-level attribution scores used in agentic reasoning."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "Our approach deploys autonomous agents across the RAN, Edge, and Core to form a multi-agent VFL system that detects Distributed Denial-of-Service (DDoS) attacks without ever exposing raw telemetry."
+> p.1: "By grounding AI decisions in NIST guidelines and operational Service Level Agreements (SLAs), the system transforms opaque alerts into transparent, evidence-b acked mitigation plans."
+> p.5: "Actions are expressed as domain-specific primitives such as RAN-side rate limiting or admission control, edge-level flow filtering and service throttling, and core-level ACL updates or blackholing of malicious prefixes."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "The transition to disaggregated 5G and 6G architectures has rendered centralized security models obsolete, necessitating a shift toward decentralized, autonomous defense."
+> p.2: "For trustworthy operational autonomous defense in disaggregated 5G/6G environments, we design a unified, O-RAN-ready architecture structured into three static functional planes, overlaid by a dynamic four-step phase workflow [8] that traverses them."
+> p.8: "Experimental results demonstrate that the framework delivers policy-compliant, hallucination-resistant, and context-aware multi-layer mitigations—deploying precise actions such as rate limiting at the RAN and flow filtering at the Edge—thereby supporting trustworthy human-out-of-the-loop defense."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.1: "Our approach deploys autonomous agents across the RAN, Edge, and Core to form a multi-agent VFL system that detects Distributed Denial-of-Service (DDoS) attacks without ever exposing raw telemetry."
+> p.2: "The foundation of the framework is the 5G Communication Plane, where autonomous agents are deployed as a software overlay across the RAN, Edge Cloud, and Core networks."
+> p.3: "This distributed observation directly feeds the Local Feature Embeddings component of our multi-agent VFL system."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.4: "Building upon this document corpus, we designed a FAISS (Facebook AI Similarity Search)based RAG pipeline using LangChain and SentenceTransformers to enable policy-aware reasoning."
+> p.4: "The RAG Engine grounds decision- making in a constrained domain knowledge base containing allowable mitigation and operational constraints."
+> p.5: "FIGURE 2. Prompt structure for policy-compliant mitigation orchestration. The template formalizes LLM-based decision-making into four layers: (1) safety-defined agent role, (2) structured multi-source context injection, (3) constrained tier-aware reasoning, and (4) deterministic JSON-based action output."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.4: "Artifacts Repository: https://github.com/sharif2008/Trustworthy-Agentic-VFL TABLE 1. Feature Partitioning and RAG System Configuration."
+> p.5: "The implementation and experimental artifacts are available online at the project repository."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.6: "The evaluation was conducted using the standardized CICIDS-2017 intrusion detection dataset [8], a comprehensive benchmark for network security research."
+> p.6: "The original dataset contains 120 features; 32 were removed to reflect observability in RAN, Edge, and Core 5G contexts, leaving 88 features."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.1: "Network operators remain hesitant to authorize autonomous mitigation actions driven by “black box” neural networks that lack transparency and accountability."
+> p.1: "In high-stakes telecommunications, an operator cannot authorize an AI to block traffic or alter routing policies if the decision logic is opaque and the actions are not validated against operational policy."
+> p.5: "Observed post-mitigation performance, operator feedback, and evolving threat behavior can be used to refine the knowledge base, adjust decision thresholds, and recalibrate the XAI–RAG–LLM pipeline."
+> p.8: "Experimental results demonstrate that the framework delivers policy-compliant, hallucination-resistant, and context-aware multi-layer mitigations—deploying precise actions such as rate limiting at the RAN and flow filtering at the Edge—thereby supporting trustworthy human-out-of-the-loop defense."
+
+## Reported results (verbatim numbers)
+> p.6: "Both VFL and centralized models achieved over 96% test accuracy (VFL: 0.9617; Centralized: 0.9643), with SHAP-based explainability applied at the aggregation layer to generate tier-level attribution scores used in agentic reasoning."
+> p.6: "Mean end-to-end latency was 16.06 s (median 17.41 s, range 10.58–21.81 s, σ = 3.46 s)."
+> p.7: "The BERTScore F1 increases slightly from 0.83 to 0.84, indicating a modest but meaningful improvement in the depth of reasoning, with the agent more consistently linking evidence to appropriate mitigation actions."
+> p.7: "The proposed framework triggers an average of 2.4 actions per scenario, compared to only 0.8 for the baseline, representing a three-fold increase in proactive mitigation responses."
+=====END R0600=====

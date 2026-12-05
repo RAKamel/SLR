@@ -1,0 +1,90 @@
+=====BEGIN R0381=====
+# R0381 — Agent-Based Automated Remediation for Vulnerabilities in Maven Projects
+Venue/year: Proc. ACM Program. Lang. 10, OOPSLA2 (October 2026)  ·  DOI: 10.1145/3839495
+Text: 27 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "Proc. ACM Program. Lang., Vol. 10, No. OOPSLA2, Article 363. Publication date: October 2026."
+### IC2
+> p.1: "ACM Reference Format: Lyuye Zhang, He Ye, Federica Sarro, Yuqiang Sun, and Yang Liu. 2026. Agent-Based Automated Remediation for Vulnerabilities in Maven Projects. Proc. ACM Program. Lang. 10, OOPSLA2, Article 363 (October 2026), 27 pages. https://doi.org/10.1145/3839495"
+### IC3
+> p.1: "Remedius dynamically clusters dependencies by usage, gathers project-specific evidence through autonomous LLM-driven agents, and formulates a cost-aware remediation optimization problem solved via Satisfiability Modulo Theory (SMT)."
+> p.11: "All necessary metadata and supporting evidence are retrieved using callable tools integrated via LangGraph."
+### IC4
+> p.1: "Remediating vulnerabilities in open-source software (OSS) dependencies is vital to maintaining software supply chain security."
+> p.3: "Based on the new designs, Remedius is the first holistic remediation framework that unifies upgrades and patch porting into a single workflow, guided by autonomous agents that balance vulnerability coverage, compatibility, and remediation effort."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.1: "An evaluation of 301 real-world Maven projects demonstrates that Remedius outperforms state-of-the-art baselines, achieving the highest number of vulnerabilities fixed and the fewest build or test failures."
+> p.3: "We conducted a comprehensive evaluation of Remedius alongside six SOTA remediation tools and four self-crafted baselines."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "To address the limitation, this paper presents Remedius, an agent-based remediation framework for Maven projects that unifies dependency upgrading and patch porting within a holistic optimization workflow."
+> p.5: "The problem we address is the remediation of vulnerabilities stemming from third-party dependencies in software projects."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Remediating vulnerabilities in open-source software (OSS) dependencies is vital to maintaining software supply chain security."
+> p.4: "By incorporating backporting into the remediation toolbox, we aim to enhance developers’ ability to secure their projects even when direct upgrades are infeasible."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.11: "Cluster construction is orchestrated by the main agent, which iteratively selects anchor nodes and invokes a clustering module to derive clusters using the inclusion predicate from Eq. 8."
+> p.11: "To address this, a planning agent is employed to automate expert-level reasoning and assign ranked costs to candidate strategies for each node."
+> p.14: "A dedicated validation agent subsequently checks for integration issues such as missing imports or scope inconsistencies."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.11: "As shown in Figure 2, the planning agent is prompted to construct a chain-of-thought (CoT) for each dependency node, systematically determining highest-ranked remediation strategies under the cost model."
+> p.11: "In-context learning with carefully curated examples guides the agent to select from available strategies and to assign a ranked cost to each option."
+> p.14: "The LLM prompt incorporates the original hunk, relevant target code context, and clear instructions to maintain semantic intent and style compatibility."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> p.3: "We propose the first end-to-end remediation framework that integrates upgrade and patch porting strategies based on LLM agents in a synergetic and optimized manner, and release it at our repository [26]."
+> p.25: "The dataset and replication package can be accessed at https://github.com/zly123987/newremediation."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.15: "This mapping is maintained as a dynamically updated local snapshot and will be released as a SQLite artifact for reproducibility on our website [26]."
+> p.25: "The dataset and replication package can be accessed at https://github.com/zly123987/newremediation."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "Furthermore, Remedius achieves practical efficiency, requiring only 34 minutes and 0.15 USD per project on average for complete automated remediation."
+> p.11: "To address this, a planning agent is employed to automate expert-level reasoning and assign ranked costs to candidate strategies for each node."
+> p.13: "If maintainers later change dependency versions again, Remedius should be rerun on the updated project to re-derive and revalidate the remediation plan."
+
+## Reported results (verbatim numbers)
+> p.16: "It was observed that Remedius achieves the best performance, with 93.0% (280 out of 301) of projects successfully remediated without breaking builds or failing tests."
+> p.19: "Remedius successfully remediated a total of 7,122 CVEs (86.7%) through upgrades."
+> p.19: "For the remaining 1,090 CVEs, Remedius generated ported patches for 752 CVEs using its automated patch porting module, with only 51 cases where patch generation failed despite patch availability."
+> p.22: "The total cost of running Remedius across 500 projects is therefore 18,170 minutes and 78.53 USD, with an average of 36.34 minutes and 0.157 USD per project."
+=====END R0381=====

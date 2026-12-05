@@ -1,0 +1,93 @@
+=====BEGIN R0439=====
+# R0439 — KGAgent4CTI: unlocking the power of LLM in threat intelligence
+Venue/year: Cybersecurity (2026)  ·  DOI: 10.1186/s42400-025-00458-2
+Text: 23 pages
+
+## Eligibility (for the author's full-text decision)
+Version: published
+### IC1
+> p.1: "© The Author(s) 2026. Open Access This article is licensed under a Creative Commons Attribution 4.0 International License,"
+### IC2
+> p.1: "To address these challenges, this paper introduces KGAgent4CTI—a threat intelligence analysis framework based on large language models (LLMs)."
+> p.21: "Received: 19 November 2024 Accepted: 21 July 2025"
+### IC3
+> p.1: "It establishes a multi-agent collaborative architecture that, through a task decoupling mechanism, decomposes knowledge graph construction into five specialized modules, enabling a progressive cognitive enhancement for attack chain analysis."
+> p.3: "At the knowledge representation level, each agent is endowed with independent memory spaces and dedicated toolchains, thereby mitigating semantic interference stemming from task coupling."
+### IC4
+> p.1: "Constructing attack knowledge graphs from CTI provides critical support for attack chain reconstruction and defensive decision-making."
+> p.6: "The system automatically parses threat intelligence from various sources, extracts entity-relationship triples, and identifies corresponding attack patterns according to the MITRE ATT&CK framework."
+### EC1
+> none found
+### EC2
+> none found
+### EC3
+> none found
+### EC4
+> none found
+### EC5
+> none found
+
+## study_type
+Current value: not coded yet
+> p.3: "We implemented KGAgent4CTI and evaluated it using 358 techniques and 481 sub-techniques extracted from the official MITRE ATT&CK website, alongside over 500 threat intelligence reports gathered from various sources."
+> p.13: "All experiments were conducted on a workstation equipped with an AMD Ryzen 9 7950X CPU, 64GB DDR5 RAM, and Ubuntu 22.04 OS."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 task_stage
+Current value: not coded yet
+> p.1: "To address these challenges, this paper introduces KGAgent4CTI—a threat intelligence analysis framework based on large language models (LLMs)."
+> p.6: "The system automatically parses threat intelligence from various sources, extracts entity-relationship triples, and identifies corresponding attack patterns according to the MITRE ATT&CK framework."
+> p.19: "By accurately extracting attack chains and techniques from unstructured CTI reports, KGAgent4CTI facilitates threat detection and enables attack attribution through cross-report correlation analysis."
+Contrary or qualifying evidence:
+none found
+
+## RQ1 orientation
+Current value: not coded yet
+> p.1: "Cyber threat intelligence (CTI) serves as the cognitive hub for cybersecurity defense, deeply integrating the domain knowledge of security experts with the characteristics of attack behaviors."
+> p.2: "This method can facilitate threat detection and proactive defense and has received significant attention due to its importance in academia and industry."
+> p.20: "Such correlation analysis can identify malware and APT groups with similar characteristics, providing significant value in developing defensive measures against these attacks."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 architecture
+Current value: not coded yet
+> p.3: "Functionally, this architecture comprises five types of specialized agents: pre-processing, entity recognition, relation inference, technique identification, and knowledge graph fusion."
+> p.6: "To improve the accuracy and efficiency of the threat intelligence knowledge graph construction process, we propose a multi-agent architecture that decomposes complex tasks into granular ones."
+> p.14: "In contrast, KGAgent4CTI, by virtue of its highly specialized and collaborative multi-agent architecture, decouples complex tasks into five specialized agents."
+Contrary or qualifying evidence:
+none found
+
+## RQ2 adaptation
+Current value: not coded yet
+> p.3: "Moreover, we have designed an intelligent iterative Retrieval-Augmented Generation (RAG) engine."
+> p.8: "We included a few carefully selected examples in the template, providing direct guidelines for the entity extraction task, which can significantly improve the performance."
+> p.11: "Because the retrieval and reasoning stages are fully decoupled, once the index has been refreshed the agent can immediately leverage the new entries without any additional fine-tuning or template engineering."
+Contrary or qualifying evidence:
+none found
+
+## RQ4 code_available
+Current value: not coded yet
+> none found
+Contrary or qualifying evidence:
+none found
+
+## RQ4 data_available
+Current value: not coded yet
+> p.13: "To this end, we scraped 525 real-world CTI reports from open-source intelligence websites such as Symantec Enterprise Blogs, Cisco Talos Intelligence Group, etc."
+> p.13: "To answer RQ1, RQ2, and RQ3, we carefully selected and annotated entities, relationships, and techniques in these reports as ground truth."
+Contrary or qualifying evidence:
+none found
+
+## Autonomy and human oversight (for the author's overlay coding)
+> p.3: "This system supports unattended operation from multi-source heterogeneous intelligence parsing to knowledge graph generation and has been successfully applied in practical scenarios such as Advanced Persistent Threat (APT) attack chain reconstruction."
+> p.8: "The predefined entity types were initially configured by cybersecurity experts to align with domain-specific requirements. This process is a one-time setup and does not require repeated human involvement."
+> p.10: "This entire update process completes within minutes and requires no human intervention, thereby keeping the RAG knowledge base fully aligned with the latest attack techniques."
+> p.17: "Participants assessed pre-generated knowledge graphs without intervening in the KG construction process, demonstrating the system’s autonomy in production environments."
+
+## Reported results (verbatim numbers)
+> p.1: "Our experimental results indicate that, compared with state-of-the-art methods, KGAgent4CTI demonstrates significant improvements, achieving an attack technique identification precision of 92.3% while also reducing the need for manual intervention and computational resources."
+> p.15: "KGAgent4CTI successfully identified 9 out of these 11 previously unseen techniques, achieving a precision of 92.3%, a recall of 81.2%, and an F1-score of 86.4%."
+> p.17: "KGAgent4CTI successfully identified 18,069 entity instances, 9,023 relationship instances, and 4,095 attack technique instances. Overall, the attack process description in each report typically contains 7.8 techniques and 8.2 unique IOCs (e.g., URLs, IP addresses, MD5 hashes)."
+> p.19: "The average processing time per CTI report is 82.7 ± 11.7 s, and the system achieves a parallel throughput of 3.7 reports per minute, making it well-suited for highfrequency threat intelligence analysis scenarios."
+=====END R0439=====
