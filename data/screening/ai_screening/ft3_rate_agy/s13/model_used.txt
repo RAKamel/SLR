@@ -1,3 +1,1 @@
-﻿gemini-4-hydrogen-high ok=False len=988
-gemini-4-hydrogen-high ok=False len=988
-gemini-4-hydrogen-medium ok=False len=866
+gemini-4-hydrogen-high (retry 2026-12-05 try 1)
