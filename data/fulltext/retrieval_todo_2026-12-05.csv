@@ -1,0 +1,253 @@
+﻿id,publisher,year,doi,link,title,got_pdf (Y/N),saved_as data/fulltext/<id>.pdf
+R0003,IEEE,2026,10.1109/icmsci67830.2026.11469339,https://doi.org/10.1109/icmsci67830.2026.11469339,Simulating Emergency Teamwork Behavior with Multi-Agent LLMs: Reproducing Human Training Patterns Using Persona-Based Agents
+R0008,IEEE,2025,10.1109/rcsm67767.2025.11506691,https://doi.org/10.1109/rcsm67767.2025.11506691,An Intelligent Cognitive Framework Integrating SOAR Architecture with Large Language Models and AI Agents for Cyber Defence
+R0011,IEEE,2025,10.1109/ictcs65341.2025.10989363,https://doi.org/10.1109/ictcs65341.2025.10989363,AI-Driven Penetration Testing: Automating Exploits with LLMs and Metasploit – A VSFTPD Case Study
+R0018,IEEE,2026,10.1109/isi69914.2026.11685838,https://doi.org/10.1109/isi69914.2026.11685838,AGSSA: Agentic Guardian System for SOC Analysts
+R0027,IEEE,2026,10.1109/icdca69396.2026.11620335,https://doi.org/10.1109/icdca69396.2026.11620335,Autonomous Cognitive Architecture for Offensive Cyberspace Operations: A Recursive Large Language Model Framework
+R0029,IEEE,2026,10.1109/isncc70543.2026.11693832,https://doi.org/10.1109/isncc70543.2026.11693832,Agentic Cybersecurity: Autonomous Threat Detection Defense Against Adversarial Metamorphic Malware Attacks
+R0034,IEEE,2025,10.1109/isssc66652.2025.11388349,https://doi.org/10.1109/isssc66652.2025.11388349,"Network Penetration Testing: A Comprehensive Review of Tools, Vulnerabilities, and AI-Driven Solutions"
+R0037,IEEE,2026,10.1109/ic-aida68291.2026.11564311,https://doi.org/10.1109/ic-aida68291.2026.11564311,Smart Cyber Threat Intelligence System for Autonomous Threat Aggregation and Reporting
+R0041,IEEE,2026,10.1109/isdfs69419.2026.11458922,https://doi.org/10.1109/isdfs69419.2026.11458922,Event-Driven Agentic SOC (ED-ASOC): Supervisor-Based LLM Framework for Dynamic Incident Response and SOAR Orchestration
+R0042,IEEE,2026,10.1109/icscan66520.2026.11588367,https://doi.org/10.1109/icscan66520.2026.11588367,Self-Reasoning Language Models for Hallucination-Resistant Cyber Threat Intelligence Ecosystems
+R0043,IEEE,2026,10.1109/noms69089.2026.11668188,https://doi.org/10.1109/noms69089.2026.11668188,ALIoTh: Orchestrating Multi-Agent LLMs for Autonomous IoT Penetration Testing
+R0045,IEEE,2025,10.1109/icerect65215.2025.11378387,https://doi.org/10.1109/icerect65215.2025.11378387,"Cognitive Autonomy for Machine-Centric IoT: A Foundation-Model Blueprint for Secure, Real-Time Automation at the Edge"
+R0049,IEEE,2026,10.1109/icscai68849.2026.11648650,https://doi.org/10.1109/icscai68849.2026.11648650,An Intelligent Large Language Model Driven Neurosymbolic Architecture for Autonomous Cyber Threat Identification and Containment
+R0053,IEEE,2026,10.1109/iccci70321.2026.11666544,https://doi.org/10.1109/iccci70321.2026.11666544,GAI-AVRS: Generative AI-driven Autonomous Vulnerability Response System
+R0058,IEEE,2025,10.1109/eurospw67616.2025.00031,https://doi.org/10.1109/eurospw67616.2025.00031,CFA-Bench: Cybersecurity Forensic Llm Agent Benchmark and Testing
+R0059,IEEE,2026,10.1109/svcc69905.2026.11642389,https://doi.org/10.1109/svcc69905.2026.11642389,MALCDF: A Distributed Multi-Agent LLM Framework for Cyber Defense
+R0060,IEEE,2025,10.1109/ieee-ch65308.2025.11279709,https://doi.org/10.1109/ieee-ch65308.2025.11279709,PACY: ProActive Cybersecurity for Small and Medium Enterprises
+R0069,IEEE,2025,10.1109/iwcmc65282.2025.11059476,https://doi.org/10.1109/iwcmc65282.2025.11059476,Autonomous Cyber Incident Response Using Reasoning and Action
+R0074,IEEE,2026,10.1109/svcc69905.2026.11642334,https://doi.org/10.1109/svcc69905.2026.11642334,IoT-CyberAgent: An Intelligent Multi-Agent Cyber Threat Detection and Response System for IoT Networks
+R0078,IEEE,2026,10.1109/etai68332.2026.11485151,https://doi.org/10.1109/etai68332.2026.11485151,MRE-Guard: A RAG-Based Multi-Agent Framework for Phishing Detection
+R0094,IEEE,2026,10.1109/ecai69016.2026.11613725,https://doi.org/10.1109/ecai69016.2026.11613725,ZeroGuard: A Multi-Agent Zero-Trust Framework for Autonomous IaC Security Remediation
+R0096,IEEE,2026,10.1109/isdfs69419.2026.11459110,https://doi.org/10.1109/isdfs69419.2026.11459110,LLM-Augmented Agentic Consensus Swarms for Autonomous Edge Security
+R0100,IEEE,2026,10.1109/wfcs67029.2026.11511585,https://doi.org/10.1109/wfcs67029.2026.11511585,"CoAnalyst: An Agentic, LLM-Based Cybersecurity Analyst for Industrial Control Systems"
+R0110,IEEE,2026,10.1109/iscait69154.2026.11477307,https://doi.org/10.1109/iscait69154.2026.11477307,PenAgent: A Retrieval-Augmented Multi-Agent Framework for Automated Penetration Testing
+R0116,IEEE,2025,10.1109/icerect65215.2025.11377466,https://doi.org/10.1109/icerect65215.2025.11377466,LLM-Guided Multi-Agent Collaboration for Complex Task Automation
+R0120,IEEE,2026,10.1109/iit.src67760.2026.11628885,https://doi.org/10.1109/iit.src67760.2026.11628885,Application of Agentic AI for Cybersecurity Incident Handling
+R0121,IEEE,2026,10.1109/iccsdfai70505.2026.11648046,https://doi.org/10.1109/iccsdfai70505.2026.11648046,"Penetration Testing Framework Based on Large Language Models: Architecture, Implementation, and Experimental Evaluation"
+R0128,IEEE,2026,10.1109/jcsse68839.2026.11597060,https://doi.org/10.1109/jcsse68839.2026.11597060,AUVAP: A Policy-Aware Automated Vulnerability Assessment and Penetration Testing Framework
+R0130,IEEE,2026,10.1109/ickecs70176.2026.11527848,https://doi.org/10.1109/ickecs70176.2026.11527848,RedOps AI: Multi-Agent Orchestration for Autonomous Penetration Testing
+R0132,IEEE,2024,10.1109/ijcc64742.2024.10847295,https://doi.org/10.1109/ijcc64742.2024.10847295,Penetration Testing Overview-Opportunities and Ethical Considerations: Literature Notes
+R0142,IEEE,2025,10.1109/icccbda64898.2025.11030483,https://doi.org/10.1109/icccbda64898.2025.11030483,LLM-Empowered Autonomous Edge AI for Anomaly Detection and Resolution in Distributed Systems
+R0144,IEEE,2025,10.1109/csitss67709.2025.11295499,https://doi.org/10.1109/csitss67709.2025.11295499,LLM - Driven Autonomous Cloud Automation Agent
+R0146,IEEE,2026,10.1109/ic3et64989.2026.11467308,https://doi.org/10.1109/ic3et64989.2026.11467308,AI-driven Website Vulnerability Scanners: Towards Hybrid Trustworthy Framework
+R0158,IEEE,2025,10.1109/bigdata66926.2025.11401968,https://doi.org/10.1109/bigdata66926.2025.11401968,Cognitive SOC: Evidence-Backed Narrative Generation for Security Operations with Multi-Agent LLM Architecture
+R0161,IEEE,2026,10.1109/icaic67076.2026.11395752,https://doi.org/10.1109/icaic67076.2026.11395752,A Self-Adaptive Red Teaming Framework for Vulnerability Profiling with Dynamic Attack Graphs and Retrieval Augumented Generation
+R0165,IEEE,2025,10.1109/acit68900.2025.11510657,https://doi.org/10.1109/acit68900.2025.11510657,AI-Assisted Automation of Penetration Testing Using Local LLMs and RAG
+R0167,IEEE,2025,10.1109/icsss66939.2025.11346427,https://doi.org/10.1109/icsss66939.2025.11346427,"LLM-Driven Automated Penetration Testing: Architectures, Benchmarks, and Safety Considerations"
+R0169,IEEE,2025,10.1109/isdfs65363.2025.11012055,https://doi.org/10.1109/isdfs65363.2025.11012055,AutoBnB: Multi-Agent Incident Response with Large Language Models
+R0173,IEEE,2025,10.1109/trustcom66490.2025.00098,https://doi.org/10.1109/trustcom66490.2025.00098,Controller Makes Pentesting Better: An Improved Multi-Agent Automated Penetration Testing Framework
+R0176,IEEE,2025,10.1109/icocics68032.2025.11384036,https://doi.org/10.1109/icocics68032.2025.11384036,Pungoe Pentest: Orchestration of Web Penetration Testing Tools with Assistance Based on Large Language Model (LLM) Pentest-AI and Retrieval-augmented Generation (RAG)
+R0182,IEEE,2025,10.1109/acit68900.2025.11510561,https://doi.org/10.1109/acit68900.2025.11510561,CyberPentest: An Automated Penetration Testing Framework Powered by LLMs
+R0184,IEEE,2025,10.1109/fmlds67896.2025.00135,https://doi.org/10.1109/fmlds67896.2025.00135,LIMA: Leveraging Large Language Models and MCP Servers for Initial Machine Access
+R0188,IEEE,2026,10.1109/icsft66733.2026.11507831,https://doi.org/10.1109/icsft66733.2026.11507831,AI-Based Asynchronous Alert Enrichment Framework for Scalable Security Operations Centers
+R0190,IEEE,2025,10.1109/spcnc68200.2025.11406223,https://doi.org/10.1109/spcnc68200.2025.11406223,Agentic RAG for Command Generation in Automated Penetration Testing
+R0191,IEEE,2026,10.1109/edm69524.2026.11631947,https://doi.org/10.1109/edm69524.2026.11631947,THAITI Verifiable Synthesis of Wazuh and Suricata Rules for Proactive Threat Hunting
+R0193,IEEE,2025,10.1109/acsac67867.2025.00051,https://doi.org/10.1109/acsac67867.2025.00051,Clouseau: A Hierarchical Multi-Agent Approach for Autonomous Attack Investigation
+R0201,IEEE,2026,10.1109/ictmim68190.2026.11507673,https://doi.org/10.1109/ictmim68190.2026.11507673,Trinity: A Neuro-Symbolic Multi-Agent Framework for Stateful Network Penetration Testing
+R0204,IEEE,2025,10.1109/cyber-ai66431.2025.11233438,https://doi.org/10.1109/cyber-ai66431.2025.11233438,Agentic Penetration Testing using Secure Shell: Context-Aware Command Generation and Analysis Using Open-Source LLMs
+R0206,IEEE,2025,10.1109/nana66698.2025.00065,https://doi.org/10.1109/nana66698.2025.00065,An AI-Driven Command & Control Platform for Automated Post-Exploitation Intelligence Gathering and Reporting
+R0209,IEEE,2026,10.1109/iict68374.2026.11468752,https://doi.org/10.1109/iict68374.2026.11468752,LLM-Driven Cognitive Honeypots for Adaptive Threat Intelligence in Self-Securing Systems*
+R0217,IEEE,2024,10.1109/trustcom63139.2024.00259,https://doi.org/10.1109/trustcom63139.2024.00259,A LLM-based agent for the automatic generation and generalization of IDS rules
+R0224,IEEE,2025,10.1109/bigdata66926.2025.11401712,https://doi.org/10.1109/bigdata66926.2025.11401712,Reflective Beam Search for Automated TTP Extraction and Sigma Rule Generation from Cyber Threat Intelligence
+R0227,IEEE,2026,10.1109/icecet65726.2026.11632669,https://doi.org/10.1109/icecet65726.2026.11632669,GenAI-Driven Autonomous DevSecOps Pipelines for Secure Financial Infrastructure
+R0228,IEEE,2025,10.1109/smartiot66867.2025.00067,https://doi.org/10.1109/smartiot66867.2025.00067,Improving IoT Cyber Threat Response with Multi-Agent LLMs and Semantic Retrieval
+R0230,IEEE,2026,10.1109/aeect69724.2026.11657877,https://doi.org/10.1109/aeect69724.2026.11657877,Cyber Threat Intelligence Report Generation Using Agentic AI
+R0234,IEEE,2025,10.1109/acsacw69556.2025.00047,https://doi.org/10.1109/acsacw69556.2025.00047,IntelForge: Multi-Agent LLM Framework for Cyber Threat Intelligence Enrichment
+R0235,IEEE,2026,10.1109/compsac69091.2026.00089,https://doi.org/10.1109/compsac69091.2026.00089,Adaptive Agentic Honeypots: Decoupling Simulation from Reasoning for Robust Cyber Deception
+R0239,IEEE,2025,10.1109/dsc67331.2025.00092,https://doi.org/10.1109/dsc67331.2025.00092,Enhancing Software Vulnerability Analysis via Large Language Models: A Systematic Review
+R0240,IEEE,2026,10.1109/icecte69292.2026.11429303,https://doi.org/10.1109/icecte69292.2026.11429303,Multi-Agent Phishing Detection And Deletion via Small VLM and LLM Reasoning
+R0243,IEEE,2026,10.1109/svcc69905.2026.11642248,https://doi.org/10.1109/svcc69905.2026.11642248,Autonomous Detection Engineering: From Threat Research to Detection Authoring
+R0245,IEEE,2025,10.1109/icmcis64378.2025.11047951,https://doi.org/10.1109/icmcis64378.2025.11047951,Automating Cyber Threat Intelligence and Attack Chain Generation using Cyber Security Knowledge Graphs and Large Language Models
+R0247,IEEE,2026,10.1109/comm70054.2026.11591345,https://doi.org/10.1109/comm70054.2026.11591345,An Empirical Evaluation for Linux Security Tasks via Local LLM
+R0254,IEEE,2024,10.1109/bigdata62323.2024.10825681,https://doi.org/10.1109/bigdata62323.2024.10825681,Leveraging Large Language Models for Dynamic Scenario Building targeting Enhanced Cyber-threat Detection and Security Training
+R0258,IEEE,2025,10.1109/isi65680.2025.11201167,https://doi.org/10.1109/isi65680.2025.11201167,RAPID: An LLM-Driven Framework for Autonomous Vulnerability Remediation Across Heterogeneous Operating Systems Environments
+R0260,IEEE,2026,10.1109/cscwd68734.2026.11581735,https://doi.org/10.1109/cscwd68734.2026.11581735,TTP-MAS: A Collaborative Multi-Agent System for Uncertainty-Aware TTP Extraction
+R0261,IEEE,2026,10.1109/icnwc68145.2026.11518378,https://doi.org/10.1109/icnwc68145.2026.11518378,Agentic LLM-Driven Cyber Threat Hunting Using MITRE ATT&CK Knowledge Mapping and Graph-Based Evidence Correlation
+R0264,IEEE,2025,10.1109/bigdata66926.2025.11402114,https://doi.org/10.1109/bigdata66926.2025.11402114,Leveraging LLM Agents for Autonomous Web Penetration Testing Targeting SQL Injection Vulnerability
+R0272,IEEE,2026,10.1109/icei65890.2026.11448038,https://doi.org/10.1109/icei65890.2026.11448038,Nemesis: An Adversarial Multi-Agent AI Framework for Proactive Vulnerability Discovery and Patch Synthesis
+R0273,IEEE,2025,10.1109/cyber-ai66431.2025.11233640,https://doi.org/10.1109/cyber-ai66431.2025.11233640,LLMs for Penetration Testing: Solving CTF Challenges Using Offensive Cybersecurity Tools
+R0274,IEEE,2026,10.1109/icaic67076.2026.11395792,https://doi.org/10.1109/icaic67076.2026.11395792,LLM-Powered Autonomous Security Agents for Next-Generation Cyber Defence
+R0278,IEEE,2026,10.1109/icsadl67539.2026.11452094,https://doi.org/10.1109/icsadl67539.2026.11452094,"Agentic AI for Recon, Threat Analysis and Mitigation Reporting"
+R0280,IEEE,2026,10.1109/icce67443.2026.11449910,https://doi.org/10.1109/icce67443.2026.11449910,ALERT: A Closed-Loop SOC Agent for Web and API Security with CVE-Based Intelligence and Adaptive Anomaly Detection
+R0286,IEEE,2025,10.1109/isctrkiye68593.2025.11224852,https://doi.org/10.1109/isctrkiye68593.2025.11224852,Automated CVE Triage: Ai-Agent Framework for Scalable Vulnerability Triaging and Security Automation
+R0288,IEEE,2026,10.1109/isdfs69419.2026.11459101,https://doi.org/10.1109/isdfs69419.2026.11459101,GenReachAI: An Agentic Generative AI Framework for Automated Reachability Analysis of Enterprise Software Vulnerabilities
+R0291,IEEE,2026,10.1109/iccsdfai70505.2026.11647983,https://doi.org/10.1109/iccsdfai70505.2026.11647983,CAIP-Pentest: A Causal and Interpretable Agent Framework for Autonomous Web Vulnerability Exploration
+R0293,IEEE,2026,10.1109/nqcomp68334.2026.11497779,https://doi.org/10.1109/nqcomp68334.2026.11497779,LLM Assisted SecOps: A Cognitive Assistant Framework for Cybersecurity Analysts
+R0297,IEEE,2025,10.1109/msn69125.2025.00033,https://doi.org/10.1109/msn69125.2025.00033,ActiveTrap: Leveraging AI Agents and Federated Graph Learning for Active APT Trapping
+R0301,IEEE,2025,10.1109/iccsai64074.2025.11063731,https://doi.org/10.1109/iccsai64074.2025.11063731,Comprehensive Study on Integrating AI-Powered Threat Intelligence Using Large Language Models
+R0308,IEEE,2025,10.1109/inspire67328.2025.11300587,https://doi.org/10.1109/inspire67328.2025.11300587,CRRTE: Cognitive AI for Cyber Defense
+R0310,IEEE,2026,10.1109/aiei69164.2026.11497584,https://doi.org/10.1109/aiei69164.2026.11497584,LMDAHoney: Agentic-Language Model Driven Adaptive Honeypot for Advanced Cyber Deception
+R0312,IEEE,2023,10.1109/cns59707.2023.10288677,https://doi.org/10.1109/cns59707.2023.10288677,Towards Evaluation and Understanding of Large Language Models for Cyber Operation Automation
+R0317,IEEE,2025,10.1109/ijcnn64981.2025.11229285,https://doi.org/10.1109/ijcnn64981.2025.11229285,Incorporating Distributed Invariants in Autonomous Cybersecurity Knowledge Graphs: A Scalable Approach Using GNNs and LLMs
+R0318,IEEE,2026,10.1109/isctis70043.2026.11572126,https://doi.org/10.1109/isctis70043.2026.11572126,MAPT: Memory-Augmented Multi-Agent Framework for Automated Penetration Testing
+R0328,IEEE,2025,10.1109/icuis67429.2025.11380737,https://doi.org/10.1109/icuis67429.2025.11380737,LLM-Powered Deep Reinforcement Learning for Predictive Cyber Threat Mitigation
+R0330,IEEE,2026,10.1109/icauc68182.2026.11441092,https://doi.org/10.1109/icauc68182.2026.11441092,Autonomous Cloud Security Hardening using Generative AI and Reinforcement Learning in Zero Trust Architectures
+R0331,IEEE,2024,10.1109/ccwc60891.2024.10427746,https://doi.org/10.1109/ccwc60891.2024.10427746,Using Natural Language Processing Tools to Infer Adversary Techniques and Tactics Under the Mitre ATT&CK Framework
+R0334,IEEE,2026,10.1109/eem68581.2026.11589677,https://doi.org/10.1109/eem68581.2026.11589677,Collaborative Cyberattack Mitigation Framework for Energy Grids
+R0336,IEEE,2026,10.1109/iccet70051.2026.11659006,https://doi.org/10.1109/iccet70051.2026.11659006,A Hierarchically Autonomous Multi-Agent Framework with Target-Centered DAG Memory for Long-Horizon Penetration Testing
+R0339,IEEE,2025,10.1109/icih67754.2025.11608756,https://doi.org/10.1109/icih67754.2025.11608756,"Agentic AI for Cybersecurity: Orchestrating Specialised Large Language Model Agents for Autonomous, Safe, and Scalable Penetration Testing"
+R0343,IEEE,2026,10.1109/compsac69091.2026.00095,https://doi.org/10.1109/compsac69091.2026.00095,PentestLLM: A Cyber Kill Chain-driven Multi-Agent Large Language Model Framework Enabling Automatic Penetration Testing
+R0352,IEEE,2026,10.1109/icad69378.2026.11608489,https://doi.org/10.1109/icad69378.2026.11608489,From Scripts to Prompts: How Large Language Models Are Transforming Penetration Testing
+R0354,IEEE,2026,10.1109/icaic67076.2026.11395822,https://doi.org/10.1109/icaic67076.2026.11395822,Leveraging Generative AI And Reinforcement Learning For Autonomous Cyber Threat Mitigation
+R0357,IEEE,2024,10.1109/trustcom63139.2024.00213,https://doi.org/10.1109/trustcom63139.2024.00213,Leveraging Large Language Models for Challenge Solving in Capture-the-Flag
+R0358,IEEE,2026,10.1109/iccsdfai70505.2026.11647861,https://doi.org/10.1109/iccsdfai70505.2026.11647861,Attacks via AI Agents: How Autonomous Systems Are Becoming the New Weapon of Cybercriminals
+R0360,IEEE,2026,10.1109/cscwd68734.2026.11582602,https://doi.org/10.1109/cscwd68734.2026.11582602,Artifact-assisted Red-Team PWN Template Generation by Leveraging Large Language Model
+R0361,IEEE,2026,10.1109/iccsdfai70505.2026.11647893,https://doi.org/10.1109/iccsdfai70505.2026.11647893,MinervAI: Multi-LLM Powered Autonomous Cyber Threat Intelligence for Ransomware Analysis
+R0362,IEEE,2026,10.1109/icosaas68663.2026.11648534,https://doi.org/10.1109/icosaas68663.2026.11648534,Autonomous LLM Agent for Real-Time DDoS Attack Classification and Mitigation Rule Generation
+R0366,IEEE,2026,10.1109/icicv68925.2026.11554848,https://doi.org/10.1109/icicv68925.2026.11554848,LLM-Orchestrated Multi-Agent Framework for Log-Centric Cyber Threat Detection and Analysis
+R0367,IEEE,2026,10.1109/iwcmc69287.2026.11579813,https://doi.org/10.1109/iwcmc69287.2026.11579813,Agentic SOC: A Hierarchical Swarm-Orchestrated Multi-Agent LLM Architecture for Autonomous OT Cyber Defense
+R0383,IEEE,2026,10.1109/i5cps67958.2026.11452334,https://doi.org/10.1109/i5cps67958.2026.11452334,Adaptive Malware Defense: A Multi-Agent System for Malware Detection and Adaptive Response
+R0389,IEEE,2026,10.1109/icbase70763.2026.11619482,https://doi.org/10.1109/icbase70763.2026.11619482,Web Log Anomaly Detection via Multi-Agent RAG
+R0390,IEEE,2025,10.1109/svcc65277.2025.11133641,https://doi.org/10.1109/svcc65277.2025.11133641,Demo: A Real-time Multi-Agent Network Attack Detection and Incident Response System
+R0394,IEEE,2026,10.1109/icici68773.2026.11580636,https://doi.org/10.1109/icici68773.2026.11580636,A Graph-Orchestrated Agentic Framework for Real-Time Multimodal Email Threat Detection with Continual Learning using Large Language Models
+R0395,IEEE,2025,10.1109/seeda-cecnsm68644.2025.11329702,https://doi.org/10.1109/seeda-cecnsm68644.2025.11329702,Cyber Threat Detection and Mitigation on Social Media Using Large Language Models (LLMs): A Systematic Review
+R0397,IEEE,2025,10.1109/saci66288.2025.11030110,https://doi.org/10.1109/saci66288.2025.11030110,Adaptive Deception Architectures: Conceptual Foundations for LLM-Powered Honeypot Systems
+R0398,IEEE,2025,10.1109/icrteect67512.2025.11448772,https://doi.org/10.1109/icrteect67512.2025.11448772,Autonomous AI Agents for Offensive Security: Redefining Penetration Testing and Remediation
+R0403,IEEE,2025,10.1109/cist65886.2025.11224070,https://doi.org/10.1109/cist65886.2025.11224070,"Introducing PenTest++: An AI-augmented, Automated, Ethical Hacking System"
+R0407,IEEE,2024,10.1109/ei264398.2024.10990542,https://doi.org/10.1109/ei264398.2024.10990542,Research on the Penetration Testing Model in the Vertical Field Using Generative AI Technology
+R0408,IEEE,2025,10.1109/isc266238.2025.11293337,https://doi.org/10.1109/isc266238.2025.11293337,MAD-Agent: A Malware Analysis and Detection AI Agent
+R0416,IEEE,2024,10.1109/csr61664.2024.10679480,https://doi.org/10.1109/csr61664.2024.10679480,"PENTEST-AI, an LLM-Powered Multi-Agents Framework for Penetration Testing Automation Leveraging Mitre Attack"
+R0420,IEEE,2026,10.1109/iccsdfai70505.2026.11647925,https://doi.org/10.1109/iccsdfai70505.2026.11647925,"Securing the Physical-Digital Frontier: AI for Anomaly Detection in OT, IoT, and Critical Infrastructure"
+R0423,IEEE,2026,10.1109/aicconf69182.2026.11600706,https://doi.org/10.1109/aicconf69182.2026.11600706,Stateful LLM Agents for Autonomous Capture-the-Flag Solving
+R0424,IEEE,2026,10.1109/jcsse68839.2026.11596758,https://doi.org/10.1109/jcsse68839.2026.11596758,SHARKAPT: An Autonomous LLM-Orchestrated Penetration Testing Framework with MCP-Based Tool Integration
+R0429,IEEE,2025,10.1109/icngn67480.2025.11413722,https://doi.org/10.1109/icngn67480.2025.11413722,Analysis of Recent AI-based Tools and Techniques for Ethical Hacking and Penetration Testing
+R0433,IEEE,2026,10.1109/iccsdfai70505.2026.11648053,https://doi.org/10.1109/iccsdfai70505.2026.11648053,"AI-Driven Penetration Testing: A Survey of Autonomous Agents, LLM-Based Approaches, and Future Directions"
+R0435,IEEE,2025,10.1109/bigdata66926.2025.11400902,https://doi.org/10.1109/bigdata66926.2025.11400902,Design and Implementation of a Multi-Agent Threat Intelligence Assistant Based on Generative AI
+R0438,IEEE,2025,10.1109/trustcom66490.2025.00041,https://doi.org/10.1109/trustcom66490.2025.00041,AutoPentestAL: An automated penetration testing framework with active learning capabilities
+R0443,IEEE,2026,10.1109/i3ctcon68242.2026.11507989,https://doi.org/10.1109/i3ctcon68242.2026.11507989,Generative AI for Synthetic Cyber Threat Simulation and Defense Training
+R0449,IEEE,2026,10.1109/aicconf69182.2026.11600709,https://doi.org/10.1109/aicconf69182.2026.11600709,AI-Driven Security Operations Centers: A Research Landscape Analysis
+R0455,IEEE,2025,10.1109/asens64990.2025.11011130,https://doi.org/10.1109/asens64990.2025.11011130,Intelligent Cybersecurity Defense Strategies Based on Large Language Model Agents
+R0457,IEEE,2024,10.1109/csr61664.2024.10679470,https://doi.org/10.1109/csr61664.2024.10679470,Autonomous Cyberattack with Security-Augmented Generative Artificial Intelligence
+R0464,IEEE,2026,10.1109/netsoft70012.2026.11603421,https://doi.org/10.1109/netsoft70012.2026.11603421,Hybrid Neuro-Symbolic Architecture for Autonomous Intrusion Detection and Mitigation in 5G and beyond Networks
+R0473,IEEE,2025,10.1109/cars67163.2025.11337724,https://doi.org/10.1109/cars67163.2025.11337724,Autonomous Multi-agent Cyber Defense: A Novel Approach Using Reinforcement Learning with Hierarchical LLM Critics
+R0474,IEEE,2025,10.1109/milcom64451.2025.11310253,https://doi.org/10.1109/milcom64451.2025.11310253,Agentic AI for Cyber Defense: LLM-Guided Hierarchical Multi-Agent Reinforcement Learning
+R0478,IEEE,2026,10.1109/cando-epe71091.2026.11569448,https://doi.org/10.1109/cando-epe71091.2026.11569448,Data validation: SOC and LLM approaches
+R0483,IEEE,2026,10.1109/smartnets69662.2026.11604963,https://doi.org/10.1109/smartnets69662.2026.11604963,Can LLM Agents Replace Reinforcement Learning Agents in Cyber Defence Automation: A Case Study Using the DARPA CAGE-2 Challenge
+R0491,IEEE,2026,10.1109/icaic67076.2026.11395880,https://doi.org/10.1109/icaic67076.2026.11395880,The Adaptive AI SOC Agent - Moving Beyond Linear Playbooks with Cognitive Reasoning
+R0493,IEEE,2024,10.1109/milcom61039.2024.10773848,https://doi.org/10.1109/milcom61039.2024.10773848,BRETAGNE: Building a Reproducible and Efficient Training AI Gym for Network Environments
+R0494,IEEE,2025,10.1109/cai64502.2025.00196,https://doi.org/10.1109/cai64502.2025.00196,SkyQuery: Evaluating LLMs for Decision Making in the CAGE Challenge
+R0497,IEEE,2025,10.1109/sita67914.2025.11273696,https://doi.org/10.1109/sita67914.2025.11273696,Gamification Empowered by LLM-Based Agents: A Systematic Literature Review
+R0500,IEEE,2025,10.1109/netsoft64993.2025.11080605,https://doi.org/10.1109/netsoft64993.2025.11080605,Towards Robust Autonomous Cyber Defence Agents Using Hybrid AI Models
+R0501,IEEE,2025,10.1109/acoit66109.2025.11436162,https://doi.org/10.1109/acoit66109.2025.11436162,Cognitive Cyber Deception: An Agentic AI Framework for Dynamically Adaptive Collaborative Honeypots
+R0502,IEEE,2025,10.1109/milcom64451.2025.11310039,https://doi.org/10.1109/milcom64451.2025.11310039,Explaining Hybrid RL Agents for Cyber Defense using SHAP and Reward Decomposition
+R0510,IEEE,2024,10.1109/milcom61039.2024.10773923,https://doi.org/10.1109/milcom61039.2024.10773923,Training Autonomous Cyber Defense Agents: Challenges & Opportunities in Military Networks
+R0512,IEEE,2025,10.1109/pst65910.2025.11268866,https://doi.org/10.1109/pst65910.2025.11268866,Cyber Threat Mitigation with Knowledge-Infused Reinforcement Learning and LLM-Guided Policies
+R0513,IEEE,2025,10.1109/cisat66811.2025.11181948,https://doi.org/10.1109/cisat66811.2025.11181948,Intelligent Automation of Network Security Operations via Intention-Driven Agents and Large Language Models
+R0515,IEEE,2026,10.1109/icsseecc69062.2026.11722049,https://doi.org/10.1109/icsseecc69062.2026.11722049,Improving Generalization of Autonomous SOC Agents through Adversarial Co-Evolutionary Reinforcement Learning
+R0516,IEEE,2026,10.1109/icoici69824.2026.11723493,https://doi.org/10.1109/icoici69824.2026.11723493,Hierarchical Multi-Agent Systems for Automated Vulnerability Assessment: A Comparative Study of Agentic Architecture in Large Language Model Driven Penetration Testing and Multi-Tool Scanning
+R0517,IEEE,2025,10.1109/lcn65610.2025.11146384,https://doi.org/10.1109/lcn65610.2025.11146384,Agentic Generative AI for Automation of Cyber Security Attack Chains in Tactical MANETs
+R0518,IEEE,2026,10.1109/icsseecc69062.2026.11722287,https://doi.org/10.1109/icsseecc69062.2026.11722287,LLM-Driven Intelligent Penetration Testing with MCP-Enabled Security Tool Orchestration for Automated Vulnerability Assessment
+R0520,IEEE,2026,10.1109/bigdatasecurity69476.2026.00009,https://doi.org/10.1109/bigdatasecurity69476.2026.00009,A Four-Axis Systematization of AI and Cybersecurity in the Era of Large Language Models
+R0522,IEEE,2025,10.1109/cns66487.2025.11195050,https://doi.org/10.1109/cns66487.2025.11195050,iThelma: An Autonomous LLM Agent for Cyber Threat Hunting via Playbook-Driven Intelligence
+R0523,IEEE,2026,10.1109/cns69863.2026.11720875,https://doi.org/10.1109/cns69863.2026.11720875,MaLO: Multi-agent LLM Operations for Autonomous Security
+R0524,IEEE,2026,10.1109/ciit68512.2026.11731564,https://doi.org/10.1109/ciit68512.2026.11731564,Classification and Analysis of Open-Source Gen-AI Penetration Testing Tools
+R0526,IEEE,2024,10.1109/icbase63199.2024.10762654,https://doi.org/10.1109/icbase63199.2024.10762654,LLMSQLi: A Black-Box Web SQLi Detection Tool Based on Large Language Model
+R0531,IEEE,2026,10.1109/icaita71179.2026.11736928,https://doi.org/10.1109/icaita71179.2026.11736928,A Workflow-Constrained and Retrieval-Augmented LLM Framework for Automated Penetration Testing
+R0532,IEEE,2025,10.1109/icoco67189.2025.11334120,https://doi.org/10.1109/icoco67189.2025.11334120,The cyber kill chain for autonomous AI agents
+R0533,IEEE,2024,10.1109/bigdata62323.2024.10825007,https://doi.org/10.1109/bigdata62323.2024.10825007,Generating Phishing Attacks and Novel Detection Algorithms in the Era of Large Language Models
+R0535,IEEE,2026,10.1109/icassp55912.2026.11462697,https://doi.org/10.1109/icassp55912.2026.11462697,PenPlan-PDDL: A Multi-Agent Framework for Automated Penetration Testing Planning With PDDL-Based Verification
+R0536,IEEE,2026,10.1109/mipro70003.2026.11592043,https://doi.org/10.1109/mipro70003.2026.11592043,Agentic Language Models for Vulnerability-Based Cyber Range Scenario Generation
+R0539,IEEE,2025,10.1109/cyberc66434.2025.00040,https://doi.org/10.1109/cyberc66434.2025.00040,LD-CIPHER: an LLM Multi-agent Framework for Lightweight Autonomous Solutions to CTF Challenges
+R0552,IEEE,2026,10.1109/ccsb71176.2026.11716413,https://doi.org/10.1109/ccsb71176.2026.11716413,MAM-PT: A Memory-Augmented Middleware for Enhancing Automated Penetration Testing
+R0553,IEEE,2026,10.1109/ccsb71176.2026.11716348,https://doi.org/10.1109/ccsb71176.2026.11716348,SecOps-Agent: Policy-Grounded LLM-Assisted Security Incident Response for Production Environments
+R0559,IEEE,2025,10.1109/isas66241.2025.11101733,https://doi.org/10.1109/isas66241.2025.11101733,"A Context-Aware, AI-Driven Load Balancing Framework for Incident Escalation in SOCs"
+R0560,IEEE,2026,10.1109/ic3ina72033.2026.11714886,https://doi.org/10.1109/ic3ina72033.2026.11714886,Toward Trustworthy AI Helpdesk: A Multi-Agent Architecture for Cybersecurity Incident Pre-Triage
+R0564,IEEE,2026,10.1109/etfa68377.2026.11725049,https://doi.org/10.1109/etfa68377.2026.11725049,Zero-Shot Cyberattack Classification in Industrial Control Systems Using Tool-Augmented Large Language Models
+R0566,IEEE,2025,10.1109/globecom59602.2025.11432499,https://doi.org/10.1109/globecom59602.2025.11432499,Enhancing 6G Network Resilience through HORSE’s LLM Agent-Based Security Mechanisms
+R0573,IEEE,2026,10.1109/iseae69422.2026.11544637,https://doi.org/10.1109/iseae69422.2026.11544637,ProtocolFuzz-Agents: Multi-Agent Semantic Fuzzing and State-Aware Exploitation Discovery for Unknown Network Protocols
+R0583,IEEE,2026,10.1109/icassp55912.2026.11462759,https://doi.org/10.1109/icassp55912.2026.11462759,Debatecti: Enhancing ATT&CK Technique Identification in CTI Reports Via a Role-Specialized Multi-Agent Debate
+R0587,IEEE,2026,10.1109/iccsdfai70505.2026.11647906,https://doi.org/10.1109/iccsdfai70505.2026.11647906,AI as a tool for cyber attacks
+R0596,IEEE,2025,10.1109/scse65633.2025.11031059,https://doi.org/10.1109/scse65633.2025.11031059,Integrating Large Language Models for Automated Vulnerability Scanning and Reporting in Network Hosts
+R0605,IEEE,2026,10.1109/eitce70137.2026.11634569,https://doi.org/10.1109/eitce70137.2026.11634569,LLM-Agent Assisted Black-Box Detection of IDOR/BOLA via Multi-Role Differential Validation
+R0608,IEEE,2026,10.1109/acdsa67686.2026.11468240,https://doi.org/10.1109/acdsa67686.2026.11468240,Transforming Cybersecurity Research: AI as Our Research Assistant in Academia
+R0613,IEEE,2026,10.1109/idss69894.2026.11691499,https://doi.org/10.1109/idss69894.2026.11691499,When Will the Next Attack Start? Calibrated Time-Window Prediction Using Multi-Agent LLMs
+R0614,IEEE,2025,10.1109/lcn65610.2025.11146337,https://doi.org/10.1109/lcn65610.2025.11146337,Designing a Maritime Cybersecurity Risk Intelligence Model with Generative AI and Real-Time Interviews
+R0615,IEEE,2025,10.1109/itcem68692.2025.00031,https://doi.org/10.1109/itcem68692.2025.00031,Research on AIGC-Based Vulnerability Detection and Repair Systems
+R0619,IEEE,2026,10.1109/is71416.2026.11727250,https://doi.org/10.1109/is71416.2026.11727250,Causal Reasoning Framework for 6G Network Security
+R0626,IEEE,2026,10.1109/icassp55912.2026.11463278,https://doi.org/10.1109/icassp55912.2026.11463278,ThreatSage: A Modular Benchmark for LLM-Orchestrated Blue Team Defense Operations
+R0630,IEEE,2024,10.1109/icngn63705.2024.10871716,https://doi.org/10.1109/icngn63705.2024.10871716,Large Language Model-enabled Vulnerability Investigation: A Review
+R0637,IEEE,2026,10.1109/etfa68377.2026.11724775,https://doi.org/10.1109/etfa68377.2026.11724775,Toward Reliable Industrial CVE Profiling with LLMs: Comparing Prompt-Based and Workflow-Based Guardrails
+R0638,IEEE,2025,10.1109/cogmi67134.2025.00059,https://doi.org/10.1109/cogmi67134.2025.00059,Automated Threat Emulation Framework with LLMs for Cyber Physical Systems
+R0645,IEEE,2026,10.1109/ijcnn69854.2026.11728546,https://doi.org/10.1109/ijcnn69854.2026.11728546,XSSplore: A Tree-Structured Prompting and Actor-critic Framework for Autonomous Red Teaming XSS Payload Generation
+R0647,IEEE,2026,10.1109/icetics69505.2026.11651085,https://doi.org/10.1109/icetics69505.2026.11651085,A Multi-Agent GenAI Framework for Ethical Cloud Security Automation
+R0655,IEEE,2026,10.1109/cscwd68734.2026.11582013,https://doi.org/10.1109/cscwd68734.2026.11582013,ShadowPen: Synergizing Human Strategy with Proactive Shadow Agent for XSS Testing
+R0659,IEEE,2024,10.1109/air63653.2024.00015,https://doi.org/10.1109/air63653.2024.00015,Generative AI-Based Tool for Brute Forcing IoT Devices' Default Credentials
+R0660,IEEE,2026,10.1109/etfa68377.2026.11725037,https://doi.org/10.1109/etfa68377.2026.11725037,VISOR: Automated Vulnerability Assessment of Software Repositories
+R0661,IEEE,2026,10.1109/naecon70028.2026.11675755,https://doi.org/10.1109/naecon70028.2026.11675755,Analyzing Structural and Semantic Barriers to Automated Adversary Emulation in Active Directory
+R0663,IEEE,2026,10.1109/icufn69619.2026.11628084,https://doi.org/10.1109/icufn69619.2026.11628084,HG-Probe: A Safety-Bounded Evidence Layer for LLM-Guided Web/API Security Testing
+R0664,IEEE,2026,10.1109/icedeg70169.2026.11695423,https://doi.org/10.1109/icedeg70169.2026.11695423,LLM-Powered Brute Force Attacks: An Iterative SSDLC Approach for Authentication Process Evasion
+R0668,IEEE,2025,10.1109/iceti4t63625.2025.11131697,https://doi.org/10.1109/iceti4t63625.2025.11131697,SheildSentry: Linux Auditing with Gen.AI
+R0669,IEEE,2026,10.1109/eucnc/6gsummit68295.2026.11577395,https://doi.org/10.1109/eucnc/6gsummit68295.2026.11577395,A Security Closed Loop-based Framework for Addressing Security Challenges in 6G Networks
+R0672,IEEE,2026,10.1109/compsac69091.2026.00460,https://doi.org/10.1109/compsac69091.2026.00460,LabOrchestrator: An AI Framework for End-to-End Security in Medical Research Environments
+R0677,IEEE,2026,10.1109/icin69025.2026.11481799,https://doi.org/10.1109/icin69025.2026.11481799,An LLM-Driven Framework for Image-Based Mininet Topology Generation with Intelligent Security Response
+R0684,IEEE,2026,10.1109/icnc68183.2026.11416895,https://doi.org/10.1109/icnc68183.2026.11416895,AI-enabled Cybersecurity in the Internet of Things
+R0693,IEEE,2026,10.1109/dsn-s70715.2026.00062,https://doi.org/10.1109/dsn-s70715.2026.00062,Agentic Reinforcement Learning for Adaptive Moving Target Defense in Cyber-Physical Systems
+R0089,ACM,2026,10.1145/3750555.3811881,https://doi.org/10.1145/3750555.3811881,Towards Agentic AI for Access Control in Cyber-infrastructures: Exploring the Security and Human Factors: [BlueSky Paper]
+R0422,ACM,2026,10.1145/3801438.3803160,https://doi.org/10.1145/3801438.3803160,"A Review of Large Language Models for Cybersecurity Defense: Core Capabilities, Application Practices, and Challenges"
+R0593,ACM,2023,10.1145/3583740.3626809,https://doi.org/10.1145/3583740.3626809,Net-GPT: A LLM-Empowered Man-in-the-Middle Chatbot for Unmanned Aerial Vehicle
+R0017,Springer,2025,10.1007/978-981-96-9908-7_39,https://doi.org/10.1007/978-981-96-9908-7_39,Automated Penetration Testing Through Hierarchical PPO with Large Language Model Enhancement
+R0019,Springer,2026,10.1007/978-3-032-16092-8_16,https://doi.org/10.1007/978-3-032-16092-8_16,Short Paper: Evaluating the Capabilities of AI-Based Penetration Testing Tools
+R0022,Springer,2026,10.1007/978-3-032-02725-2_5,https://doi.org/10.1007/978-3-032-02725-2_5,Penetration Testing with AI: Case Studies on LLM and RL-Based Attack Agents
+R0038,Springer,2026,10.1007/978-3-032-16165-9_7,https://doi.org/10.1007/978-3-032-16165-9_7,Leveraging Large Language Models in Post-exploitation: Navigating the Cyber Kill Chain with AI-Driven Tactics
+R0054,Springer,2026,10.1007/978-981-92-0378-9_17,https://doi.org/10.1007/978-981-92-0378-9_17,SecKQL-Agent: A Real-World APT29 Events Benchmark and Framework for Reliable Text-to-KQL in Security Analytics
+R0091,Springer,2026,10.1007/978-3-032-18860-1_7,https://doi.org/10.1007/978-3-032-18860-1_7,Secure Agentic Reinforcement Learning for LLM-Driven SaaS Systems
+R0138,Springer,2026,10.1007/978-981-95-3058-8_36,https://doi.org/10.1007/978-981-95-3058-8_36,Multi-agent Collaborative Framework with Few-Shot CoT for Threat Detection
+R0213,Springer,2026,10.1007/978-3-032-10486-1_33,https://doi.org/10.1007/978-3-032-10486-1_33,Using LLM Agents for Data Integration in Cybersecurity Incidents
+R0215,Springer,2026,10.1007/978-981-95-1361-1_45,https://doi.org/10.1007/978-981-95-1361-1_45,"An Intelligent Plug-In Playable Orchestration Model that Combines Gen-AI Prompting, RAG and Agentic AI for Efficient Cybersecurity Operations"
+R0262,Springer,2026,10.1007/978-981-96-7545-6_32,https://doi.org/10.1007/978-981-96-7545-6_32,Toward Hands-Free Threat Detection: A Voice-Activated Framework for Automated Penetration Testing
+R0355,Springer,2026,10.1007/978-3-032-16764-4_7,https://doi.org/10.1007/978-3-032-16764-4_7,SEPTA: Self-Evolving PenTester Agent
+R0375,Springer,2024,10.1007/978-981-97-5606-3_19,https://doi.org/10.1007/978-981-97-5606-3_19,PTGroup: An Automated Penetration Testing Framework Using LLMs and Multiple Prompt Chains
+R0376,Springer,2026,10.1007/978-3-032-19681-1_1,https://doi.org/10.1007/978-3-032-19681-1_1,Turning AI Against AI: The Role of Agentic AI in Detecting and Mitigating AI Generated Cyber Attacks
+R0393,Springer,2026,10.1007/978-3-032-22545-0_26,https://doi.org/10.1007/978-3-032-22545-0_26,WebHunter: An LLM-Agent with Exploit Planning and Tool Collaboration for Automated SQL Injection
+R0418,Springer,2026,10.1007/978-3-032-10489-2_36,https://doi.org/10.1007/978-3-032-10489-2_36,Evaluating AI Agents for Cyber Defense: A Comparison of Deep Reinforcement Learning and LLM Approaches
+R0445,Springer,2026,10.1007/978-3-032-22545-0_7,https://doi.org/10.1007/978-3-032-22545-0_7,"APT-Agent: A Training-Free, Unsupervised, LLM-Based Multi-agent Framework for Interpretable Advanced Persistent Threat Detection"
+R0450,Springer,2026,10.1007/978-3-032-28997-1_30,https://doi.org/10.1007/978-3-032-28997-1_30,Automatic Assessment of Node Compromise Risks in Critical Infrastructures via a Multi-stage Uncertainty Reduction Model Using LLMs
+R0453,Springer,2026,10.1007/978-3-032-08649-5_2,https://doi.org/10.1007/978-3-032-08649-5_2,Leveraging Generative AI for Proactive Security and Automated Remediation in Cloud-Native CI/CD Pipelines
+R0460,Springer,2025,10.1007/s10586-025-05721-2,https://doi.org/10.1007/s10586-025-05721-2,Leveraging Intra- and Inter-References in vulnerability detection using Multi-Agent collaboration based on LLMs
+R0487,Springer,2026,10.1007/s10489-026-07386-9,https://doi.org/10.1007/s10489-026-07386-9,A systematic evaluation of large language models for autonomous cyber defense
+R0755,Springer,2024,10.1007/s11416-024-00529-x,https://doi.org/10.1007/s11416-024-00529-x,Next gen cybersecurity paradigm towards artificial general intelligence: Russian market challenges and future global technological trends
+R0013,other,2026,10.1016/j.pmcj.2026.102271,https://doi.org/10.1016/j.pmcj.2026.102271,Design and implementation of IoT intrusion detection centric agentic AI with auxiliary conversational capabilities
+R0015,other,2026,10.1016/j.eswa.2025.129987,https://doi.org/10.1016/j.eswa.2025.129987,Building adaptative and transparent cyber agents with local language models
+R0031,other,2026,,,AI-Augmented Human Decision-Making in Secure Space Operations
+R0056,other,2025,10.1080/07366981.2024.2439628,https://doi.org/10.1080/07366981.2024.2439628,EMPOWERING RED TEAMS WITH GENERATIVE AI: TRANSFORMING PENETRATION TESTING THROUGH ADAPTIVE INTELLIGENCE
+R0073,other,2025,,,Advancing Ethical Hacking with AI: A Linux-Based Experimental Study
+R0082,other,2026,10.18293/seke2026-081,https://doi.org/10.18293/seke2026-081,SAMSARA: Architecture-aware LLM-Agentic Vulnerability Detection for Microservices
+R0085,other,2025,10.23919/fruct67853.2025.11239079,https://doi.org/10.23919/fruct67853.2025.11239079,"Open-Source Large Language Model Frameworks for Automated Penetration Testing: Opportunities, Challenges, and Solutions"
+R0104,other,2026,10.5220/0014598400004052,https://doi.org/10.5220/0014598400004052,Generative AI and LLMs in Cybersecurity: Literature Review and Future Research Directions
+R0108,other,2025,10.1016/j.comnet.2025.111162,https://doi.org/10.1016/j.comnet.2025.111162,Design and evaluation of an Autonomous Cyber Defence agent using DRL and an augmented LLM
+R0124,other,2026,10.11999/jeit250873,https://doi.org/10.11999/jeit250873,AutoPenGPT: Drift-Resistant Penetration Testing Driven by Search-Space Convergence and Dependency Modeling
+R0168,other,2026,10.1016/j.cose.2026.104988,https://doi.org/10.1016/j.cose.2026.104988,Debapt: Ontology-driven multi-agent debate for APT adversary profile construction from cyber threat intelligence
+R0178,other,2026,10.3778/j.issn.1002-8331.2506-0336,https://doi.org/10.3778/j.issn.1002-8331.2506-0336,Review on Application of Satellite Network Penetration Testing; [卫星网络渗透测试应用研究综述]
+R0179,other,2025,10.23919/softcom66362.2025.11197348,https://doi.org/10.23919/softcom66362.2025.11197348,Agent-Based AI Approach to Security in IoT Systems Leveraging Genai
+R0183,other,2026,10.1016/j.procs.2026.08.293,https://doi.org/10.1016/j.procs.2026.08.293,Absolute Zero Reasoning for Autonomous Penetration Testing: A Hybrid LLM-MCTS Framework with Action-Constrained Exploration
+R0186,other,2025,10.1142/s0219622025501111,https://doi.org/10.1142/s0219622025501111,LASR: A Novel Framework for Industrial Information Security Range Based on Large Models
+R0187,other,2026,10.1016/j.eswa.2026.133284,https://doi.org/10.1016/j.eswa.2026.133284,PenExpert: A multi-agent hybrid LLM–expert system framework for autonomous penetration testing
+R0196,other,2025,10.5220/0013378700003899,https://doi.org/10.5220/0013378700003899,GAI-Driven Offensive Cybersecurity: Transforming Pentesting for Proactive Defence
+R0202,other,2026,10.32604/cmc.2026.083550,https://doi.org/10.32604/cmc.2026.083550,A Large Language Model-Driven Autonomous Framework for Intelligent Cyber Threat Detection and Response
+R0220,other,2024,10.1016/j.procs.2024.11.094,https://doi.org/10.1016/j.procs.2024.11.094,Application of Generative Artificial Intelligence in Minimizing Cyber Attacks on Vehicular Networks
+R0244,other,2026,10.11999/jeit250947,https://doi.org/10.11999/jeit250947,"Key Technologies for Low-Altitude Intelligent Networks: Architecture, Security, and Optimization; [低空智联网架构、安全与优化关键技术]"
+R0246,other,2025,10.2118/229540-ms,https://doi.org/10.2118/229540-ms,"Prompting Autonomous Agents and LLMs in Energy Operations, Efficiency Gains or Hidden Liabilities?"
+R0256,other,2026,10.5220/0015049100004015,https://doi.org/10.5220/0015049100004015,Agentic RAG for Cyber Threat Intelligence
+R0268,other,2025,,,CrawLLMentor: An LLM-Powered Tool to Assist Pen Testers in Identifying Business Logic Vulnerabilities
+R0275,other,2026,10.1016/j.eswa.2026.132546,https://doi.org/10.1016/j.eswa.2026.132546,AutoWAFuzzer: An adaptive framework for web application firewall penetration testing with multi-agent system and RAG-enabled reinforcement learning
+R0285,other,2026,10.1142/s1793351x26450078,https://doi.org/10.1142/s1793351x26450078,From Hardware to Semantic Intelligence: LLM-Enhanced Ontology Engineering and Agentic Maintenance for Explainable Cybersecurity
+R0325,other,2026,10.1016/j.comnet.2026.112556,https://doi.org/10.1016/j.comnet.2026.112556,Hierarchical multi-agent AI framework for cybersecurity in cyber–physical systems
+R0338,other,2025,10.1016/j.asoc.2025.112905,https://doi.org/10.1016/j.asoc.2025.112905,Unknown web attack threat detection based on large language model
+R0401,other,2026,10.1080/1206212x.2026.2726979,https://doi.org/10.1080/1206212x.2026.2726979,"Never trust, always verify: a zero trust security framework for internet of robotic things ecosystems"
+R0434,other,2026,10.1016/j.inffus.2025.103731,https://doi.org/10.1016/j.inffus.2025.103731,PTFusion: LLM-driven context-aware knowledge fusion for web penetration testing
+R0472,other,2026,10.1142/s0219649226500504,https://doi.org/10.1142/s0219649226500504,Agentic AI for Offensive Security: LLM-guided Autonomous Red Teaming in a Limited Cyber-range Environment
+R0481,other,2025,10.5220/0013406000003928,https://doi.org/10.5220/0013406000003928,CyberGuardian 2: Integrating LLMs and Agentic AI Assistants for Securing Distributed Networks
+R0498,other,2026,10.1016/j.inffus.2025.103941,https://doi.org/10.1016/j.inffus.2025.103941,"Security of LLM-based agents regarding attacks, defenses, and applications: A comprehensive survey"
+R0507,other,2026,10.23919/cycon70911.2026.11609433,https://doi.org/10.23919/cycon70911.2026.11609433,Leveraging Agentic AI for loT Security Operations
+R0509,other,2026,10.1016/j.comnet.2026.112349,https://doi.org/10.1016/j.comnet.2026.112349,Towards generic defensive cyber agents: Leveraging large language models and RAG-based few-shot learning
+R0569,other,2026,10.23919/icact68090.2026.11431400,https://doi.org/10.23919/icact68090.2026.11431400,Adaptive Retrieval Agents for Factual and Cost-Aware Cyber Threat Intelligence Summarization
+R0718,other,2024,10.1016/j.cose.2024.104016,https://doi.org/10.1016/j.cose.2024.104016,A survey of large language models for cyber threat detection
+R0726,other,2025,10.1016/j.comnet.2025.111501,https://doi.org/10.1016/j.comnet.2025.111501,A chit-chat between Llama 2 and ChatGPT for the automated creation of exploits
+R0747,other,2021,10.1016/j.eswa.2021.116198,https://doi.org/10.1016/j.eswa.2021.116198,The rise of ransomware: Forensic analysis for windows based ransomware attacks
+R0758,other,2025,10.1016/j.telpol.2025.102976,https://doi.org/10.1016/j.telpol.2025.102976,Transforming cybersecurity with agentic AI to combat emerging cyber threats
+R0773,other,2022,10.1016/j.cose.2022.102723,https://doi.org/10.1016/j.cose.2022.102723,Cross-domain alert correlation methodology for industrial control systems
+R0775,other,2026,10.1016/j.comnet.2026.112540,https://doi.org/10.1016/j.comnet.2026.112540,MCP-driven real-time security monitoring: A hybrid LLM and behavior-aware framework for temporal attack detection and severity assessment
+R0777,other,2026,10.1016/j.array.2026.100843,https://doi.org/10.1016/j.array.2026.100843,Towards adaptive and continuous offensive security: A comprehensive survey of AI driven threat validation techniques
+R0784,other,2026,10.67620/ajousci.240001,https://doi.org/10.67620/ajousci.240001,"THE DUAL ROLE OF LARGE LANGUAGE MODELS IN CYBERSECURITY: THREATS, DEFENSES, AND RESEARCH DIRECTIONS"
