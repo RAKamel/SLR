@@ -566,6 +566,15 @@ def main(argv=None):
     if args.sample < 0:
         parser.error("--sample must be nonnegative")
     qa = read_sheet(args.extraction, "fulltext_qa", ("id", "retrieved (Y/N)"))
+    status_csv = ROOT / "data/screening/record_status.csv"  # build_flow.py output; keep only PRISMA "sought" reports
+    if status_csv.exists():
+        with open(status_csv, encoding="utf-8") as fh:
+            sought = {r["id"] for r in csv.DictReader(fh)
+                      if r["stage"] in ("not_retrieved", "excluded_ft", "included")}
+        dropped = [i for i in qa if i not in sought]
+        qa = {i: row for i, row in qa.items() if i in sought}
+        print(f"Kept {len(qa)} sought reports; dropped {len(dropped)} fulltext_qa rows not sought "
+              "(title/abstract excluded or duplicate)", flush=True)
     corpus = read_sheet(args.corpus, "corpus", ("id", "title", "year", "venue", "doc_type",
                                                "doi", "abstract", "source_db"))
     records, skipped = join_records(qa, corpus)

@@ -18,19 +18,22 @@
  "screened": 712,
  "excluded_title_abstract": 327,
  "sought_for_retrieval": 385,
- "not_retrieved": 337,
- "assessed_full_text": 48,
+ "not_retrieved": 243,
+ "assessed_full_text": 142,
  "excluded_full_text_reasons": {
-  "EC1: no LLM / foundation-model component": 1,
-  "EC2: LLM used only as a classifier, detector or text generator (not agentic)": 2
+  "EC1: no LLM / foundation-model component": 2,
+  "EC2: LLM used only as a classifier, detector or text generator (not agentic)": 16,
+  "EC4: not a cybersecurity-operations task": 10
  },
- "included": 51,
+ "included": 125,
  "citation_searching_sought": 26,
- "citation_searching_not_retrieved": 19,
- "citation_searching_assessed": 7,
+ "citation_searching_not_retrieved": 9,
+ "citation_searching_assessed": 17,
  "citation_searching_excluded_reasons": {
+  "EC2: LLM used only as a classifier, detector or text generator (not agentic)": 4,
+  "EC4: not a cybersecurity-operations task": 1,
   "EC5: not peer-reviewed, not a paper, or not in English": 1
  },
- "included_studies": 50,
+ "included_studies": 124,
  "_status_revision1": "Derived by scripts/build_flow.py from the author's title/abstract screens (rescreen_v2/v3) and fulltext_qa in extraction_v2.xlsx. 'included' counts reports; 'included_studies' counts studies (report families merged)."
 }
