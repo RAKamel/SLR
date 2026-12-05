@@ -443,7 +443,7 @@ def summary(path, logs, date, n_targets, n_all, host_blocks):
 
 
 def run(date, only, workers):
-    src = FT / "version_candidates_2026-11-19.csv"
+    src = FT / __import__("os").environ.get("SLR_CANDIDATES", "version_candidates_2026-11-19.csv")  # later discovery runs
     with open(src, encoding="utf-8-sig", newline="") as fh:
         allrows = list(csv.DictReader(fh))
     by = {}

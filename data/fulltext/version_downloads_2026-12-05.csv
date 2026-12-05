@@ -1,0 +1,31 @@
+id,doi,chosen_source,version_type,url_or_path,status,reason,saved_path,sha256,pages,title_sim_page1
+R0031,,openalex,published,https://ceur-ws.org/Vol-4256/XR4CE_paper_13.pdf,ok,title match; text written: text+text_pages,data/fulltext/recovered/R0031.pdf,43e6646c9d363309948b23f7b338c249e59a8bcdff58dc66b07b9d8bcce622b2,6,1.0
+R0041,10.1109/isdfs69419.2026.11458922,openalex,preprint,https://avesis.maltepe.edu.tr/publication/details/571c305f-4006-4695-ae7c-0f720afa1cc2/oai,blocked,"html landing page, not a pdf (text/html; charset=utf-8) (1 candidate(s) tried)",,,,
+R0043,10.1109/noms69089.2026.11668188,arxiv,preprint,http://arxiv.org/abs/2611.25809v2,ok,title match; text written: text+text_pages,data/fulltext/preprints/R0043.pdf,57db9aa1102080b04d441f30b5e67570c4f27fbd927bf95f07db5751df416550,6,1.0
+R0073,,openalex,published,https://ceur-ws.org/Vol-3962/paper7.pdf,ok,title match; text written: text+text_pages,data/fulltext/recovered/R0073.pdf,813c55c2893673d24abc894db67a36b25be2c9a9017771e752f26fff0d487862,14,1.0
+R0089,10.1145/3750555.3811881,openalex,published,https://doi.org/10.1145/3750555.3811881,blocked,http 403 (1 candidate(s) tried),,,,
+R0104,10.5220/0014598400004052,openalex,published,https://doi.org/10.5220/0014598400004052,blocked,"html landing page, not a pdf (text/html; charset=utf-8) (1 candidate(s) tried)",,,,
+R0108,10.1016/j.comnet.2025.111162,openalex,preprint,https://doi.org/10.2139/ssrn.5076836,blocked,http 403 (1 candidate(s) tried),,,,
+R0168,10.1016/j.cose.2026.104988,openalex,published,https://doi.org/10.1016/j.cose.2026.104988,blocked,html/challenge page (text/html;charset=utf-8) (1 candidate(s) tried),,,,
+R0183,10.1016/j.procs.2026.08.293,openalex,published,https://doi.org/10.1016/j.procs.2026.08.293,blocked,html/challenge page (text/html;charset=utf-8) (1 candidate(s) tried),,,,
+R0196,10.5220/0013378700003899,openalex,published,https://doi.org/10.5220/0013378700003899,blocked,"html landing page, not a pdf (text/html; charset=utf-8) (1 candidate(s) tried)",,,,
+R0202,10.32604/cmc.2026.083550,openalex,published,https://www.techscience.com/cmc/online/detail/27567/pdf,blocked,"html landing page, not a pdf (text/html; charset=utf-8) (1 candidate(s) tried)",,,,
+R0220,10.1016/j.procs.2024.11.094,openalex,published,https://doi.org/10.1016/j.procs.2024.11.094,blocked,html/challenge page (text/html;charset=utf-8) (1 candidate(s) tried),,,,
+R0245,10.1109/icmcis64378.2025.11047951,openalex,preprint,https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.175693745.57950884/v1,blocked,http 403 (1 candidate(s) tried),,,,
+R0254,10.1109/bigdata62323.2024.10825681,openalex,preprint,https://zenodo.org/records/17117028,blocked,"html landing page, not a pdf (text/html; charset=utf-8) (1 candidate(s) tried)",,,,
+R0256,10.5220/0015049100004015,openalex,published,https://doi.org/10.5220/0015049100004015,blocked,"html landing page, not a pdf (text/html; charset=utf-8) (1 candidate(s) tried)",,,,
+R0273,10.1109/cyber-ai66431.2025.11233640,openalex,preprint,https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176590741.16321261/v1,blocked,http 403 (1 candidate(s) tried),,,,
+R0325,10.1016/j.comnet.2026.112556,openalex,published,https://www.sciencedirect.com/science/article/pii/S1389128626005682/pdf,blocked,http 403 (1 candidate(s) tried),,,,
+R0398,10.1109/icrteect67512.2025.11448772,openalex,preprint,https://zenodo.org/records/21536800,blocked,"html landing page, not a pdf (text/html; charset=utf-8) (1 candidate(s) tried)",,,,
+R0422,10.1145/3801438.3803160,openalex,published,https://doi.org/10.1145/3801438.3803160,blocked,http 403 (1 candidate(s) tried),,,,
+R0453,10.1007/978-3-032-08649-5_2,openalex,preprint,https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.175607181.10205032,blocked,http 403 (1 candidate(s) tried),,,,
+R0481,10.5220/0013406000003928,openalex,published,https://doi.org/10.5220/0013406000003928,blocked,"html landing page, not a pdf (text/html; charset=utf-8) (2 candidate(s) tried)",,,,
+R0507,10.23919/cycon70911.2026.11609433,openalex,preprint,https://orbilu.uni.lu/bitstream/10993/69764/1/cycon26.pdf,failed,network SSLError (1 candidate(s) tried),,,,
+R0553,10.1109/ccsb71176.2026.11716348,openalex,preprint,https://doi.org/10.20944/preprints202609.1017.v1,blocked,http 403 (1 candidate(s) tried),,,,
+R0596,10.1109/scse65633.2025.11031059,openalex,accepted,https://rgu-repository.worktribe.com/file/2885925/1/SANDARUWAN%202025%20Integrating%20large%20language%20models%20%28AAM%29,blocked,http 403 (1 candidate(s) tried),,,,
+R0619,10.1109/is71416.2026.11727250,openalex,preprint,https://zenodo.org/records/24405746/files/paper_70%20(1).pdf,ok,title match; text written: text+text_pages,data/fulltext/preprints/R0619.pdf,fd2d8532a24f9f28e43827631a389c428c56122434f2aae8d46226a977923c09,8,1.0
+R0718,10.1016/j.cose.2024.104016,openalex,preprint,https://doi.org/10.2139/ssrn.4799845,blocked,http 403 (1 candidate(s) tried),,,,
+R0726,10.1016/j.comnet.2025.111501,openalex,published,https://doi.org/10.1016/j.comnet.2025.111501,blocked,http 403 (2 candidate(s) tried),,,,
+R0758,10.1016/j.telpol.2025.102976,openalex,published,https://doi.org/10.1016/j.telpol.2025.102976,blocked,http 403 (2 candidate(s) tried),,,,
+R0773,10.1016/j.cose.2022.102723,openalex,accepted,https://www.sciencedirect.com/science/article/am/pii/S0167404822001183,blocked,"html landing page, not a pdf (text/html; charset=utf-8) (2 candidate(s) tried)",,,,
+R0777,10.1016/j.array.2026.100843,openalex,published,https://doi.org/10.1016/j.array.2026.100843,blocked,html/challenge page (text/html;charset=utf-8) (1 candidate(s) tried),,,,
