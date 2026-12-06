@@ -106,7 +106,9 @@ def tex(d, status):
          ('side', 'ftex', excl(d.get('excluded_full_text_reasons'))),
          ('cmain', 'cassessed', ['Reports assessed for eligibility', f'(n = {g("citation_searching_assessed")})']),
          ('cside', 'cftex', excl(d.get('citation_searching_excluded_reasons')))],
-        [('main', 'included', ['Studies included in review', f'(n = {g("included")})'])]]
+        [('main', 'included', ['Studies included in review', f'(n = {g("included")})'] if d.get('included_studies') is None
+          else [f'Studies included in review (n = {g("included_studies")})',
+                f'Reports of included studies (n = {g("included")})'])]]  # PRISMA 2020: studies vs reports
     x = {'phase': -2.25, 'main': 0.0, 'side': 4.1, 'cmain': 8.2, 'cside': 12.3}  # box = 3.4cm text + 2 x 1.5mm
     # ponytail: row height is estimated from character counts (26 chars/line at \footnotesize); widen GAP if boxes touch
     height = lambda lines: sum(math.ceil(max(1, len(l.replace(IND, '  '))) / 26) for l in lines) * 0.36 + 0.35
