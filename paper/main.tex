@@ -1,5 +1,5 @@
 % DAI 701 systematic-review manuscript.
-\documentclass[manuscript,screen]{acmart}
+\documentclass[sigconf,screen,nonacm]{acmart} % ACM conference layout; nonacm drops the placeholder venue/copyright
 
 % Course paper: switch off the ACM rights and reference-format boilerplate.
 \setcopyright{none}
@@ -89,6 +89,7 @@ None.
 \bibliography{refs,included_studies,background_refs,selected_refs}
 
 \appendix
+\onecolumn % sigconf is two-column; longtable appendices need one column
 
 \section{Search Strings}\label{app:search-strings}
 \input{sections/appendix-search-strings}
