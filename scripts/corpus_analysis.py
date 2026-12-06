@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIRM = ROOT / "data/extraction/confirm_includes.xlsx"
 EXTR = ROOT / "data/extraction/extraction_v2.xlsx"
 SECOND = ROOT / "data/extraction/second_coder_sample.xlsx"
+PRE_RECON = ROOT / "data/extraction/confirm_includes_pre_reconciliation.xlsx"
 STATUS = ROOT / "data/screening/record_status.csv"
 TABLES, FIGS = ROOT / "paper/tables", ROOT / "paper/figures"
 SUMMARY = ROOT / "review/out/analysis_summary.md"
@@ -112,7 +113,9 @@ def evidence_map(t, n):
 
 def second_coder(rows):
     sc = rows_of(SECOND, "coding")
-    mine = {r["id"]: r for r in rows}
+    # Agreement is reported BEFORE reconciliation: the author's codes as frozen on 2026-12-06,
+    # before coder_reconciliation.xlsx was applied (scripts/apply_reconciliation.py).
+    mine = {r["id"]: r for r in rows_of(PRE_RECON, "confirm")} if PRE_RECON.exists() else {r["id"]: r for r in rows}
     out = ["| Field | n | Exact match | po | κ |", "|---|---|---|---|---|"]
     allex = alln = 0
     for f in CODED:
