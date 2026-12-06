@@ -129,7 +129,8 @@ def study_references():
 def qa_table(included, references):
     lines = [
         r"\begin{longtable}{@{}lp{0.40\textwidth}ccccc@{}}",
-        r"\caption{Quality-assessment scores for the 60 included studies.}\label{tab:qa-scores}\\",
+        f"\\caption{{Quality-assessment scores for the {len(included)} included reports "
+        r"(Y = 1, P = 0.5, N = 0).}\label{tab:qa-scores}\\",
         r"\hline",
         r"id & First author + year & QA1 & QA2 & QA3 & QA4 & QA\_total \\",
         r"\hline",
@@ -171,20 +172,26 @@ def coding_label(field, value):
     return value
 
 
+FINAL_COLUMN = {  # table label -> final_codes column (author-confirmed codes, extraction_v2.xlsx)
+    "study_type": "study_type", "RQ1 orientation": "orientation", "RQ1 task_stage": "task_stage",
+    "RQ2 architecture": "architecture", "RQ2 adaptation": "adaptation",
+    "RQ4 code_available": "code_available", "RQ4 data_available": "data_available",
+}
+
+
 def frequency_tables(rows, included_ids):
     codes = {field: {} for field in FIELDS}
     for row in rows:
-        study_id, field = text(row["id"]), text(row["field"])
-        if study_id not in included_ids or field not in codes:
+        study_id = text(row["id"])
+        if study_id not in included_ids:
             continue
-        if study_id in codes[field]:
-            raise ValueError(f"Duplicate coding row: {study_id}, {field}")
-        final = row["your_final_code"]
-        selected = final if text(final) else row["codex_code (AI, to verify)"]
-        value = coding_label(field, selected)
-        if not value:
-            raise ValueError(f"Missing code: {study_id}, {field}")
-        codes[field][study_id] = value
+        for field in FIELDS:
+            if study_id in codes[field]:
+                raise ValueError(f"Duplicate coding row: {study_id}, {field}")
+            value = coding_label(field, row[FINAL_COLUMN[field]])
+            if not value:
+                raise ValueError(f"Missing code: {study_id}, {field}")
+            codes[field][study_id] = value
 
     lines = []
     denominator = len(included_ids)
@@ -241,7 +248,7 @@ def check_citations():
 
 def main():
     workbook = openpyxl.load_workbook(
-        ROOT / "data/extraction/extraction.xlsx", read_only=True, data_only=True
+        ROOT / "data/extraction/extraction_v2.xlsx", read_only=True, data_only=True
     )
     try:
         included = [
@@ -263,7 +270,7 @@ def main():
                 f"Expected exactly {expected_included} distinct included study IDs."
             )
         qa = qa_table(included, study_references())
-        counts = frequency_tables(sheet_records(workbook["coding_ai"]), included_ids)
+        counts = frequency_tables(sheet_records(workbook["final_codes"]), included_ids)
     finally:
         workbook.close()
     for relative, content in (

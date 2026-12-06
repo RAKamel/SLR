@@ -1,121 +1,121 @@
 # Corpus analysis summary (numbers only; regenerate with scripts/corpus_analysis.py)
 
-Included reports: 125 (source: record_status.csv + confirm_includes.xlsx)
+Included reports: 130 (source: record_status.csv + confirm_includes.xlsx)
 
 ## study_type
-- empirical: 91 (72.8%)
-- review: 20 (16.0%)
-- benchmark: 7 (5.6%)
-- conceptual: 7 (5.6%)
+- empirical: 94 (72.3%)
+- review: 21 (16.2%)
+- conceptual: 8 (6.2%)
+- benchmark: 7 (5.4%)
 
 ## task_stage
-- offensive/pentest: 62 (49.6%)
-- detection: 61 (48.8%)
-- forensics/reporting: 41 (32.8%)
-- remediation: 39 (31.2%)
-- IR planning/playbooks: 37 (29.6%)
-- threat hunting/investigation: 36 (28.8%)
-- alert triage: 26 (20.8%)
-- CTI: 24 (19.2%)
+- detection: 64 (49.2%)
+- offensive/pentest: 64 (49.2%)
+- forensics/reporting: 42 (32.3%)
+- remediation: 41 (31.5%)
+- IR planning/playbooks: 40 (30.8%)
+- threat hunting/investigation: 37 (28.5%)
+- alert triage: 27 (20.8%)
+- CTI: 24 (18.5%)
 
 ## orientation
-- defensive: 63 (50.4%)
-- dual: 39 (31.2%)
-- offensive: 23 (18.4%)
+- defensive: 66 (50.8%)
+- dual: 41 (31.5%)
+- offensive: 23 (17.7%)
 
 ## architecture
-- multi-agent: 57 (45.6%)
-- single-agent: 36 (28.8%)
-- mixed: 18 (14.4%)
-- not applicable: 14 (11.2%)
+- multi-agent: 59 (45.4%)
+- single-agent: 38 (29.2%)
+- mixed: 18 (13.8%)
+- not applicable: 15 (11.5%)
 
 ## adaptation
-- prompting: 123 (98.4%)
-- RAG: 79 (63.2%)
-- fine-tuning: 31 (24.8%)
-- RL: 15 (12.0%)
+- prompting: 128 (98.5%)
+- RAG: 83 (63.8%)
+- fine-tuning: 33 (25.4%)
+- RL: 16 (12.3%)
 
 ## code_available
-- not stated: 75 (60.0%)
-- yes (URL): 44 (35.2%)
-- no: 6 (4.8%)
+- not stated: 79 (60.8%)
+- yes (URL): 45 (34.6%)
+- no: 6 (4.6%)
 
 ## data_available
-- yes (no URL): 43 (34.4%)
-- yes (URL): 41 (32.8%)
-- not stated: 31 (24.8%)
-- no: 10 (8.0%)
+- yes (no URL): 44 (33.8%)
+- yes (URL): 43 (33.1%)
+- not stated: 33 (25.4%)
+- no: 10 (7.7%)
 
 ## autonomy_level
-- L4: 41 (32.8%)
-- L1: 28 (22.4%)
-- not determinable: 20 (16.0%)
-- L2: 18 (14.4%)
-- L3: 18 (14.4%)
+- L4: 41 (31.5%)
+- L1: 30 (23.1%)
+- not determinable: 21 (16.2%)
+- L2: 19 (14.6%)
+- L3: 19 (14.6%)
 
 ## primary_secondary
-- primary: 105 (84.0%)
-- secondary: 20 (16.0%)
+- primary: 109 (83.8%)
+- secondary: 21 (16.2%)
 
 ## Studies per year
 - 2023: 1
-- 2024: 4
-- 2025: 45
-- 2026: 75
+- 2024: 5
+- 2025: 47
+- 2026: 77
 
 ## task_by_architecture
 | task | single-agent | multi-agent | mixed | not applicable |
 |---|---|---|---|---|
-| detection | 18 | 24 | 10 | 9 |
-| alert triage | 6 | 9 | 5 | 6 |
-| threat hunting/investigation | 10 | 11 | 7 | 8 |
+| detection | 19 | 25 | 10 | 10 |
+| alert triage | 6 | 9 | 5 | 7 |
+| threat hunting/investigation | 11 | 11 | 7 | 8 |
 | CTI | 3 | 6 | 8 | 7 |
-| IR planning/playbooks | 6 | 17 | 6 | 8 |
-| remediation | 7 | 18 | 8 | 6 |
-| forensics/reporting | 13 | 13 | 8 | 7 |
-| offensive/pentest | 16 | 29 | 9 | 8 |
+| IR planning/playbooks | 8 | 18 | 6 | 8 |
+| remediation | 8 | 18 | 8 | 7 |
+| forensics/reporting | 14 | 13 | 8 | 7 |
+| offensive/pentest | 16 | 30 | 9 | 9 |
 
 ## task_by_autonomy
 | task | L0 | L1 | L2 | L3 | L4 | not determinable |
 |---|---|---|---|---|---|---|
-| detection | 0 | 19 | 9 | 7 | 12 | 14 |
-| alert triage | 0 | 8 | 6 | 2 | 3 | 7 |
-| threat hunting/investigation | 0 | 11 | 5 | 2 | 6 | 12 |
+| detection | 0 | 21 | 9 | 7 | 12 | 15 |
+| alert triage | 0 | 8 | 6 | 2 | 3 | 8 |
+| threat hunting/investigation | 0 | 11 | 6 | 2 | 6 | 12 |
 | CTI | 0 | 4 | 4 | 0 | 3 | 13 |
-| IR planning/playbooks | 0 | 10 | 5 | 5 | 6 | 11 |
-| remediation | 0 | 2 | 6 | 7 | 13 | 11 |
-| forensics/reporting | 0 | 10 | 8 | 7 | 5 | 11 |
-| offensive/pentest | 0 | 6 | 8 | 11 | 24 | 13 |
+| IR planning/playbooks | 0 | 12 | 6 | 5 | 6 | 11 |
+| remediation | 0 | 2 | 7 | 7 | 13 | 12 |
+| forensics/reporting | 0 | 11 | 8 | 7 | 5 | 11 |
+| offensive/pentest | 0 | 6 | 8 | 12 | 24 | 14 |
 
 ## task_by_orientation
 | task | defensive | offensive | dual | unclear |
 |---|---|---|---|---|
-| detection | 43 | 2 | 16 | 0 |
-| alert triage | 21 | 0 | 5 | 0 |
-| threat hunting/investigation | 26 | 0 | 10 | 0 |
+| detection | 45 | 2 | 17 | 0 |
+| alert triage | 21 | 0 | 6 | 0 |
+| threat hunting/investigation | 27 | 0 | 10 | 0 |
 | CTI | 11 | 0 | 13 | 0 |
-| IR planning/playbooks | 26 | 0 | 11 | 0 |
-| remediation | 27 | 0 | 12 | 0 |
-| forensics/reporting | 21 | 4 | 16 | 0 |
-| offensive/pentest | 3 | 23 | 36 | 0 |
+| IR planning/playbooks | 29 | 0 | 11 | 0 |
+| remediation | 28 | 0 | 13 | 0 |
+| forensics/reporting | 22 | 4 | 16 | 0 |
+| offensive/pentest | 3 | 23 | 38 | 0 |
 
-## Artifact availability (primary studies, n = 105)
-- code (URL) and data: 39
+## Artifact availability (primary studies, n = 109)
+- code (URL) and data: 40
 - code only: 1
-- data only: 37
-- neither: 28
+- data only: 39
+- neither: 29
 
 ## Quality
-- QA_total >= 3: 109 of 125 (87.2%)
-- distribution: {2.0: 2, 2.5: 14, 3.0: 40, 3.5: 39, 4: 30}
-- QA>=3 ids: R0001, R0014, R0025, R0035, R0039, R0040, R0044, R0057, R0068, R0077, R0092, R0095, R0097, R0099, R0107, R0115, R0139, R0154, R0156, R0162, R0170, R0171, R0174, R0197, R0210, R0214, R0223, R0249, R0255, R0276, R0284, R0289, R0295, R0300, R0302, R0309, R0311, R0315, R0319, R0320, R0322, R0340, R0345, R0346, R0347, R0348, R0359, R0363, R0364, R0365, R0369, R0371, R0380, R0381, R0384, R0409, R0421, R0427, R0428, R0439, R0440, R0447, R0448, R0451, R0452, R0456, R0463, R0466, R0469, R0479, R0480, R0484, R0485, R0489, R0503, R0519, R0527, R0528, R0538, R0541, R0544, R0549, R0558, R0565, R0572, R0576, R0581, R0582, R0594, R0600, R0621, R0691, R0698, R0699, R0701, R0702, R0703, R0704, R0707, R0712, R0713, R0729, R0734, R0735, R0744, R0746, R0749, R0765, R0772
+- QA_total >= 3: 112 of 130 (86.2%)
+- distribution: {1.5: 1, 2.0: 2, 2.5: 15, 3.0: 41, 3.5: 40, 4: 31}
+- QA>=3 ids: R0001, R0014, R0025, R0035, R0039, R0040, R0043, R0044, R0057, R0068, R0077, R0092, R0095, R0097, R0099, R0107, R0115, R0139, R0154, R0156, R0162, R0170, R0171, R0174, R0197, R0210, R0214, R0223, R0249, R0255, R0276, R0284, R0289, R0295, R0300, R0302, R0309, R0311, R0315, R0319, R0320, R0322, R0340, R0345, R0346, R0347, R0348, R0359, R0363, R0364, R0365, R0369, R0371, R0380, R0381, R0384, R0409, R0421, R0427, R0428, R0439, R0440, R0447, R0448, R0451, R0452, R0456, R0463, R0466, R0469, R0479, R0480, R0481, R0484, R0485, R0489, R0503, R0519, R0527, R0528, R0538, R0541, R0544, R0549, R0558, R0565, R0572, R0576, R0581, R0582, R0594, R0600, R0619, R0621, R0691, R0698, R0699, R0701, R0702, R0703, R0704, R0707, R0712, R0713, R0729, R0734, R0735, R0744, R0746, R0749, R0765, R0772
 
-- QA1: {'Y': 125}
-- QA2: {'P': 78, 'Y': 44, 'N': 3}
-- QA3: {'P': 51, 'Y': 73, 'N': 1}
-- QA4: {'Y': 96, 'N': 3, 'P': 26}
+- QA1: {'Y': 129, 'P': 1}
+- QA2: {'P': 80, 'Y': 46, 'N': 4}
+- QA3: {'P': 54, 'Y': 75, 'N': 1}
+- QA4: {'Y': 98, 'N': 3, 'P': 29}
 
-- autonomy in QA>=3 subset: {'L1': 27, 'L2': 16, 'L3': 14, 'L4': 34, 'not determinable': 18}
+- autonomy in QA>=3 subset: {'L1': 28, 'L2': 17, 'L3': 15, 'L4': 34, 'not determinable': 18}
 
 ## Second coder (human-human, 20% sample, seed 701)
 | Field | n | Exact match | po | κ |
