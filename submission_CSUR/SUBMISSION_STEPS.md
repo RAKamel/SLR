@@ -33,7 +33,7 @@ powershell -ExecutionPolicy Bypass -File scripts\build_submission.ps1
    - The AI-use statement still reads as a course log.
    - Rewrite both to match Revision 2, where all eligibility and coding judgments are yours. List each AI tool and its task, and say how you checked its output.
 5. **Cover letter.** Fill in the `[AUTHOR]` parts.
-6. **ORCIDs.** Get one for each author at orcid.org. Do not add them to the manuscript (author decision, 2026-12-21).
+6. **ORCIDs.** Get one for each author at orcid.org. Done: Rami 0000-0003-3078-2245, Ghazi 0000-0002-9661-5354, added to main.tex and the cover letter.
 7. **Check the generative-AI policy.** Read ACM's policy on generative AI tools and make sure the AI-use disclosure meets it.
 8. **Rebuild.** Run the command above and read the PDF once.
 9. **Final review.** Ask Claude for the final peer review (independent reviewers plus Codex and agy verdicts) and fix the points it flags for you.

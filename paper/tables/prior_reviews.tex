@@ -1,5 +1,5 @@
 % Prior-review comparison (reviewer point m2).
-% FACTUAL columns filled by Claude Code on 2026-12-06 from each review's own method section
+% Last column AI-drafted 2026-12-21 from each row's scope column, approved by the author. FACTUAL columns filled by Claude Code on 2026-12-06 from each review's own method section
 % (sources: see review/prior_review_facts_2026-12-06.md). The last column is the author's to write.
 % Insert in sections/02-background.tex with: \input{tables/prior_reviews}
 \begin{table*}[tbp]
@@ -10,12 +10,12 @@
 \hline
 Review & Method & Period & Sources searched & Included & Scope / organising frame & What this review adds \\
 \hline
-Hasanov et al.~\cite{S8_Hasanov_2024} & SLR, simplified Kitchenham + PRISMA & 2018--2024 & arXiv, IEEE Xplore, ResearchGate, Scopus, Google Scholar, ScienceDirect, SpringerLink, ACM DL & 177 articles & LLMs and AI in offensive and defensive cybersecurity, ethics, law, governance; 3 RQs & [R] \\
-Xu et al.~\cite{R0699_Xu_2026} & SLR with quality assessment; snowballing & 2019--2025 & ACM DL, IEEE Xplore, ScienceDirect, Web of Science, Springer, Wiley, arXiv & 185 papers & LLMs for security tasks: tasks, models, domain adaptation, data; 4 RQs & [R] \\
-Srinivas et al.~\cite{S3_Srinivas_2025} & Survey, PRISMA-style selection & 2022--2025 (searched 15 Jul 2025) & IEEE Xplore, arXiv, ACM DL; NDSS, USENIX Security, CCS, S\&P proceedings & 105 papers (second-stage set) & LLMs and agents for eight SOC tasks & [R] \\
-Habibzadeh et al.~\cite{S2_Habibzadeh_2026} & SLR, Kitchenham & 2021--2025 & ScienceDirect, SpringerLink, IEEE Xplore, ACM DL, arXiv; Google Scholar & 216 studies & LLMs across SOC phases mapped to NIST CSF and MITRE ATT\&CK; TRL maturity; 5 RQs & [R] \\
-Xu et al.~\cite{S5_Xu_2026} & Structured literature review & 2022--2025 & Web of Science, Google Scholar, arXiv, SpringerLink, ACM DL, IEEE Xplore, ACL Anthology & not stated & LLM-agent self-security and agent-empowered cybersecurity; 4 RQs & [R] \\
-Fatouros et al.~\cite{R0740_Fatouros_2026} & SLR, PRISMA 2020 & Jan 2022--Apr 2026 & 59 web-search queries (arXiv, Semantic Scholar, ACM DL, IEEE Xplore, USENIX, MDPI, SpringerLink, ScienceDirect) + citation chaining & 59 primary studies & LLM-based agents: security function, architecture, knowledge augmentation, HITL posture, evaluation rigor (E1--E4) & [R] \\
+Hasanov et al.~\cite{S8_Hasanov_2024} & SLR, simplified Kitchenham + PRISMA & 2018--2024 & arXiv, IEEE Xplore, ResearchGate, Scopus, Google Scholar, ScienceDirect, SpringerLink, ACM DL & 177 articles & LLMs and AI in offensive and defensive cybersecurity, ethics, law, governance; 3 RQs & Restricts scope to agentic systems in operations; codes task stage, evaluated autonomy (L0--L4) and code/data availability per study \\
+Xu et al.~\cite{R0699_Xu_2026} & SLR with quality assessment; snowballing & 2019--2025 & ACM DL, IEEE Xplore, ScienceDirect, Web of Science, Springer, Wiley, arXiv & 185 papers & LLMs for security tasks: tasks, models, domain adaptation, data; 4 RQs & Focuses on agents rather than LLM use in general; adds evaluated autonomy, action boundary and artifact-availability coding \\
+Srinivas et al.~\cite{S3_Srinivas_2025} & Survey, PRISMA-style selection & 2022--2025 (searched 15 Jul 2025) & IEEE Xplore, arXiv, ACM DL; NDSS, USENIX Security, CCS, S\&P proceedings & 105 papers (second-stage set) & LLMs and agents for eight SOC tasks & Extends beyond SOC tasks to remediation and penetration testing; codes the autonomy level at which each system was evaluated \\
+Habibzadeh et al.~\cite{S2_Habibzadeh_2026} & SLR, Kitchenham & 2021--2025 & ScienceDirect, SpringerLink, IEEE Xplore, ACM DL, arXiv; Google Scholar & 216 studies & LLMs across SOC phases mapped to NIST CSF and MITRE ATT\&CK; TRL maturity; 5 RQs & Adds offensive and dual-use workflows; codes evaluated operational autonomy rather than technology maturity \\
+Xu et al.~\cite{S5_Xu_2026} & Structured literature review & 2022--2025 & Web of Science, Google Scholar, arXiv, SpringerLink, ACM DL, IEEE Xplore, ACL Anthology & not stated & LLM-agent self-security and agent-empowered cybersecurity; 4 RQs & Excludes the security of agents themselves; codes evaluation units, autonomy and artifacts of operational agents \\
+Fatouros et al.~\cite{R0740_Fatouros_2026} & SLR, PRISMA 2020 & Jan 2022--Apr 2026 & 59 web-search queries (arXiv, Semantic Scholar, ACM DL, IEEE Xplore, USENIX, MDPI, SpringerLink, ScienceDirect) + citation chaining & 59 primary studies & LLM-based agents: security function, architecture, knowledge augmentation, HITL posture, evaluation rigor (E1--E4) & Covers 130 reports; adds a five-level evaluated-autonomy scale, dual-use orientation rule and code/data availability \\
 \hline
 This review & SLR, PRISMA 2020 + Kitchenham & 2020--2026 & Scopus, IEEE Xplore, ACM DL + backward/forward citation searching & 130 reports (129 studies) & LLM agents in cybersecurity operations: task stage, orientation, architecture, adaptation, autonomy level, evaluation, artifacts & --- \\
 \hline
