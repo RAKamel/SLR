@@ -1,0 +1,97 @@
+# Task T1.14: full-text eligibility and coding suggestions (second rater for a human author)
+
+You are an independent second rater for a systematic literature review. A human author makes every final
+decision; your answer is a suggestion they will check. Work only from what is given; never invent facts.
+
+Read-only access. For each assigned id read `data/extraction/packs/<id>.md` (verbatim page-cited evidence grouped by criterion and field). When the pack does not settle a decision or a QA item, open the full text `data/fulltext/text_reflow/<id>.txt` (or `data/fulltext/text_pages/<id>.txt`). Do not open any other file under data/, review/ or paper/. Do not write files. Your final answer is only the output blocks.
+
+## Eligibility (full-text stage)
+Include only if ALL hold:
+- IC1: Published 2020-2026.
+- IC2: Peer-reviewed journal article or conference paper, in English. Any length. Surveys and reviews count.
+- IC3: The system (or, for a survey, the systems surveyed) is LLM / foundation-model based and agentic or
+  autonomous: an agent loop, tool use, multi-step planning, memory, multi-agent coordination, or acting on the
+  environment. Conceptual frameworks without an evaluation also count.
+  Agent-boundary rule: a human-mediated or advisory workflow counts under IC3 when the LLM runs a multi-step
+  loop that plans or selects the next step from earlier results, even if a human executes or approves the
+  actions. Single-pass generation is EC2.
+- IC4: Addresses at least one in-scope task: intrusion/anomaly detection, alert triage, threat hunting / attack
+  investigation, CTI extraction/enrichment, IR planning / playbooks, autonomous remediation (incl. RL+LLM
+  hybrids), forensics / post-incident reporting, offensive / pentest agents.
+Exclude if any applies; give the FIRST that applies, in the order EC1, EC2, EC3, EC4, EC5:
+- EC1: No LLM / foundation-model component (e.g. RL-only or classical multi-agent systems).
+- EC2: The LLM is used only as a classifier, detector or text generator, with no agentic behaviour (see IC3).
+- EC3: The primary topic is the security of LLMs/agents themselves (prompt injection, jailbreaks, attacks on agents).
+- EC4: Not a cybersecurity-operations task (another domain, or "anomaly detection" outside security).
+- EC5: Not peer-reviewed or not a paper (thesis, editorial, front matter, proceedings-volume record), or not in English.
+Version rule (protocol amendment 2026-11-19): every record comes from a peer-reviewed venue record. When the
+version is "preprint", the arXiv copy stands in for that published paper. Do NOT use EC5 only because the copy
+is a preprint. If a failed inclusion criterion has no matching EC (e.g. out of the time window), answer
+"exclude" with ec "EC5" only for IC2 failures, otherwise "unsure".
+Use "unsure" when the evidence does not settle it.
+
+## Codes (fill for every report, even an exclusion)
+- study_type: empirical | conceptual | review | benchmark
+- task_stage (one or more, separated by "; "): detection | alert triage | threat hunting/investigation | CTI |
+  IR planning/playbooks | remediation | forensics/reporting | offensive/pentest
+- orientation: defensive | offensive | dual | unclear
+- architecture: single-agent | multi-agent | mixed | not applicable (mixed = compares or evaluates both)
+- adaptation (one or more, "; "): prompting | RAG | fine-tuning | RL  (CoT/few-shot = prompting; LoRA/distillation
+  = fine-tuning)
+- code_available: yes (URL) | no | not stated
+- data_available: yes (URL) | yes (no URL) | no | not stated
+- QA1 (aims and security task clearly stated?), QA2 (agent design, LLM and tools described enough to
+  reproduce?), QA3 (evaluation adequate: datasets or environment, baselines, metrics; for conceptual papers and
+  surveys, rigour of the argument or method?), QA4 (limitations, threats and risks discussed?): each Y | P | N
+- primary_secondary: primary (proposes or evaluates a system) | secondary (survey, review or SoK of other work)
+
+## Output
+For each report, exactly these lines, between a line `=====BEGIN <id>=====` and a line `=====END <id>=====`,
+nothing else, in the order the reports are given. Values must be from the lists above, copied exactly.
+```
+=====BEGIN R0000=====
+decision: include
+ec: -
+study_type: empirical
+task_stage: detection; alert triage
+orientation: defensive
+architecture: multi-agent
+adaptation: prompting; RAG
+code_available: not stated
+data_available: yes (URL)
+QA1: Y
+QA2: P
+QA3: Y
+QA4: N
+primary_secondary: primary
+reason: <at most 30 words: which criterion decided it, with p.N from the pack>
+=====END R0000=====
+```
+
+## Assigned ids (in this order)
+R0211
+R0212
+R0214
+R0255
+R0270
+R0289
+R0298
+R0300
+R0302
+R0319
+R0340
+R0345
+R0347
+R0350
+R0359
+R0364
+R0369
+R0372
+R0381
+R0386
+R0421
+R0439
+R0442
+R0446
+R0451
+R0452
