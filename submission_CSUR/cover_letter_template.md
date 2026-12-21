@@ -1,4 +1,4 @@
-[Date]
+21 December 2026
 
 Editor-in-Chief, ACM Computing Surveys
 
@@ -12,9 +12,7 @@ The review follows PRISMA 2020 and Kitchenham and Charters. It screened 783 reco
 
 The manuscript is original, has not been published elsewhere and is not under consideration by another journal. Both authors approved the submission. There is no funding and no competing interest.
 
-[AUTHOR, optional: non-preferred reviewers and the reason.]
-
 Sincerely,
 
-Rami Ahmed Kamel (corresponding author), Ajman University, [email], ORCID 0000-0003-3078-2245
+Rami Ahmed Kamel (corresponding author), Ajman University, rami.kamel@aualumni.ae, ORCID 0000-0003-3078-2245
 Ghazi Al-Naymat, Ajman University, g.alnaymat@ajman.ac.ae, ORCID 0000-0002-9661-5354
