@@ -1,4 +1,5 @@
 % Drawing mechanics for the taxonomy structure confirmed by the author on 2026-10-31.
+% Counts (130 included reports) from review/out/analysis_summary.md; added 2026-12-21.
 \begin{tikzpicture}[
   font=\scriptsize,
   box/.style={draw, rounded corners, align=left, inner sep=5pt,
@@ -6,18 +7,18 @@
   flow/.style={-{Latex[length=2mm]}, semithick}
 ]
   \node[box, fill=black!5] (stage) {%
-    \textbf{Primary dimension: cybersecurity task stage}\\[2pt]
-    Detection $\bullet$ Alert triage $\bullet$ Threat hunting/investigation $\bullet$ CTI\\
-    IR planning/playbooks $\bullet$ Remediation $\bullet$ Forensics/reporting $\bullet$ Offensive/pentest};
+    \textbf{Primary dimension: cybersecurity task stage} (multi-label)\\[2pt]
+    Detection (62) $\bullet$ Alert triage (27) $\bullet$ Threat hunting/investigation (37) $\bullet$ CTI (26)\\
+    IR planning/playbooks (40) $\bullet$ Remediation (41) $\bullet$ Forensics/reporting (42) $\bullet$ Offensive/pentest (64)};
 
   \node[box, fill=black!2, below=5mm of stage] (orientation) {%
     \textbf{Secondary dimension: orientation}\\[2pt]
-    Defensive $\bullet$ Offensive $\bullet$ Dual-use};
+    Defensive (66) $\bullet$ Dual-use (48) $\bullet$ Offensive (16)};
 
   \node[box, dashed, below=5mm of orientation] (overlay) {%
-    \textbf{Cross-cutting overlay: agency and oversight}\\[2pt]
-    Reported autonomy $\bullet$ Human guidance, approval, review, and intervention\\
-    \textit{Author-defined overlay levels and study mappings pending verification}};
+    \textbf{Cross-cutting overlay: operational autonomy and oversight}\\[2pt]
+    L1 advisory (30) $\bullet$ L2 human-gated (19) $\bullet$ L3 bounded (19) $\bullet$ L4 unsupervised (41)\\
+    Not determinable (21; all secondary reviews) $\bullet$ L0 manual: none};
 
   \draw[flow] (stage) -- (orientation);
   \draw[flow, dashed] (orientation) -- (overlay);

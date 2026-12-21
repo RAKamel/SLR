@@ -1,4 +1,4 @@
-The verified evidence supports a bounded research agenda. The observations below are drawn from complete-paper checks and are separated from the proposed directions; they are not inferred from unverified empty taxonomy cells.
+The coded corpus and the complete-paper evidence support a bounded research agenda. Each observation below is separated from the proposed direction it motivates, and none is inferred from an empty taxonomy cell alone.
 
 \subsection{Comparable and Contamination-Resistant Evaluation}
 
@@ -19,7 +19,7 @@ Closed-loop studies should define an action boundary and evaluate the complete s
 \subsection{Calibrated Autonomy and Human Oversight}
 
 \paragraph{Evidence-supported observation.}
-Human involvement is reported inconsistently. CurriculumPT describes oversight as incorporated in one section and as future work in another~\cite{R0322_Wu_2025}; SatGuard is explicitly human-mediated despite discussing autonomous variants~\cite{R0384_Xiao_2025}. Conversely, simulated autonomous-defense studies can omit runtime human involvement by design~\cite{R0484_Bogdanov_2026}. A label such as ``human in the loop'' therefore does not identify when a person intervenes, what evidence they see, or how long approval takes.
+Human involvement is reported inconsistently. CurriculumPT describes oversight as incorporated in one section and as future work in another~\cite{R0322_Wu_2025}; SatGuard is explicitly human-mediated despite discussing autonomous variants~\cite{R0384_Xiao_2025}. Conversely, simulated autonomous-defense studies can omit runtime human involvement by design~\cite{R0484_Bogdanov_2026}. A label such as ``human in the loop'' therefore does not identify when a person intervenes, what evidence they see, or how long approval takes. At corpus level, 41 of the 109 primary reports were evaluated with no human in the execution loop (L4) and only 19 with an explicit approval gate (L2), yet L4 is concentrated in emulated penetration-testing targets and sandboxed remediation (Table~\ref{tab:task-autonomy}); the autonomy that has been evaluated is therefore not the autonomy that production defensive deployment would require.
 
 \paragraph{Research direction.}
 Evaluations should report oversight as a sequence of decision points: objective setting, tool authorization, action approval, exception handling, output review, and override. Adjustable-autonomy policies can then be tested against uncertainty, target criticality, and estimated impact. Human-factor measures should include verification time, missed errors, workload, and recovery from misplaced trust.
@@ -35,7 +35,7 @@ Future work should test authorization controls, target scoping, rate limits, iso
 \subsection{Reproducible Artifacts and Auditable Claims}
 
 \paragraph{Evidence-supported observation.}
-Artifact scope varies sharply. OntoLogX releases runnable code, configuration, prompts, and annotated data~\cite{R0365_Cotti_2026}. CyberRAG links a dataset archive whose password/access could not be verified and does not state a framework-code release~\cite{R0447_Blefari_2026}. Other studies name public dependencies without releasing the exact prompts, splits, traces, and interventions used in evaluation. Numerical contradictions remain visible even in otherwise detailed papers.
+Artifact scope varies sharply. OntoLogX releases runnable code, configuration, prompts, and annotated data~\cite{R0365_Cotti_2026}. CyberRAG links a dataset archive whose password/access could not be verified and does not state a framework-code release~\cite{R0447_Blefari_2026}. Other studies name public dependencies without releasing the exact prompts, splits, traces, and interventions used in evaluation; across the corpus, only 46 of 130 reports link code, and only 50 describe the agent in enough detail to reproduce it (Section~\ref{sec:datasets}). Numerical contradictions remain visible even in otherwise detailed papers.
 
 \paragraph{Research direction.}
 Artifact review should require exact model identifiers, prompts, tool versions, environment snapshots, task manifests, seeds, action traces, and scripts that reproduce every reported table. When security or privacy prevents open release, authors should specify restricted-access procedures and provide auditable aggregate evidence. Machine-readable result schemas and automated consistency checks can detect denominator, arithmetic, and table/prose conflicts before publication.

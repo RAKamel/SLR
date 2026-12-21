@@ -1,15 +1,29 @@
-% The organising dimensions below were confirmed by the author on 2026-10-31.
-% Study mappings and any interpretation of empty cells remain pending author verification.
-The author selected cybersecurity task stage as the primary organising dimension and defensive, offensive, or dual-use orientation as the secondary dimension. The task-stage labels are those frozen in the review protocol: detection, alert triage, threat hunting or investigation, cyber-threat intelligence (CTI), incident-response planning or playbooks, remediation, forensics or reporting, and offensive or penetration-testing tasks. Because a study may address more than one operational stage, stage assignments are multi-label memberships rather than mutually exclusive classes.
+% Organising dimensions confirmed by the author on 2026-10-31; autonomy scale defined by the author on 2026-12-05
+% (review/autonomy_scale.md). Counts from review/out/analysis_summary.md (130 included reports).
+% AI-drafted (Claude Code, 2026-12-21) at the author's request; pending author approval.
+The taxonomy has two organising dimensions and one cross-cutting overlay (Figure~\ref{fig:taxonomy}). The primary dimension is the cybersecurity task stage, using the labels frozen in the review protocol: detection, alert triage, threat hunting or investigation, cyber-threat intelligence (CTI), incident-response planning or playbooks, remediation, forensics or reporting, and offensive or penetration-testing tasks. A report can address several stages, so stage assignments are multi-label memberships rather than exclusive classes. The secondary dimension is orientation: defensive, offensive, or dual-use. A penetration-testing system is coded dual-use when the report frames it as helping defenders to test or harden systems, and offensive when attack execution is its only stated purpose; this rule was adopted after a hold-out agreement check showed the earlier wording to be unreliable.
 
-Reported autonomy and points of human oversight form a cross-cutting analytical overlay. This keeps the operational task performed by an agent distinct from how independently it performs that task and where people approve, guide, review, or intervene. The overlay is intentionally left uncategorised in Figure~\ref{fig:taxonomy} until the author defines its levels and verifies the free-text autonomy and human-in-the-loop fields.
+The overlay records operational autonomy, that is, who decides, who acts on the environment, and where a person approves or monitors. It is coded on a five-level ordinal scale adapted from the SOC autonomy ladder of Mohsin et al.~\cite{R0703_Mohsin_2026} and the survey of Srinivas et al.~\cite{S3_Srinivas_2025}, generalised to offensive, CTI and forensic tasks:
+\begin{itemize}
+  \item \textbf{L0, manual:} the human decides and executes every action; no agentic planning.
+  \item \textbf{L1, advisory:} the agent analyses, plans, or drafts commands, rules, or reports; the human decides and executes.
+  \item \textbf{L2, human-gated execution:} the agent runs analytical or read-only tools itself, but every state-changing action needs explicit human approval.
+  \item \textbf{L3, bounded autonomy:} the agent executes state-changing actions within guardrails, thresholds, or budgets while a human monitors, handles escalations, or can override.
+  \item \textbf{L4, unsupervised execution:} from an initial goal, the agent plans, invokes tools, and acts on a live or emulated environment until completion or budget exhaustion with no human in the execution loop.
+\end{itemize}
+Each report is coded at the highest level it was actually evaluated at, not the level it claims or proposes. Reviews spanning many systems, and reports that do not say how actions are executed or overseen, are coded \emph{not determinable}.
 
 \begin{figure}[htbp]
   \centering
   \input{figures/taxonomy}
-  \caption{Author-confirmed organising taxonomy for the review. Task stage is the primary dimension, orientation is secondary, and reported autonomy and human oversight form a cross-cutting overlay. Category counts are omitted until author verification is complete.}
-  \Description{Three vertically stacked boxes. The first lists eight cybersecurity task stages. The second lists defensive, offensive, and dual-use orientations. The third, drawn with a dashed border, identifies reported autonomy and human oversight as an overlay whose categories await author coding.}
+  \caption{Organising taxonomy. Task stage is the primary dimension, orientation is secondary, and operational autonomy (L0--L4) is a cross-cutting overlay. Counts refer to the 130 included reports; stage counts overlap because a report can address several stages.}
+  \Description{Three vertically stacked boxes. The first lists eight cybersecurity task stages with report counts. The second lists defensive, offensive, and dual-use orientations with counts. The third, drawn with a dashed border, lists the autonomy levels L1 to L4 and not determinable with counts.}
   \label{fig:taxonomy}
 \end{figure}
 
-The paper-to-cell mapping and all frequency statements remain provisional because most coding rows still contain AI-prefilled values awaiting author confirmation. Empty cells will be reported descriptively only; they will not be interpreted as research gaps without the author's evidence-based judgment.
+\input{tables/task_by_orientation}
+\input{tables/task_by_autonomy}
+
+Table~\ref{tab:task-orientation} and Table~\ref{tab:task-autonomy} map the 130 reports onto the taxonomy. Penetration testing (64 reports, 49.2\%) and detection (62, 47.7\%) are the most frequent stages, followed by forensics or reporting (42), remediation (41), incident-response planning (40), and investigation (37); alert triage (27) and CTI (26) are the least frequent. Half of the reports are defensive (66), 48 are dual-use, and 16 are purely offensive. Dual-use framing dominates penetration testing (45 of 64), whereas detection is predominantly defensive (44 of 62). The corpus is recent: 77 reports date from 2026 and 47 from 2025, against six from 2023--2024.
+
+Among the 109 primary reports, 41 were evaluated at L4, 19 at L3, 19 at L2, and 30 at L1; all 21 reports coded not determinable are secondary reviews. No report is coded L0, which follows from the inclusion criterion requiring an agentic component. Autonomy differs markedly by stage. L4 accounts for 24 of the 64 penetration-testing reports and 13 of the 41 remediation reports, whereas L1 is the most frequent level for detection (20 of 62), investigation (11 of 37), and incident-response planning (12 of 40). End-to-end autonomous execution is therefore evaluated mainly in offensive and remediation settings, while defensive analysis agents are most often evaluated as advisory; Section~\ref{sec:analysis} examines the environments in which these levels were reached.
