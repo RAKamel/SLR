@@ -1,5 +1,6 @@
 % DAI 701 systematic-review manuscript.
-\documentclass[acmsmall,screen,nonacm]{acmart} % ACM journal layout (ACM Computing Surveys); nonacm drops the placeholder volume/copyright
+\documentclass[acmsmall,screen,review]{acmart} % ACM Computing Surveys submission format; review adds line numbers for referees
+\acmJournal{CSUR}
 
 % Course paper: switch off the ACM rights and reference-format boilerplate.
 \setcopyright{none}
@@ -92,25 +93,11 @@ No funding.
 None.
 
 % refs.bib is the Zotero Better BibTeX auto-export target. Never type an entry by hand or from memory.
+\input{included_nocite} % all 130 included reports appear in the reference list
 \bibliographystyle{ACM-Reference-Format}
 \bibliography{refs,included_studies,background_refs,selected_refs}
 
-\appendix
-\onecolumn % sigconf is two-column; longtable appendices need one column
-
-\section{Search Strings}\label{app:search-strings}
-\input{sections/appendix-search-strings}
-
-\section{PRISMA 2020 Checklist}\label{app:prisma-checklist}
-\input{sections/appendix-prisma-checklist}
-
-\section{Quality-Assessment Scores}\label{app:qa-scores}
-\input{sections/appendix-qa-scores}
-
-\section{Data Availability}\label{app:data-availability}
-\input{sections/data-availability}
-
-\section{Use of AI Tools}\label{app:ai-use}
-\input{sections/ai-use-statement}
+% Appendices (search strings, PRISMA checklist, QA scores, data availability, AI use) are in supplement.tex,
+% submitted as the electronic supplement: CSUR long surveys are limited to 35 pages including references.
 
 \end{document}

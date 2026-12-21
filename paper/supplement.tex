@@ -1,0 +1,61 @@
+% Electronic supplement for the ACM Computing Surveys submission (main.tex).
+% Build main.tex first: section and figure numbers of the main article are read from main.aux via xr.
+\documentclass[acmsmall,screen,review]{acmart}
+\acmJournal{CSUR}
+\setcopyright{none}
+\settopmatter{printacmref=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+
+\usepackage{booktabs}
+\usepackage{xurl}
+\usepackage{longtable}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\scriptsize, breaklines=true, breakatwhitespace=true, columns=fullflexible}
+\usepackage{xr}
+\externaldocument[M-]{main}
+
+\begin{document}
+
+\title{Supplementary Material for ``Agentic AI for Autonomous Cybersecurity: From Intrusion Detection to Autonomous Incident Response---A Systematic Literature Review''}
+
+\author{Rami Ahmed Kamel}
+\affiliation{%
+  \institution{Ajman University}
+  \city{Ajman}
+  \country{United Arab Emirates}}
+
+\author{Ghazi Al-Naymat}
+\email{g.alnaymat@ajman.ac.ae}
+\affiliation{%
+  \institution{Ajman University}
+  \city{Ajman}
+  \country{United Arab Emirates}}
+
+\maketitle
+
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+
+% Labels not defined here (main-article sections and figures) resolve through main.aux.
+\let\origref\ref
+\renewcommand{\ref}[1]{\ifcsname r@#1\endcsname\origref{#1}\else\origref{M-#1}\fi}
+
+\section{Search Strings}\label{app:search-strings}
+\input{sections/appendix-search-strings}
+
+\section{PRISMA 2020 Checklist}\label{app:prisma-checklist}
+\input{sections/appendix-prisma-checklist}
+
+\section{Quality-Assessment Scores}\label{app:qa-scores}
+\input{sections/appendix-qa-scores}
+
+\section{Data Availability}\label{app:data-availability}
+\input{sections/data-availability}
+
+\section{Use of AI Tools}\label{app:ai-use}
+\input{sections/ai-use-statement}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs,included_studies,background_refs,selected_refs}
+
+\end{document}
