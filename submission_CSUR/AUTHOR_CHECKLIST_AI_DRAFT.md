@@ -30,5 +30,4 @@ Sections 4–8, the abstract and the cover-letter paragraph were drafted by Clau
 
 ## Other items
 - **Cover letter:** rewrite the novelty paragraph (marked `[AI DRAFT]`) in your own words.
-- **ORCID:** send me both ORCID iDs and I'll add `\orcid{}` to the paper.
 - **Rebuild:** run `powershell -ExecutionPolicy Bypass -File scripts\build_submission.ps1` after any edit.

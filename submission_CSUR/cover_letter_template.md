@@ -16,5 +16,5 @@ The manuscript is original, has not been published elsewhere and is not under co
 
 Sincerely,
 
-Rami Ahmed Kamel (corresponding author), Ajman University, [email], ORCID [ ]
-Ghazi Al-Naymat, Ajman University, g.alnaymat@ajman.ac.ae, ORCID [ ]
+Rami Ahmed Kamel (corresponding author), Ajman University, [email]
+Ghazi Al-Naymat, Ajman University, g.alnaymat@ajman.ac.ae
