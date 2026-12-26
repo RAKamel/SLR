@@ -6,7 +6,7 @@
 - Title for both places (96 characters; the field allows 100): **Agentic AI for Cybersecurity: From Intrusion Detection to Incident Response, A Systematic Review**
 - Manuscript, supplement and cover letter rebuilt with it.
 - ScholarOne draft updated the same day: new title saved, three PDFs replaced.
-- Left for the author: view the PDF proof, confirm the declarations, click Submit.
+- Resubmitted by the author on 2026-12-26. ScholarOne status: Awaiting Admin Processing.
 
 ## Earlier status, 2026-12-21
 
