@@ -1,8 +1,17 @@
-# ACM Computing Surveys submission: status on 2026-12-21
+# ACM Computing Surveys submission
+
+## Status on 2026-12-26
+
+- CSUR-2026-2452 was unsubmitted on 2026-12-26: the ScholarOne title did not match the title page.
+- Title for both places (96 characters; the field allows 100): **Agentic AI for Cybersecurity: From Intrusion Detection to Incident Response, A Systematic Review**
+- Manuscript, supplement and cover letter rebuilt with it.
+- Left: update the title and replace the three files in ScholarOne, check the proof, resubmit.
+
+## Earlier status, 2026-12-21
 
 Rules (https://dl.acm.org/journal/csur/author-guidelines): long survey of at most 35 pages including references; abstract of at most 100 words; CCS concepts and keywords; an ORCID for every author; fully open access (APC, with waivers available); a rejected paper cannot be resubmitted for 12 months.
 
-## Done
+### Done
 
 - `manuscript.pdf`: 29 pages including references, 99-word abstract, CCS concepts, keywords and both ORCIDs. No broken references.
 - `supplementary_material.pdf`: S1 search strings, S2 PRISMA checklist, S3 QA scores, S4 data availability, S5 AI-tool use.
@@ -10,7 +19,7 @@ Rules (https://dl.acm.org/journal/csur/author-guidelines): long survey of at mos
 - Sections 4–8 and the abstract: AI-drafted, then approved by the author, with the flagged claims checked. The disclosure is in S5 and `review/ai_log.csv`.
 - Prior-reviews table completed and placed in Section 2.
 
-## Left for the author
+### Left for the author (as of 2026-12-21)
 
 1. **Cover letter:** replace `[Date]` and `[email]`, and fill in or delete the optional line about reviewers you don't want.
 2. **GitHub:** the cover letter and S4 point to https://github.com/RAKamel/SLR, but the `revision-1` work (64 commits) has not been pushed. Confirm that the repository is public, then approve the push.
