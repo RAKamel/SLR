@@ -5,7 +5,8 @@
 - CSUR-2026-2452 was unsubmitted on 2026-12-26: the ScholarOne title did not match the title page.
 - Title for both places (96 characters; the field allows 100): **Agentic AI for Cybersecurity: From Intrusion Detection to Incident Response, A Systematic Review**
 - Manuscript, supplement and cover letter rebuilt with it.
-- Left: update the title and replace the three files in ScholarOne, check the proof, resubmit.
+- ScholarOne draft updated the same day: new title saved, three PDFs replaced.
+- Left for the author: view the PDF proof, confirm the declarations, click Submit.
 
 ## Earlier status, 2026-12-21
 
